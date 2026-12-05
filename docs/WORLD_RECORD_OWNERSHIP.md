@@ -58,7 +58,39 @@ frames and shields are not equivalent to doors. The boundary manifest must type
 these candidates and preserve scripts, key quality, mutable state and root identity.
 This finding preserves the old register as evidence rather than deleting it.
 
-## Local reproduction
+## Native load-time corrections
+
+The [thirteen-row native-fixup manifest](../inventory/native-map-fixups.json)
+adds a dependency outside the original usecode census. Twelve map patches are
+registered by `gamemgr/sigame.cc` on the initially active map's collection.
+`get_superchunk_objects` applies that map's collection after loading scenery,
+IFIX and IREG. `Map_patch::find` searches the active map rather than receiving
+the owning map. Three Skullcrusher corrections target detached dungeon space;
+their approved owners must determine where those corrections run after migration.
+Other patches retain their existing geographic owners and behavior.
+
+The thirteenth correction runs directly in IREG loading for superchunk131:
+the Silver Seed lever moves from2936,2726 to2937,2727,2. It is SI-specific but
+has no map-number guard, and its search also uses the active map. Offscreen loads
+must not modify an unrelated same-XYZ object or miss the intended lever.
+
+Radius-zero native searches filter XY, not Z. Consequently the Skullcrusher
+instrument at35,1954,2 is a candidate for the patch whose query specifies Z0.
+Monitor carpet queries share XY and find candidates at several lifts; preserve
+native registration/search order and remove-one versus remove-all semantics.
+Do not replace these with assumed exact-XYZ deletion. Candidate bindings omit
+quality/mask filtering deliberately; they are not a claim of native match order.
+The Neyobi-fur fix has no matching initial root in this installed fixture. Keep
+that absence explicit; do not synthesize an object or remove the upstream fix.
+
+WP4/WP5 should opt in to routing these correction specs to approved root owners,
+with searches and modifications explicitly using that map. Preserve unmodified
+SI behavior when the restoration partition is inactive. Do not merely duplicate
+the patch collection onto every map. Preapplying removals to original data is
+not assumed equivalent to the native repeated-loading contract. This is a source
+dependency specification, not implemented engine support or a separated-map PASS.
+
+## Local reproduction commands
 
 From the repository, with legally installed original inputs:
 

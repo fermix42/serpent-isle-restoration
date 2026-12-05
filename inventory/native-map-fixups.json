@@ -1,0 +1,394 @@
+{
+  "scope": "Native SI world-loading dependencies; source-reviewed, not runtime-tested on separated maps",
+  "source_sha256": {
+    "gamemgr/sigame.cc": "a801545b82b0e1b152f038bd091f3240a9be0b773dd20ab1520dc1ddee94c043",
+    "objs/mappatch.cc": "82fdbd6ecf92d3468bde64ca222d5785607155995f0d3864ea8aca5ab03e8dc6",
+    "gamemap.cc": "c648eb2d6bbe5bf1afb162c1734bf5c02f3b2eb12d04614c32b6579758609904",
+    "objs/chunks.cc": "e20c26644b9ba81050f7af789d102d30657c0befde8eb10e3f1d546b00cf76f8"
+  },
+  "original_fixture_sha256": "b37280ee474d4e1af25fe5d6c83d227475f125e9e237fc44ae7e495a82e89c3b",
+  "count": 13,
+  "fixups": [
+    {
+      "id": "NF-pirate-egg",
+      "source_xyz": [
+        647,
+        1899,
+        0
+      ],
+      "shape": 275,
+      "frame": 7,
+      "action": "REMOVE_ONE",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ireg56:00053F"
+      ],
+      "initial_candidate_xyz": [
+        [
+          647,
+          1899,
+          0
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-monitor-carpet-high",
+      "source_xyz": [
+        1035,
+        2572,
+        8
+      ],
+      "shape": 483,
+      "frame": 1,
+      "action": "REMOVE_ALL",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ifix7c:000884",
+        "u7ifix7c:000888"
+      ],
+      "initial_candidate_xyz": [
+        [
+          1035,
+          2572,
+          8
+        ],
+        [
+          1035,
+          2572,
+          8
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-monitor-carpet-middle",
+      "source_xyz": [
+        1034,
+        2571,
+        6
+      ],
+      "shape": 483,
+      "frame": 1,
+      "action": "REMOVE_ONE",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ifix7c:0008B4",
+        "u7ifix7c:0008C0",
+        "u7ifix7c:0008C4"
+      ],
+      "initial_candidate_xyz": [
+        [
+          1034,
+          2571,
+          6
+        ],
+        [
+          1034,
+          2571,
+          5
+        ],
+        [
+          1034,
+          2571,
+          5
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-monitor-carpet-low",
+      "source_xyz": [
+        1034,
+        2571,
+        5
+      ],
+      "shape": 483,
+      "frame": 1,
+      "action": "REMOVE_ALL",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ifix7c:0008B4",
+        "u7ifix7c:0008C0",
+        "u7ifix7c:0008C4"
+      ],
+      "initial_candidate_xyz": [
+        [
+          1034,
+          2571,
+          6
+        ],
+        [
+          1034,
+          2571,
+          5
+        ],
+        [
+          1034,
+          2571,
+          5
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-neyobi-fur",
+      "source_xyz": [
+        1012,
+        873,
+        0
+      ],
+      "shape": 867,
+      "frame": 13,
+      "action": "MOVE_ONE",
+      "destination_xyz": [
+        1013,
+        873,
+        1
+      ],
+      "initial_candidate_ids": [],
+      "initial_candidate_xyz": [],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-moonshade-bread",
+      "source_xyz": [
+        2381,
+        1896,
+        2
+      ],
+      "shape": 377,
+      "frame": 1,
+      "action": "REMOVE_ONE",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ireg5d:000F11"
+      ],
+      "initial_candidate_xyz": [
+        [
+          2381,
+          1896,
+          2
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-moonshade-flour",
+      "source_xyz": [
+        2378,
+        1890,
+        2
+      ],
+      "shape": 863,
+      "frame": 16,
+      "action": "REMOVE_ONE",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ireg5d:000F26"
+      ],
+      "initial_candidate_xyz": [
+        [
+          2378,
+          1890,
+          2
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-moonshade-dough",
+      "source_xyz": [
+        2369,
+        1896,
+        2
+      ],
+      "shape": 863,
+      "frame": 17,
+      "action": "REMOVE_ONE",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ireg5d:000F18"
+      ],
+      "initial_candidate_xyz": [
+        [
+          2369,
+          1896,
+          2
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-skullcrusher-instrument-a",
+      "source_xyz": [
+        35,
+        1942,
+        0
+      ],
+      "shape": 690,
+      "frame": 0,
+      "action": "REMOVE_ONE",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ireg54:000854"
+      ],
+      "initial_candidate_xyz": [
+        [
+          35,
+          1942,
+          0
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-skullcrusher-instrument-b",
+      "source_xyz": [
+        35,
+        1954,
+        0
+      ],
+      "shape": 692,
+      "frame": 0,
+      "action": "REMOVE_ONE",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ireg54:000A76"
+      ],
+      "initial_candidate_xyz": [
+        [
+          35,
+          1954,
+          2
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-skullcrusher-spider-egg",
+      "source_xyz": [
+        60,
+        1937,
+        0
+      ],
+      "shape": 275,
+      "frame": 0,
+      "action": "REMOVE_ONE",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ireg54:00086A"
+      ],
+      "initial_candidate_xyz": [
+        [
+          60,
+          1937,
+          0
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-thoxa-dock-weather",
+      "source_xyz": [
+        406,
+        2548,
+        0
+      ],
+      "shape": 275,
+      "frame": 4,
+      "action": "REMOVE_ONE",
+      "destination_xyz": null,
+      "initial_candidate_ids": [
+        "u7ireg6d:0002A6"
+      ],
+      "initial_candidate_xyz": [
+        [
+          406,
+          2548,
+          0
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "INITIAL_ACTIVE_MAP_PATCH_COLLECTION",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    },
+    {
+      "id": "NF-silver-seed-lever",
+      "source_xyz": [
+        2936,
+        2726,
+        0
+      ],
+      "shape": 787,
+      "frame": 5,
+      "action": "MOVE_ONE",
+      "destination_xyz": [
+        2937,
+        2727,
+        2
+      ],
+      "initial_candidate_ids": [
+        "u7ireg83:00081C"
+      ],
+      "initial_candidate_xyz": [
+        [
+          2936,
+          2726,
+          0
+        ]
+      ],
+      "search_geometry": "NATIVE_RADIUS_ZERO_FILTERS_XY_NOT_Z",
+      "quality_filter": "NATIVE_FILTER_MUST_BE_PRESERVED; NOT_APPLIED_TO_RAW_CANDIDATE_BINDING",
+      "current_registration": "IREG_LOAD_FIXUP_ANY_MAP",
+      "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
+      "implementation": "NOT_STARTED"
+    }
+  ]
+}
