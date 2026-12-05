@@ -80,6 +80,7 @@ Completed research:
 - Initial NPC map0 forcing, global NPC identity,581 mapless schedule records and map-sensitive saved returns identified.
 - Native get_object_position returnsXYZ only; move_object accepts a fourth map element.
 - [Engine contract audit](M1_ENGINE_CONTRACTS.md) distinguishes existing movement/party support from initial-map, schedule and query limitations. All312 coordinate arrivals checked against original teleport activation areas: no same-lift overlap; ten marker records require separate treatment.
+- [Spatial integration proposal](M1_SPATIAL_DESIGN.md) records correction/validation contracts and NPC/schedule/save strategy. The broader intrinsic index reconciles all1237 functions and263 movement IDs; per-site domains and exact ownership remain open.
 
 Deliverables:
 

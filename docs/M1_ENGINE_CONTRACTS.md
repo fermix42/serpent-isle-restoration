@@ -106,3 +106,38 @@ The arrival audit closes one concrete conversion concern without adding an engin
 issue. Initial-map, schedule and query limitations are source-confirmed, but their
 minimum required scope still depends on final partition and dependency assignment.
 Converted-world runtime, save/load and campaign checks remain NOT TESTED.
+
+## Broader intrinsic discovery and additional contracts
+
+The [source-driven intrinsic audit](../tools/audit_spatial_intrinsics.py) reads
+original function headers and Exult's opcode-size/intrinsic-name tables. It parses
+all1237 functions and reproduces all263 movement-site IDs exactly. The
+[candidate index](../inventory/spatial-intrinsic-sites.json) also includes spatial
+queries, creation/removal, identity, schedules, environment, delayed scripts,
+pathing and stateful travel. Inclusion is not a finding that a call needs changes;
+sound/visual effects and identity calls often stay unchanged. Direct coordinate
+comparisons and external-function effects still need separate analysis.
+
+Original sites3BB:071 and3BB:129 call `save_pos`;3BB:120 calls
+`teleport_to_saved_pos`. Native `save_pos` stores XYZ **and** the active map, and
+`ucinternal.cc` persists/restores both. The saved-position teleport already passes
+that map to native party travel. Preserve this implementation when its source
+item is on the active map. If an affected caller can capture a remote item,
+`save_pos` currently takes the active map rather than the item's map; that is the
+specific domain to check, not a reason to replace working native persistence.
+
+The164 original path-and-callback calls comprise159 `si_path_run_usecode` and5
+`path_run_usecode` calls. `Usecode_internal::path_run_usecode` accepts at least two
+coordinates, but reads Z **only when array size is exactly3**. A four-element
+movement-style XYZ/map array would therefore set Z to0 and still convey no map.
+Keep local paths unchanged. For paths crossing a proposed cut, specify explicit
+portal transit and callback/failure preservation: `teleport_party` clears actor
+actions, so a new walking portal does not automatically preserve a queued path
+callback. Confirm actual affected paths before filing an engine dependency.
+
+The15 original `set_camera` sites also require target-domain classification.
+`set_camera_actor` centers the view without explicitly changing the map;
+non-actor camera targets similarly call `center_view` and cached activation byXYZ.
+Do not silently switch the Avatar's map to make a scene appear on another map.
+Keep a scene's participants/camera together where that preserves original staging,
+or specify explicit view-map behavior if exact ownership demonstrates the need.

@@ -66,3 +66,47 @@ landings without an engine enhancement. New portals and dynamic eggs still need
 their own assertions. No runtime reruns or game/resource/save/config writes were
 needed. The197 residual ownership records and34 off-envelope records have not
 yet been discharged by this source audit.
+
+## Residual feature reconciliation
+
+The [residual profiler](../tools/profile_residuals.py) reads retained private
+model/checklist inputs and original terrain without changing them. Its
+[compact findings](../inventory/residual-features.json) cover all197 residual
+components, with aggregate terrain profiles, door-neighbor IDs and dependency
+counts. Full geometry spans and extracted resources remain local.
+
+Thirty residuals have modeled door neighbors, eight have schedule references and
+three have literal script destinations. The old137-record low-evidence group
+contains three exceptions to an automatic retention rule:
+
+- C-23E-4D4 has a modeled door link to C-1FE-494.
+- C-3D4-61C links several Fawn rooms, including the T-136 source component.
+- C-5E0-780 receives six literal NPC relocations from functions412,421,4D3,7FB
+  and830. It is a candidate offstage NPC holding area, not an empty room to discard.
+
+The remaining134 low-evidence candidates have none of those modeled door,
+schedule or literal-destination dependencies. That narrows collective ownership
+review; it does not prove that134 spaces are inaccessible or assign them a map.
+The original LOW_EVIDENCE label is retained for provenance rather than silently
+rewritten. Door adjacency remains an XY hypothesis; terrain counts and original
+classifier labels do not decide underground ownership.
+
+## Spatial discovery beyond movement
+
+The [intrinsic-site index](../inventory/spatial-intrinsic-sites.json) parses all
+1237 original functions with engine-defined instruction sizes and intrinsic names.
+All263 movement IDs match the prior inventory exactly. The explicit candidate
+categories cover8782 calls, including1578 scheduled-script calls,164 native
+path/callback calls and15 camera changes. The large count includes many ordinary
+identity/effect/schedule operations that may remain unchanged; it is not8782
+defects or completed dispositions. No dialogue or original instruction streams
+are published. Direct comparisons/external function effects require separate
+analysis; the56 classifier callers remain part of that audit.
+
+The [spatial integration proposal](M1_SPATIAL_DESIGN.md) supplies category-specific
+corrections/validation, unique actor and schedule strategy, a proposed new-game-only
+compatibility contract, and WP4/WP5 ordering. Per-site argument domains, exact cuts
+and owner review remain open. Source analysis found working native saved-map
+persistence and a distinct path-array contract; see
+[engine contracts](M1_ENGINE_CONTRACTS.md). No replacement movement or native
+saved-position enhancement is proposed.

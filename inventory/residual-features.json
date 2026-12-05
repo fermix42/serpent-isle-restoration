@@ -1,0 +1,5340 @@
+{
+  "schema_version": 1,
+  "status": "DERIVED_FEATURES_NOT_OWNERSHIP_OR_MIGRATION_BOUNDARIES",
+  "limitations": [
+    "XY model adjacency does not prove traversability or equal lift",
+    "Classifier context is an original coordinate label, not physical identity",
+    "Terrain shape counts are evidence, not an underground classifier"
+  ],
+  "input_sha256": {
+    "model": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
+    "checklist": "b2c7bbd5151ad7a9ad8eafb917d79629bf7d8f2c8cd076d54f95fe6e374480f5",
+    "u7map": "c6d4592f841cb71f4a09b80b2379ff28a8d0a3ffc4729f3d5b0a7787cd2c9488",
+    "u7chunks": "edfb1e095d2da7f0d106763512375cf71bd8c0a399744f8b354cf22728dcd61d"
+  },
+  "counts": {
+    "residuals": 197,
+    "with_door_neighbors": 30,
+    "with_schedules": 8,
+    "with_script_destinations": 3
+  },
+  "components": [
+    {
+      "id": "C-090-080",
+      "bounds": [
+        144,
+        128,
+        223,
+        191
+      ],
+      "floor_tiles": 2032,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 47,
+        "49": 12,
+        "50": 12,
+        "51": 45,
+        "52": 57,
+        "53": 11,
+        "54": 1,
+        "78": 11,
+        "130": 2,
+        "134": 117,
+        "135": 138,
+        "136": 108,
+        "137": 110,
+        "138": 130,
+        "139": 278,
+        "140": 101,
+        "141": 139,
+        "142": 58,
+        "143": 50,
+        "144": 24,
+        "145": 32,
+        "147": 4,
+        "149": 498,
+        "313": 2,
+        "314": 15,
+        "331": 21,
+        "922": 9
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-0A0-091",
+      "bounds": [
+        160,
+        145,
+        174,
+        159
+      ],
+      "floor_tiles": 225,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Ice Plains",
+      "description": "statue, locked chest",
+      "terrain_shape_counts": {
+        "21": 225
+      },
+      "door_adjacent_component_ids": [
+        "C-0B0-091"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-0B0-091",
+      "bounds": [
+        145,
+        145,
+        206,
+        191
+      ],
+      "floor_tiles": 1545,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "bed",
+      "terrain_shape_counts": {
+        "21": 1545
+      },
+      "door_adjacent_component_ids": [
+        "C-0A0-091"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-9D1-0A1",
+      "bounds": [
+        2513,
+        161,
+        2541,
+        173
+      ],
+      "floor_tiles": 368,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "corpse, chest",
+      "terrain_shape_counts": {
+        "12": 30,
+        "72": 307,
+        "78": 31
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "6CE"
+      ],
+      "portal_sources": [
+        "T-013"
+      ],
+      "portal_arrivals": [
+        "T-175"
+      ]
+    },
+    {
+      "id": "C-974-0A4",
+      "bounds": [
+        2420,
+        164,
+        2459,
+        235
+      ],
+      "floor_tiles": 794,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "21": 794
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-012",
+        "T-016"
+      ],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0B0",
+      "bounds": [
+        2417,
+        176,
+        2418,
+        178
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0B4",
+      "bounds": [
+        2417,
+        180,
+        2418,
+        182
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0B8",
+      "bounds": [
+        2417,
+        184,
+        2418,
+        186
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0BC",
+      "bounds": [
+        2417,
+        188,
+        2418,
+        190
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0C0",
+      "bounds": [
+        2417,
+        192,
+        2418,
+        194
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0C4",
+      "bounds": [
+        2417,
+        196,
+        2418,
+        198
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0C8",
+      "bounds": [
+        2417,
+        200,
+        2418,
+        202
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0CC",
+      "bounds": [
+        2417,
+        204,
+        2418,
+        206
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0D0",
+      "bounds": [
+        2417,
+        208,
+        2418,
+        210
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-931-0D1",
+      "bounds": [
+        2353,
+        209,
+        2382,
+        222
+      ],
+      "floor_tiles": 319,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "winch",
+      "terrain_shape_counts": {
+        "21": 319
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-014",
+        "T-015"
+      ],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-94B-0D1",
+      "bounds": [
+        2379,
+        209,
+        2382,
+        211
+      ],
+      "floor_tiles": 12,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 12
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0D4",
+      "bounds": [
+        2417,
+        212,
+        2418,
+        214
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-931-0D5",
+      "bounds": [
+        2353,
+        213,
+        2357,
+        222
+      ],
+      "floor_tiles": 50,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 50
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0D8",
+      "bounds": [
+        2417,
+        216,
+        2418,
+        218
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0DC",
+      "bounds": [
+        2417,
+        220,
+        2418,
+        222
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0E0",
+      "bounds": [
+        2417,
+        224,
+        2418,
+        226
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0E4",
+      "bounds": [
+        2417,
+        228,
+        2418,
+        230
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-0E8",
+      "bounds": [
+        2417,
+        232,
+        2418,
+        234
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-4E1-26E",
+      "bounds": [
+        1249,
+        622,
+        1250,
+        623
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-420-272",
+      "bounds": [
+        1042,
+        626,
+        1101,
+        687
+      ],
+      "floor_tiles": 1765,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "bed",
+      "terrain_shape_counts": {
+        "5": 14,
+        "23": 3,
+        "49": 173,
+        "50": 120,
+        "51": 1375,
+        "52": 3,
+        "53": 60,
+        "54": 4,
+        "57": 9,
+        "61": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "744"
+      ],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-414-28E",
+      "bounds": [
+        1044,
+        654,
+        1049,
+        654
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B90-2A0",
+      "bounds": [
+        2960,
+        672,
+        3047,
+        751
+      ],
+      "floor_tiles": 4736,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 2368,
+        "98": 2368
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 248,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-511-30E",
+      "bounds": [
+        1297,
+        782,
+        1298,
+        783
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-829-312",
+      "bounds": [
+        2082,
+        786,
+        2109,
+        831
+      ],
+      "floor_tiles": 761,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "5": 5,
+        "49": 78,
+        "50": 34,
+        "51": 613,
+        "52": 3,
+        "53": 16,
+        "57": 6,
+        "61": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "7B2"
+      ],
+      "portal_sources": [
+        "T-081"
+      ],
+      "portal_arrivals": [
+        "T-166"
+      ]
+    },
+    {
+      "id": "C-83B-326",
+      "bounds": [
+        2107,
+        806,
+        2107,
+        810
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-835-32B",
+      "bounds": [
+        2101,
+        811,
+        2106,
+        811
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 1,
+        "51": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-04C-370",
+      "bounds": [
+        60,
+        880,
+        87,
+        929
+      ],
+      "floor_tiles": 721,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Ice Plains",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "11": 1,
+        "12": 720
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 76,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-049-372",
+      "bounds": [
+        36,
+        882,
+        76,
+        954
+      ],
+      "floor_tiles": 1767,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "9": 422,
+        "11": 154,
+        "12": 47,
+        "16": 173,
+        "25": 297,
+        "31": 244,
+        "32": 331,
+        "33": 99
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-055"
+      ],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-51B-374",
+      "bounds": [
+        1307,
+        884,
+        1343,
+        891
+      ],
+      "floor_tiles": 230,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "49": 36,
+        "50": 14,
+        "51": 9,
+        "63": 171
+      },
+      "door_adjacent_component_ids": [
+        "C-4B1-371"
+      ],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "7E7",
+        "6DF"
+      ],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-A44-3B4",
+      "bounds": [
+        2624,
+        948,
+        2655,
+        971
+      ],
+      "floor_tiles": 624,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "4": 360,
+        "34": 264
+      },
+      "door_adjacent_component_ids": [
+        "C-A24-3C4",
+        "C-A64-3A4"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-059-3C2",
+      "bounds": [
+        20,
+        962,
+        108,
+        1002
+      ],
+      "floor_tiles": 2080,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "corpse",
+      "terrain_shape_counts": {
+        "9": 484,
+        "11": 206,
+        "12": 65,
+        "16": 207,
+        "25": 325,
+        "31": 300,
+        "32": 381,
+        "33": 112
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-057"
+      ],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-A24-3C4",
+      "bounds": [
+        2596,
+        964,
+        2622,
+        971
+      ],
+      "floor_tiles": 194,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Ice Plains",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "4": 131,
+        "34": 63
+      },
+      "door_adjacent_component_ids": [
+        "C-A44-3B4"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "6BA"
+      ],
+      "portal_sources": [
+        "T-085"
+      ],
+      "portal_arrivals": [
+        "T-082"
+      ]
+    },
+    {
+      "id": "C-594-404",
+      "bounds": [
+        1424,
+        1028,
+        1531,
+        1131
+      ],
+      "floor_tiles": 6322,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "corpse",
+      "terrain_shape_counts": {
+        "4": 3678,
+        "34": 2644
+      },
+      "door_adjacent_component_ids": [
+        "C-4B1-371"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-091"
+      ],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-5F1-40E",
+      "bounds": [
+        1521,
+        1038,
+        1522,
+        1039
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-5B1-43E",
+      "bounds": [
+        1457,
+        1086,
+        1458,
+        1087
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-1FE-494",
+      "bounds": [
+        500,
+        1172,
+        797,
+        1595
+      ],
+      "floor_tiles": 9061,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "statue, locked chest",
+      "terrain_shape_counts": {
+        "18": 84,
+        "40": 73,
+        "49": 1368,
+        "50": 1100,
+        "51": 289,
+        "63": 6147
+      },
+      "door_adjacent_component_ids": [
+        "C-23E-4D4"
+      ],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "744",
+        "743",
+        "7B2",
+        "6D9",
+        "7A2"
+      ],
+      "portal_sources": [
+        "T-131"
+      ],
+      "portal_arrivals": [
+        "T-124"
+      ]
+    },
+    {
+      "id": "C-4D8-4A0",
+      "bounds": [
+        1240,
+        1184,
+        1240,
+        1187
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-4F4-4A1",
+      "bounds": [
+        1268,
+        1185,
+        1275,
+        1206
+      ],
+      "floor_tiles": 159,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "4": 80,
+        "34": 79
+      },
+      "door_adjacent_component_ids": [
+        "C-464-464"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-090"
+      ],
+      "portal_arrivals": [
+        "T-032"
+      ]
+    },
+    {
+      "id": "C-471-4AE",
+      "bounds": [
+        1137,
+        1198,
+        1138,
+        1199
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-4B1-4AE",
+      "bounds": [
+        1201,
+        1198,
+        1202,
+        1199
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-34F-4D2",
+      "bounds": [
+        834,
+        1234,
+        879,
+        1261
+      ],
+      "floor_tiles": 785,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "chest",
+      "terrain_shape_counts": {
+        "49": 123,
+        "50": 125,
+        "51": 29,
+        "63": 508
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "744"
+      ],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-23E-4D4",
+      "bounds": [
+        557,
+        1236,
+        587,
+        1259
+      ],
+      "floor_tiles": 592,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 79,
+        "50": 61,
+        "51": 15,
+        "63": 437
+      },
+      "door_adjacent_component_ids": [
+        "C-1FE-494"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-25E-4F4",
+      "bounds": [
+        594,
+        1268,
+        639,
+        1515
+      ],
+      "floor_tiles": 2839,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Western Forest",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "49": 503,
+        "50": 274,
+        "51": 96,
+        "63": 1966
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 8,
+      "schedule_record_count": 1,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "744"
+      ],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-33E-502",
+      "bounds": [
+        818,
+        1282,
+        895,
+        1309
+      ],
+      "floor_tiles": 1358,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "49": 138,
+        "50": 158,
+        "51": 49,
+        "63": 1006,
+        "389": 7
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "744"
+      ],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-21E-520",
+      "bounds": [
+        541,
+        1312,
+        543,
+        1314
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 2,
+        "50": 2,
+        "63": 2
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-33F-572",
+      "bounds": [
+        802,
+        1394,
+        959,
+        1500
+      ],
+      "floor_tiles": 3214,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "corpse, chest, locked chest, cauldron",
+      "terrain_shape_counts": {
+        "49": 487,
+        "50": 323,
+        "51": 127,
+        "63": 2272,
+        "389": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 1,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "6DF",
+        "744",
+        "797"
+      ],
+      "portal_sources": [
+        "T-111"
+      ],
+      "portal_arrivals": [
+        "T-088"
+      ]
+    },
+    {
+      "id": "C-231-5A6",
+      "bounds": [
+        561,
+        1446,
+        561,
+        1449
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "63": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-374-5AE",
+      "bounds": [
+        884,
+        1454,
+        887,
+        1455
+      ],
+      "floor_tiles": 8,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "63": 8
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-331-5B6",
+      "bounds": [
+        817,
+        1462,
+        817,
+        1465
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "63": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-231-5C6",
+      "bounds": [
+        561,
+        1478,
+        561,
+        1481
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "63": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-540-600",
+      "bounds": [
+        1344,
+        1536,
+        1359,
+        1551
+      ],
+      "floor_tiles": 256,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 128,
+        "98": 128
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-42E-604",
+      "bounds": [
+        1060,
+        1540,
+        1099,
+        1579
+      ],
+      "floor_tiles": 1467,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Fawn",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "4": 134,
+        "18": 83,
+        "34": 46,
+        "37": 58,
+        "49": 192,
+        "50": 131,
+        "51": 40,
+        "63": 781,
+        "389": 2
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-143"
+      ],
+      "portal_arrivals": [
+        "T-108"
+      ]
+    },
+    {
+      "id": "C-B7F-604",
+      "bounds": [
+        2939,
+        1540,
+        2951,
+        1544
+      ],
+      "floor_tiles": 52,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "72": 48,
+        "194": 3,
+        "840": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-464-60B",
+      "bounds": [
+        1121,
+        1547,
+        1130,
+        1555
+      ],
+      "floor_tiles": 72,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Fawn",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "49": 32,
+        "50": 12,
+        "51": 16,
+        "58": 12
+      },
+      "door_adjacent_component_ids": [
+        "C-461-615"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-142"
+      ],
+      "portal_arrivals": [
+        "T-138"
+      ]
+    },
+    {
+      "id": "C-2C1-611",
+      "bounds": [
+        705,
+        1553,
+        718,
+        1567
+      ],
+      "floor_tiles": 199,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "chest",
+      "terrain_shape_counts": {
+        "5": 1,
+        "49": 26,
+        "50": 25,
+        "51": 42,
+        "52": 3,
+        "54": 5,
+        "55": 28,
+        "56": 5,
+        "57": 12,
+        "58": 9,
+        "59": 36,
+        "60": 2,
+        "61": 1,
+        "331": 2,
+        "341": 1,
+        "389": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-46C-612",
+      "bounds": [
+        1128,
+        1554,
+        1146,
+        1565
+      ],
+      "floor_tiles": 204,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Fawn",
+      "description": "bed, corpse",
+      "terrain_shape_counts": {
+        "5": 5,
+        "56": 4,
+        "59": 7,
+        "63": 188
+      },
+      "door_adjacent_component_ids": [
+        "C-461-615"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "7F8"
+      ],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-3D4-614",
+      "bounds": [
+        980,
+        1556,
+        991,
+        1562
+      ],
+      "floor_tiles": 84,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Fawn",
+      "description": "bed",
+      "terrain_shape_counts": {
+        "21": 84
+      },
+      "door_adjacent_component_ids": [
+        "C-3D4-61C"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-3E1-614",
+      "bounds": [
+        993,
+        1556,
+        1004,
+        1562
+      ],
+      "floor_tiles": 84,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Fawn",
+      "description": "bed",
+      "terrain_shape_counts": {
+        "21": 84
+      },
+      "door_adjacent_component_ids": [
+        "C-3D4-61C"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-3EE-614",
+      "bounds": [
+        1006,
+        1556,
+        1019,
+        1562
+      ],
+      "floor_tiles": 98,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Fawn",
+      "description": "chest",
+      "terrain_shape_counts": {
+        "21": 98
+      },
+      "door_adjacent_component_ids": [
+        "C-3EE-61C"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-461-615",
+      "bounds": [
+        1121,
+        1557,
+        1130,
+        1570
+      ],
+      "floor_tiles": 100,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Fawn",
+      "description": "switch",
+      "terrain_shape_counts": {
+        "5": 1,
+        "49": 31,
+        "50": 26,
+        "51": 39,
+        "56": 3
+      },
+      "door_adjacent_component_ids": [
+        "C-464-60B",
+        "C-46C-612"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-144"
+      ],
+      "portal_arrivals": [
+        "T-139"
+      ]
+    },
+    {
+      "id": "C-3D4-61C",
+      "bounds": [
+        980,
+        1564,
+        1004,
+        1571
+      ],
+      "floor_tiles": 200,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Fawn",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 200
+      },
+      "door_adjacent_component_ids": [
+        "C-3D4-614",
+        "C-3D7-625",
+        "C-3E1-614",
+        "C-3E1-625",
+        "C-3EE-61C"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-3EE-61C",
+      "bounds": [
+        1006,
+        1564,
+        1019,
+        1579
+      ],
+      "floor_tiles": 215,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Fawn",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "21": 215
+      },
+      "door_adjacent_component_ids": [
+        "C-3D4-61C",
+        "C-3EE-614"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-136"
+      ],
+      "portal_arrivals": [
+        "T-173"
+      ]
+    },
+    {
+      "id": "C-3D7-625",
+      "bounds": [
+        980,
+        1573,
+        991,
+        1579
+      ],
+      "floor_tiles": 75,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Fawn",
+      "description": "bed",
+      "terrain_shape_counts": {
+        "21": 75
+      },
+      "door_adjacent_component_ids": [
+        "C-3D4-61C"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 1,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-3E1-625",
+      "bounds": [
+        993,
+        1573,
+        1004,
+        1579
+      ],
+      "floor_tiles": 84,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Fawn",
+      "description": "bed",
+      "terrain_shape_counts": {
+        "21": 84
+      },
+      "door_adjacent_component_ids": [
+        "C-3D4-61C"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B44-625",
+      "bounds": [
+        2884,
+        1573,
+        2889,
+        1583
+      ],
+      "floor_tiles": 66,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "Teleport-connected space",
+      "terrain_shape_counts": {
+        "4": 43,
+        "34": 23
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": [
+        "T-214"
+      ]
+    },
+    {
+      "id": "C-3A6-634",
+      "bounds": [
+        934,
+        1588,
+        955,
+        1602
+      ],
+      "floor_tiles": 288,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Fawn",
+      "description": "lever",
+      "terrain_shape_counts": {
+        "21": 288
+      },
+      "door_adjacent_component_ids": [
+        "C-3A4-641"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B30-640",
+      "bounds": [
+        2864,
+        1600,
+        2911,
+        1601
+      ],
+      "floor_tiles": 69,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 9,
+        "63": 60
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-3A4-641",
+      "bounds": [
+        932,
+        1601,
+        955,
+        1611
+      ],
+      "floor_tiles": 163,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Fawn",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "21": 163
+      },
+      "door_adjacent_component_ids": [
+        "C-3A6-634"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-137"
+      ],
+      "portal_arrivals": [
+        "T-141"
+      ]
+    },
+    {
+      "id": "C-B2E-642",
+      "bounds": [
+        2850,
+        1602,
+        2925,
+        1639
+      ],
+      "floor_tiles": 446,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "4": 148,
+        "49": 84,
+        "50": 30,
+        "51": 4,
+        "63": 167,
+        "177": 12,
+        "389": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-3B0-644",
+      "bounds": [
+        944,
+        1604,
+        955,
+        1606
+      ],
+      "floor_tiles": 36,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Fawn",
+      "description": "locked chest",
+      "terrain_shape_counts": {
+        "21": 36
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BA0-650",
+      "bounds": [
+        2976,
+        1616,
+        2999,
+        1639
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 48,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BC0-650",
+      "bounds": [
+        3008,
+        1616,
+        3031,
+        1639
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 72,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-650",
+      "bounds": [
+        3040,
+        1616,
+        3055,
+        1639
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 40,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B25-653",
+      "bounds": [
+        2853,
+        1619,
+        2859,
+        1628
+      ],
+      "floor_tiles": 31,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "4": 1,
+        "49": 29,
+        "177": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B37-653",
+      "bounds": [
+        2867,
+        1619,
+        2871,
+        1623
+      ],
+      "floor_tiles": 16,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 14,
+        "177": 2
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B44-654",
+      "bounds": [
+        2884,
+        1620,
+        2886,
+        1621
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B2B-657",
+      "bounds": [
+        2856,
+        1623,
+        2859,
+        1625
+      ],
+      "floor_tiles": 9,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 8,
+        "177": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B43-657",
+      "bounds": [
+        2883,
+        1623,
+        2887,
+        1623
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 4,
+        "177": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B57-657",
+      "bounds": [
+        2891,
+        1623,
+        2907,
+        1643
+      ],
+      "floor_tiles": 188,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "corpse",
+      "terrain_shape_counts": {
+        "4": 16,
+        "49": 16,
+        "50": 48,
+        "51": 100,
+        "177": 8
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B6C-65C",
+      "bounds": [
+        2923,
+        1628,
+        2925,
+        1638
+      ],
+      "floor_tiles": 21,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 1,
+        "50": 9,
+        "63": 9,
+        "177": 2
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B24-666",
+      "bounds": [
+        2852,
+        1638,
+        2852,
+        1641
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "4": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B23-66B",
+      "bounds": [
+        2850,
+        1643,
+        2925,
+        1661
+      ],
+      "floor_tiles": 364,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "4": 151,
+        "49": 39,
+        "50": 16,
+        "51": 9,
+        "63": 128,
+        "177": 21
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BA0-670",
+      "bounds": [
+        2976,
+        1648,
+        2999,
+        1671
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 72,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BC0-670",
+      "bounds": [
+        3008,
+        1648,
+        3031,
+        1671
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 96,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-670",
+      "bounds": [
+        3040,
+        1648,
+        3055,
+        1671
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BA0-690",
+      "bounds": [
+        2976,
+        1680,
+        2999,
+        1703
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 72,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BC0-690",
+      "bounds": [
+        3008,
+        1680,
+        3031,
+        1703
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 96,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-690",
+      "bounds": [
+        3040,
+        1680,
+        3055,
+        1703
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BA0-6B0",
+      "bounds": [
+        2976,
+        1712,
+        2999,
+        1735
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 72,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BC0-6B0",
+      "bounds": [
+        3008,
+        1712,
+        3031,
+        1735
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 96,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-6B0",
+      "bounds": [
+        3040,
+        1712,
+        3055,
+        1735
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-982-6C1",
+      "bounds": [
+        2432,
+        1729,
+        2446,
+        1774
+      ],
+      "floor_tiles": 646,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Moonshade",
+      "description": "corpse, bed, lever, coffin",
+      "terrain_shape_counts": {
+        "40": 646
+      },
+      "door_adjacent_component_ids": [
+        "C-971-6E1"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 1,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-990-6C1",
+      "bounds": [
+        2448,
+        1729,
+        2462,
+        1742
+      ],
+      "floor_tiles": 202,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Moonshade",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "40": 202
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BA0-6D0",
+      "bounds": [
+        2976,
+        1744,
+        2999,
+        1767
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 72,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BC0-6D0",
+      "bounds": [
+        3008,
+        1744,
+        3031,
+        1767
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 96,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-6D0",
+      "bounds": [
+        3040,
+        1744,
+        3055,
+        1767
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-971-6E1",
+      "bounds": [
+        2416,
+        1761,
+        2430,
+        1790
+      ],
+      "floor_tiles": 422,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Moonshade",
+      "description": "altar, bed",
+      "terrain_shape_counts": {
+        "40": 422
+      },
+      "door_adjacent_component_ids": [
+        "C-982-6C1"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 3,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-02F-6E4",
+      "bounds": [
+        36,
+        1764,
+        59,
+        1787
+      ],
+      "floor_tiles": 432,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "well, lever",
+      "terrain_shape_counts": {
+        "49": 57,
+        "50": 47,
+        "51": 13,
+        "63": 315
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-121"
+      ],
+      "portal_arrivals": [
+        "T-120"
+      ]
+    },
+    {
+      "id": "C-BA0-6F0",
+      "bounds": [
+        2976,
+        1776,
+        2999,
+        1799
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 72,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BC0-6F0",
+      "bounds": [
+        3008,
+        1776,
+        3031,
+        1799
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 96,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-6F0",
+      "bounds": [
+        3040,
+        1776,
+        3055,
+        1799
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-993-701",
+      "bounds": [
+        2450,
+        1793,
+        2494,
+        1839
+      ],
+      "floor_tiles": 867,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Moonshade",
+      "description": "bed, locked chest",
+      "terrain_shape_counts": {
+        "21": 305,
+        "27": 562
+      },
+      "door_adjacent_component_ids": [
+        "C-9A6-701"
+      ],
+      "exterior_model_edge_count": 13,
+      "schedule_record_count": 2,
+      "initial_actor_count": 0,
+      "script_destination_count": 1,
+      "trigger_functions": [
+        "700"
+      ],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-9A6-701",
+      "bounds": [
+        2465,
+        1793,
+        2478,
+        1802
+      ],
+      "floor_tiles": 120,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Moonshade",
+      "description": "bed",
+      "terrain_shape_counts": {
+        "21": 120
+      },
+      "door_adjacent_component_ids": [
+        "C-993-701"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-710",
+      "bounds": [
+        3040,
+        1808,
+        3055,
+        1831
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-9B0-721",
+      "bounds": [
+        2480,
+        1825,
+        2480,
+        1839
+      ],
+      "floor_tiles": 15,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Moonshade",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 15
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-730",
+      "bounds": [
+        3040,
+        1840,
+        3055,
+        1863
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-750",
+      "bounds": [
+        3040,
+        1872,
+        3055,
+        1895
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-770",
+      "bounds": [
+        3040,
+        1904,
+        3055,
+        1927
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-130-780",
+      "bounds": [
+        304,
+        1920,
+        319,
+        1920
+      ],
+      "floor_tiles": 16,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Programmers Island",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 4,
+        "50": 5,
+        "51": 7
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-5E0-780",
+      "bounds": [
+        1504,
+        1920,
+        1567,
+        1951
+      ],
+      "floor_tiles": 1912,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "4": 1064,
+        "18": 126,
+        "34": 230,
+        "53": 124,
+        "72": 368
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 6,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-12C-782",
+      "bounds": [
+        290,
+        1922,
+        333,
+        1965
+      ],
+      "floor_tiles": 866,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "5": 6,
+        "49": 26,
+        "50": 38,
+        "51": 229,
+        "52": 5,
+        "53": 6,
+        "57": 5,
+        "61": 1,
+        "88": 83,
+        "89": 86,
+        "90": 78,
+        "91": 74,
+        "92": 27,
+        "93": 44,
+        "95": 9,
+        "96": 11,
+        "97": 32,
+        "98": 6,
+        "99": 16,
+        "100": 7,
+        "101": 19,
+        "104": 10,
+        "105": 11,
+        "109": 17,
+        "135": 1,
+        "136": 1,
+        "139": 2,
+        "144": 1,
+        "331": 12,
+        "780": 3
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-166"
+      ],
+      "portal_arrivals": [
+        "T-081"
+      ]
+    },
+    {
+      "id": "C-BE0-790",
+      "bounds": [
+        3040,
+        1936,
+        3055,
+        1959
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-132-794",
+      "bounds": [
+        306,
+        1940,
+        317,
+        1947
+      ],
+      "floor_tiles": 64,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Programmers Island",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "12": 53,
+        "89": 4,
+        "91": 3,
+        "840": 3,
+        "844": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-7B0",
+      "bounds": [
+        3040,
+        1968,
+        3055,
+        1991
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-B44-7C4",
+      "bounds": [
+        2884,
+        1988,
+        2907,
+        2027
+      ],
+      "floor_tiles": 960,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "coffin",
+      "terrain_shape_counts": {
+        "4": 473,
+        "34": 487
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-186"
+      ],
+      "portal_arrivals": [
+        "T-058"
+      ]
+    },
+    {
+      "id": "C-130-7D0",
+      "bounds": [
+        304,
+        2000,
+        319,
+        2000
+      ],
+      "floor_tiles": 16,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 4,
+        "50": 5,
+        "51": 7
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BA0-7D0",
+      "bounds": [
+        2976,
+        2000,
+        2999,
+        2023
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 72,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BC0-7D0",
+      "bounds": [
+        3008,
+        2000,
+        3031,
+        2023
+      ],
+      "floor_tiles": 566,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 283,
+        "98": 283
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 96,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-7D0",
+      "bounds": [
+        3040,
+        2000,
+        3055,
+        2023
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-12C-7D2",
+      "bounds": [
+        290,
+        2002,
+        333,
+        2045
+      ],
+      "floor_tiles": 868,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "statue",
+      "terrain_shape_counts": {
+        "5": 6,
+        "49": 27,
+        "50": 38,
+        "51": 233,
+        "52": 5,
+        "53": 8,
+        "57": 5,
+        "61": 1,
+        "88": 83,
+        "89": 83,
+        "90": 78,
+        "91": 72,
+        "92": 27,
+        "93": 42,
+        "95": 9,
+        "96": 11,
+        "97": 32,
+        "98": 6,
+        "99": 16,
+        "100": 7,
+        "101": 19,
+        "104": 10,
+        "105": 11,
+        "109": 17,
+        "135": 1,
+        "136": 1,
+        "139": 2,
+        "142": 2,
+        "144": 1,
+        "331": 12,
+        "780": 3
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-168"
+      ],
+      "portal_arrivals": [
+        "T-069"
+      ]
+    },
+    {
+      "id": "C-920-7E0",
+      "bounds": [
+        2336,
+        2016,
+        2336,
+        2031
+      ],
+      "floor_tiles": 16,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Moonshade",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 16
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-922-7E1",
+      "bounds": [
+        2338,
+        2017,
+        2350,
+        2024
+      ],
+      "floor_tiles": 95,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Moonshade",
+      "description": "lever",
+      "terrain_shape_counts": {
+        "21": 95
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-183"
+      ],
+      "portal_arrivals": [
+        "T-178"
+      ]
+    },
+    {
+      "id": "C-61C-7E2",
+      "bounds": [
+        1410,
+        2018,
+        1565,
+        2093
+      ],
+      "floor_tiles": 2333,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "corpse",
+      "terrain_shape_counts": {
+        "5": 33,
+        "49": 164,
+        "50": 233,
+        "51": 1450,
+        "52": 32,
+        "53": 36,
+        "54": 2,
+        "57": 20,
+        "59": 2,
+        "61": 8,
+        "85": 17,
+        "86": 6,
+        "88": 53,
+        "89": 49,
+        "90": 52,
+        "91": 68,
+        "92": 15,
+        "95": 3,
+        "97": 19,
+        "98": 1,
+        "99": 2,
+        "100": 8,
+        "101": 8,
+        "104": 10,
+        "105": 11,
+        "109": 17,
+        "135": 1,
+        "136": 1,
+        "142": 1,
+        "144": 1,
+        "331": 6,
+        "780": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-133-7E4",
+      "bounds": [
+        306,
+        2020,
+        317,
+        2027
+      ],
+      "floor_tiles": 62,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Wilderness",
+      "description": "statue",
+      "terrain_shape_counts": {
+        "12": 51,
+        "89": 4,
+        "91": 3,
+        "840": 3,
+        "844": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-922-7EA",
+      "bounds": [
+        2338,
+        2026,
+        2350,
+        2030
+      ],
+      "floor_tiles": 65,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Moonshade",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "21": 65
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-5F3-7F0",
+      "bounds": [
+        1523,
+        2032,
+        1535,
+        2033
+      ],
+      "floor_tiles": 19,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 1,
+        "51": 18
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BA0-7F0",
+      "bounds": [
+        2976,
+        2032,
+        2999,
+        2047
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 40,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BC0-7F0",
+      "bounds": [
+        3008,
+        2032,
+        3031,
+        2047
+      ],
+      "floor_tiles": 374,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 187,
+        "98": 187
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 56,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-BE0-7F0",
+      "bounds": [
+        3040,
+        2032,
+        3055,
+        2047
+      ],
+      "floor_tiles": 246,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 123,
+        "98": 123
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 32,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-5A5-7F1",
+      "bounds": [
+        1445,
+        2033,
+        1448,
+        2033
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 1,
+        "51": 3
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-5DB-7F1",
+      "bounds": [
+        1497,
+        2033,
+        1500,
+        2035
+      ],
+      "floor_tiles": 9,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 1,
+        "51": 8
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-5E5-7F1",
+      "bounds": [
+        1509,
+        2033,
+        1512,
+        2033
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 1,
+        "51": 3
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-951-801",
+      "bounds": [
+        2356,
+        2049,
+        2399,
+        2126
+      ],
+      "floor_tiles": 2051,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Moonshade",
+      "description": "bed, cauldron, chest",
+      "terrain_shape_counts": {
+        "18": 308,
+        "21": 1719,
+        "136": 8,
+        "137": 4,
+        "138": 3,
+        "139": 1,
+        "140": 4,
+        "141": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 12,
+      "schedule_record_count": 19,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [
+        "6B1"
+      ],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-58D-809",
+      "bounds": [
+        1416,
+        2057,
+        1431,
+        2085
+      ],
+      "floor_tiles": 348,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "corpse",
+      "terrain_shape_counts": {
+        "5": 5,
+        "49": 21,
+        "50": 18,
+        "51": 114,
+        "52": 7,
+        "53": 2,
+        "61": 1,
+        "88": 37,
+        "89": 40,
+        "90": 22,
+        "91": 13,
+        "95": 14,
+        "96": 1,
+        "97": 23,
+        "98": 1,
+        "99": 5,
+        "103": 1,
+        "108": 1,
+        "109": 12,
+        "136": 1,
+        "140": 4,
+        "141": 1,
+        "331": 3,
+        "780": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-0D1-80E",
+      "bounds": [
+        209,
+        2062,
+        210,
+        2063
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-93F-810",
+      "bounds": [
+        2353,
+        2064,
+        2367,
+        2079
+      ],
+      "floor_tiles": 57,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Moonshade",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 57
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-081-81E",
+      "bounds": [
+        129,
+        2078,
+        130,
+        2079
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-184-821",
+      "bounds": [
+        385,
+        2081,
+        398,
+        2174
+      ],
+      "floor_tiles": 793,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "18": 348,
+        "23": 445
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-189",
+        "T-192"
+      ],
+      "portal_arrivals": [
+        "T-146",
+        "T-147"
+      ]
+    },
+    {
+      "id": "C-0D1-82E",
+      "bounds": [
+        209,
+        2094,
+        210,
+        2095
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-180-831",
+      "bounds": [
+        384,
+        2097,
+        387,
+        2111
+      ],
+      "floor_tiles": 60,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 60
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-18D-835",
+      "bounds": [
+        397,
+        2101,
+        399,
+        2103
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-18D-83B",
+      "bounds": [
+        397,
+        2107,
+        399,
+        2108
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-0C1-83E",
+      "bounds": [
+        193,
+        2110,
+        194,
+        2111
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-180-841",
+      "bounds": [
+        384,
+        2113,
+        387,
+        2127
+      ],
+      "floor_tiles": 60,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 60
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-8C4-842",
+      "bounds": [
+        2242,
+        2114,
+        2270,
+        2125
+      ],
+      "floor_tiles": 319,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Moonshade",
+      "description": "coffin",
+      "terrain_shape_counts": {
+        "21": 319
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-202"
+      ],
+      "portal_arrivals": [
+        "T-148"
+      ]
+    },
+    {
+      "id": "C-18D-845",
+      "bounds": [
+        397,
+        2117,
+        399,
+        2119
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-18D-84B",
+      "bounds": [
+        397,
+        2123,
+        399,
+        2124
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-180-851",
+      "bounds": [
+        384,
+        2129,
+        387,
+        2143
+      ],
+      "floor_tiles": 60,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 60
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-18D-855",
+      "bounds": [
+        397,
+        2133,
+        399,
+        2135
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-18D-85B",
+      "bounds": [
+        397,
+        2139,
+        399,
+        2140
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-031-85E",
+      "bounds": [
+        49,
+        2142,
+        50,
+        2143
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-071-85E",
+      "bounds": [
+        113,
+        2142,
+        114,
+        2143
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-180-861",
+      "bounds": [
+        384,
+        2145,
+        387,
+        2159
+      ],
+      "floor_tiles": 60,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 60
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-808-864",
+      "bounds": [
+        2056,
+        2148,
+        2057,
+        2149
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-18D-865",
+      "bounds": [
+        397,
+        2149,
+        399,
+        2151
+      ],
+      "floor_tiles": 5,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 5
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-18D-86B",
+      "bounds": [
+        397,
+        2155,
+        399,
+        2156
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-0CC-88C",
+      "bounds": [
+        204,
+        2188,
+        211,
+        2191
+      ],
+      "floor_tiles": 24,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Wilderness",
+      "description": "statue",
+      "terrain_shape_counts": {
+        "4": 12,
+        "34": 12
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-041-88E",
+      "bounds": [
+        65,
+        2190,
+        66,
+        2191
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-0B1-88E",
+      "bounds": [
+        177,
+        2190,
+        178,
+        2191
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-5E0-890",
+      "bounds": [
+        1504,
+        2192,
+        1519,
+        2207
+      ],
+      "floor_tiles": 256,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "12": 1,
+        "63": 255
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-70E-892",
+      "bounds": [
+        1778,
+        2194,
+        1884,
+        2285
+      ],
+      "floor_tiles": 2802,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "5": 27,
+        "23": 3,
+        "49": 247,
+        "50": 155,
+        "51": 2242,
+        "52": 17,
+        "53": 74,
+        "57": 24,
+        "61": 13
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-198"
+      ],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-62C-893",
+      "bounds": [
+        1556,
+        2195,
+        1675,
+        2269
+      ],
+      "floor_tiles": 2656,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Wilderness",
+      "description": "statue, switch, locked chest, corpse",
+      "terrain_shape_counts": {
+        "5": 28,
+        "49": 299,
+        "50": 190,
+        "51": 2041,
+        "52": 17,
+        "53": 35,
+        "54": 8,
+        "57": 20,
+        "61": 18
+      },
+      "door_adjacent_component_ids": [
+        "C-632-8B2"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 1,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-658-894",
+      "bounds": [
+        1624,
+        2196,
+        1625,
+        2197
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-678-894",
+      "bounds": [
+        1656,
+        2196,
+        1657,
+        2197
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-848-894",
+      "bounds": [
+        2120,
+        2196,
+        2121,
+        2197
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-888-894",
+      "bounds": [
+        2184,
+        2196,
+        2185,
+        2197
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-821-8A1",
+      "bounds": [
+        2069,
+        2209,
+        2111,
+        2237
+      ],
+      "floor_tiles": 477,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "49": 101,
+        "50": 69,
+        "51": 271,
+        "52": 7,
+        "57": 9,
+        "59": 4,
+        "177": 16
+      },
+      "door_adjacent_component_ids": [
+        "C-855-852"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-981-8A1",
+      "bounds": [
+        2433,
+        2209,
+        2462,
+        2220
+      ],
+      "floor_tiles": 156,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Wilderness",
+      "description": "corpse",
+      "terrain_shape_counts": {
+        "49": 5,
+        "51": 5,
+        "87": 2,
+        "91": 3,
+        "93": 38,
+        "94": 6,
+        "95": 6,
+        "100": 9,
+        "101": 28,
+        "102": 17,
+        "103": 3,
+        "106": 8,
+        "107": 6,
+        "108": 14,
+        "147": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [
+        "T-207"
+      ],
+      "portal_arrivals": [
+        "T-215"
+      ]
+    },
+    {
+      "id": "C-898-8A4",
+      "bounds": [
+        2200,
+        2212,
+        2201,
+        2213
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-8A8-8A4",
+      "bounds": [
+        2216,
+        2212,
+        2217,
+        2213
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-8B8-8A4",
+      "bounds": [
+        2232,
+        2212,
+        2233,
+        2213
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-0C1-8AE",
+      "bounds": [
+        193,
+        2222,
+        194,
+        2223
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-8F4-8AE",
+      "bounds": [
+        2292,
+        2222,
+        2297,
+        2222
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-642-8B0",
+      "bounds": [
+        1602,
+        2224,
+        1602,
+        2227
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-632-8B2",
+      "bounds": [
+        1586,
+        2226,
+        1597,
+        2238
+      ],
+      "floor_tiles": 148,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Wilderness",
+      "description": "chest",
+      "terrain_shape_counts": {
+        "51": 148
+      },
+      "door_adjacent_component_ids": [
+        "C-62C-893"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-0D1-8BE",
+      "bounds": [
+        209,
+        2238,
+        210,
+        2239
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "34": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-904-8BE",
+      "bounds": [
+        2308,
+        2238,
+        2313,
+        2238
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-8A1-8C1",
+      "bounds": [
+        2209,
+        2241,
+        2222,
+        2255
+      ],
+      "floor_tiles": 199,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "5": 1,
+        "49": 26,
+        "50": 25,
+        "51": 42,
+        "52": 3,
+        "54": 5,
+        "55": 28,
+        "56": 5,
+        "57": 12,
+        "58": 9,
+        "59": 36,
+        "60": 2,
+        "61": 1,
+        "331": 2,
+        "341": 1,
+        "389": 1
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 4,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-828-8C4",
+      "bounds": [
+        2088,
+        2244,
+        2089,
+        2245
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-838-8C4",
+      "bounds": [
+        2104,
+        2244,
+        2105,
+        2245
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-918-8C4",
+      "bounds": [
+        2328,
+        2244,
+        2329,
+        2245
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-928-8C4",
+      "bounds": [
+        2344,
+        2244,
+        2345,
+        2245
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-0C4-8D4",
+      "bounds": [
+        196,
+        2260,
+        199,
+        2260
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "4": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-8E8-8D4",
+      "bounds": [
+        2280,
+        2260,
+        2281,
+        2261
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "51": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-735-8E1",
+      "bounds": [
+        1845,
+        2273,
+        1848,
+        2273
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 1,
+        "51": 3
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-745-8E1",
+      "bounds": [
+        1861,
+        2273,
+        1864,
+        2273
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 1,
+        "51": 3
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-714-8EE",
+      "bounds": [
+        1812,
+        2286,
+        1817,
+        2286
+      ],
+      "floor_tiles": 6,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "23": 6
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-256-956",
+      "bounds": [
+        580,
+        2390,
+        667,
+        2522
+      ],
+      "floor_tiles": 3243,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Starting Area",
+      "description": "coffin",
+      "terrain_shape_counts": {
+        "49": 655,
+        "50": 434,
+        "51": 91,
+        "63": 2059,
+        "389": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-5C1-966",
+      "bounds": [
+        1473,
+        2406,
+        1473,
+        2409
+      ],
+      "floor_tiles": 4,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "63": 4
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-27F-9A4",
+      "bounds": [
+        612,
+        2468,
+        796,
+        2683
+      ],
+      "floor_tiles": 5323,
+      "baseline_triage": "HAS_PLACED_CONTENTS; IDENTIFY_BEFORE_DISCARDING",
+      "classifier_context": "Starting Area",
+      "description": "statue, coffin",
+      "terrain_shape_counts": {
+        "49": 825,
+        "50": 770,
+        "51": 154,
+        "63": 3573,
+        "389": 1
+      },
+      "door_adjacent_component_ids": [
+        "C-2C4-A24",
+        "C-312-A45"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 1,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-2C4-A24",
+      "bounds": [
+        708,
+        2596,
+        734,
+        2619
+      ],
+      "floor_tiles": 584,
+      "baseline_triage": "HAS_AUTHORED_TRAVEL_NPC_OR_TRIGGER_EVIDENCE; IDENTITY_AND_SCOPE_REVIEW_REQUIRED",
+      "classifier_context": "Monitor",
+      "description": "Script/egg space",
+      "terrain_shape_counts": {
+        "4": 297,
+        "34": 287
+      },
+      "door_adjacent_component_ids": [
+        "C-27F-9A4"
+      ],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    },
+    {
+      "id": "C-7FE-AB0",
+      "bounds": [
+        2045,
+        2736,
+        2047,
+        2738
+      ],
+      "floor_tiles": 8,
+      "baseline_triage": "LOW_EVIDENCE_GEOMETRY_CANDIDATE; NOT_PROVEN_PLAYABLE",
+      "classifier_context": "Wilderness",
+      "description": "Unidentified coordinate space",
+      "terrain_shape_counts": {
+        "49": 1,
+        "51": 7
+      },
+      "door_adjacent_component_ids": [],
+      "exterior_model_edge_count": 0,
+      "schedule_record_count": 0,
+      "initial_actor_count": 0,
+      "script_destination_count": 0,
+      "trigger_functions": [],
+      "portal_sources": [],
+      "portal_arrivals": []
+    }
+  ]
+}

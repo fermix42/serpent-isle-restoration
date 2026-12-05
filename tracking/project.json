@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "M1 engine-contract and arrival-area audit; ownership and dependency closure still in progress.",
+  "snapshot": "M1 source, residual-feature and spatial-integration design checkpoint; exact ownership and per-site dispositions remain active.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -190,6 +190,24 @@
     "design_acceptance": "NOT_APPROVED",
     "game_implementation": "NOT_STARTED",
     "contracts": "docs/M1_ENGINE_CONTRACTS.md",
-    "arrival_audit": "inventory/arrival-egg-audit.json"
+    "arrival_audit": "inventory/arrival-egg-audit.json",
+    "residual_features": "inventory/residual-features.json",
+    "residual_feature_counts": {
+      "door_neighbors": 30,
+      "schedule_references": 8,
+      "literal_script_destinations": 3,
+      "low_evidence_dependency_exceptions": 3,
+      "low_evidence_without_those_dependencies": 134
+    },
+    "spatial_design": "docs/M1_SPATIAL_DESIGN.md",
+    "intrinsic_discovery": {
+      "functions": 1237,
+      "candidate_sites": 8782,
+      "move_ids_reconcile": 263,
+      "native_path_callback_calls": 164,
+      "native_saved_position_calls": 3,
+      "camera_changes": 15,
+      "status": "DISCOVERY_NOT_COMPLETED_DISPOSITION"
+    }
   }
 }

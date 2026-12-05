@@ -43,6 +43,18 @@ def main():
   arrival=read('inventory/arrival-egg-audit.json')
   check('arrival audit reproducible from all transition records',arrival==audit(transitions))
   check('arrival audit IDs reconcile',sorted(r['id'] for r in arrival['records'])==sorted(t['id'] for t in transitions))
+ residual_path=ROOT/'inventory/residual-features.json'
+ if residual_path.exists():
+  residual=read('inventory/residual-features.json')['components']
+  candidate_ids={c['id'] for c in candidates}
+  check('residual features cover197 unique candidates',len(residual)==197 and len({r['id'] for r in residual})==197 and all(r['id'] in candidate_ids for r in residual))
+  check('residual terrain counts reconcile',all(sum(r['terrain_shape_counts'].values())==r['floor_tiles'] for r in residual))
+ intrinsic_path=ROOT/'inventory/spatial-intrinsic-sites.json'
+ if intrinsic_path.exists():
+  intrinsic=read('inventory/spatial-intrinsic-sites.json')
+  sites=intrinsic['sites']
+  check('intrinsic discovery reconciles original function and movement counts',intrinsic['counts']['functions']==1237 and {s['id'] for s in sites if s['intrinsic']=='move_object'}=={s['id'] for s in moves})
+  check('intrinsic site IDs unique and counts consistent',len(sites)==len({s['id'] for s in sites})==intrinsic['counts']['indexed_sites'])
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]
