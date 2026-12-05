@@ -328,6 +328,183 @@
       ],
       "approval": "PENDING",
       "scope": "Exact unused duty anchor; no activation or boundary polygon"
+    },
+    {
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; no approved structural polygon or native traversal PASS",
+      "id": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "proposed_map": 0,
+      "points_xyz": [
+        [
+          1431,
+          959,
+          1
+        ],
+        [
+          227,
+          840,
+          1
+        ],
+        [
+          2037,
+          1384,
+          1
+        ],
+        [
+          2344,
+          311,
+          1
+        ],
+        [
+          1575,
+          501,
+          1
+        ]
+      ],
+      "basis": "Original shape160 gates and adjacent type9/frame6 marker records identify these exposed gate anchors. Stored mountain roof coverage is absent above all five points; native exports show exposed temple/island/snowfield context. Retain actual-site exposed gate anchors under the surface policy; adjacent underground rooms require separate cuts.",
+      "native_atlas_section": "29/24/43/15/12",
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": [],
+      "verify_serpent_gate": true,
+      "associated_root_ids": [
+        "u7ireg29:00038C",
+        "u7ireg29:00046B",
+        "u7ireg24:00012B",
+        "u7ireg24:00014D",
+        "u7ireg43:000D7D",
+        "u7ireg43:000D8A",
+        "u7ireg15:0001B2",
+        "u7ireg15:0001C6",
+        "u7ireg12:000408",
+        "u7ireg12:00042A"
+      ]
+    },
+    {
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; no approved structural polygon or native traversal PASS",
+      "id": "GATEHOUSE_NORTHERN_PATH_ANCHOR",
+      "proposed_map": 0,
+      "points_xyz": [
+        [
+          823,
+          2248,
+          0
+        ]
+      ],
+      "basis": "Native atlas63 places this point on the exposed path outside the surface gatehouse, consistent with the reviewed Shmed building anchors.",
+      "native_atlas_section": "63",
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": []
+    },
+    {
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; no approved structural polygon or native traversal PASS",
+      "id": "TOLERANCE_EXPOSED_COURTYARD_ANCHOR",
+      "proposed_map": 0,
+      "points_xyz": [
+        [
+          1550,
+          527,
+          0
+        ]
+      ],
+      "basis": "Native atlas1E places this point in the exposed snowfield/courtyard context south of the actual Temple of Tolerance, outside the detached stored rooms.",
+      "native_atlas_section": "1E",
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": []
+    },
+    {
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; no approved structural polygon or native traversal PASS",
+      "id": "NORTHERN_LAVA_SHRINE_DETOUR",
+      "proposed_map": 1,
+      "points_xyz": [
+        [
+          2598,
+          26,
+          0
+        ]
+      ],
+      "basis": "Native atlas0A and original nearby lava/fire records identify a stored lava-ring shrine allocation, not a forest floor. Proposed allocation follows the detached lava/shrine scene; it is distinct from actual surface buildings and from adjacent northern torture rooms.",
+      "native_atlas_section": "0A",
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": [],
+      "risk": "Exact lava/perimeter scene selector remains required. The previous Remote forest detour title described the travel context and must not be used as a physical terrain description."
+    },
+    {
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; no approved structural polygon or native traversal PASS",
+      "id": "NORTHERN_STARFIELD_DAIS",
+      "proposed_map": 1,
+      "points_xyz": [
+        [
+          2364,
+          70,
+          1
+        ]
+      ],
+      "basis": "Native atlas09 shows the point on the detached stone dais/throne scene surrounded by starfield/black storage context, not an actual-site tower upper floor. Propose the complete scene allocation on Map1, with exact structural selector still required.",
+      "native_atlas_section": "09",
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": []
+    },
+    {
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; no approved structural polygon or native traversal PASS",
+      "id": "FLAG4_TEMPORARY_UTILITY_STAGING",
+      "proposed_map": 0,
+      "points_xyz": [
+        [
+          2176,
+          1664,
+          0
+        ]
+      ],
+      "basis": "Original68C flag4-gated utility captures Avatar position, relocates temporarily for nearby-object work and has a captured-position return. Retain its authored staging on Map0 and carry the captured return map separately; do not infer a normal campaign entrance. Original nearby mountain geometry is not repaired.",
+      "native_atlas_section": "50",
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": [],
+      "risk": "Native standability and utility execution not certified; preserve flag4 gate and no invented safe landing."
+    },
+    {
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; no approved structural polygon or native traversal PASS",
+      "id": "SHAMINO_ORIGINAL_WAIT_PLACEHOLDER",
+      "proposed_map": 0,
+      "points_xyz": [
+        [
+          3066,
+          3066,
+          0
+        ]
+      ],
+      "basis": "Native atlas8F places this original Wait schedule anchor in open ocean at the edge of the packed map. Preserve original Map0 coordinate metadata rather than inventing a room or repairing it. Current-Wait suppression and explicit schedule applicability remain separate.",
+      "native_atlas_section": "8F",
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": [
+        1
+      ],
+      "risk": "No native arrival or duty execution certification; point ownership does not authorize a forced cross-map Wait transition."
+    },
+    {
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; no approved structural polygon or native traversal PASS",
+      "id": "UNUSED_KESSLER_CAVERN_VOID_ANCHOR",
+      "proposed_map": 1,
+      "points_xyz": [
+        [
+          897,
+          1371,
+          0
+        ]
+      ],
+      "basis": "Native atlas3F and original mountain roof u7ifix3f:000C9C place this exact point in blank negative space enclosed by a stored cavern allocation. ProposedMap1 covers that context even though the floor stencil excludes the point.",
+      "native_atlas_section": "3F",
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": [
+        536
+      ],
+      "risk": "Unused actor remains unused. No walkable-room, landing or duty-execution claim; original void coordinate is preserved."
     }
   ]
 }

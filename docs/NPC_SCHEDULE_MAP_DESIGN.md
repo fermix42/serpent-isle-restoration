@@ -10,8 +10,8 @@ coordinates, duties and resource distributions remain local.
 | --- | ---: | ---: | ---: |
 |All356 initial records|218|138|0|
 |267 active initial records|189|78|0|
-|All581 schedule records|488|91|2|
-|523 schedule records belonging to active actors|439|83|1|
+|All581 schedule records|489|92|0|
+|523 schedule records belonging to active actors|440|83|0|
 
 These are point assignments, not actor-footprint certificates, final structural
 cuts or proof any particular duty executes. Retain unused actor status. A dormant
@@ -58,8 +58,8 @@ For original schedule entries, propose a restoration-owned map sidecar keyed by
 the validated schedule input digest, NPC ID and original row index. It contains
 map assignments only; the original schedule resource remains the input. Reject
 an incompatible digest/index table rather than applying guessed ownership.
-Unused actors remain unused. Resolve the two outstanding row assignments and final structural/eligibility
-gates on all initial assignments before treating this as an executable manifest.
+Unused actors remain unused. Resolve final structural/eligibility gates on all
+assignments before treating this as an executable manifest.
 
 Runtime schedule replacement must update its map metadata together with duties.
 Original callers retain the existing current-map behavior unless the restoration
@@ -90,7 +90,7 @@ schedule, save format, original resource or engine implementation was changed.
 
 ## Exact surface-anchor follow-up
 
-The [38 reviewed point anchors](../inventory/spatial-anchor-reviews.json) supply
+The [50 reviewed point anchors](../inventory/spatial-anchor-reviews.json) supply
 context for actual-site laboratory/shore, gatehouse, tower approach, exposed coast
 and snowfield duties. They are exact points, not new structural polygons. Initial
 actor bindings now have no numeric gaps; this does not settle final 3D ownership.
@@ -99,6 +99,34 @@ initial locations differ from exposed snowfield duties. No duty execution is inf
 
 Three original automaton duties are in open ocean in native atlas8C. Retain their
 original coordinates on Map0; applicability, control flags and actual arrival are
-not certified. Do not repair authored points as part of map assignment. Remaining
-unresolved rows are Shamino2's Wait anchor and unused Kessler237's duty. Their
-activity/unused status is preserved while spatial meaning remains unresolved.
+not certified. Do not repair authored points as part of map assignment. Shamino2's Wait anchor retains original Map0 ocean metadata; unused Kessler237's
+duty is proposed Map1 cavern void context beneath a stored mountain roof. Neither
+is a certified walkable landing. Preserve Wait control and unused status; these
+point assignments do not authorize travel, duty execution or actor reactivation.
+
+
+## Mixed-actor entry dependency census
+
+The [direct-entry dependency census](../inventory/mixed-actor-entry-dependencies.json)
+reproduces112 relevant intrinsic call sites across the nine existing entry functions
+identified by the original research inventory. It scans complete functions, including
+Harnna beyond the previously abbreviated diagnostic display. It records direct helper
+calls for follow-up without publishing instruction streams or dialogue. Native `Actor::read` forces `0x400 + NPC ID` for all these IDs below256.
+`Actor::get_usecode` uses shape fallback only when its stored function is -1;
+`Usecode_internal::call_function` returns false for a missing function. Source
+digests are recorded in the census. This proves the entry bindings, not exhaustive
+actor behavior through other callers or scheduled scripts.
+
+| Candidates | Consequence for proposed M1 work |
+| --- | --- |
+| Iolo3 | Party addition/removal, runtime schedule replacement and run operations require preserving party ownership and replacement-map metadata. An authored Wait duty alone cannot dismiss these calls. |
+| Hawk40 | Direct movement, multiple replacement/run operations and schedule-type changes require paired destination-map review across release/boarding/voyage states. Original schedule rows alone are insufficient. |
+| Harnna67 | Revert/run operations require restoring destination maps with duties. Preserve the source-confirmed tend_shop activity rather than inventing a memorial-prayer behavior. |
+| Baiyanda143, Bwundiai144, Mwaerno145, Myauri146 | All four entry functions contain schedule-type and run operations; Bwundiai also replaces schedules. Proposed cave/snowfield partition must support their nonparty duty transport and active/inactive-map execution. |
+| Ivor158 | Entry schedule-type changes make current state relevant to applicability of the mixed-map authored duties. Trace called helpers before deciding no runtime replacement exists. |
+| Sabrina217 | Entry schedule-type mutation requires reviewing when the original Wait duty is active and how later controls supersede it. |
+| Gobl18/118 | Native binding is476, absent from original usecode; the entry call fails without shape fallback. Retain ordinary schedules and review scripts invoked by other callers; do not invent a replacement entry body. |
+
+This census establishes where review must occur, not receiver identity, branch
+reachability, transitive closure or native execution. No quest flags were forced and
+no automatic NPC transport policy is accepted by this table.

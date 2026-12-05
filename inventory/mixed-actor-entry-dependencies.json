@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "native_source_sha256": {
+    "actorio.cc": "5384a42b926fe76ecba3ee9d9e4245aa72599bb739334dcf5a5db53d9cd2dd00",
+    "actors.h": "625bc44d7a64cf5040544ba9a70b5037129e0cef7e41c0b7327c1bed5f085f1f",
+    "usecode/ucinternal.cc": "dfa69c8a233b3c3e0d587817fa36e02c092f71028c43d540041832a506ef7dd3"
+  },
+  "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
+  "bindings_semantic_sha256": "1d569acc4d7d55c621a8d3329a67a6c7aecd28a9a4d0c86e2dd7d7c37a04b4dd",
+  "actors": [
+    {
+      "npc": 3,
+      "entry_function": "403",
+      "entry_present": true,
+      "control_calls": [
+        {
+          "site": "403:046",
+          "intrinsic": "get_npc_object"
+        },
+        {
+          "site": "403:04D",
+          "intrinsic": "get_npc_object"
+        },
+        {
+          "site": "403:07A",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "403:11C",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "403:145",
+          "intrinsic": "delayed_execute_usecode_array"
+        },
+        {
+          "site": "403:152",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "403:16B",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "403:28E",
+          "intrinsic": "add_to_party"
+        },
+        {
+          "site": "403:295",
+          "intrinsic": "add_to_party"
+        },
+        {
+          "site": "403:29C",
+          "intrinsic": "add_to_party"
+        },
+        {
+          "site": "403:2AA",
+          "intrinsic": "clear_item_flag"
+        },
+        {
+          "site": "403:32B",
+          "intrinsic": "add_to_party"
+        },
+        {
+          "site": "403:341",
+          "intrinsic": "set_new_schedules"
+        },
+        {
+          "site": "403:361",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "403:36E",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "403:37F",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "403:3E6",
+          "intrinsic": "add_to_party"
+        },
+        {
+          "site": "403:461",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "403:50B",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "403:569",
+          "intrinsic": "remove_item"
+        },
+        {
+          "site": "403:622",
+          "intrinsic": "get_party_list2"
+        },
+        {
+          "site": "403:645",
+          "intrinsic": "add_to_party"
+        },
+        {
+          "site": "403:689",
+          "intrinsic": "remove_from_party"
+        },
+        {
+          "site": "403:6FD",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "403:75B",
+          "intrinsic": "remove_item"
+        },
+        {
+          "site": "403:7D9",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "403:7E6",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "403:832",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "403:859",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "403:AA1",
+          "intrinsic": "delayed_execute_usecode_array"
+        },
+        {
+          "site": "403:B06",
+          "intrinsic": "get_schedule_type"
+        }
+      ],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
+      "direct_helpers": [
+        "7D1",
+        "7D2",
+        "906",
+        "92B",
+        "92E",
+        "936",
+        "942",
+        "953",
+        "954",
+        "955",
+        "957",
+        "977",
+        "97F",
+        "994",
+        "99B",
+        "9B0",
+        "9B4"
+      ]
+    },
+    {
+      "npc": 40,
+      "entry_function": "428",
+      "entry_present": true,
+      "control_calls": [
+        {
+          "site": "428:00D",
+          "intrinsic": "get_schedule_type"
+        },
+        {
+          "site": "428:0A7",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "428:0B8",
+          "intrinsic": "remove_item"
+        },
+        {
+          "site": "428:150",
+          "intrinsic": "remove_item"
+        },
+        {
+          "site": "428:163",
+          "intrinsic": "move_object"
+        },
+        {
+          "site": "428:179",
+          "intrinsic": "set_new_schedules"
+        },
+        {
+          "site": "428:180",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "428:194",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "428:1A4",
+          "intrinsic": "execute_usecode_array"
+        },
+        {
+          "site": "428:1EF",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "428:21C",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "428:262",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "428:297",
+          "intrinsic": "set_new_schedules"
+        },
+        {
+          "site": "428:29E",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "428:2A8",
+          "intrinsic": "set_item_flag"
+        },
+        {
+          "site": "428:30C",
+          "intrinsic": "create_new_object"
+        },
+        {
+          "site": "428:336",
+          "intrinsic": "set_item_flag"
+        },
+        {
+          "site": "428:346",
+          "intrinsic": "update_last_created"
+        },
+        {
+          "site": "428:350",
+          "intrinsic": "create_new_object"
+        },
+        {
+          "site": "428:37A",
+          "intrinsic": "set_item_flag"
+        },
+        {
+          "site": "428:38A",
+          "intrinsic": "update_last_created"
+        },
+        {
+          "site": "428:397",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "428:3EC",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "428:674",
+          "intrinsic": "get_npc_object"
+        }
+      ],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
+      "direct_helpers": [
+        "7D1",
+        "839",
+        "83A",
+        "910",
+        "917",
+        "942",
+        "953",
+        "954",
+        "97D",
+        "97F",
+        "992",
+        "994"
+      ]
+    },
+    {
+      "npc": 67,
+      "entry_function": "443",
+      "entry_present": true,
+      "control_calls": [
+        {
+          "site": "443:058",
+          "intrinsic": "execute_usecode_array"
+        },
+        {
+          "site": "443:0A0",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "443:0B6",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "443:0D8",
+          "intrinsic": "revert_schedule"
+        },
+        {
+          "site": "443:0DF",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "443:134",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "443:145",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "443:18C",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "443:1B1",
+          "intrinsic": "set_item_flag"
+        },
+        {
+          "site": "443:1DB",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "443:200",
+          "intrinsic": "set_item_flag"
+        },
+        {
+          "site": "443:259",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "443:27E",
+          "intrinsic": "set_item_flag"
+        },
+        {
+          "site": "443:445",
+          "intrinsic": "get_schedule_type"
+        },
+        {
+          "site": "443:47F",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "443:54B",
+          "intrinsic": "clear_item_flag"
+        },
+        {
+          "site": "443:558",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "443:5D0",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "443:638",
+          "intrinsic": "set_item_flag"
+        },
+        {
+          "site": "443:948",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "443:D75",
+          "intrinsic": "get_schedule_type"
+        }
+      ],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
+      "direct_helpers": [
+        "7D1",
+        "836",
+        "837",
+        "954",
+        "955",
+        "97D",
+        "97F",
+        "988",
+        "992",
+        "99B",
+        "9AC",
+        "9AE"
+      ]
+    },
+    {
+      "npc": 118,
+      "entry_function": "476",
+      "entry_present": false,
+      "control_calls": [],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED"
+    },
+    {
+      "npc": 143,
+      "entry_function": "48F",
+      "entry_present": true,
+      "control_calls": [
+        {
+          "site": "48F:024",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "48F:033",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "48F:063",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "48F:0C5",
+          "intrinsic": "set_item_flag"
+        },
+        {
+          "site": "48F:135",
+          "intrinsic": "get_schedule_type"
+        },
+        {
+          "site": "48F:20D",
+          "intrinsic": "get_npc_number"
+        },
+        {
+          "site": "48F:21A",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "48F:2C5",
+          "intrinsic": "clear_item_flag"
+        },
+        {
+          "site": "48F:369",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "48F:401",
+          "intrinsic": "get_item_flag"
+        }
+      ],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
+      "direct_helpers": [
+        "955",
+        "957",
+        "97D",
+        "97F",
+        "98E",
+        "99B"
+      ]
+    },
+    {
+      "npc": 144,
+      "entry_function": "490",
+      "entry_present": true,
+      "control_calls": [
+        {
+          "site": "490:024",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "490:033",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "490:07F",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "490:101",
+          "intrinsic": "set_item_flag"
+        },
+        {
+          "site": "490:12C",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "490:160",
+          "intrinsic": "set_new_schedules"
+        }
+      ],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
+      "direct_helpers": [
+        "942",
+        "97D",
+        "97F",
+        "992"
+      ]
+    },
+    {
+      "npc": 145,
+      "entry_function": "491",
+      "entry_present": true,
+      "control_calls": [
+        {
+          "site": "491:024",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "491:033",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "491:057",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "491:064",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "491:071",
+          "intrinsic": "get_item_flag"
+        }
+      ],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
+      "direct_helpers": [
+        "942",
+        "97D",
+        "97F"
+      ]
+    },
+    {
+      "npc": 146,
+      "entry_function": "492",
+      "entry_present": true,
+      "control_calls": [
+        {
+          "site": "492:024",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "492:033",
+          "intrinsic": "run_schedule"
+        },
+        {
+          "site": "492:0DD",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "492:160",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "492:1B0",
+          "intrinsic": "get_schedule_type"
+        }
+      ],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
+      "direct_helpers": [
+        "97F"
+      ]
+    },
+    {
+      "npc": 158,
+      "entry_function": "49E",
+      "entry_present": true,
+      "control_calls": [
+        {
+          "site": "49E:00E",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "49E:01F",
+          "intrinsic": "get_item_flag"
+        },
+        {
+          "site": "49E:04F",
+          "intrinsic": "delayed_execute_usecode_array"
+        },
+        {
+          "site": "49E:082",
+          "intrinsic": "approach_avatar"
+        },
+        {
+          "site": "49E:095",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "49E:0E7",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "49E:104",
+          "intrinsic": "set_schedule_type"
+        },
+        {
+          "site": "49E:134",
+          "intrinsic": "set_schedule_type"
+        }
+      ],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
+      "direct_helpers": [
+        "7D1",
+        "97F",
+        "994",
+        "9A0",
+        "9AD"
+      ]
+    },
+    {
+      "npc": 217,
+      "entry_function": "4D9",
+      "entry_present": true,
+      "control_calls": [
+        {
+          "site": "4D9:035",
+          "intrinsic": "execute_usecode_array"
+        },
+        {
+          "site": "4D9:04C",
+          "intrinsic": "set_schedule_type"
+        }
+      ],
+      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
+      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
+      "direct_helpers": []
+    }
+  ]
+}

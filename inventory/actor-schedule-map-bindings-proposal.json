@@ -9,7 +9,7 @@
     "Point bindings are proposed evidence, not final actor-footprint or 3D structural closure"
   ],
   "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
-  "transition_matrix_semantic_sha256": "8bbc89f500e9e1d3896cc12eb7e3d64ade9a15cfc4dda6fdf1a826b50a58208b",
+  "transition_matrix_semantic_sha256": "99dca733826b8bfbf24861c1fc7486d1dc5ab22d8ee3db5284a1950221228346",
   "counts": {
     "actors": 356,
     "active_actors": 267,
@@ -24,13 +24,11 @@
     "schedule_rows": 581,
     "active_schedule_rows": 523,
     "schedule_maps": {
-      "0": 488,
-      "None": 2,
-      "1": 91
+      "0": 489,
+      "1": 92
     },
     "active_schedule_maps": {
-      "0": 439,
-      "None": 1,
+      "0": 440,
       "1": 83
     },
     "mixed_initial_schedule_domains": 17
@@ -3941,12 +3939,11 @@
       "npc": 2,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U37"
-        ]
+        "area": "SHAMINO_ORIGINAL_WAIT_PLACEHOLDER",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -10136,12 +10133,11 @@
       "npc": 237,
       "unused_actor": true,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 1,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U45"
-        ]
+        "area": "UNUSED_KESSLER_CAVERN_VOID_ANCHOR",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -10769,7 +10765,7 @@
         0,
         1
       ],
-      "unresolved_schedule_rows": 1,
+      "unresolved_schedule_rows": 0,
       "status": "AUTHORED_MAP_DOMAIN_CANDIDATE; ACTIVITY_PARTY_FLAGS_AND_SCRIPT_OVERRIDES_REQUIRE_REVIEW"
     },
     {

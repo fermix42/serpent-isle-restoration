@@ -1,13 +1,12 @@
 {
   "schema_version": 1,
   "scope": "All literal movement destinations; proposed spatial evidence only, not branch/caller/quest or final 3D closure",
-  "transition_matrix_semantic_sha256": "8bbc89f500e9e1d3896cc12eb7e3d64ade9a15cfc4dda6fdf1a826b50a58208b",
+  "transition_matrix_semantic_sha256": "99dca733826b8bfbf24861c1fc7486d1dc5ab22d8ee3db5284a1950221228346",
   "counts": {
     "literal_sites": 158,
     "proposed_maps": {
-      "0": 95,
-      "1": 61,
-      "None": 2
+      "0": 96,
+      "1": 62
     },
     "conditional_sites": 0
   },
@@ -1900,12 +1899,11 @@
         0
       ],
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U20"
-        ]
+        "area": "FLAG4_TEMPORARY_UTILITY_STAGING",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "effective_destination_xyz": [
         2176,
@@ -1915,7 +1913,7 @@
       "exact_endpoint_evidence": [],
       "conditional_aboveground_components": [],
       "approval": "PENDING",
-      "status": "STRUCTURAL_OR_CALLER_REVIEW_REQUIRED"
+      "status": "PROPOSED_LITERAL_BINDING"
     },
     {
       "id": "68C:08A",
@@ -2826,12 +2824,11 @@
         1
       ],
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 1,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U34"
-        ]
+        "area": "NORTHERN_STARFIELD_DAIS",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "effective_destination_xyz": [
         2364,
@@ -2841,7 +2838,7 @@
       "exact_endpoint_evidence": [],
       "conditional_aboveground_components": [],
       "approval": "PENDING",
-      "status": "STRUCTURAL_OR_CALLER_REVIEW_REQUIRED"
+      "status": "PROPOSED_LITERAL_BINDING"
     },
     {
       "id": "726:040",

@@ -8,7 +8,7 @@
     "upper_layers": "e7bbb76264770b4072350ba7a098fbf20f373b47a48b05b94569950ac81fdf3f"
   },
   "endpoint_policy_semantic_sha256": "5962d87ff25d44945f97b48d68fab104a14ead51df2153447549acd36f20ba52",
-  "anchor_policy_semantic_sha256": "90658e28df077bb7e5cbaa3a369108618b30ac4330054f27aa3d5d644610996e",
+  "anchor_policy_semantic_sha256": "154947ff07c28dab2973f461cddb6169c818d3f3df8af9e9bd3f184a5516c7f1",
   "component_policy_semantic_sha256": "40d7a1217973dfd9b5d0fb8f29edd91b9b9697aad89504ca18d3dc32b68ce3ef",
   "off_envelope_policy_semantic_sha256": "31c2b940124511f07aac6d280c7a1628e84637758cf86120853e973488f7a62e",
   "crosswalk_policy_semantic_sha256": "707fefa72c69353d31395ec69186f53a29d467d59311ae401f20dbbf0a173efe",

@@ -353,3 +353,29 @@ The numeric computed proposals now contain41sites/468records
 contracts rather than invented coordinates. All47 computed authored/caller sites
 retain their existing domain/entry records; actor/schedule and final structural
 closure are still separate. Historical checkpoint counts above are retained.
+
+## Remaining anchor context and proposed point-map closure
+
+Native roofed/roofless atlas context and original root/height evidence resolve the
+last eight computed, two literal and two schedule point gaps. The reproducible
+[bounded roof/root report](../validation/remaining-anchor-context-20261205.json)
+covers12 points and10 associated gate/marker roots. Five exposed serpent-gate
+arrivals have no stored mountain roof overhead and retain Map0. Their companion
+eggs are original type9 markers, not teleporters. The gatehouse northern path and
+Tolerance exposed courtyard also retain Map0.
+
+The northern lava-ring shrine at2598,26,0 and detached starfield/throne dais at
+2364,70,1 are proposed Map1 scene allocations. U38's historical forest-detour label
+is travel context, not the shrine's physical terrain name. Exact scene volumes and
+perimeters remain design work. The flag4 utility staging point retains Map0 and
+its original guard/captured return; no standability or quest completion is inferred.
+Shamino's Wait ocean placeholder retains Map0 metadata. Unused Kessler's cavern-void
+duty is proposed Map1, beneath original mountain root u7ifix3f:000C9C at storedZ5;
+this does not establish a walkable room or authorize reactivating the actor.
+
+Current proposals:158 literal sites (96Map0/62Map1),468 computed domain records
+(179Map0/289Map1),356 initial actors (218Map0/138Map1),581 schedule records
+(489Map0/92Map1). None has an unresolved numeric point-map assignment. All approvals
+remain pending. Historical totals above remain dated snapshots. Point-map closure
+is not final 3D ownership, dynamic control-flow closure or native traversal proof.
+All322 transition treatments remain unchanged; no runtime PASS was added.

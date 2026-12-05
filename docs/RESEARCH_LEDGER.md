@@ -465,3 +465,47 @@ branches; no fabricated coordinates replace dynamic values.
 Numeric computed proposals total41sites/468records (172Map0,288Map1,8unresolved).
 110 structural checks pass. Final structural, schedule/control, dynamic-entry and
 native validation requirements remain open; no implementation or player-resource edits.
+
+## Remaining anchor context and proposed point-map closure
+
+Native roofed/roofless atlas context and original root/height evidence resolve the
+last eight computed, two literal and two schedule point gaps. The reproducible
+[bounded roof/root report](../validation/remaining-anchor-context-20261205.json)
+covers12 points and10 associated gate/marker roots. Five exposed serpent-gate
+arrivals have no stored mountain roof overhead and retain Map0. Their companion
+eggs are original type9 markers, not teleporters. The gatehouse northern path and
+Tolerance exposed courtyard also retain Map0.
+
+The northern lava-ring shrine at2598,26,0 and detached starfield/throne dais at
+2364,70,1 are proposed Map1 scene allocations. U38's historical forest-detour label
+is travel context, not the shrine's physical terrain name. Exact scene volumes and
+perimeters remain design work. The flag4 utility staging point retains Map0 and
+its original guard/captured return; no standability or quest completion is inferred.
+Shamino's Wait ocean placeholder retains Map0 metadata. Unused Kessler's cavern-void
+duty is proposed Map1, beneath original mountain root u7ifix3f:000C9C at storedZ5;
+this does not establish a walkable room or authorize reactivating the actor.
+
+Current proposals:158 literal sites (96Map0/62Map1),468 computed domain records
+(179Map0/289Map1),356 initial actors (218Map0/138Map1),581 schedule records
+(489Map0/92Map1). None has an unresolved numeric point-map assignment. All approvals
+remain pending. Historical totals above remain dated snapshots. Point-map closure
+is not final 3D ownership, dynamic control-flow closure or native traversal proof.
+All322 transition treatments remain unchanged; no runtime PASS was added.
+
+## Mixed actor direct-entry coverage
+
+Reproducible original-source census covers all ten active mixed-map inventory entry
+candidates. Nine functions exist and contain112 relevant control calls; candidate476
+for Gobl18 is absent and requires native binding/fallback analysis. The census retains
+direct helper identities and explicitly excludes transitive/receiver/state closure.
+NPC/schedule design now names concrete replacement, reversion, party and cave/surface
+transport obligations. No runtime result or implementation change is claimed.
+
+## Native mixed-actor entry binding resolution
+
+Read actorio.cc, actors.h and usecode/ucinternal.cc: IDs below256 receive
+0x400+NPC ID; stored positive IDs do not select shape fallback; missing functions
+return failure. All ten selected inventory IDs satisfy this native binding rule.
+Gobl18 therefore has no original476 body on this entry path. This closes dispatch
+uncertainty without claiming absence of externally invoked scripts or native duties.
+The reproducible census records native source digests; no engine edits were made.

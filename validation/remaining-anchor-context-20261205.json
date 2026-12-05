@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "scope": "Selected reviewed anchor XY/stored-height roof context and associated gate roots; not final volumes/collision/arrival",
+  "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+  "review_policy_semantic_sha256": "154947ff07c28dab2973f461cddb6169c818d3f3df8af9e9bd3f184a5516c7f1",
+  "points": [
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "xyz": [
+        1431,
+        959,
+        1
+      ],
+      "proposed_map": 0,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "xyz": [
+        227,
+        840,
+        1
+      ],
+      "proposed_map": 0,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "xyz": [
+        2037,
+        1384,
+        1
+      ],
+      "proposed_map": 0,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "xyz": [
+        2344,
+        311,
+        1
+      ],
+      "proposed_map": 0,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "xyz": [
+        1575,
+        501,
+        1
+      ],
+      "proposed_map": 0,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "GATEHOUSE_NORTHERN_PATH_ANCHOR",
+      "xyz": [
+        823,
+        2248,
+        0
+      ],
+      "proposed_map": 0,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "TOLERANCE_EXPOSED_COURTYARD_ANCHOR",
+      "xyz": [
+        1550,
+        527,
+        0
+      ],
+      "proposed_map": 0,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "NORTHERN_LAVA_SHRINE_DETOUR",
+      "xyz": [
+        2598,
+        26,
+        0
+      ],
+      "proposed_map": 1,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "NORTHERN_STARFIELD_DAIS",
+      "xyz": [
+        2364,
+        70,
+        1
+      ],
+      "proposed_map": 1,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "FLAG4_TEMPORARY_UTILITY_STAGING",
+      "xyz": [
+        2176,
+        1664,
+        0
+      ],
+      "proposed_map": 0,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "SHAMINO_ORIGINAL_WAIT_PLACEHOLDER",
+      "xyz": [
+        3066,
+        3066,
+        0
+      ],
+      "proposed_map": 0,
+      "overhead_stored_mountain_roofs": []
+    },
+    {
+      "area": "UNUSED_KESSLER_CAVERN_VOID_ANCHOR",
+      "xyz": [
+        897,
+        1371,
+        0
+      ],
+      "proposed_map": 1,
+      "overhead_stored_mountain_roofs": [
+        {
+          "root_id": "u7ifix3f:000C9C",
+          "stored_z": 5
+        }
+      ]
+    }
+  ],
+  "associated_roots": [
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg29:00038C",
+      "shape": 160,
+      "frame": 0,
+      "xyz": [
+        1431,
+        959,
+        0
+      ],
+      "native_egg_type": null
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg29:00046B",
+      "shape": 275,
+      "frame": 6,
+      "xyz": [
+        1432,
+        960,
+        1
+      ],
+      "native_egg_type": 9
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg24:00012B",
+      "shape": 275,
+      "frame": 6,
+      "xyz": [
+        227,
+        840,
+        1
+      ],
+      "native_egg_type": 9
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg24:00014D",
+      "shape": 160,
+      "frame": 0,
+      "xyz": [
+        227,
+        839,
+        0
+      ],
+      "native_egg_type": null
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg43:000D7D",
+      "shape": 275,
+      "frame": 6,
+      "xyz": [
+        2038,
+        1384,
+        1
+      ],
+      "native_egg_type": 9
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg43:000D8A",
+      "shape": 160,
+      "frame": 0,
+      "xyz": [
+        2038,
+        1384,
+        0
+      ],
+      "native_egg_type": null
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg15:0001B2",
+      "shape": 275,
+      "frame": 6,
+      "xyz": [
+        2344,
+        312,
+        1
+      ],
+      "native_egg_type": 9
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg15:0001C6",
+      "shape": 160,
+      "frame": 5,
+      "xyz": [
+        2344,
+        311,
+        0
+      ],
+      "native_egg_type": null
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg12:000408",
+      "shape": 275,
+      "frame": 6,
+      "xyz": [
+        1576,
+        502,
+        1
+      ],
+      "native_egg_type": 9
+    },
+    {
+      "area": "EXPOSED_SERPENT_GATE_ARRIVALS",
+      "root_id": "u7ireg12:00042A",
+      "shape": 160,
+      "frame": 0,
+      "xyz": [
+        1575,
+        501,
+        0
+      ],
+      "native_egg_type": null
+    }
+  ]
+}

@@ -100,7 +100,7 @@ All47 computed authored/caller movement sites now have explicit finite/subdomain
 shared-table or bounded entry-review records:41 numeric-domain sites, four84E
 consumers and two8F2 sites. This closes the inventory's *missing domain-record*
 category, not WP3 dependency closure. The numeric computed inventory contains468
-records (172Map0,288Map1,8unresolved), including80 literal9AC caller points and its
+records (179Map0,289Map1,0unresolved), including80 literal9AC caller points and its
 200 random points. Captured and negative-X domains are represented by contracts
 rather than fabricated fixed coordinates.
 
