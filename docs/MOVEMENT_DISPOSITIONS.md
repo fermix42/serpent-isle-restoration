@@ -154,3 +154,33 @@ remain unresolved. This is per-domain evidence, not five fully closed helpers.
 offsets. It does not automatically verify other manually reviewed domains or
 prove runtime branch feasibility. Remaining computed sites keep their existing
 provenance/caller rules until their own full domains are bound.
+
+
+## Authored NPC placement helper84E
+
+The [81-entry placement table](../inventory/npc-placement-table.json) explicitly
+records all immediate XYZ return branches for NPCs207–215, including each NPC's
+other-scene fallback. Scene3 and10 share a branch. NPC215 has an explicit scene9
+branch, so its scene8 uses the fallback rather than another NPC's scene8 rule.
+Unsupported NPCs retain the original scalar0 return. The source extractor emits
+technical table facts only, not original bytecode or dialogue.
+
+The [placement bindings](../inventory/npc-placement-bindings-proposal.json) propose
+80 Map0 returns and one Map1 return: NPC210 scene4 at2622,1202,0 inside detached
+Monk Isle componentC-A34-4A4. Native atlas3A supplies corroborating stored-interior
+context. Preserve this original coordinate; no gameplay-error/typo claim is made.
+
+[Caller review](../inventory/npc-placement-consumer-domains.json) establishes:
+400:7FE uses scene3;4CF:449 uses10;7AB:07F uses5. All their table destinations bind
+Map0 under current proposals.7DE:0D0 draws get_random(8), whose native contract is
+1..8, so scene4/NPC210 is in its original selection domain. Preserve one random
+choice and use the same selected scene for position, map and subsequent work.
+
+WP5 should preserve84E's legacy XYZ/scalar0 return contract and supply a parallel
+restoration-owned map lookup keyed by the same normalized NPC identity/scene.
+It must reproduce fallback and shared-scene selection exactly. Do not infer map
+from the NPC's prior position, append a fourth value to every legacy helper return,
+redraw the random scene, or turn unsupported-NPC0 into a valid placement. Apply the
+selected map through downstream schedules, path/callbacks and scene work as their
+specific contracts require. This table binds destination domains; it does not close
+all actor initialization/schedule behavior or approve final structural ownership.

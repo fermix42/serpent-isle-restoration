@@ -28,6 +28,8 @@ def main():
                    help='Optional proposed bindings for literal scripted movement destinations')
     p.add_argument('--computed-output', type=Path,
                    help='Optional proposed bindings for reviewed authored computed subdomains')
+    p.add_argument('--npc-table-output', type=Path,
+                   help='Optional proposed bindings for authored NPC placement helper84E')
     args = p.parse_args()
     repo = Path(__file__).resolve().parents[1]
     read = lambda name: json.loads((repo/name).read_text())
@@ -238,6 +240,28 @@ def main():
                            'domains': bound_domains}
         args.computed_output.write_text(json.dumps(computed_report, indent=2)+'\n', encoding='utf-8')
         print(json.dumps(computed_report['counts']))
+    if args.npc_table_output:
+        table = read('inventory/npc-placement-table.json')
+        consumer_domains = read('inventory/npc-placement-consumer-domains.json')
+        destinations = []
+        for destination in table['destinations']:
+            binding = point(destination['xyz'])
+            destinations.append({**destination, 'proposed_binding': binding,
+                                 'conditional_aboveground_components': [c for c in binding.get('component_ids', [])
+                                     if c in components and 'migration_eligibility' in components[c]],
+                                 'approval': 'PENDING'})
+        result = {'schema_version': 1,
+                  'scope': 'Authored84E table map proposals shared by four movement consumers; not new NPC initial/schedule state',
+                  'table_semantic_sha256': hashlib.sha256(json.dumps(table, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+                  'consumer_domains_semantic_sha256': hashlib.sha256(json.dumps(consumer_domains, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+                  'transition_matrix_semantic_sha256': hashlib.sha256(json.dumps(report, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+                  'consumers': table['consumers'], 'unsupported_npc_return': table['unsupported_npc_return'],
+                  'consumer_domains': consumer_domains['consumer_domains'],
+                  'counts': {'destinations': len(destinations),
+                             'proposed_maps': dict(Counter(str(d['proposed_binding']['map']) for d in destinations))},
+                  'destinations': destinations}
+        args.npc_table_output.write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
+        print(json.dumps(result['counts']))
     print(json.dumps(counts))
     print(json.dumps([{'id': r['id'], 'source_xyz': r['source_xyz'], 'destination_xyz': r['destination_xyz'], 'source': r['source_binding'], 'destination': r['destination_binding']} for r in rows if r['treatment'] == 'ENDPOINT_BINDING_PENDING']))
 

@@ -318,3 +318,16 @@ bases and7DF's formation base. Source verification independently reproduces all1
 7E0 local5 immediate XYZ assignments; other domains retain manual-review status.
 Saved-return/offset/caller/query-map behavior is not collapsed into fixed maps.
 All88 structural checks pass. No implementation or original game-resource changes.
+
+
+## Authored NPC placement table and consumers
+
+Helper84E's complete81 authored return branches for NPC207–215 are now explicit,
+with per-NPC fallbacks, scene3/10 shared branches and NPC215's distinct scene9 rule.
+Current map proposals yield80Map0 returns and oneMap1 (NPC210 scene4,2622,1202,0,
+detached Monk Isle interior). Preserve the coordinate; no bug correction is inferred.
+Three consumers use fixed scenes3/10/5;7DE uses native random1..8, which can select
+the interior outlier. A parallel keyed map lookup must preserve legacy helper
+returns and use the same random selection through movement and downstream work.
+All91 structural checks pass; these are proposed bindings and source findings,
+not actor/schedule runtime certification or implementation changes.

@@ -1,0 +1,1758 @@
+{
+  "schema_version": 1,
+  "scope": "Authored84E table map proposals shared by four movement consumers; not new NPC initial/schedule state",
+  "table_semantic_sha256": "8749febd9bd253a97b971abf2de37dc9135dfe7e018c92a67cc779ce6dc6e082",
+  "consumer_domains_semantic_sha256": "8a7d5ca55edd343f049ee06ddab94b2ea4a78ad459b5f82eda5d647957376cf3",
+  "transition_matrix_semantic_sha256": "96c32cd0c967aeb2c9c57f88a5b47c8e8fd8a65a4f090063376e6b4bf407d956",
+  "consumers": [
+    "400:7FE",
+    "4CF:449",
+    "7AB:07F",
+    "7DE:0D0"
+  ],
+  "unsupported_npc_return": 0,
+  "consumer_domains": [
+    {
+      "site": "400:7FE",
+      "scene_values": [
+        3
+      ],
+      "basis": "Immediate scene3 at400:7F2 before84E call at7F8.",
+      "coverage": "This movement site; downstream second helper call/schedules remain separate."
+    },
+    {
+      "site": "4CF:449",
+      "scene_values": [
+        10
+      ],
+      "basis": "Local26 assigned10 at0425/0428 and passed to84E at043D.",
+      "coverage": "This movement site; party/scene creation and schedules remain separate."
+    },
+    {
+      "site": "7AB:07F",
+      "scene_values": [
+        5
+      ],
+      "basis": "Local1 assigned5 at0042/0045 and passed to84E at0073.",
+      "coverage": "This movement site; installed schedules/helper9AC remain separate."
+    },
+    {
+      "site": "7DE:0D0",
+      "scene_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "basis": "Local2 receives get_random(8) at007E/0082; native intrinsic returns1+rand()%range. Passed to84E at00CA.",
+      "coverage": "Initial classifier-guarded scene; preserve random draw once, use same selected scene for XYZ, map and downstream helper calls."
+    }
+  ],
+  "counts": {
+    "destinations": 81,
+    "proposed_maps": {
+      "0": 80,
+      "1": 1
+    }
+  },
+  "destinations": [
+    {
+      "label": "npc207_1",
+      "npc_number": 207,
+      "scene_values": [
+        1
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2413,
+        1124,
+        0
+      ],
+      "source_assignment_offset": "031",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc207_2",
+      "npc_number": 207,
+      "scene_values": [
+        2
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2313,
+        1175,
+        0
+      ],
+      "source_assignment_offset": "048",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc207_10_or_3",
+      "npc_number": 207,
+      "scene_values": [
+        10,
+        3
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2408,
+        1144,
+        0
+      ],
+      "source_assignment_offset": "067",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc207_4",
+      "npc_number": 207,
+      "scene_values": [
+        4
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2423,
+        1164,
+        0
+      ],
+      "source_assignment_offset": "07E",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc207_5",
+      "npc_number": 207,
+      "scene_values": [
+        5
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2334,
+        1061,
+        0
+      ],
+      "source_assignment_offset": "095",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc207_6",
+      "npc_number": 207,
+      "scene_values": [
+        6
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2451,
+        1076,
+        0
+      ],
+      "source_assignment_offset": "0AC",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc207_7",
+      "npc_number": 207,
+      "scene_values": [
+        7
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2423,
+        1164,
+        0
+      ],
+      "source_assignment_offset": "0C3",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc207_8",
+      "npc_number": 207,
+      "scene_values": [
+        8
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2326,
+        1240,
+        0
+      ],
+      "source_assignment_offset": "0DA",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc207_fallback",
+      "npc_number": 207,
+      "scene_values": [],
+      "selection": "OTHER_SCENE_FALLBACK",
+      "xyz": [
+        2396,
+        1201,
+        0
+      ],
+      "source_assignment_offset": "0E7",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc211_1",
+      "npc_number": 211,
+      "scene_values": [
+        1
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2413,
+        1130,
+        0
+      ],
+      "source_assignment_offset": "108",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc211_2",
+      "npc_number": 211,
+      "scene_values": [
+        2
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2500,
+        1150,
+        0
+      ],
+      "source_assignment_offset": "11F",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc211_10_or_3",
+      "npc_number": 211,
+      "scene_values": [
+        10,
+        3
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2400,
+        1148,
+        0
+      ],
+      "source_assignment_offset": "13E",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc211_4",
+      "npc_number": 211,
+      "scene_values": [
+        4
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2423,
+        1178,
+        0
+      ],
+      "source_assignment_offset": "155",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc211_5",
+      "npc_number": 211,
+      "scene_values": [
+        5
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2322,
+        1061,
+        0
+      ],
+      "source_assignment_offset": "16C",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc211_6",
+      "npc_number": 211,
+      "scene_values": [
+        6
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2460,
+        1076,
+        0
+      ],
+      "source_assignment_offset": "183",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc211_7",
+      "npc_number": 211,
+      "scene_values": [
+        7
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2470,
+        1135,
+        0
+      ],
+      "source_assignment_offset": "19A",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc211_8",
+      "npc_number": 211,
+      "scene_values": [
+        8
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2502,
+        1063,
+        0
+      ],
+      "source_assignment_offset": "1B1",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc211_fallback",
+      "npc_number": 211,
+      "scene_values": [],
+      "selection": "OTHER_SCENE_FALLBACK",
+      "xyz": [
+        2432,
+        1201,
+        0
+      ],
+      "source_assignment_offset": "1BE",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc209_1",
+      "npc_number": 209,
+      "scene_values": [
+        1
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2407,
+        1130,
+        0
+      ],
+      "source_assignment_offset": "1DF",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc209_2",
+      "npc_number": 209,
+      "scene_values": [
+        2
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2505,
+        1170,
+        0
+      ],
+      "source_assignment_offset": "1F6",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc209_10_or_3",
+      "npc_number": 209,
+      "scene_values": [
+        10,
+        3
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2402,
+        1148,
+        0
+      ],
+      "source_assignment_offset": "215",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc209_4",
+      "npc_number": 209,
+      "scene_values": [
+        4
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2426,
+        1176,
+        0
+      ],
+      "source_assignment_offset": "22C",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc209_5",
+      "npc_number": 209,
+      "scene_values": [
+        5
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2324,
+        1061,
+        0
+      ],
+      "source_assignment_offset": "243",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc209_6",
+      "npc_number": 209,
+      "scene_values": [
+        6
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2460,
+        1079,
+        0
+      ],
+      "source_assignment_offset": "25A",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc209_7",
+      "npc_number": 209,
+      "scene_values": [
+        7
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2426,
+        1176,
+        0
+      ],
+      "source_assignment_offset": "271",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc209_8",
+      "npc_number": 209,
+      "scene_values": [
+        8
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2469,
+        1238,
+        0
+      ],
+      "source_assignment_offset": "288",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc209_fallback",
+      "npc_number": 209,
+      "scene_values": [],
+      "selection": "OTHER_SCENE_FALLBACK",
+      "xyz": [
+        2415,
+        1201,
+        0
+      ],
+      "source_assignment_offset": "295",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc212_1",
+      "npc_number": 212,
+      "scene_values": [
+        1
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2419,
+        1130,
+        0
+      ],
+      "source_assignment_offset": "2B6",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc212_2",
+      "npc_number": 212,
+      "scene_values": [
+        2
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2490,
+        1159,
+        0
+      ],
+      "source_assignment_offset": "2CD",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc212_10_or_3",
+      "npc_number": 212,
+      "scene_values": [
+        10,
+        3
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2413,
+        1148,
+        0
+      ],
+      "source_assignment_offset": "2EC",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc212_4",
+      "npc_number": 212,
+      "scene_values": [
+        4
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2420,
+        1166,
+        0
+      ],
+      "source_assignment_offset": "303",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc212_5",
+      "npc_number": 212,
+      "scene_values": [
+        5
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2332,
+        1061,
+        0
+      ],
+      "source_assignment_offset": "31A",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc212_6",
+      "npc_number": 212,
+      "scene_values": [
+        6
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2455,
+        1079,
+        0
+      ],
+      "source_assignment_offset": "331",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc212_7",
+      "npc_number": 212,
+      "scene_values": [
+        7
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2490,
+        1159,
+        0
+      ],
+      "source_assignment_offset": "348",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc212_8",
+      "npc_number": 212,
+      "scene_values": [
+        8
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2281,
+        1128,
+        0
+      ],
+      "source_assignment_offset": "35F",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc212_fallback",
+      "npc_number": 212,
+      "scene_values": [],
+      "selection": "OTHER_SCENE_FALLBACK",
+      "xyz": [
+        2410,
+        1201,
+        0
+      ],
+      "source_assignment_offset": "36C",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc213_1",
+      "npc_number": 213,
+      "scene_values": [
+        1
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2419,
+        1124,
+        0
+      ],
+      "source_assignment_offset": "38D",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc213_2",
+      "npc_number": 213,
+      "scene_values": [
+        2
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2313,
+        1129,
+        0
+      ],
+      "source_assignment_offset": "3A4",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc213_10_or_3",
+      "npc_number": 213,
+      "scene_values": [
+        10,
+        3
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2415,
+        1148,
+        0
+      ],
+      "source_assignment_offset": "3C3",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc213_4",
+      "npc_number": 213,
+      "scene_values": [
+        4
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2426,
+        1166,
+        0
+      ],
+      "source_assignment_offset": "3DA",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc213_5",
+      "npc_number": 213,
+      "scene_values": [
+        5
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2328,
+        1058,
+        0
+      ],
+      "source_assignment_offset": "3F1",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc213_6",
+      "npc_number": 213,
+      "scene_values": [
+        6
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2451,
+        1079,
+        0
+      ],
+      "source_assignment_offset": "408",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc213_7",
+      "npc_number": 213,
+      "scene_values": [
+        7
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2328,
+        1058,
+        0
+      ],
+      "source_assignment_offset": "41F",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc213_8",
+      "npc_number": 213,
+      "scene_values": [
+        8
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2395,
+        1164,
+        0
+      ],
+      "source_assignment_offset": "436",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc213_fallback",
+      "npc_number": 213,
+      "scene_values": [],
+      "selection": "OTHER_SCENE_FALLBACK",
+      "xyz": [
+        2408,
+        1210,
+        0
+      ],
+      "source_assignment_offset": "443",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc214_1",
+      "npc_number": 214,
+      "scene_values": [
+        1
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2403,
+        1123,
+        0
+      ],
+      "source_assignment_offset": "464",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc214_2",
+      "npc_number": 214,
+      "scene_values": [
+        2
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2339,
+        1129,
+        0
+      ],
+      "source_assignment_offset": "47B",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc214_10_or_3",
+      "npc_number": 214,
+      "scene_values": [
+        10,
+        3
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2413,
+        1151,
+        0
+      ],
+      "source_assignment_offset": "49A",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc214_4",
+      "npc_number": 214,
+      "scene_values": [
+        4
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2407,
+        1166,
+        0
+      ],
+      "source_assignment_offset": "4B1",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc214_5",
+      "npc_number": 214,
+      "scene_values": [
+        5
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2331,
+        1065,
+        0
+      ],
+      "source_assignment_offset": "4C8",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc214_6",
+      "npc_number": 214,
+      "scene_values": [
+        6
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2451,
+        1082,
+        0
+      ],
+      "source_assignment_offset": "4DF",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc214_7",
+      "npc_number": 214,
+      "scene_values": [
+        7
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2439,
+        1125,
+        0
+      ],
+      "source_assignment_offset": "4F6",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc214_8",
+      "npc_number": 214,
+      "scene_values": [
+        8
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2392,
+        1180,
+        0
+      ],
+      "source_assignment_offset": "50D",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc214_fallback",
+      "npc_number": 214,
+      "scene_values": [],
+      "selection": "OTHER_SCENE_FALLBACK",
+      "xyz": [
+        2400,
+        1201,
+        0
+      ],
+      "source_assignment_offset": "51A",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc208_1",
+      "npc_number": 208,
+      "scene_values": [
+        1
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2426,
+        1129,
+        0
+      ],
+      "source_assignment_offset": "53B",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc208_2",
+      "npc_number": 208,
+      "scene_values": [
+        2
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2323,
+        1129,
+        0
+      ],
+      "source_assignment_offset": "552",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc208_10_or_3",
+      "npc_number": 208,
+      "scene_values": [
+        10,
+        3
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2415,
+        1151,
+        0
+      ],
+      "source_assignment_offset": "571",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc208_4",
+      "npc_number": 208,
+      "scene_values": [
+        4
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2406,
+        1145,
+        0
+      ],
+      "source_assignment_offset": "588",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc208_5",
+      "npc_number": 208,
+      "scene_values": [
+        5
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2334,
+        1065,
+        0
+      ],
+      "source_assignment_offset": "59F",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc208_6",
+      "npc_number": 208,
+      "scene_values": [
+        6
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2455,
+        1082,
+        0
+      ],
+      "source_assignment_offset": "5B6",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc208_7",
+      "npc_number": 208,
+      "scene_values": [
+        7
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2426,
+        1129,
+        0
+      ],
+      "source_assignment_offset": "5CD",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc208_8",
+      "npc_number": 208,
+      "scene_values": [
+        8
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2392,
+        1177,
+        0
+      ],
+      "source_assignment_offset": "5E4",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc208_fallback",
+      "npc_number": 208,
+      "scene_values": [],
+      "selection": "OTHER_SCENE_FALLBACK",
+      "xyz": [
+        2418,
+        1201,
+        0
+      ],
+      "source_assignment_offset": "5F1",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc210_1",
+      "npc_number": 210,
+      "scene_values": [
+        1
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2439,
+        1125,
+        0
+      ],
+      "source_assignment_offset": "612",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc210_2",
+      "npc_number": 210,
+      "scene_values": [
+        2
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2325,
+        1148,
+        0
+      ],
+      "source_assignment_offset": "629",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc210_10_or_3",
+      "npc_number": 210,
+      "scene_values": [
+        10,
+        3
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2400,
+        1151,
+        0
+      ],
+      "source_assignment_offset": "648",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc210_4",
+      "npc_number": 210,
+      "scene_values": [
+        4
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2622,
+        1202,
+        0
+      ],
+      "source_assignment_offset": "65F",
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A34-4A4"
+        ]
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc210_5",
+      "npc_number": 210,
+      "scene_values": [
+        5
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2322,
+        1065,
+        0
+      ],
+      "source_assignment_offset": "676",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc210_6",
+      "npc_number": 210,
+      "scene_values": [
+        6
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2459,
+        1082,
+        0
+      ],
+      "source_assignment_offset": "68D",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc210_7",
+      "npc_number": 210,
+      "scene_values": [
+        7
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2407,
+        1166,
+        0
+      ],
+      "source_assignment_offset": "6A4",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc210_8",
+      "npc_number": 210,
+      "scene_values": [
+        8
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2392,
+        1174,
+        0
+      ],
+      "source_assignment_offset": "6BB",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc210_fallback",
+      "npc_number": 210,
+      "scene_values": [],
+      "selection": "OTHER_SCENE_FALLBACK",
+      "xyz": [
+        2408,
+        1201,
+        0
+      ],
+      "source_assignment_offset": "6C8",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc215_1",
+      "npc_number": 215,
+      "scene_values": [
+        1
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2405,
+        1127,
+        0
+      ],
+      "source_assignment_offset": "6E9",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc215_2",
+      "npc_number": 215,
+      "scene_values": [
+        2
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2320,
+        1152,
+        0
+      ],
+      "source_assignment_offset": "700",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc215_10_or_3",
+      "npc_number": 215,
+      "scene_values": [
+        10,
+        3
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2408,
+        1139,
+        0
+      ],
+      "source_assignment_offset": "71F",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc215_4",
+      "npc_number": 215,
+      "scene_values": [
+        4
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2392,
+        1166,
+        0
+      ],
+      "source_assignment_offset": "736",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc215_5",
+      "npc_number": 215,
+      "scene_values": [
+        5
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2332,
+        1058,
+        0
+      ],
+      "source_assignment_offset": "74D",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc215_6",
+      "npc_number": 215,
+      "scene_values": [
+        6
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2456,
+        1076,
+        0
+      ],
+      "source_assignment_offset": "764",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc215_7",
+      "npc_number": 215,
+      "scene_values": [
+        7
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2392,
+        1166,
+        0
+      ],
+      "source_assignment_offset": "77B",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc215_9",
+      "npc_number": 215,
+      "scene_values": [
+        9
+      ],
+      "selection": "EXPLICIT_SCENE_MATCH",
+      "xyz": [
+        2390,
+        1123,
+        0
+      ],
+      "source_assignment_offset": "792",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    },
+    {
+      "label": "npc215_fallback",
+      "npc_number": 215,
+      "scene_values": [],
+      "selection": "OTHER_SCENE_FALLBACK",
+      "xyz": [
+        2405,
+        1201,
+        0
+      ],
+      "source_assignment_offset": "79F",
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "conditional_aboveground_components": [],
+      "approval": "PENDING"
+    }
+  ]
+}

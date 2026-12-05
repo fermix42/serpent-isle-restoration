@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "scope": "Manual original-source caller-domain reviews; downstream scene/schedule behavior remains separate",
+  "consumer_domains": [
+    {
+      "site": "400:7FE",
+      "scene_values": [
+        3
+      ],
+      "basis": "Immediate scene3 at400:7F2 before84E call at7F8.",
+      "coverage": "This movement site; downstream second helper call/schedules remain separate."
+    },
+    {
+      "site": "4CF:449",
+      "scene_values": [
+        10
+      ],
+      "basis": "Local26 assigned10 at0425/0428 and passed to84E at043D.",
+      "coverage": "This movement site; party/scene creation and schedules remain separate."
+    },
+    {
+      "site": "7AB:07F",
+      "scene_values": [
+        5
+      ],
+      "basis": "Local1 assigned5 at0042/0045 and passed to84E at0073.",
+      "coverage": "This movement site; installed schedules/helper9AC remain separate."
+    },
+    {
+      "site": "7DE:0D0",
+      "scene_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "basis": "Local2 receives get_random(8) at007E/0082; native intrinsic returns1+rand()%range. Passed to84E at00CA.",
+      "coverage": "Initial classifier-guarded scene; preserve random draw once, use same selected scene for XYZ, map and downstream helper calls."
+    }
+  ]
+}
