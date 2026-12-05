@@ -102,3 +102,31 @@ produce research/design data only. No bytecode patch, game map, engine change,
 NPC relocation, save migration, ocean restoration or sailing is implemented.
 All branch/map ownership and runtime assertions in the rule library are future
 WP5/WP6 requirements, not PASS claims from this source audit.
+
+
+## Literal destination map bindings
+
+The supplemental [literal binding matrix](../inventory/literal-movement-bindings-proposal.json)
+covers all158 original literal sites using the same point resolver and current
+policy inputs as the322-transition matrix.94 have proposed Map0 bindings and61
+Map1 bindings; three remain unresolved. Preserve all original arrays: eight supply
+only XY, for which native move_object uses effective Z0. The matrix records this
+normalization separately rather than modifying the original destination fact.
+
+Exact reviewed transition endpoint consensus supplies evidence for four8B8 moves.
+It retains endpoint flags and conditional ownership metadata. Review envelopes are
+never positive migration masks; a point inside an envelope with no stronger
+allocation evidence stays unresolved. Proposed numeric assignments do not settle
+branch feasibility, caller identity, final structural selectors or runtime arrival.
+
+| Site | Original destination | Remaining review |
+| --- | --- | --- |
+|68C:048|2176,1664,0|Flag4-guarded temporary Avatar relocation preceding nearby-object work. Establish staging semantics/map rather than treating the U20 envelope as ownership.|
+|725:1DB|2364,70,1|Northern detached allocation. Native atlas09 places the point in the stored stone dais/throne scene; determine its exact scene/layer ownership and relation to retained aboveground policy.|
+|77E:130|2067,1338,0|NPC35 relocation near Erstam's actual island laboratory. Resolve exact shore/building boundary; nearby reviewed surface stairs alone do not define this point's polygon.|
+
+The established205 authored/caller-binding count describes the earlier rule matrix,
+not205 wholly unexamined destinations: this supplement provides155 provisional
+literal assignments. Three literal and47 computed authored/caller domains still
+lack a numeric binding in that layer. All proposed assignments remain subject to
+final ownership and the full correction-domain requirements.

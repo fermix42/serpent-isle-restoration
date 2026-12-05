@@ -24,6 +24,8 @@ def main():
     p.add_argument('--upper-layers', type=Path, required=True)
     p.add_argument('--static', type=Path, required=True)
     p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--movement-output', type=Path,
+                   help='Optional proposed bindings for literal scripted movement destinations')
     args = p.parse_args()
     repo = Path(__file__).resolve().parents[1]
     read = lambda name: json.loads((repo/name).read_text())
@@ -164,6 +166,56 @@ def main():
               'crosswalk_policy_semantic_sha256': hashlib.sha256(json.dumps(crosswalk, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'counts': counts, 'transitions': rows}
     args.output.write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
+    if args.movement_output:
+        # Reuse exactly the endpoint resolver, including explicit retention volumes.
+        # Exact reviewed endpoint positions can contribute context; broad boxes cannot.
+        endpoint_index = defaultdict(list)
+        for row in rows:
+            for key in ('source', 'destination'):
+                xyz = row.get(key+'_xyz')
+                if xyz is not None:
+                    endpoint_index[tuple(xyz)].append({
+                        'transition': row['id'], 'endpoint': key,
+                        'binding': row[key+'_binding'],
+                        'flags': row['inherited_review_flags'],
+                        'conditional_components': row['conditional_aboveground_components']})
+        movement_rows = []
+        for move in read('inventory/movement-dispositions.json')['sites']:
+            xyz = move['destination_xyz']
+            if xyz is None:
+                continue
+            if len(xyz) not in (2, 3):
+                raise ValueError('Unsupported literal movement array at '+move['id'])
+            effective_xyz = xyz if len(xyz) == 3 else xyz+[0]
+            binding = point(effective_xyz)
+            evidence = endpoint_index.get(tuple(effective_xyz), [])
+            maps = {e['binding']['map'] for e in evidence}
+            if len(maps) == 1 and None not in maps:
+                binding = {'map': next(iter(maps)),
+                           'basis': 'EXACT_REVIEWED_TRANSITION_ENDPOINT_CONSENSUS',
+                           'component_ids': sorted({c for e in evidence for c in e['binding'].get('component_ids', [])})}
+            elif len(maps) > 1:
+                binding = {'map': None, 'basis': 'CONFLICTING_EXACT_ENDPOINT_CONTEXT',
+                           'component_ids': binding.get('component_ids', [])}
+            conditional = sorted({c for c in binding.get('component_ids', [])
+                                  if c in components and 'migration_eligibility' in components[c]} |
+                                 {c for e in evidence for c in e['conditional_components']})
+            movement_rows.append({'id': move['id'], 'target': move['target'],
+                                  'destination_xyz': xyz, 'proposed_binding': binding,
+                                  'effective_destination_xyz': effective_xyz,
+                                  'exact_endpoint_evidence': evidence,
+                                  'conditional_aboveground_components': conditional,
+                                  'approval': 'PENDING',
+                                  'status': 'PROPOSED_LITERAL_BINDING' if binding['map'] is not None else 'STRUCTURAL_OR_CALLER_REVIEW_REQUIRED'})
+        movement_report = {'schema_version': 1,
+                           'scope': 'All literal movement destinations; proposed spatial evidence only, not branch/caller/quest or final 3D closure',
+                           'transition_matrix_semantic_sha256': hashlib.sha256(json.dumps(report, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+                           'counts': {'literal_sites': len(movement_rows),
+                                      'proposed_maps': dict(Counter(str(r['proposed_binding']['map']) for r in movement_rows)),
+                                      'conditional_sites': sum(bool(r['conditional_aboveground_components']) for r in movement_rows)},
+                           'sites': movement_rows}
+        args.movement_output.write_text(json.dumps(movement_report, indent=2)+'\n', encoding='utf-8')
+        print(json.dumps(movement_report['counts']))
     print(json.dumps(counts))
     print(json.dumps([{'id': r['id'], 'source_xyz': r['source_xyz'], 'destination_xyz': r['destination_xyz'], 'source': r['source_binding'], 'destination': r['destination_binding']} for r in rows if r['treatment'] == 'ENDPOINT_BINDING_PENDING']))
 

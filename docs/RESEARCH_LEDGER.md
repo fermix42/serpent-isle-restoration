@@ -294,3 +294,16 @@ None can reach a converted source with its radius30 query in the initial world,
 even without map/lift filtering. Dynamic movement/creation/mutation and indirect
 consumer domains remain open; no engine correction is justified by this bounded
 initial-state result alone.
+
+
+## Literal scripted destination bindings
+
+All158 literal movement sites now have a supplemental binding inventory using the
+same point resolver as the teleport matrix.94 proposedMap0 +61 proposedMap1 +3
+unresolved. Eight XY arrays preserve their original encoding and separately record
+effectiveZ0. Exact reviewed endpoint consensus applies to four8B8 destinations.
+Three unresolved sites remain explicit:68C temporary flag4 staging,725 northern
+stored dais/throne scene,77E NPC35 placement beside Erstam's laboratory. No broad
+review box was adopted as a migration polygon. This is155 provisional assignments,
+not completed final-cut/caller/branch closure;47 computed authored/caller domains
+still need binding. Structural validation passes85 checks.

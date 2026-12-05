@@ -1,0 +1,3843 @@
+{
+  "schema_version": 1,
+  "scope": "All literal movement destinations; proposed spatial evidence only, not branch/caller/quest or final 3D closure",
+  "transition_matrix_semantic_sha256": "96c32cd0c967aeb2c9c57f88a5b47c8e8fd8a65a4f090063376e6b4bf407d956",
+  "counts": {
+    "literal_sites": 158,
+    "proposed_maps": {
+      "0": 94,
+      "1": 61,
+      "None": 3
+    },
+    "conditional_sites": 0
+  },
+  "sites": [
+    {
+      "id": "0E4:B4C",
+      "target": "local/argument 1",
+      "destination_xyz": [
+        980,
+        2700,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        980,
+        2700,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "0E4:BA4",
+      "target": "local/argument 1",
+      "destination_xyz": [
+        980,
+        2700,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        980,
+        2700,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "0E4:BE4",
+      "target": "NPC 150",
+      "destination_xyz": [
+        980,
+        2700,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        980,
+        2700,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "0E6:1BF",
+      "target": "Avatar",
+      "destination_xyz": [
+        2422,
+        1861,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2422,
+        1861,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "0E6:1D2",
+      "target": "NPC 20",
+      "destination_xyz": [
+        2420,
+        1865,
+        2
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2420,
+        1865,
+        2
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "0E6:11C8",
+      "target": "NPC 20",
+      "destination_xyz": [
+        2421,
+        1863,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2421,
+        1863,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "0E6:1220",
+      "target": "Avatar",
+      "destination_xyz": [
+        2421,
+        1865,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2421,
+        1865,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "0E6:1278",
+      "target": "NPC 20",
+      "destination_xyz": [
+        2427,
+        1859,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2427,
+        1859,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "0E6:12D0",
+      "target": "Avatar",
+      "destination_xyz": [
+        2432,
+        1864,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2432,
+        1864,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "0E6:1328",
+      "target": "NPC 20",
+      "destination_xyz": [
+        2432,
+        1862,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2432,
+        1862,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "13D:318",
+      "target": "itemref",
+      "destination_xyz": [
+        142,
+        46,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        142,
+        46,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "17D:12E",
+      "target": "Avatar",
+      "destination_xyz": [
+        988,
+        1573,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-3D7-625"
+        ]
+      },
+      "effective_destination_xyz": [
+        988,
+        1573,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C3:7A2",
+      "target": "NPC 67",
+      "destination_xyz": [
+        1079,
+        2684,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1079,
+        2684,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C3:113A",
+      "target": "NPC 67",
+      "destination_xyz": [
+        1057,
+        2676,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1057,
+        2676,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C3:118C",
+      "target": "NPC 68",
+      "destination_xyz": [
+        1045,
+        2685,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1045,
+        2685,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C3:11BB",
+      "target": "Avatar",
+      "destination_xyz": [
+        1055,
+        2683,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1055,
+        2683,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C3:11F4",
+      "target": "Avatar",
+      "destination_xyz": [
+        1055,
+        2704,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1055,
+        2704,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C7:128",
+      "target": "Avatar",
+      "destination_xyz": [
+        2359,
+        1843,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2359,
+        1843,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C7:1BF",
+      "target": "Avatar",
+      "destination_xyz": [
+        2364,
+        1856,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2364,
+        1856,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C7:10D0",
+      "target": "Avatar",
+      "destination_xyz": [
+        2352,
+        1870,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2352,
+        1870,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C7:1104",
+      "target": "NPC 18",
+      "destination_xyz": [
+        2341,
+        1871,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2341,
+        1871,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C7:1161",
+      "target": "NPC 22",
+      "destination_xyz": [
+        2351,
+        1862,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2351,
+        1862,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C7:1199",
+      "target": "NPC 26",
+      "destination_xyz": [
+        2351,
+        1880,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2351,
+        1880,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C7:11D1",
+      "target": "NPC 20",
+      "destination_xyz": [
+        2360,
+        1873,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2360,
+        1873,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C7:1209",
+      "target": "NPC 13",
+      "destination_xyz": [
+        2360,
+        1878,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2360,
+        1878,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1C7:124B",
+      "target": "NPC 42",
+      "destination_xyz": [
+        2360,
+        1876,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2360,
+        1876,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "1E3:3F7",
+      "target": "Avatar",
+      "destination_xyz": [
+        2597,
+        889,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A21-371"
+        ]
+      },
+      "effective_destination_xyz": [
+        2597,
+        889,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "235:4EB",
+      "target": "NPC 150",
+      "destination_xyz": [
+        931,
+        2634,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        931,
+        2634,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "235:72E",
+      "target": "NPC 150",
+      "destination_xyz": [
+        932,
+        2642,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        932,
+        2642,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "235:74B",
+      "target": "Avatar",
+      "destination_xyz": [
+        931,
+        2634,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        931,
+        2634,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "2AF:1E9",
+      "target": "Avatar",
+      "destination_xyz": [
+        102,
+        1647,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-064-660"
+        ]
+      },
+      "effective_destination_xyz": [
+        102,
+        1647,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "2C1:6D7",
+      "target": "party",
+      "destination_xyz": [
+        289,
+        951,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-104-399"
+        ]
+      },
+      "effective_destination_xyz": [
+        289,
+        951,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "2C5:72B",
+      "target": "NPC 151",
+      "destination_xyz": [
+        2533,
+        815,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-9D4-324"
+        ]
+      },
+      "effective_destination_xyz": [
+        2533,
+        815,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "2E6:62A",
+      "target": "NPC 70",
+      "destination_xyz": [
+        1077,
+        2644,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1077,
+        2644,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "2E6:63D",
+      "target": "Avatar",
+      "destination_xyz": [
+        1081,
+        2653,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1081,
+        2653,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "2E6:6FC",
+      "target": "NPC 70",
+      "destination_xyz": [
+        1081,
+        2653,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1081,
+        2653,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "2F7:0DE",
+      "target": "Avatar",
+      "destination_xyz": [
+        2216,
+        1281,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2216,
+        1281,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "32B:041",
+      "target": "Avatar",
+      "destination_xyz": [
+        398,
+        2483,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        398,
+        2483,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "32E:217",
+      "target": "NPC 31",
+      "destination_xyz": [
+        2157,
+        2103,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-86E-822"
+        ]
+      },
+      "effective_destination_xyz": [
+        2157,
+        2103,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "32E:ADA",
+      "target": "NPC 29",
+      "destination_xyz": [
+        2297,
+        1912,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2297,
+        1912,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "370:098",
+      "target": "itemref",
+      "destination_xyz": [
+        142,
+        46,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        142,
+        46,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "38A:098",
+      "target": "itemref",
+      "destination_xyz": [
+        142,
+        46,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        142,
+        46,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "3BB:13C",
+      "target": "party",
+      "destination_xyz": [
+        2695,
+        2818,
+        2
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A70-AE0"
+        ]
+      },
+      "effective_destination_xyz": [
+        2695,
+        2818,
+        2
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "400:320",
+      "target": "Avatar",
+      "destination_xyz": [
+        1460,
+        1618,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1460,
+        1618,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "411:A45",
+      "target": "NPC 20",
+      "destination_xyz": [
+        2424,
+        1892,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2424,
+        1892,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "411:AAE",
+      "target": "NPC 21",
+      "destination_xyz": [
+        2415,
+        1886,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2415,
+        1886,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "412:3F3",
+      "target": "NPC 18",
+      "destination_xyz": [
+        1522,
+        1935,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-5E0-780"
+        ]
+      },
+      "effective_destination_xyz": [
+        1522,
+        1935,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "41A:4DE",
+      "target": "NPC 26",
+      "destination_xyz": [
+        1134,
+        2437,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1134,
+        2437,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "41F:22F",
+      "target": "Avatar",
+      "destination_xyz": [
+        2146,
+        2101,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-86E-822"
+        ]
+      },
+      "effective_destination_xyz": [
+        2146,
+        2101,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "41F:242",
+      "target": "NPC 31",
+      "destination_xyz": [
+        2159,
+        2082,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-86E-822"
+        ]
+      },
+      "effective_destination_xyz": [
+        2159,
+        2082,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "41F:67D",
+      "target": "NPC 25",
+      "destination_xyz": [
+        2489,
+        1813,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-993-701"
+        ]
+      },
+      "effective_destination_xyz": [
+        2489,
+        1813,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "41F:91C",
+      "target": "local/argument 16",
+      "destination_xyz": [
+        2136,
+        2103,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-85A-833"
+        ]
+      },
+      "effective_destination_xyz": [
+        2136,
+        2103,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "421:5A2",
+      "target": "NPC 33",
+      "destination_xyz": [
+        1552,
+        1935,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-5E0-780"
+        ]
+      },
+      "effective_destination_xyz": [
+        1552,
+        1935,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "423:1C6",
+      "target": "party",
+      "destination_xyz": [
+        2038,
+        1221,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-81E-464"
+        ]
+      },
+      "effective_destination_xyz": [
+        2038,
+        1221,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "428:163",
+      "target": "NPC 40",
+      "destination_xyz": [
+        1283,
+        2247,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1283,
+        2247,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "43F:A8A",
+      "target": "NPC 69",
+      "destination_xyz": [
+        1094,
+        2501,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1094,
+        2501,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "43F:AD7",
+      "target": "NPC 77",
+      "destination_xyz": [
+        1096,
+        2518,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1096,
+        2518,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "440:18C",
+      "target": "NPC 67",
+      "destination_xyz": [
+        837,
+        2699,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        837,
+        2699,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:12B",
+      "target": "Avatar",
+      "destination_xyz": [
+        2478,
+        879,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-9E4-33D"
+        ]
+      },
+      "effective_destination_xyz": [
+        2478,
+        879,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:189",
+      "target": "Avatar",
+      "destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A64-3A4"
+        ]
+      },
+      "effective_destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:219",
+      "target": "Avatar",
+      "destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A64-3A4"
+        ]
+      },
+      "effective_destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:2AE",
+      "target": "Avatar",
+      "destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A64-3A4"
+        ]
+      },
+      "effective_destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:360",
+      "target": "Avatar",
+      "destination_xyz": [
+        2478,
+        879,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-9E4-33D"
+        ]
+      },
+      "effective_destination_xyz": [
+        2478,
+        879,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:3A7",
+      "target": "Avatar",
+      "destination_xyz": [
+        2600,
+        806,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A54-31A"
+        ]
+      },
+      "effective_destination_xyz": [
+        2600,
+        806,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:3EE",
+      "target": "Avatar",
+      "destination_xyz": [
+        2751,
+        900,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-AB4-374"
+        ]
+      },
+      "effective_destination_xyz": [
+        2751,
+        900,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:4AD",
+      "target": "Avatar",
+      "destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A64-3A4"
+        ]
+      },
+      "effective_destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:54D",
+      "target": "Avatar",
+      "destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A64-3A4"
+        ]
+      },
+      "effective_destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:5FA",
+      "target": "Avatar",
+      "destination_xyz": [
+        2600,
+        806,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A54-31A"
+        ]
+      },
+      "effective_destination_xyz": [
+        2600,
+        806,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:654",
+      "target": "Avatar",
+      "destination_xyz": [
+        2751,
+        900,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-AB4-374"
+        ]
+      },
+      "effective_destination_xyz": [
+        2751,
+        900,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "464:72A",
+      "target": "Avatar",
+      "destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A64-3A4"
+        ]
+      },
+      "effective_destination_xyz": [
+        2720,
+        960,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "47F:06F",
+      "target": "NPC 127",
+      "destination_xyz": [
+        1943,
+        651,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-794-261"
+        ]
+      },
+      "effective_destination_xyz": [
+        1943,
+        651,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "480:067",
+      "target": "NPC 128",
+      "destination_xyz": [
+        2342,
+        644,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-921-220"
+        ]
+      },
+      "effective_destination_xyz": [
+        2342,
+        644,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "496:B52",
+      "target": "NPC 69",
+      "destination_xyz": [
+        1094,
+        2501,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1094,
+        2501,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "496:B9F",
+      "target": "NPC 77",
+      "destination_xyz": [
+        1096,
+        2518,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1096,
+        2518,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "49F:086",
+      "target": "NPC 159",
+      "destination_xyz": [
+        1598,
+        1101,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1598,
+        1101,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "4B4:0B8",
+      "target": "NPC 180",
+      "destination_xyz": [
+        167,
+        1621,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-0A4-641"
+        ]
+      },
+      "effective_destination_xyz": [
+        167,
+        1621,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "4B6:14A",
+      "target": "Avatar",
+      "destination_xyz": [
+        1460,
+        1618,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1460,
+        1618,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "4D3:0F3",
+      "target": "NPC 211",
+      "destination_xyz": [
+        1530,
+        1935,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-5E0-780"
+        ]
+      },
+      "effective_destination_xyz": [
+        1530,
+        1935,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "510:067",
+      "target": "NPC 272",
+      "destination_xyz": [
+        2223,
+        710,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-8E0-281"
+        ]
+      },
+      "effective_destination_xyz": [
+        2223,
+        710,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "68C:048",
+      "target": "Avatar",
+      "destination_xyz": [
+        2176,
+        1664,
+        0
+      ],
+      "proposed_binding": {
+        "map": null,
+        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "component_ids": [],
+        "review_context_units": [
+          "U20"
+        ]
+      },
+      "effective_destination_xyz": [
+        2176,
+        1664,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "STRUCTURAL_OR_CALLER_REVIEW_REQUIRED"
+    },
+    {
+      "id": "68C:08A",
+      "target": "Avatar",
+      "destination_xyz": [
+        2432,
+        1664,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2432,
+        1664,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "68C:0CC",
+      "target": "Avatar",
+      "destination_xyz": [
+        2176,
+        1920,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2176,
+        1920,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "68C:10E",
+      "target": "Avatar",
+      "destination_xyz": [
+        2432,
+        1920,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2432,
+        1920,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6C0:05A",
+      "target": "NPC 56",
+      "destination_xyz": [
+        1176,
+        1893,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1176,
+        1893,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6C0:0AF",
+      "target": "NPC 57",
+      "destination_xyz": [
+        1171,
+        1898,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1171,
+        1898,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6C0:0F0",
+      "target": "NPC 59",
+      "destination_xyz": [
+        1174,
+        1899,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1174,
+        1899,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6C0:131",
+      "target": "NPC 60",
+      "destination_xyz": [
+        1179,
+        1897,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1179,
+        1897,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6C0:172",
+      "target": "NPC 46",
+      "destination_xyz": [
+        1180,
+        1903,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1180,
+        1903,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6D7:152",
+      "target": "party",
+      "destination_xyz": [
+        1288,
+        1583,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1288,
+        1583,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E3:070",
+      "target": "NPC 262",
+      "destination_xyz": [
+        1822,
+        1446,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1822,
+        1446,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E4:065",
+      "target": "NPC 262",
+      "destination_xyz": [
+        1752,
+        1425,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1752,
+        1425,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E5:065",
+      "target": "NPC 262",
+      "destination_xyz": [
+        1778,
+        1445,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1778,
+        1445,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E6:0A2",
+      "target": "local/argument 6",
+      "destination_xyz": [
+        1813,
+        1410,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1813,
+        1410,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E6:113",
+      "target": "local/argument 6",
+      "destination_xyz": [
+        1777,
+        1410,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1777,
+        1410,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E6:184",
+      "target": "local/argument 6",
+      "destination_xyz": [
+        1734,
+        1382,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1734,
+        1382,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E6:1F5",
+      "target": "local/argument 6",
+      "destination_xyz": [
+        1745,
+        1365,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1745,
+        1365,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E6:266",
+      "target": "local/argument 6",
+      "destination_xyz": [
+        1797,
+        1393,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1797,
+        1393,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E6:2D7",
+      "target": "local/argument 6",
+      "destination_xyz": [
+        1841,
+        1385,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1841,
+        1385,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E6:348",
+      "target": "local/argument 6",
+      "destination_xyz": [
+        1830,
+        1395,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1830,
+        1395,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E6:3B9",
+      "target": "local/argument 6",
+      "destination_xyz": [
+        2465,
+        80,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-990-040"
+        ]
+      },
+      "effective_destination_xyz": [
+        2465,
+        80,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E6:42A",
+      "target": "local/argument 6",
+      "destination_xyz": [
+        2496,
+        88,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-9B0-040"
+        ]
+      },
+      "effective_destination_xyz": [
+        2496,
+        88,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6E7:065",
+      "target": "NPC 262",
+      "destination_xyz": [
+        1737,
+        1416,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1737,
+        1416,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6EB:07D",
+      "target": "NPC 262",
+      "destination_xyz": [
+        2483,
+        39,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-9B7-020"
+        ]
+      },
+      "effective_destination_xyz": [
+        2483,
+        39,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6EC:084",
+      "target": "NPC 262",
+      "destination_xyz": [
+        2464,
+        39,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-990-020"
+        ]
+      },
+      "effective_destination_xyz": [
+        2464,
+        39,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6EC:0C6",
+      "target": "NPC 262",
+      "destination_xyz": [
+        2497,
+        36,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-9C0-020"
+        ]
+      },
+      "effective_destination_xyz": [
+        2497,
+        36,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6EC:108",
+      "target": "NPC 262",
+      "destination_xyz": [
+        2463,
+        53,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-990-030"
+        ]
+      },
+      "effective_destination_xyz": [
+        2463,
+        53,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6EC:14A",
+      "target": "NPC 262",
+      "destination_xyz": [
+        2503,
+        49,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-9C1-030"
+        ]
+      },
+      "effective_destination_xyz": [
+        2503,
+        49,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6EF:024",
+      "target": "party",
+      "destination_xyz": [
+        434,
+        941,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-14D-384"
+        ]
+      },
+      "effective_destination_xyz": [
+        434,
+        941,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6F1:0C3",
+      "target": "local/argument 12",
+      "destination_xyz": [
+        211,
+        878,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-0C4-364"
+        ]
+      },
+      "effective_destination_xyz": [
+        211,
+        878,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6FA:24A",
+      "target": "NPC 85",
+      "destination_xyz": [
+        1827,
+        2661
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-720-A61"
+        ]
+      },
+      "effective_destination_xyz": [
+        1827,
+        2661,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6FA:278",
+      "target": "NPC 87",
+      "destination_xyz": [
+        1868,
+        2663
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-74A-A61"
+        ]
+      },
+      "effective_destination_xyz": [
+        1868,
+        2663,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6FA:2A6",
+      "target": "NPC 92",
+      "destination_xyz": [
+        1819,
+        2662
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-719-A61"
+        ]
+      },
+      "effective_destination_xyz": [
+        1819,
+        2662,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6FA:2D4",
+      "target": "NPC 93",
+      "destination_xyz": [
+        1876,
+        2660
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-750-A61"
+        ]
+      },
+      "effective_destination_xyz": [
+        1876,
+        2660,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6FB:01F",
+      "target": "NPC 203",
+      "destination_xyz": [
+        1890,
+        1005,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1890,
+        1005,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6FB:0AF",
+      "target": "NPC 204",
+      "destination_xyz": [
+        1900,
+        999,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1900,
+        999,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6FB:0EB",
+      "target": "NPC 293",
+      "destination_xyz": [
+        1895,
+        996,
+        1
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1895,
+        996,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6FD:058",
+      "target": "NPC 84",
+      "destination_xyz": [
+        1826,
+        627,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-720-271"
+        ]
+      },
+      "effective_destination_xyz": [
+        1826,
+        627,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "6FD:0D4",
+      "target": "NPC 84",
+      "destination_xyz": [
+        1826,
+        627,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-720-271"
+        ]
+      },
+      "effective_destination_xyz": [
+        1826,
+        627,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "725:1DB",
+      "target": "Avatar",
+      "destination_xyz": [
+        2364,
+        70,
+        1
+      ],
+      "proposed_binding": {
+        "map": null,
+        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "component_ids": [],
+        "review_context_units": [
+          "U34"
+        ]
+      },
+      "effective_destination_xyz": [
+        2364,
+        70,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "STRUCTURAL_OR_CALLER_REVIEW_REQUIRED"
+    },
+    {
+      "id": "726:040",
+      "target": "Avatar",
+      "destination_xyz": [
+        1668,
+        123,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-661-070"
+        ]
+      },
+      "effective_destination_xyz": [
+        1668,
+        123,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "72B:3BC",
+      "target": "Avatar",
+      "destination_xyz": [
+        1671,
+        114,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-661-070"
+        ]
+      },
+      "effective_destination_xyz": [
+        1671,
+        114,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "72C:08B",
+      "target": "Avatar",
+      "destination_xyz": [
+        1671,
+        114,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-661-070"
+        ]
+      },
+      "effective_destination_xyz": [
+        1671,
+        114,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "73A:02D",
+      "target": "NPC 44",
+      "destination_xyz": [
+        2340,
+        463,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-922-1BB"
+        ]
+      },
+      "effective_destination_xyz": [
+        2340,
+        463,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "73A:116",
+      "target": "NPC 272",
+      "destination_xyz": [
+        2342,
+        463,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-922-1BB"
+        ]
+      },
+      "effective_destination_xyz": [
+        2342,
+        463,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "73A:17E",
+      "target": "NPC 128",
+      "destination_xyz": [
+        2344,
+        463,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-922-1BB"
+        ]
+      },
+      "effective_destination_xyz": [
+        2344,
+        463,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "73A:1E6",
+      "target": "NPC 127",
+      "destination_xyz": [
+        2346,
+        463,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-922-1BB"
+        ]
+      },
+      "effective_destination_xyz": [
+        2346,
+        463,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "73B:862",
+      "target": "NPC 2",
+      "destination_xyz": [
+        101,
+        54,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        101,
+        54,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "73B:900",
+      "target": "NPC 1",
+      "destination_xyz": [
+        104,
+        54,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        104,
+        54,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "73B:99E",
+      "target": "NPC 3",
+      "destination_xyz": [
+        98,
+        54,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        98,
+        54,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "759:2B7",
+      "target": "NPC 3",
+      "destination_xyz": [
+        1064,
+        2503,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1064,
+        2503,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "77E:130",
+      "target": "NPC 35",
+      "destination_xyz": [
+        2067,
+        1338,
+        0
+      ],
+      "proposed_binding": {
+        "map": null,
+        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "component_ids": [],
+        "review_context_units": [
+          "U43"
+        ]
+      },
+      "effective_destination_xyz": [
+        2067,
+        1338,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "STRUCTURAL_OR_CALLER_REVIEW_REQUIRED"
+    },
+    {
+      "id": "7D5:01D",
+      "target": "party",
+      "destination_xyz": [
+        2695,
+        2818,
+        2
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A70-AE0"
+        ]
+      },
+      "effective_destination_xyz": [
+        2695,
+        2818,
+        2
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7D8:18D",
+      "target": "NPC 256",
+      "destination_xyz": [
+        1036,
+        2598
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1036,
+        2598,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7D8:538",
+      "target": "NPC 55",
+      "destination_xyz": [
+        1561,
+        1465
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1561,
+        1465,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7DA:037",
+      "target": "Avatar",
+      "destination_xyz": [
+        2597,
+        889,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-A21-371"
+        ]
+      },
+      "effective_destination_xyz": [
+        2597,
+        889,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7DC:18F",
+      "target": "NPC 18",
+      "destination_xyz": [
+        2314,
+        1815,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2314,
+        1815,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7DC:1A2",
+      "target": "NPC 20",
+      "destination_xyz": [
+        2316,
+        1818,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2316,
+        1818,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7DC:1B5",
+      "target": "NPC 31",
+      "destination_xyz": [
+        2316,
+        1812,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2316,
+        1812,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7DC:1C8",
+      "target": "NPC 22",
+      "destination_xyz": [
+        2319,
+        1812,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2319,
+        1812,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7DC:1DB",
+      "target": "NPC 29",
+      "destination_xyz": [
+        2326,
+        1838,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2326,
+        1838,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7F0:088",
+      "target": "Avatar",
+      "destination_xyz": [
+        2333,
+        1596
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2333,
+        1596,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7F7:1A7",
+      "target": "NPC 170",
+      "destination_xyz": [
+        1866,
+        2563,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-785-984"
+        ]
+      },
+      "effective_destination_xyz": [
+        1866,
+        2563,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7F7:1DE",
+      "target": "Avatar",
+      "destination_xyz": [
+        1863,
+        2541,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-785-984"
+        ]
+      },
+      "effective_destination_xyz": [
+        1863,
+        2541,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7FB:C7E",
+      "target": "NPC 60",
+      "destination_xyz": [
+        1520,
+        1935,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-5E0-780"
+        ]
+      },
+      "effective_destination_xyz": [
+        1520,
+        1935,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "7FF:34A",
+      "target": "itemref",
+      "destination_xyz": [
+        1016,
+        2685,
+        6
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1016,
+        2685,
+        6
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "830:0B6",
+      "target": "NPC 18",
+      "destination_xyz": [
+        1524,
+        1935,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-5E0-780"
+        ]
+      },
+      "effective_destination_xyz": [
+        1524,
+        1935,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "830:0F2",
+      "target": "NPC 10",
+      "destination_xyz": [
+        1526,
+        1935,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-5E0-780"
+        ]
+      },
+      "effective_destination_xyz": [
+        1526,
+        1935,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "8B8:061",
+      "target": "Avatar",
+      "destination_xyz": [
+        2551,
+        2742,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_REVIEWED_TRANSITION_ENDPOINT_CONSENSUS",
+        "component_ids": [
+          "C-9D0-AB0"
+        ]
+      },
+      "effective_destination_xyz": [
+        2551,
+        2742,
+        0
+      ],
+      "exact_endpoint_evidence": [
+        {
+          "transition": "T-221",
+          "endpoint": "destination",
+          "binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-9D0-AB0"
+            ]
+          },
+          "flags": [],
+          "conditional_components": []
+        }
+      ],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "8B8:0B6",
+      "target": "Avatar",
+      "destination_xyz": [
+        2502,
+        2739,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_REVIEWED_TRANSITION_ENDPOINT_CONSENSUS",
+        "component_ids": [
+          "C-9C0-AB0"
+        ]
+      },
+      "effective_destination_xyz": [
+        2502,
+        2739,
+        0
+      ],
+      "exact_endpoint_evidence": [
+        {
+          "transition": "T-227",
+          "endpoint": "destination",
+          "binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-9C0-AB0"
+            ]
+          },
+          "flags": [],
+          "conditional_components": []
+        }
+      ],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "8B8:10B",
+      "target": "Avatar",
+      "destination_xyz": [
+        2357,
+        2722,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_REVIEWED_TRANSITION_ENDPOINT_CONSENSUS",
+        "component_ids": [
+          "C-930-AA0"
+        ]
+      },
+      "effective_destination_xyz": [
+        2357,
+        2722,
+        0
+      ],
+      "exact_endpoint_evidence": [
+        {
+          "transition": "T-222",
+          "endpoint": "destination",
+          "binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-930-AA0"
+            ]
+          },
+          "flags": [],
+          "conditional_components": []
+        }
+      ],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "8B8:160",
+      "target": "Avatar",
+      "destination_xyz": [
+        2390,
+        2643,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_REVIEWED_TRANSITION_ENDPOINT_CONSENSUS",
+        "component_ids": [
+          "C-920-A20"
+        ]
+      },
+      "effective_destination_xyz": [
+        2390,
+        2643,
+        0
+      ],
+      "exact_endpoint_evidence": [
+        {
+          "transition": "T-223",
+          "endpoint": "destination",
+          "binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-920-A20"
+            ]
+          },
+          "flags": [],
+          "conditional_components": []
+        }
+      ],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "8E9:023",
+      "target": "party",
+      "destination_xyz": [
+        2743,
+        148,
+        0
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-AB1-090"
+        ]
+      },
+      "effective_destination_xyz": [
+        2743,
+        148,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "8EC:041",
+      "target": "NPC 18",
+      "destination_xyz": [
+        2426,
+        1868,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        2426,
+        1868,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "939:01D",
+      "target": "local/argument 1",
+      "destination_xyz": [
+        1031,
+        1657
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        1031,
+        1657,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "93A:C66",
+      "target": "NPC 53",
+      "destination_xyz": [
+        0,
+        0,
+        0
+      ],
+      "proposed_binding": {
+        "map": 0,
+        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+        "component_ids": []
+      },
+      "effective_destination_xyz": [
+        0,
+        0,
+        0
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "9B8:016",
+      "target": "NPC 262",
+      "destination_xyz": [
+        2453,
+        110,
+        2
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-990-060"
+        ]
+      },
+      "effective_destination_xyz": [
+        2453,
+        110,
+        2
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "9B8:044",
+      "target": "NPC 263",
+      "destination_xyz": [
+        2457,
+        117,
+        1
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-990-060"
+        ]
+      },
+      "effective_destination_xyz": [
+        2457,
+        117,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    },
+    {
+      "id": "9B8:072",
+      "target": "NPC 264",
+      "destination_xyz": [
+        2457,
+        105,
+        1
+      ],
+      "proposed_binding": {
+        "map": 1,
+        "basis": "EXACT_AUTHORED_FLOOR",
+        "component_ids": [
+          "C-990-060"
+        ]
+      },
+      "effective_destination_xyz": [
+        2457,
+        105,
+        1
+      ],
+      "exact_endpoint_evidence": [],
+      "conditional_aboveground_components": [],
+      "approval": "PENDING",
+      "status": "PROPOSED_LITERAL_BINDING"
+    }
+  ]
+}
