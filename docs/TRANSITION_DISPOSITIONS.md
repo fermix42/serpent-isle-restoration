@@ -95,3 +95,17 @@ results without a quality test. The latter still needs a map-domain review.
 These two findings do not close indirect/wildcard quality consumers or the full
 45-function literal-shape candidate set. Native avatar/party-near activation is
 shared by type7/type11 (exact lift and area), verified directly in `objs/egg.cc`.
+
+
+The complete syntactic [quality-call index](../inventory/quality-consumer-provenance.json)
+now covers352 reads and273 writes across263 original functions, rather than only
+literal egg-shape occurrences. Conservative receiver provenance links139 sites
+to query results and records145 distinct receiver-query sites. Fourteen queries
+have a directly resolved shape275 argument.21 functions retain explicit analysis
+diagnostics. Unknown/indirect receivers, wildcard query arguments, helper effects,
+frame mutation and branch feasibility are not cleared by this index.
+
+Additional source review excludes original frame5 converted sources from32C's
+frame7/quality200 downstream branch and7E0's frame6 selector read.7E0's selector
+chooses an authored travel table; its destination-map and marker-query domains
+remain required even though converted source quality cannot supply that selector.

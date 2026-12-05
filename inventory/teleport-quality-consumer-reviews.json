@@ -22,11 +22,30 @@
       "conclusion": "REMOVAL_QUERY_NOT_QUALITY_CONSUMER",
       "evidence": "Literal shape275, radius15, mask176 query results enter local3; loop local6 is passed directly to remove_item at00B6. No quality read or write occurs on this result path.",
       "limits": "Map-sensitive query/removal behavior remains a dependency; this is not evidence that relocation preserves the query domain."
+    },
+    {
+      "function": "32C",
+      "query_offset": "0012",
+      "quality_read_offset": "0028",
+      "frame_read_offset": "0032",
+      "conclusion": "FRAME7_GUARDED_DOWNSTREAM_CONSUMER",
+      "evidence": "Query result local3 quality is stored in local4 and frame in local5. Its quality200-dependent flag/script branch requires frame7 first. Converted original coordinate sources retain frame5.",
+      "limits": "Only the identified branch is excluded by original frame. Dynamic frame changes and query map domains remain separate."
+    },
+    {
+      "function": "7E0",
+      "query_offset": "000A",
+      "quality_read_offset": "0034",
+      "frame_read_offset": "0026",
+      "conclusion": "FRAME6_GUARDED_READ; AUTHORED_TRAVEL_TABLE_DEPENDENCY",
+      "evidence": "Only frame6 query results supply local1 quality. Local1 selects an authored XYZ table or fallback, then party move occurs at02EA. Converted coordinate source frame5 cannot supply this selector.",
+      "limits": "This does not fix table destination maps or prove future marker searches remain on the correct map. Those are WP5 authored-travel/query dependencies."
     }
   ],
   "engine_activation_review": {
     "source": "objs/egg.cc Egg_object::is_active party_near/avatar_near branch",
     "finding": "Both teleport and intermap use exact lift plus activation-area membership; avatar and party qualification is shared.",
     "scope": "Source semantics only, not a converted-world runtime test."
-  }
+  },
+  "complete_syntactic_quality_index": "quality-consumer-provenance.json"
 }

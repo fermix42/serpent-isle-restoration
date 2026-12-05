@@ -263,3 +263,19 @@ records0A0's frame6 guard and0D1's removal-only query without claiming all45 lit
 shape-discovery functions, indirect/wildcard consumers or relocation dependencies
 closed.205 authored/caller movement bindings and full structural selectors remain
 outstanding. No map/game implementation or normal save/config changes occurred.
+
+
+## Quality-consumer coverage expansion
+
+A read-only source tool now indexes all625 syntactic quality calls (352 reads,
+273 writes) across263 original functions. Conservative intraprocedural receiver
+provenance records139 query-derived sites and145 receiver queries, including14
+with directly resolved shape275 arguments.21 functions have explicit diagnostics;
+indirect/wildcard/helper receivers remain unresolved. This replaces reliance on
+literal egg-shape discovery alone, without claiming consumer closure.
+
+Source reviews additionally identify32C's frame7 guard and7E0's frame6 selector
+read. The latter controls an authored party-travel table, which still needs map
+bindings. No game script, engine, save or configuration was changed. The shared
+provenance interpreter keeps its existing movement-analysis defaults; all prior
+movement reproduction checks continue to pass.80 structural checks now pass.

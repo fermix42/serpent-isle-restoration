@@ -32,7 +32,7 @@ def combine(values, extra=()):
     return frozenset(extra).union(*values)
 
 
-def inspect_function(fid, fn, program, descriptors, names):
+def inspect_function(fid, fn, program, descriptors, names, intrinsic_observations=None, track_constants=False):
     ops = fn['ops']
     by_offset = {op[0]: n for n, op in enumerate(ops)}
     argc = fn['args'] - (1 if fid < 0x800 else 0)
@@ -93,6 +93,10 @@ def inspect_function(fid, fn, program, descriptors, names):
             intrinsic = names[word(data)]
             args = [pop() for _ in range(data[2])]
             sid = f'{fid:03X}:{offset:03X}'
+            if intrinsic_observations is not None:
+                prior = intrinsic_observations.get(sid)
+                observed = [set(a) for a in args]
+                intrinsic_observations[sid] = {'intrinsic': intrinsic, 'arguments': [sorted(set(a) | set(b)) for a,b in zip(prior['arguments'], observed)] if prior else [sorted(a) for a in observed]}
             if intrinsic == 'move_object':
                 dest = args[1] if len(args) > 1 else UNKNOWN
                 movements[sid] = movements.get(sid, frozenset()) | dest
@@ -125,7 +129,8 @@ def inspect_function(fid, fn, program, descriptors, names):
             local_values[length] = ZERO
             local_values[item] = local_values[source] | atom('LOOP_ELEMENT')
         elif opcode in (0x1F, 0x44, 0x13, 0x14):
-            stack.append(ZERO)
+            value = struct.unpack_from('<h', data)[0] if opcode == 0x1F else data[0] if opcode == 0x44 else int(opcode == 0x13)
+            stack.append(atom('LITERAL:' + str(value)) if track_constants else ZERO)
         elif opcode == 0x3E:
             stack.append(atom('ITEM_REFERENCE'))
         elif opcode == 0x48:

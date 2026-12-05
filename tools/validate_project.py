@@ -133,6 +133,11 @@ def main():
   cross=read('inventory/native-coverage-crosswalk-proposal.json');cc=cross['counts']
   check('native crosswalk preserves authored allocations and reconciles roof delta',cc['historical_components']==9285 and cc['native_nonwrapping_components']==9295 and sum(r['cells_without_native_roof'] for r in cross['removed_roof_coverage_dispositions'])==cc['unroofed_historical_cells_preserved']==1027 and sum(len(r['cells_xy']) for r in cross['new_roof_coverage_dispositions'])==cc['new_native_cells']==28 and sum(len(r['cells_xy']) for r in cross['new_roof_coverage_dispositions'] if r['proposed_map']==1)==5 and not cross['mixed_native_components'])
   check('two native XY edge groups retain same-map context',len(cross['world_edge_groups'])==2 and all(r['proposed_maps']==[[1],[1]] for r in cross['world_edge_groups']))
+ if (ROOT/'inventory/quality-consumer-provenance.json').exists():
+  quality=read('inventory/quality-consumer-provenance.json');qr=quality['sites'];qc=quality['counts'];counts=intrinsic['all_intrinsic_call_counts']
+  check('quality index covers every original syntactic get/set quality call',len(qr)==len({r['id'] for r in qr})==qc['quality_sites']==counts['get_item_quality']+counts['set_item_quality']==625 and all(sum(r['intrinsic']==k for r in qr)==counts[k]==qc['intrinsics'][k] for k in ('get_item_quality','set_item_quality')))
+  check('quality index shares original source and query references resolve',quality['source_sha256']==intrinsic['source_sha256'] and all(k in quality['queries'] for r in qr for k in r['receiver_query_sites']) and len({r['id'].split(':')[0] for r in qr})==qc['functions']==263)
+  check('quality diagnostics remain explicitly unresolved',len(quality['function_diagnostics'])==qc['functions_with_diagnostics']==21 and all(r['analysis_diagnostics']==quality['function_diagnostics'].get(r['id'].split(':')[0],[]) and r['status']=='CONSERVATIVE_CANDIDATE; NOT_CONSUMER_CLOSURE' for r in qr))
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]
