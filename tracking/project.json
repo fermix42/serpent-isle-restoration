@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "After public visibility/engine publication and resumed Fawn transition research.",
+  "snapshot": "M1 engine-contract and arrival-area audit; ownership and dependency closure still in progress.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -180,5 +180,16 @@
       }
     },
     "engine_candidate_is_ancestor": true
+  },
+  "m1_design_progress": {
+    "ownership_unresolved": 197,
+    "off_envelope_records_pending_disposition": 34,
+    "coordinate_arrivals_audited": 312,
+    "coordinate_arrival_original_teleport_area_overlaps": 0,
+    "marker_records_requiring_separate_policy": 10,
+    "design_acceptance": "NOT_APPROVED",
+    "game_implementation": "NOT_STARTED",
+    "contracts": "docs/M1_ENGINE_CONTRACTS.md",
+    "arrival_audit": "inventory/arrival-egg-audit.json"
   }
 }

@@ -1,0 +1,3199 @@
+{
+  "schema_version": 1,
+  "scope": "Static area overlap, before map allocation; not a runtime failure or final transition disposition.",
+  "engine_contract": "type7 is skipped by post-teleport try_all_eggs; type11 is not. norecurse prevents recursive scans, not the first additional hatch.",
+  "limitations": [
+    "Map ownership not yet applied",
+    "Probability, hatched/nocturnal/once flags and party availability can prevent activation",
+    "Marker destinations require separate map-aware resolution",
+    "Other egg types are outside this teleport-only audit"
+  ],
+  "counts": {
+    "records": 322,
+    "coordinate": 312,
+    "coordinate_arrivals_with_area_overlap": 0,
+    "marker": 10
+  },
+  "records": [
+    {
+      "id": "T-001",
+      "destination_xyz": [
+        2407,
+        1173,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-002",
+      "destination_xyz": [
+        939,
+        198,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-003",
+      "destination_xyz": [
+        933,
+        198,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-004",
+      "destination_xyz": [
+        995,
+        294,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-005",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-006",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-007",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-008",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-009",
+      "destination_xyz": [
+        1656,
+        1079,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-010",
+      "destination_xyz": [
+        1763,
+        1361,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-011",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-012",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-013",
+      "destination_xyz": [
+        1442,
+        1829,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-014",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-015",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-016",
+      "destination_xyz": [
+        1514,
+        2088,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-017",
+      "destination_xyz": [
+        2742,
+        152,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-018",
+      "destination_xyz": [
+        2896,
+        1818,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-019",
+      "destination_xyz": [
+        1905,
+        2407,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-020",
+      "destination_xyz": [
+        1471,
+        654,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-021",
+      "destination_xyz": [
+        1720,
+        2578,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-022",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-023",
+      "destination_xyz": [
+        996,
+        2093,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-024",
+      "destination_xyz": [
+        1221,
+        2120,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-025",
+      "destination_xyz": [
+        1794,
+        604,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-026",
+      "destination_xyz": [
+        1840,
+        965,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-027",
+      "destination_xyz": [
+        1797,
+        630,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-028",
+      "destination_xyz": [
+        1784,
+        635,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-029",
+      "destination_xyz": [
+        1811,
+        635,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-030",
+      "destination_xyz": [
+        1107,
+        2396,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-031",
+      "destination_xyz": [
+        2871,
+        2221,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-032",
+      "destination_xyz": [
+        1271,
+        1198,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-033",
+      "destination_xyz": [
+        1844,
+        1111,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-034",
+      "destination_xyz": [
+        861,
+        294,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-035",
+      "destination_xyz": [
+        801,
+        230,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-036",
+      "destination_xyz": [
+        850,
+        198,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-037",
+      "destination_xyz": [
+        1530,
+        498,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-038",
+      "destination_xyz": [
+        1400,
+        472,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-039",
+      "destination_xyz": [
+        837,
+        245,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-040",
+      "destination_xyz": [
+        902,
+        277,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-041",
+      "destination_xyz": [
+        88,
+        1849,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-042",
+      "destination_xyz": [
+        2838,
+        125,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-043",
+      "destination_xyz": [
+        2946,
+        86,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-044",
+      "destination_xyz": [
+        2069,
+        684,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-045",
+      "destination_xyz": [
+        2954,
+        103,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-046",
+      "destination_xyz": [
+        2888,
+        124,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-047",
+      "destination_xyz": [
+        2267,
+        651,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-048",
+      "destination_xyz": [
+        2101,
+        532,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-049",
+      "destination_xyz": [
+        2005,
+        597,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-050",
+      "destination_xyz": [
+        2118,
+        746,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-051",
+      "destination_xyz": [
+        2268,
+        673,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-052",
+      "destination_xyz": [
+        2109,
+        664,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-053",
+      "destination_xyz": [
+        2144,
+        664,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-054",
+      "destination_xyz": [
+        966,
+        214,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-055",
+      "destination_xyz": [
+        966,
+        278,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-056",
+      "destination_xyz": [
+        292,
+        950,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-057",
+      "destination_xyz": [
+        936,
+        198,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-058",
+      "destination_xyz": [
+        2896,
+        2021,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-059",
+      "destination_xyz": [
+        310,
+        974,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-060",
+      "destination_xyz": [
+        438,
+        978,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-061",
+      "destination_xyz": [
+        753,
+        876,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-062",
+      "destination_xyz": [
+        712,
+        876,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-063",
+      "destination_xyz": [
+        710,
+        866,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-064",
+      "destination_xyz": [
+        744,
+        1125,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-065",
+      "destination_xyz": [
+        646,
+        866,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-066",
+      "destination_xyz": [
+        680,
+        875,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-067",
+      "destination_xyz": [
+        647,
+        873,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-068",
+      "destination_xyz": [
+        662,
+        968,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-069",
+      "destination_xyz": [
+        329,
+        2042,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-070",
+      "destination_xyz": [
+        788,
+        951,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-071",
+      "destination_xyz": [
+        661,
+        1000,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-072",
+      "destination_xyz": [
+        710,
+        1043,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-073",
+      "destination_xyz": [
+        788,
+        919,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-074",
+      "destination_xyz": [
+        661,
+        904,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-075",
+      "destination_xyz": [
+        662,
+        935,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-076",
+      "destination_xyz": [
+        730,
+        951,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-077",
+      "destination_xyz": [
+        730,
+        919,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-078",
+      "destination_xyz": [
+        777,
+        1000,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-079",
+      "destination_xyz": [
+        771,
+        983,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-080",
+      "destination_xyz": [
+        3015,
+        81,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-081",
+      "destination_xyz": [
+        294,
+        1928,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-082",
+      "destination_xyz": [
+        2604,
+        967,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-083",
+      "destination_xyz": [
+        2628,
+        1063,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-084",
+      "destination_xyz": [
+        2675,
+        1032,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-085",
+      "destination_xyz": [
+        2280,
+        828,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-086",
+      "destination_xyz": [
+        759,
+        940,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-087",
+      "destination_xyz": [
+        951,
+        1354,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-088",
+      "destination_xyz": [
+        838,
+        1399,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-089",
+      "destination_xyz": [
+        674,
+        870,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-090",
+      "destination_xyz": [
+        2901,
+        232,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-091",
+      "destination_xyz": [
+        126,
+        404,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-092",
+      "destination_xyz": [
+        2184,
+        104,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-093",
+      "destination_xyz": [
+        3037,
+        231,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-094",
+      "destination_xyz": [
+        2067,
+        1318,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-095",
+      "destination_xyz": [
+        2622,
+        1204,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-096",
+      "destination_xyz": [
+        2803,
+        1063,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-097",
+      "destination_xyz": [
+        2452,
+        999,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-098",
+      "destination_xyz": [
+        2680,
+        1077,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-099",
+      "destination_xyz": [
+        2388,
+        999,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-100",
+      "destination_xyz": [
+        2798,
+        1210,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-101",
+      "destination_xyz": [
+        2654,
+        1032,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-102",
+      "destination_xyz": [
+        2616,
+        1049,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-103",
+      "destination_xyz": [
+        2743,
+        1189,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-104",
+      "destination_xyz": [
+        2679,
+        1132,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-105",
+      "destination_xyz": [
+        2376,
+        1125,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-106",
+      "destination_xyz": [
+        2744,
+        1068,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-107",
+      "destination_xyz": [
+        1052,
+        1731,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-108",
+      "destination_xyz": [
+        1080,
+        1571,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-109",
+      "destination_xyz": [
+        1013,
+        1737,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-110",
+      "destination_xyz": [
+        758,
+        1060,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-111",
+      "destination_xyz": [
+        650,
+        1111,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-112",
+      "destination_xyz": [
+        2489,
+        34,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-113",
+      "destination_xyz": [
+        1926,
+        1957,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-114",
+      "destination_xyz": [
+        2205,
+        1447,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-115",
+      "destination_xyz": [
+        2103,
+        1496,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-116",
+      "destination_xyz": [
+        2087,
+        1464,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-117",
+      "destination_xyz": [
+        2246,
+        1316,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-118",
+      "destination_xyz": [
+        2376,
+        1368,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-119",
+      "destination_xyz": [
+        1060,
+        1875,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-120",
+      "destination_xyz": [
+        47,
+        1766,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-121",
+      "destination_xyz": [
+        52,
+        1733,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-122",
+      "destination_xyz": [
+        1276,
+        2199,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-123",
+      "destination_xyz": [
+        472,
+        1769,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-124",
+      "destination_xyz": [
+        678,
+        1592,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-125",
+      "destination_xyz": [
+        1300,
+        2194,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-126",
+      "destination_xyz": [
+        549,
+        1702,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-127",
+      "destination_xyz": [
+        359,
+        1771,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-128",
+      "destination_xyz": [
+        325,
+        1767,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-129",
+      "destination_xyz": [
+        491,
+        1656,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-130",
+      "destination_xyz": [
+        598,
+        1754,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-131",
+      "destination_xyz": [
+        457,
+        1687,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-132",
+      "destination_xyz": [
+        486,
+        1739,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-133",
+      "destination_xyz": [
+        517,
+        1751,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-134",
+      "destination_xyz": [
+        568,
+        1734,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-135",
+      "destination_xyz": [
+        457,
+        1783,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-136",
+      "destination_xyz": [
+        984,
+        1800,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-137",
+      "destination_xyz": [
+        948,
+        1778,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-138",
+      "destination_xyz": [
+        1127,
+        1547,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-139",
+      "destination_xyz": [
+        1127,
+        1570,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-140",
+      "destination_xyz": [
+        295,
+        1490,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-141",
+      "destination_xyz": [
+        938,
+        1605,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-142",
+      "destination_xyz": [
+        1015,
+        1637,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-143",
+      "destination_xyz": [
+        296,
+        1436,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-144",
+      "destination_xyz": [
+        1015,
+        1669,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-145",
+      "destination_xyz": [
+        391,
+        1382,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-146",
+      "destination_xyz": [
+        391,
+        2082,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-147",
+      "destination_xyz": [
+        392,
+        2162,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-148",
+      "destination_xyz": [
+        2264,
+        2119,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-149",
+      "destination_xyz": [
+        2152,
+        1511,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-150",
+      "destination_xyz": [
+        2155,
+        1513,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-151",
+      "destination_xyz": [
+        2485,
+        1606,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-152",
+      "destination_xyz": [
+        2614,
+        1605,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-153",
+      "destination_xyz": [
+        2614,
+        1605,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-154",
+      "destination_xyz": [
+        2614,
+        1605,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-155",
+      "destination_xyz": [
+        2614,
+        1605,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-156",
+      "destination_xyz": [
+        2547,
+        1609,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-157",
+      "destination_xyz": [
+        2548,
+        1606,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-158",
+      "destination_xyz": [
+        2548,
+        1603,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-159",
+      "destination_xyz": [
+        2299,
+        1595,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-160",
+      "destination_xyz": [
+        1906,
+        2437,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-161",
+      "destination_xyz": [
+        1315,
+        2454,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-162",
+      "destination_xyz": [
+        1223,
+        625,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-163",
+      "destination_xyz": [
+        453,
+        1910,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-164",
+      "destination_xyz": [
+        390,
+        1926,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-165",
+      "destination_xyz": [
+        340,
+        1830,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-166",
+      "destination_xyz": [
+        2103,
+        804,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-167",
+      "destination_xyz": [
+        315,
+        1865,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-168",
+      "destination_xyz": [
+        669,
+        921,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-169",
+      "destination_xyz": [
+        518,
+        1929,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-170",
+      "destination_xyz": [
+        517,
+        2038,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-171",
+      "destination_xyz": [
+        422,
+        2035,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-172",
+      "destination_xyz": [
+        603,
+        1830,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-173",
+      "destination_xyz": [
+        1013,
+        1574,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-174",
+      "destination_xyz": [
+        41,
+        1733,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-175",
+      "destination_xyz": [
+        2514,
+        167,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-176",
+      "destination_xyz": [
+        1480,
+        2394,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-177",
+      "destination_xyz": [
+        1945,
+        1472,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-178",
+      "destination_xyz": [
+        2344,
+        2018,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-179",
+      "destination_xyz": [
+        2164,
+        2082,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-180",
+      "destination_xyz": [
+        2143,
+        2107,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-181",
+      "destination_xyz": [
+        290,
+        2167,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-182",
+      "destination_xyz": [
+        2322,
+        2056,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-183",
+      "destination_xyz": [
+        2151,
+        1810,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-184",
+      "destination_xyz": [
+        2328,
+        2082,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-185",
+      "destination_xyz": [
+        2585,
+        98,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-186",
+      "destination_xyz": [
+        448,
+        976,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-187",
+      "destination_xyz": [
+        3037,
+        2069,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-188",
+      "status": "MARKER_POLICY_REQUIRED",
+      "landing_candidates": [],
+      "reason": "Keep marker lookup semantics; intermap data1 uses map instead of quality."
+    },
+    {
+      "id": "T-189",
+      "destination_xyz": [
+        1672,
+        1676,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-190",
+      "destination_xyz": [
+        343,
+        2166,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-191",
+      "destination_xyz": [
+        2320,
+        1922,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-192",
+      "destination_xyz": [
+        1669,
+        1746,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-193",
+      "destination_xyz": [
+        2762,
+        220,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-194",
+      "destination_xyz": [
+        2810,
+        221,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-195",
+      "destination_xyz": [
+        388,
+        1736,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-196",
+      "destination_xyz": [
+        1654,
+        2087,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-197",
+      "destination_xyz": [
+        887,
+        2651,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-198",
+      "destination_xyz": [
+        217,
+        1302,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-199",
+      "destination_xyz": [
+        2234,
+        1986,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-200",
+      "destination_xyz": [
+        2404,
+        2167,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-201",
+      "destination_xyz": [
+        2306,
+        1827,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-202",
+      "destination_xyz": [
+        2043,
+        1778,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-203",
+      "destination_xyz": [
+        1490,
+        2391,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-204",
+      "destination_xyz": [
+        2394,
+        1995,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-205",
+      "destination_xyz": [
+        2485,
+        2018,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-206",
+      "destination_xyz": [
+        2263,
+        2086,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-207",
+      "destination_xyz": [
+        2517,
+        2418,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-208",
+      "destination_xyz": [
+        201,
+        2263,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-209",
+      "destination_xyz": [
+        2901,
+        213,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-210",
+      "destination_xyz": [
+        2858,
+        204,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-211",
+      "destination_xyz": [
+        2221,
+        2167,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-212",
+      "destination_xyz": [
+        102,
+        1826,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-213",
+      "destination_xyz": [
+        2583,
+        98,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-214",
+      "destination_xyz": [
+        2885,
+        1575,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-215",
+      "destination_xyz": [
+        2456,
+        2210,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-216",
+      "destination_xyz": [
+        3003,
+        2629,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-217",
+      "destination_xyz": [
+        3048,
+        2597,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-218",
+      "destination_xyz": [
+        1671,
+        2225,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-219",
+      "destination_xyz": [
+        2619,
+        166,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-220",
+      "destination_xyz": [
+        834,
+        2407,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-221",
+      "destination_xyz": [
+        2551,
+        2742,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-222",
+      "destination_xyz": [
+        2357,
+        2722,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-223",
+      "destination_xyz": [
+        2390,
+        2643,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-224",
+      "destination_xyz": [
+        2454,
+        2614,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-225",
+      "destination_xyz": [
+        2358,
+        2614,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-226",
+      "destination_xyz": [
+        2405,
+        2789,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-227",
+      "destination_xyz": [
+        2502,
+        2739,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-228",
+      "destination_xyz": [
+        678,
+        3040,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-229",
+      "destination_xyz": [
+        347,
+        2903,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-230",
+      "destination_xyz": [
+        2631,
+        2989,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-231",
+      "destination_xyz": [
+        293,
+        2951,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-232",
+      "destination_xyz": [
+        2599,
+        2661,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-233",
+      "destination_xyz": [
+        292,
+        2967,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-234",
+      "destination_xyz": [
+        2711,
+        2653,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-235",
+      "destination_xyz": [
+        2583,
+        2997,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-236",
+      "destination_xyz": [
+        330,
+        3000,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-237",
+      "destination_xyz": [
+        2583,
+        2981,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-238",
+      "destination_xyz": [
+        2670,
+        2981,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-239",
+      "destination_xyz": [
+        2581,
+        3031,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-240",
+      "destination_xyz": [
+        2673,
+        3017,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-241",
+      "destination_xyz": [
+        3037,
+        2772,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-242",
+      "destination_xyz": [
+        2951,
+        2645,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-243",
+      "destination_xyz": [
+        2951,
+        2552,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-244",
+      "destination_xyz": [
+        2824,
+        2777,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-245",
+      "destination_xyz": [
+        3003,
+        2535,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-246",
+      "destination_xyz": [
+        2886,
+        2585,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-247",
+      "destination_xyz": [
+        419,
+        2871,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-248",
+      "destination_xyz": [
+        2864,
+        2713,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-249",
+      "destination_xyz": [
+        2904,
+        2714,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-250",
+      "destination_xyz": [
+        3040,
+        2708,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-251",
+      "destination_xyz": [
+        2872,
+        2679,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-252",
+      "destination_xyz": [
+        2886,
+        2679,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-253",
+      "destination_xyz": [
+        2951,
+        2679,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-254",
+      "destination_xyz": [
+        2858,
+        2743,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-255",
+      "destination_xyz": [
+        2951,
+        2727,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-256",
+      "destination_xyz": [
+        2903,
+        2791,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-257",
+      "destination_xyz": [
+        2850,
+        2567,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-258",
+      "destination_xyz": [
+        2935,
+        2761,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-259",
+      "destination_xyz": [
+        55,
+        3002,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-260",
+      "destination_xyz": [
+        343,
+        2853,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-261",
+      "destination_xyz": [
+        55,
+        2939,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-262",
+      "destination_xyz": [
+        55,
+        2900,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-263",
+      "destination_xyz": [
+        2936,
+        2789,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-264",
+      "destination_xyz": [
+        138,
+        3030,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-265",
+      "destination_xyz": [
+        2791,
+        2959,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-266",
+      "destination_xyz": [
+        2935,
+        2762,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-267",
+      "destination_xyz": [
+        243,
+        2999,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-268",
+      "destination_xyz": [
+        378,
+        2999,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-269",
+      "destination_xyz": [
+        71,
+        2843,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-270",
+      "destination_xyz": [
+        3029,
+        2663,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-271",
+      "destination_xyz": [
+        2788,
+        2583,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-272",
+      "destination_xyz": [
+        2761,
+        2631,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-273",
+      "destination_xyz": [
+        2761,
+        2647,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-274",
+      "destination_xyz": [
+        2788,
+        2679,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-275",
+      "destination_xyz": [
+        245,
+        3030,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-276",
+      "destination_xyz": [
+        629,
+        2967,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-277",
+      "destination_xyz": [
+        666,
+        2967,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-278",
+      "destination_xyz": [
+        648,
+        2934,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-279",
+      "destination_xyz": [
+        661,
+        2935,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-280",
+      "destination_xyz": [
+        2662,
+        2585,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-281",
+      "destination_xyz": [
+        2927,
+        2983,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-282",
+      "destination_xyz": [
+        2970,
+        2983,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-283",
+      "destination_xyz": [
+        2440,
+        2837,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-284",
+      "destination_xyz": [
+        1742,
+        2892,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-285",
+      "destination_xyz": [
+        1733,
+        2888,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-286",
+      "destination_xyz": [
+        1741,
+        2888,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-287",
+      "destination_xyz": [
+        1460,
+        3016,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-288",
+      "destination_xyz": [
+        1701,
+        2869,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-289",
+      "destination_xyz": [
+        1692,
+        2869,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-290",
+      "destination_xyz": [
+        2487,
+        2901,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-291",
+      "destination_xyz": [
+        2328,
+        3031,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-292",
+      "destination_xyz": [
+        2495,
+        3047,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-293",
+      "destination_xyz": [
+        2532,
+        2856,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-294",
+      "destination_xyz": [
+        1461,
+        2945,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-295",
+      "destination_xyz": [
+        2328,
+        2823,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-296",
+      "destination_xyz": [
+        1742,
+        2901,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-297",
+      "destination_xyz": [
+        1684,
+        2922,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-298",
+      "destination_xyz": [
+        2587,
+        2987,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-299",
+      "destination_xyz": [
+        2631,
+        3025,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-300",
+      "destination_xyz": [
+        2786,
+        3046,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-301",
+      "destination_xyz": [
+        24,
+        3028,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-302",
+      "destination_xyz": [
+        2650,
+        2754,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-303",
+      "destination_xyz": [
+        2713,
+        2630,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-304",
+      "destination_xyz": [
+        2739,
+        2754,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-305",
+      "destination_xyz": [
+        2665,
+        2661,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-306",
+      "destination_xyz": [
+        2734,
+        3019,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-307",
+      "destination_xyz": [
+        2738,
+        2800,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-308",
+      "destination_xyz": [
+        2670,
+        3016,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-309",
+      "destination_xyz": [
+        2644,
+        2806,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-310",
+      "destination_xyz": [
+        2646,
+        2950,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-311",
+      "destination_xyz": [
+        2642,
+        2949,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-312",
+      "destination_xyz": [
+        2840,
+        2934,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-313",
+      "destination_xyz": [
+        2862,
+        3048,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-314",
+      "destination_xyz": [
+        2880,
+        3047,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-315",
+      "destination_xyz": [
+        3020,
+        2840,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-316",
+      "destination_xyz": [
+        3019,
+        2840,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-317",
+      "destination_xyz": [
+        827,
+        2856,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-318",
+      "destination_xyz": [
+        853,
+        2855,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-319",
+      "destination_xyz": [
+        2929,
+        2982,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-320",
+      "destination_xyz": [
+        2968,
+        2983,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-321",
+      "destination_xyz": [
+        2946,
+        2887,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    },
+    {
+      "id": "T-322",
+      "destination_xyz": [
+        2988,
+        2887,
+        0
+      ],
+      "status": "NO_ORIGINAL_TELEPORT_AREA_AT_LANDING",
+      "landing_candidates": []
+    }
+  ]
+}

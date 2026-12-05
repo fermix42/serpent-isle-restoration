@@ -37,6 +37,12 @@ def main():
     return max(abs(destination[n]-b['source_xyz'][n]) for n in [0,1])<=4
    return near(a,b) and near(b,a)
   check('reciprocal landing relationship matches authored coordinates',all(reciprocal(g) for g in groups))
+ arrival_path=ROOT/'inventory/arrival-egg-audit.json'
+ if arrival_path.exists():
+  from audit_arrival_eggs import audit
+  arrival=read('inventory/arrival-egg-audit.json')
+  check('arrival audit reproducible from all transition records',arrival==audit(transitions))
+  check('arrival audit IDs reconcile',sorted(r['id'] for r in arrival['records'])==sorted(t['id'] for t in transitions))
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]

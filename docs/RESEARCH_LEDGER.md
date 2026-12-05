@@ -50,3 +50,19 @@ Two remaining forest quality2 placements passed in a fresh disposable run,2 asse
 ## Fawn off-envelope progress after public publication
 
 Eight directed sources now have observed arrivals and four paired return relationships. Native intermap egg support can encode future cross-map treatment; final region ownership remains unapproved. See [Fawn audit](FAWN_TRANSITIONS.md). Failed approach evidence retained, no game changes,2148 protected entries unchanged.
+
+## M1 contract audit
+
+[Engine contracts](M1_ENGINE_CONTRACTS.md) now record initialization ordering,
+global NPC identity, mapless schedules, active-map queries, value-array contracts,
+party eligibility and SI roof/lift behavior. These are implementation constraints,
+not completed per-site corrections or approved ownership.
+
+The reproducible [arrival audit](../inventory/arrival-egg-audit.json) covers all322
+records:312 coordinate landings have no original teleport activation-area overlap
+at the same lift; ten marker records remain separate. This closes the suspected
+immediate receiving-intermap-egg transfer concern for original coordinate
+landings without an engine enhancement. New portals and dynamic eggs still need
+their own assertions. No runtime reruns or game/resource/save/config writes were
+needed. The197 residual ownership records and34 off-envelope records have not
+yet been discharged by this source audit.
