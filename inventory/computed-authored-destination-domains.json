@@ -1948,6 +1948,744 @@
           ]
         }
       ]
+    },
+    {
+      "site": "85D:057",
+      "domain": "TWO_DIRECT_CALLER_SCALAR_PAIRS",
+      "coverage": "4B5:208 passes1479,2918 and4B5:263 passes1428,2874 in callee-local order.85D constructs XYZ from local1,local0,0: the first helper argument is Y, not X. Carry selected map through NPC181 movement/schedule/effects.",
+      "destinations": [
+        {
+          "label": "caller_4B5:208",
+          "caller": "4B5:208",
+          "xyz": [
+            2918,
+            1479,
+            0
+          ]
+        },
+        {
+          "label": "caller_4B5:263",
+          "caller": "4B5:263",
+          "xyz": [
+            2874,
+            1428,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "site": "9B6:0B6",
+      "domain": "TWO_CALLER_AUTHORED_DESTINATION_TABLES",
+      "coverage": "207 local2 and9B5 local1 supply three authored XYZ arrays each. Preserve coupled NPC/shape specifiers, original guards and downstream creation, schedule and scene work; this is not merely a move wrapper.",
+      "destinations": [
+        {
+          "label": "207:186_assignment_06C",
+          "caller": "207:186",
+          "source_assignment_offset": "06C",
+          "xyz": [
+            2967,
+            32,
+            0
+          ]
+        },
+        {
+          "label": "207:186_assignment_09C",
+          "caller": "207:186",
+          "source_assignment_offset": "09C",
+          "xyz": [
+            203,
+            151,
+            6
+          ]
+        },
+        {
+          "label": "207:186_assignment_134",
+          "caller": "207:186",
+          "source_assignment_offset": "134",
+          "xyz": [
+            876,
+            2379,
+            0
+          ]
+        },
+        {
+          "label": "9B5:154_assignment_00F",
+          "caller": "9B5:154",
+          "source_assignment_offset": "00F",
+          "xyz": [
+            2967,
+            32,
+            0
+          ]
+        },
+        {
+          "label": "9B5:154_assignment_0D1",
+          "caller": "9B5:154",
+          "source_assignment_offset": "0D1",
+          "xyz": [
+            2343,
+            429,
+            0
+          ]
+        },
+        {
+          "label": "9B5:154_assignment_102",
+          "caller": "9B5:154",
+          "source_assignment_offset": "102",
+          "xyz": [
+            2521,
+            78,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "site": "9AC:0A3",
+      "domain": "DIRECT_CALLER_NONNEGATIVE_XY_SUBDOMAIN",
+      "coverage": "Only71 diagnostic-free direct callers with single-literal nonnegative X and single-literal Y. Other113-call domains are recorded separately:7 negative-X no-immediate-move,10 caller-value reviews,25 diagnostic reviews. Never infer maps for those unresolved domains from this subset.",
+      "destinations": [
+        {
+          "label": "caller_1DF:13E",
+          "caller": "1DF:13E",
+          "xyz": [
+            160,
+            46,
+            0
+          ]
+        },
+        {
+          "label": "caller_235:719",
+          "caller": "235:719",
+          "xyz": [
+            1033,
+            2639,
+            0
+          ]
+        },
+        {
+          "label": "caller_73B:872",
+          "caller": "73B:872",
+          "xyz": [
+            101,
+            54,
+            0
+          ]
+        },
+        {
+          "label": "caller_73B:910",
+          "caller": "73B:910",
+          "xyz": [
+            104,
+            54,
+            0
+          ]
+        },
+        {
+          "label": "caller_73B:9AE",
+          "caller": "73B:9AE",
+          "xyz": [
+            98,
+            54,
+            0
+          ]
+        },
+        {
+          "label": "caller_759:152",
+          "caller": "759:152",
+          "xyz": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:05B",
+          "caller": "7D8:05B",
+          "xyz": [
+            870,
+            2729,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:06A",
+          "caller": "7D8:06A",
+          "xyz": [
+            950,
+            2644,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:079",
+          "caller": "7D8:079",
+          "xyz": [
+            803,
+            2748,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:088",
+          "caller": "7D8:088",
+          "xyz": [
+            948,
+            2583,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:097",
+          "caller": "7D8:097",
+          "xyz": [
+            979,
+            2569,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:0A6",
+          "caller": "7D8:0A6",
+          "xyz": [
+            952,
+            2643,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:0B5",
+          "caller": "7D8:0B5",
+          "xyz": [
+            1028,
+            2595,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:0C4",
+          "caller": "7D8:0C4",
+          "xyz": [
+            1042,
+            2599,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:0D3",
+          "caller": "7D8:0D3",
+          "xyz": [
+            1045,
+            2603,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:0E2",
+          "caller": "7D8:0E2",
+          "xyz": [
+            1075,
+            2679,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:0F1",
+          "caller": "7D8:0F1",
+          "xyz": [
+            1026,
+            2690,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:100",
+          "caller": "7D8:100",
+          "xyz": [
+            1031,
+            2631,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:10F",
+          "caller": "7D8:10F",
+          "xyz": [
+            1063,
+            2503,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:11E",
+          "caller": "7D8:11E",
+          "xyz": [
+            1090,
+            2506,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:12D",
+          "caller": "7D8:12D",
+          "xyz": [
+            1014,
+            2629,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:1A7",
+          "caller": "7D8:1A7",
+          "xyz": [
+            2403,
+            2069,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:1B6",
+          "caller": "7D8:1B6",
+          "xyz": [
+            2242,
+            1813,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:1C5",
+          "caller": "7D8:1C5",
+          "xyz": [
+            2424,
+            2073,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:1D4",
+          "caller": "7D8:1D4",
+          "xyz": [
+            2487,
+            2021,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:1E3",
+          "caller": "7D8:1E3",
+          "xyz": [
+            2411,
+            1986,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:1F2",
+          "caller": "7D8:1F2",
+          "xyz": [
+            2443,
+            1958,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:201",
+          "caller": "7D8:201",
+          "xyz": [
+            2457,
+            1954,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:210",
+          "caller": "7D8:210",
+          "xyz": [
+            2392,
+            1939,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:21F",
+          "caller": "7D8:21F",
+          "xyz": [
+            2376,
+            1924,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:22E",
+          "caller": "7D8:22E",
+          "xyz": [
+            2418,
+            1860,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:23D",
+          "caller": "7D8:23D",
+          "xyz": [
+            2423,
+            1859,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:24C",
+          "caller": "7D8:24C",
+          "xyz": [
+            2452,
+            1876,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:25B",
+          "caller": "7D8:25B",
+          "xyz": [
+            2306,
+            1862,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:26A",
+          "caller": "7D8:26A",
+          "xyz": [
+            2230,
+            1846,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:279",
+          "caller": "7D8:279",
+          "xyz": [
+            2242,
+            1797,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:288",
+          "caller": "7D8:288",
+          "xyz": [
+            2387,
+            1973,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:3CB",
+          "caller": "7D8:3CB",
+          "xyz": [
+            998,
+            1878,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:3DA",
+          "caller": "7D8:3DA",
+          "xyz": [
+            1033,
+            1774,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:3E9",
+          "caller": "7D8:3E9",
+          "xyz": [
+            1033,
+            1847,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:3F8",
+          "caller": "7D8:3F8",
+          "xyz": [
+            968,
+            1805,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:407",
+          "caller": "7D8:407",
+          "xyz": [
+            1095,
+            1826,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:416",
+          "caller": "7D8:416",
+          "xyz": [
+            1045,
+            1816,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:425",
+          "caller": "7D8:425",
+          "xyz": [
+            1010,
+            1752,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:434",
+          "caller": "7D8:434",
+          "xyz": [
+            1030,
+            1941,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:443",
+          "caller": "7D8:443",
+          "xyz": [
+            1120,
+            1782,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:452",
+          "caller": "7D8:452",
+          "xyz": [
+            949,
+            1687,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:461",
+          "caller": "7D8:461",
+          "xyz": [
+            1031,
+            1646,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:470",
+          "caller": "7D8:470",
+          "xyz": [
+            1127,
+            1737,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:47F",
+          "caller": "7D8:47F",
+          "xyz": [
+            1031,
+            1920,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:48E",
+          "caller": "7D8:48E",
+          "xyz": [
+            1015,
+            1942,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:548",
+          "caller": "7D8:548",
+          "xyz": [
+            1561,
+            1465,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:5C8",
+          "caller": "7D8:5C8",
+          "xyz": [
+            1313,
+            2232,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:5D7",
+          "caller": "7D8:5D7",
+          "xyz": [
+            1256,
+            2233,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:5E6",
+          "caller": "7D8:5E6",
+          "xyz": [
+            1303,
+            2195,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:5F5",
+          "caller": "7D8:5F5",
+          "xyz": [
+            1272,
+            2214,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:657",
+          "caller": "7D8:657",
+          "xyz": [
+            1078,
+            875,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:666",
+          "caller": "7D8:666",
+          "xyz": [
+            1088,
+            840,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:675",
+          "caller": "7D8:675",
+          "xyz": [
+            1145,
+            852,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:684",
+          "caller": "7D8:684",
+          "xyz": [
+            1028,
+            923,
+            0
+          ]
+        },
+        {
+          "label": "caller_7D8:693",
+          "caller": "7D8:693",
+          "xyz": [
+            1080,
+            851,
+            0
+          ]
+        },
+        {
+          "label": "caller_7E2:1DB",
+          "caller": "7E2:1DB",
+          "xyz": [
+            823,
+            2248,
+            0
+          ]
+        },
+        {
+          "label": "caller_7F8:104",
+          "caller": "7F8:104",
+          "xyz": [
+            1012,
+            1635,
+            0
+          ]
+        },
+        {
+          "label": "caller_901:3C5",
+          "caller": "901:3C5",
+          "xyz": [
+            1550,
+            527,
+            0
+          ]
+        },
+        {
+          "label": "caller_901:3E2",
+          "caller": "901:3E2",
+          "xyz": [
+            2236,
+            1797,
+            0
+          ]
+        },
+        {
+          "label": "caller_901:3FF",
+          "caller": "901:3FF",
+          "xyz": [
+            2462,
+            2041,
+            0
+          ]
+        },
+        {
+          "label": "caller_901:41C",
+          "caller": "901:41C",
+          "xyz": [
+            2040,
+            1945,
+            0
+          ]
+        },
+        {
+          "label": "caller_93A:D00",
+          "caller": "93A:D00",
+          "xyz": [
+            988,
+            1558,
+            0
+          ]
+        },
+        {
+          "label": "caller_93A:DBA",
+          "caller": "93A:DBA",
+          "xyz": [
+            988,
+            1559,
+            0
+          ]
+        },
+        {
+          "label": "caller_93A:10EC",
+          "caller": "93A:10EC",
+          "xyz": [
+            988,
+            1559,
+            0
+          ]
+        },
+        {
+          "label": "caller_93A:1113",
+          "caller": "93A:1113",
+          "xyz": [
+            988,
+            1558,
+            0
+          ]
+        }
+      ]
     }
   ]
 }

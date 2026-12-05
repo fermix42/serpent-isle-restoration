@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "7E0 local5 table plus28 additional immediate-array domains and bounded random/linear formulas; not branch/index feasibility or final map binding",
   "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
-  "domain_policy_semantic_sha256": "50913913063811d5ab30b51a63da528019fddaa10829a73bfc24405c8e29a7c6",
+  "domain_policy_semantic_sha256": "324bcc586dbb8c76cf82c0d982444de5bdf8f9841d7ac381f9ab5ff72d8781ec",
   "expected_assignments": 19,
   "observed_assignments": 19,
   "additional_immediate_domains": [
@@ -194,6 +194,18 @@
   ],
   "759_late_jump_targets_into_move_stage": [],
   "relative_jump_opcodes_checked": 8,
+  "spatial_helper_caller_source_checks": [
+    {
+      "site": "85D:057",
+      "points": 2,
+      "source_assignment_pass": true
+    },
+    {
+      "site": "9B6:0B6",
+      "points": 6,
+      "source_assignment_pass": true
+    }
+  ],
   "linear_bound_review": "Original98D roster minus988 exclusions; native party count plus Avatar; explicit caller filters and759 forward jump reviewed separately from operand checks",
   "pass": true,
   "other_domains": "625/8BF/8FA/7DF remain manual source reviews; immediate arrays do not prove branch or index feasibility"

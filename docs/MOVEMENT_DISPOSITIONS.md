@@ -325,3 +325,15 @@ inventory:38 domains/180 records (101Map0,73Map1,6unresolved). With four84E cons
 are caller-supplied sites85D:057,8F2:075/09F,9AC:0A3 and9B6:0B6. Their existing
 correction rules remain valid; direct and scheduled caller map domains still need
 full disposition. Structural and runtime gates on covered domains remain open.
+
+
+## Caller-supplied domain follow-up
+
+The [spatial helper review](SPATIAL_HELPER_DOMAINS.md) now supplies expanded direct
+caller domains for85D,9B6 and9AC and bounded initial-entry evidence for8F2. All47
+computed authored/caller movement sites have domain records; this is inventory
+coverage, not dependency closure. Thirty-five9AC caller records retain explicit
+value/diagnostic review, seven negative-X calls retain schedule/capture review,
+and dynamic8F2 entry is not exhaustively disproved. Numeric computed proposals now
+cover41sites/259records (169Map0,82Map1,8unresolved). Preserve original unsafe or
+zero-coordinate staging semantics; no proposed number establishes native arrival.

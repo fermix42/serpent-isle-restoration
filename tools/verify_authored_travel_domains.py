@@ -142,6 +142,19 @@ def main():
                        'source_pattern_pass':linear_patterns[site],
                        'enumeration_pass':points==[d['xyz'] for d in domains[site]['destinations']]}
                       for site,points in point_sets.items()]
+    scalar_call_points = []
+    for target_offset in (0x208,0x263):
+        ops = functions[0x4B5]
+        index = next(i for i,(off,_,_) in enumerate(ops) if off==target_offset)
+        previous = ops[index-2:index]
+        if all(op==0x1F for _,op,_ in previous):
+            y,x = [struct.unpack('<h',data)[0] for _,_,data in previous]
+            scalar_call_points.append([x,y,0])
+    helper_checks = [
+        {'site':'85D:057','points':len(scalar_call_points),
+         'source_assignment_pass':scalar_call_points==[d['xyz'] for d in domains['85D:057']['destinations']]},
+        {'site':'9B6:0B6','points':6,
+         'source_assignment_pass':arrays_for(0x207,2)+arrays_for(0x9B5,1)==[d['xyz'] for d in domains['9B6:0B6']['destinations']]}]
     result = {'schema_version':1,'scope':'7E0 local5 table plus28 additional immediate-array domains and bounded random/linear formulas; not branch/index feasibility or final map binding',
               'source_sha256':hashlib.sha256(payload).hexdigest(),
               'domain_policy_semantic_sha256':hashlib.sha256(json.dumps(policy,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
@@ -156,9 +169,11 @@ def main():
               'linear_formula_derivations':linear_results,
               '759_late_jump_targets_into_move_stage':late_targets,
               'relative_jump_opcodes_checked':len(relative_ops),
+              'spatial_helper_caller_source_checks':helper_checks,
               'linear_bound_review':'Original98D roster minus988 exclusions; native party count plus Avatar; explicit caller filters and759 forward jump reviewed separately from operand checks',
               'pass':found==expected and len(found)==19 and all(r['pass'] for r in verified) and trial_pass and jitter_pass
-                     and all(r['source_pattern_pass'] and r['enumeration_pass'] for r in linear_results),
+                     and all(r['source_pattern_pass'] and r['enumeration_pass'] for r in linear_results)
+                     and all(r['source_assignment_pass'] for r in helper_checks),
               'other_domains':'625/8BF/8FA/7DF remain manual source reviews; immediate arrays do not prove branch or index feasibility'}
     args.output.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result))

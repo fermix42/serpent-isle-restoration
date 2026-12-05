@@ -431,3 +431,20 @@ Computed inventory now38domains/180records (101Map0,73Map1,6unresolved). Includi
 four84E consumers,42of47 computed authored/caller sites have expanded domains;
 five caller-supplied sites remain.102 structural checks pass. Covered-domain
 branch/caller, final ownership and native validation gates remain; no implementation.
+
+
+## Spatial helper caller domains
+
+Original direct-call coverage finds117 calls across42functions:113to9AC,2to85D,
+2to9B6 and none to8F2. Callee-local argument order is verified from native argument
+storage.85D's scalar pairs and9B6's six caller-table assignments reproduce from
+source.9AC classification retains71 diagnostic-free literalXY calls,7negative-X
+no-immediate-move calls,10value-domain reviews and25diagnostic reviews. Diagnostics
+are never silently cleared by apparent constants.
+
+8F2 has no reviewed original direct/literal/initial-egg/initial-NPC entry. Its dormant
+body and original1-based index0/null behavior are preserved; arbitrary dynamic
+entry is not claimed impossible. The sole literal9AC candidate is coordinate2476.
+All47 computed authored/caller sites now have expanded or bounded-entry records,
+not full dependency closure. Numeric domain proposals total41sites/259records
+(169Map0,82Map1,8unresolved).107 structural checks pass. No implementation.

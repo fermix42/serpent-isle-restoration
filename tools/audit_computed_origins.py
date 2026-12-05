@@ -32,7 +32,7 @@ def combine(values, extra=()):
     return frozenset(extra).union(*values)
 
 
-def inspect_function(fid, fn, program, descriptors, names, intrinsic_observations=None, track_constants=False):
+def inspect_function(fid, fn, program, descriptors, names, intrinsic_observations=None, track_constants=False, external_observations=None):
     ops = fn['ops']
     by_offset = {op[0]: n for n, op in enumerate(ops)}
     argc = fn['args'] - (1 if fid < 0x800 else 0)
@@ -119,8 +119,13 @@ def inspect_function(fid, fn, program, descriptors, names, intrinsic_observation
                 stack.append(UNKNOWN)
             else:
                 count = max(0, target['args'] - (1 if callee < 0x800 else 0))
-                for _ in range(count):
-                    pop()
+                arguments = list(reversed([pop() for _ in range(count)]))
+                if external_observations is not None:
+                    sid = f'{fid:03X}:{offset:03X}'
+                    prior = external_observations.get(sid)
+                    external_observations[sid] = {'callee': f'{callee:03X}',
+                        'arguments_local_order': [sorted(set(a) | set(b)) for a,b in zip(prior['arguments_local_order'], arguments)]
+                            if prior else [sorted(a) for a in arguments]}
                 if target['returns']:
                     stack.append(atom(f'OPAQUE_HELPER_RETURN:{callee:03X}@{fid:03X}:{offset:03X}'))
         elif opcode == 0x02:  # loop counter, size, item and source array locals

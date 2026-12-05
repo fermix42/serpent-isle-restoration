@@ -244,7 +244,13 @@ def main():
             bound = []
             for destination in domain['destinations']:
                 binding = point(destination['xyz'])
+                exact_reviews = [{'transition': r['id'], 'endpoint': endpoint,
+                                  'map': r[endpoint+'_binding']['map'],
+                                  'flags': r['inherited_review_flags']}
+                                 for r in rows for endpoint in ('source','destination')
+                                 if r.get(endpoint+'_xyz') == destination['xyz']]
                 bound.append({**destination, 'proposed_binding': binding,
+                              'exact_endpoint_reviews': exact_reviews,
                               'conditional_aboveground_components': [c for c in binding.get('component_ids', [])
                                   if c in components and 'migration_eligibility' in components[c]]})
             bound_domains.append({**domain, 'destinations': bound, 'approval': 'PENDING'})

@@ -153,7 +153,7 @@ def main():
  if (ROOT/'inventory/computed-authored-bindings-proposal.json').exists():
   cp=read('inventory/computed-authored-destination-domains.json');cb=read('inventory/computed-authored-bindings-proposal.json');domains={r['site']:r for r in cp['domains']};bound=cb['domains'];flat=[p for r in bound for p in r['destinations']]
   check('computed authored binding inputs match reviewed domain and transition policies',cp['source_sha256']==intrinsic['source_sha256'] and cb['domain_policy_semantic_sha256']==hashlib.sha256(json.dumps(cp,sort_keys=True,separators=(',',':')).encode()).hexdigest() and cb['transition_matrix_semantic_sha256']==hashlib.sha256(json.dumps(matrix,sort_keys=True,separators=(',',':')).encode()).hexdigest())
-  check('all180 computed authored points preserve reviewed source facts',len(bound)==len(domains)==38 and len(flat)==180 and all([{k:v for k,v in p.items() if k not in ('proposed_binding','conditional_aboveground_components')} for p in r['destinations']]==domains[r['site']]['destinations'] and r['coverage']==domains[r['site']]['coverage'] and r['approval']=='PENDING' for r in bound) and sum(p['proposed_binding']['map'] is None for p in flat)==6)
+  check('all259 computed authored points preserve reviewed source facts',len(bound)==len(domains)==41 and len(flat)==259 and all([{k:v for k,v in p.items() if k not in ('proposed_binding','conditional_aboveground_components','exact_endpoint_reviews')} for p in r['destinations']]==domains[r['site']]['destinations'] and r['coverage']==domains[r['site']]['coverage'] and r['approval']=='PENDING' for r in bound) and sum(p['proposed_binding']['map'] is None for p in flat)==8)
   table=read('validation/authored-7e0-table-20261205.json')
   check('7E0 table assignments independently match original source',table['pass'] and table['expected_assignments']==table['observed_assignments']==19 and table['source_sha256']==cp['source_sha256'] and table['domain_policy_semantic_sha256']==cb['domain_policy_semantic_sha256'])
  if (ROOT/'inventory/npc-placement-table.json').exists():
@@ -188,6 +188,17 @@ def main():
  if (ROOT/'inventory/computed-authored-bindings-proposal.json').exists():
   linear=table['linear_formula_derivations']
   check('remaining linear formula domains preserve source operands and conservative bounds',len(linear)==4 and {r['site'] for r in linear}=={'1C7:BF9','437:155','7F0:057','759:0DC'} and sum(r['points'] for r in linear)==26 and all(r['source_pattern_pass'] and r['enumeration_pass'] for r in linear) and not table['759_late_jump_targets_into_move_stage'])
+ if (ROOT/'inventory/spatial-helper-callers.json').exists():
+  hc=read('inventory/spatial-helper-callers.json');hd=read('inventory/spatial-helper-caller-dispositions.json');he=read('inventory/spatial-helper-entry-reviews.json');hrows=hc['calls']
+  check('spatial helper caller index preserves original source and direct coverage',hc['source_sha256']==he['source_sha256']==intrinsic['source_sha256'] and len(hrows)==len({r['id'] for r in hrows})==117 and sum(r['callee']=='9AC' for r in hrows)==113 and sum(r['callee']=='85D' for r in hrows)==sum(r['callee']=='9B6' for r in hrows)==2 and not any(r['callee']=='8F2' for r in hrows))
+  from classify_spatial_helper_callers import build as build_helper_dispositions
+  check('spatial helper classifications reproduce without clearing diagnostics',hd==build_helper_dispositions() and len(hd['calls'])==113 and sum(r['classification']=='DIAGNOSTIC_REVIEW_REQUIRED' for r in hd['calls'])==25 and sum(r['destination_xyz'] is not None for r in hd['calls'])==71)
+  dormant=he['8F2']
+  check('dormant formation entry review remains bounded and explicit',dormant['direct_calls']==dormant['literal_function_reference_candidates']==0 and not dormant['initial_type5_egg_ids'] and not dormant['initial_npc_function_ids'] and dormant['dynamic_entry_status']=='NOT_PROVEN_EXHAUSTIVE' and set(dormant['movement_sites'])=={'8F2:075','8F2:09F'})
+  original_computed={r['id'] for r in movement['sites'] if r['destination_xyz'] is None and r['map_strategy']=='AUTHORED_REGION_OR_CALLER_MAP_BINDING_REQUIRED'}
+  check('all47 computed authored caller sites have expanded or bounded entry-domain records',len(original_computed)==47 and set(domains)|set(nt['consumers'])|set(dormant['movement_sites'])==original_computed)
+  helper_domains={r['site']:r for r in cp['domains']};exact_callers=[r for r in hd['calls'] if r['destination_xyz'] is not None]
+  check('reviewed finite helper caller points preserve provenance and source assignments',[(r['caller'],r['xyz']) for r in helper_domains['9AC:0A3']['destinations']]==[(r['caller'],r['destination_xyz']) for r in exact_callers] and len(helper_domains['85D:057']['destinations'])==2 and len(helper_domains['9B6:0B6']['destinations'])==6 and all(r['source_assignment_pass'] for r in table['spatial_helper_caller_source_checks']))
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "scope": "Bounded initial entry review; absence of static entry is not proof against arbitrary computed/dynamic dispatch",
+  "8F2": {
+    "movement_sites": [
+      "8F2:075",
+      "8F2:09F"
+    ],
+    "direct_calls": 0,
+    "literal_function_reference_candidates": 0,
+    "initial_type5_egg_ids": [],
+    "initial_npc_function_ids": [],
+    "status": "NO_REVIEWED_ORIGINAL_STATIC_ENTRY_FOUND; PRESERVE_DORMANT_BODY",
+    "parameter_contract": "If an original dynamic or new restoration entry is demonstrated, argument0 is destinationXYZ; retain a separate destination map through both formation arms, initial Y-3 and subsequent schedules.",
+    "index_contract": "Original counter starts0, loops while<7, and indexes an eight-element NPC array using native1-based AIDX. Index0 yields scalar0/null target; do not normalize counter, extend loop, invent missing actors or silently repair the helper.",
+    "dynamic_entry_status": "NOT_PROVEN_EXHAUSTIVE"
+  },
+  "literal_reviews": [
+    {
+      "id": "9B5:10E",
+      "literal": "9AC",
+      "meaning": "Coordinate X2476 in the authored local6 XYZ assignment, not a function/callback reference.",
+      "basis": "Original assignment0111 supplies9B5:127, already source-verified."
+    }
+  ],
+  "private_input_sha256": {
+    "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+    "inventory": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77"
+  }
+}

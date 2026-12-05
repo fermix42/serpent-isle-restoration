@@ -1,0 +1,2821 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "scope": "All syntactic original direct calls/calle to four spatial helpers; five movement sites",
+  "argument_order_source": "usecode/ucinternal.cc call_function stores popped args into locals[num_args-i-1]",
+  "limits": [
+    "Origin atoms are unions, not concrete evaluated scalar/array values",
+    "Direct-call coverage does not establish dynamic/scheduled entry completeness",
+    "Literal references are discovery candidates, not proven callbacks",
+    "Caller branches, aliases, helper effects and diagnostics require review"
+  ],
+  "counts": {
+    "direct_calls": 117,
+    "caller_functions": 42,
+    "callees": {
+      "9AC": 113,
+      "9B6": 2,
+      "85D": 2
+    },
+    "functions_with_diagnostics": 15,
+    "literal_reference_candidates": 1
+  },
+  "calls": [
+    {
+      "id": "0E4:6CA",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:3",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:2239",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:1287",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-44",
+          "UNKNOWN"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 0E4"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "0E6:E5B",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:10"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-20"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "1C3:1542",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:23"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-70"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "1DF:13E",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:46"
+        ],
+        [
+          "LITERAL:160"
+        ],
+        [
+          "LITERAL:-64"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "207:186",
+      "callee": "9B6",
+      "movement_sites": [
+        "9B6:0B6"
+      ],
+      "arguments_local_order": [
+        [
+          "ARRAY",
+          "LITERAL:0",
+          "LITERAL:151",
+          "LITERAL:203",
+          "LITERAL:2379",
+          "LITERAL:2967",
+          "LITERAL:32",
+          "LITERAL:6",
+          "LITERAL:876"
+        ],
+        [
+          "LITERAL:-16",
+          "LITERAL:-64",
+          "LITERAL:495"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "235:719",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:26"
+        ],
+        [
+          "LITERAL:2639"
+        ],
+        [
+          "LITERAL:1033"
+        ],
+        [
+          "LOOP_ELEMENT",
+          "OPAQUE_HELPER_RETURN:98D@235:6F1"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "41F:11E",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-31"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "41F:1DC",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-31"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "41F:2C3",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-31"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "41F:958",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:0",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-1",
+          "UNKNOWN"
+        ],
+        [
+          "LOOP_ELEMENT",
+          "OPAQUE_HELPER_RETURN:988@41F:933",
+          "UNKNOWN"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "42D:144",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-45"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42D"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "440:19C",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-67"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 440"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "443:073",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:3"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-67"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 443"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "445:176",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:3"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-1"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 445"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "448:529",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:16",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:0",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-1",
+          "UNKNOWN"
+        ],
+        [
+          "LOOP_ELEMENT",
+          "OPAQUE_HELPER_RETURN:98E@448:020",
+          "UNKNOWN"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "448:66A",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:0",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:0",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-1",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-72",
+          "UNKNOWN"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "44B:331",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:-75",
+          "LITERAL:11",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:0",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-1",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-75",
+          "UNKNOWN"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44B"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "450:0D3",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:29"
+        ],
+        [
+          "LITERAL:2662"
+        ],
+        [
+          "LITERAL:784"
+        ],
+        [
+          "LITERAL:-69"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "450:0E2",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:29"
+        ],
+        [
+          "LITERAL:2660"
+        ],
+        [
+          "LITERAL:783"
+        ],
+        [
+          "LITERAL:-63"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "450:0F1",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:29"
+        ],
+        [
+          "LITERAL:2666"
+        ],
+        [
+          "LITERAL:784"
+        ],
+        [
+          "LITERAL:-150"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "450:100",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:29"
+        ],
+        [
+          "LITERAL:2664"
+        ],
+        [
+          "LITERAL:783"
+        ],
+        [
+          "LITERAL:-77"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "49F:04C",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:3"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-159"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 49F"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "49F:181",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-159"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 49F"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "4A8:21C",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-168"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4A8"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "4B3:514",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:4",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:1644",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:28",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-179",
+          "UNKNOWN"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "4B3:523",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:4",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:1644",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:24",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-172",
+          "UNKNOWN"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "4B5:208",
+      "callee": "85D",
+      "movement_sites": [
+        "85D:057"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:1479"
+        ],
+        [
+          "LITERAL:2918"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "4B5:263",
+      "callee": "85D",
+      "movement_sites": [
+        "85D:057"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:1428"
+        ],
+        [
+          "LITERAL:2874"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "4D4:101",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "LITERAL:1720"
+        ],
+        [
+          "LITERAL:1028"
+        ],
+        [
+          "LITERAL:-55"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D4"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "4D4:203",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "LITERAL:1129"
+        ],
+        [
+          "LITERAL:2429"
+        ],
+        [
+          "LITERAL:-64"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D4"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "62F:069",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "ARRAY",
+          "ARRAY_ELEMENT",
+          "DERIVED_VALUE",
+          "INTRINSIC_RETURN:62F:01B:die_roll",
+          "LITERAL:0",
+          "LITERAL:2",
+          "LITERAL:2594",
+          "LITERAL:2743"
+        ],
+        [
+          "ARRAY",
+          "ARRAY_ELEMENT",
+          "DERIVED_VALUE",
+          "INTRINSIC_RETURN:62F:00E:die_roll",
+          "LITERAL:1",
+          "LITERAL:2594",
+          "LITERAL:2743"
+        ],
+        [
+          "ITEM_REFERENCE"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "633:07C",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": null,
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "633:0D2",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": null,
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "633:124",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": null,
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "66F:0F1",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:2",
+          "POSITION_CAPTURE:66F:0D8"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:1",
+          "POSITION_CAPTURE:66F:0D8"
+        ],
+        [
+          "INTRINSIC_RETURN:66F:0B4:get_body_npc"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "6C4:1E3",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "ARRAY",
+          "LITERAL:-221",
+          "LITERAL:-223",
+          "LITERAL:-224",
+          "LITERAL:-225",
+          "LITERAL:-226",
+          "LITERAL:-227",
+          "LOOP_ELEMENT"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "6FD:221",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:2",
+          "POSITION_CAPTURE:6FD:197"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "DERIVED_VALUE",
+          "LITERAL:1",
+          "LITERAL:4",
+          "POSITION_CAPTURE:6FD:197"
+        ],
+        [
+          "LITERAL:-84"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "700:02B",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:3"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-25"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "73B:872",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:54"
+        ],
+        [
+          "LITERAL:101"
+        ],
+        [
+          "LITERAL:-2"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "73B:910",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:54"
+        ],
+        [
+          "LITERAL:104"
+        ],
+        [
+          "LITERAL:-1"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "73B:9AE",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:54"
+        ],
+        [
+          "LITERAL:98"
+        ],
+        [
+          "LITERAL:-3"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "759:152",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "INTRINSIC_RETURN:759:04A:get_random",
+          "OPAQUE_HELPER_RETURN:988@759:03D"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "766:0BB",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:29"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:2",
+          "POSITION_CAPTURE:766:098"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:1",
+          "POSITION_CAPTURE:766:098"
+        ],
+        [
+          "LOOP_ELEMENT",
+          "OBJECT_QUERY:766:01B:get_party_list2"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "76B:050",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:2",
+          "POSITION_CAPTURE:76B:02D"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:1",
+          "POSITION_CAPTURE:76B:02D"
+        ],
+        [
+          "LITERAL:-207"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7AB:0E9",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:2",
+          "POSITION_CAPTURE:7AB:09E"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:1",
+          "POSITION_CAPTURE:7AB:09E"
+        ],
+        [
+          "LITERAL:-213"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:05B",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2729"
+        ],
+        [
+          "LITERAL:870"
+        ],
+        [
+          "LITERAL:-62"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:06A",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2644"
+        ],
+        [
+          "LITERAL:950"
+        ],
+        [
+          "LITERAL:-150"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:079",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2748"
+        ],
+        [
+          "LITERAL:803"
+        ],
+        [
+          "LITERAL:-80"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:088",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2583"
+        ],
+        [
+          "LITERAL:948"
+        ],
+        [
+          "LITERAL:-63"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:097",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2569"
+        ],
+        [
+          "LITERAL:979"
+        ],
+        [
+          "LITERAL:-65"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:0A6",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2643"
+        ],
+        [
+          "LITERAL:952"
+        ],
+        [
+          "LITERAL:-74"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:0B5",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2595"
+        ],
+        [
+          "LITERAL:1028"
+        ],
+        [
+          "LITERAL:-68"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:0C4",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2599"
+        ],
+        [
+          "LITERAL:1042"
+        ],
+        [
+          "LITERAL:-71"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:0D3",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2603"
+        ],
+        [
+          "LITERAL:1045"
+        ],
+        [
+          "LITERAL:-72"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:0E2",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2679"
+        ],
+        [
+          "LITERAL:1075"
+        ],
+        [
+          "LITERAL:-75"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:0F1",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2690"
+        ],
+        [
+          "LITERAL:1026"
+        ],
+        [
+          "LITERAL:-78"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:100",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2631"
+        ],
+        [
+          "LITERAL:1031"
+        ],
+        [
+          "LITERAL:-79"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:10F",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2503"
+        ],
+        [
+          "LITERAL:1063"
+        ],
+        [
+          "LITERAL:-69"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:11E",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2506"
+        ],
+        [
+          "LITERAL:1090"
+        ],
+        [
+          "LITERAL:-77"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:12D",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2629"
+        ],
+        [
+          "LITERAL:1014"
+        ],
+        [
+          "LITERAL:-70"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:1A7",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2069"
+        ],
+        [
+          "LITERAL:2403"
+        ],
+        [
+          "LITERAL:-13"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:1B6",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1813"
+        ],
+        [
+          "LITERAL:2242"
+        ],
+        [
+          "LITERAL:-40"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:1C5",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2073"
+        ],
+        [
+          "LITERAL:2424"
+        ],
+        [
+          "LITERAL:-22"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:1D4",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2021"
+        ],
+        [
+          "LITERAL:2487"
+        ],
+        [
+          "LITERAL:-24"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:1E3",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1986"
+        ],
+        [
+          "LITERAL:2411"
+        ],
+        [
+          "LITERAL:-23"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:1F2",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1958"
+        ],
+        [
+          "LITERAL:2443"
+        ],
+        [
+          "LITERAL:-30"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:201",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1954"
+        ],
+        [
+          "LITERAL:2457"
+        ],
+        [
+          "LITERAL:-32"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:210",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1939"
+        ],
+        [
+          "LITERAL:2392"
+        ],
+        [
+          "LITERAL:-29"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:21F",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1924"
+        ],
+        [
+          "LITERAL:2376"
+        ],
+        [
+          "LITERAL:-27"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:22E",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1860"
+        ],
+        [
+          "LITERAL:2418"
+        ],
+        [
+          "LITERAL:-18"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:23D",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1859"
+        ],
+        [
+          "LITERAL:2423"
+        ],
+        [
+          "LITERAL:-20"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:24C",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1876"
+        ],
+        [
+          "LITERAL:2452"
+        ],
+        [
+          "LITERAL:-42"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:25B",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1862"
+        ],
+        [
+          "LITERAL:2306"
+        ],
+        [
+          "LITERAL:-43"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:26A",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1846"
+        ],
+        [
+          "LITERAL:2230"
+        ],
+        [
+          "LITERAL:-21"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:279",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1797"
+        ],
+        [
+          "LITERAL:2242"
+        ],
+        [
+          "LITERAL:-16"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:288",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1973"
+        ],
+        [
+          "LITERAL:2387"
+        ],
+        [
+          "LITERAL:-14"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:3CB",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1878"
+        ],
+        [
+          "LITERAL:998"
+        ],
+        [
+          "LITERAL:-46"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:3DA",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1774"
+        ],
+        [
+          "LITERAL:1033"
+        ],
+        [
+          "LITERAL:-47"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:3E9",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1847"
+        ],
+        [
+          "LITERAL:1033"
+        ],
+        [
+          "LITERAL:-49"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:3F8",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1805"
+        ],
+        [
+          "LITERAL:968"
+        ],
+        [
+          "LITERAL:-50"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:407",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1826"
+        ],
+        [
+          "LITERAL:1095"
+        ],
+        [
+          "LITERAL:-51"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:416",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1816"
+        ],
+        [
+          "LITERAL:1045"
+        ],
+        [
+          "LITERAL:-52"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:425",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1752"
+        ],
+        [
+          "LITERAL:1010"
+        ],
+        [
+          "LITERAL:-53"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:434",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1941"
+        ],
+        [
+          "LITERAL:1030"
+        ],
+        [
+          "LITERAL:-54"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:443",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1782"
+        ],
+        [
+          "LITERAL:1120"
+        ],
+        [
+          "LITERAL:-48"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:452",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1687"
+        ],
+        [
+          "LITERAL:949"
+        ],
+        [
+          "LITERAL:-56"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:461",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1646"
+        ],
+        [
+          "LITERAL:1031"
+        ],
+        [
+          "LITERAL:-57"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:470",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1737"
+        ],
+        [
+          "LITERAL:1127"
+        ],
+        [
+          "LITERAL:-58"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:47F",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1920"
+        ],
+        [
+          "LITERAL:1031"
+        ],
+        [
+          "LITERAL:-60"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:48E",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1942"
+        ],
+        [
+          "LITERAL:1015"
+        ],
+        [
+          "LITERAL:-61"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:548",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "LITERAL:1465"
+        ],
+        [
+          "LITERAL:1561"
+        ],
+        [
+          "LITERAL:-55"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:5C8",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2232"
+        ],
+        [
+          "LITERAL:1313"
+        ],
+        [
+          "LITERAL:-81"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:5D7",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2233"
+        ],
+        [
+          "LITERAL:1256"
+        ],
+        [
+          "LITERAL:-38"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:5E6",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2195"
+        ],
+        [
+          "LITERAL:1303"
+        ],
+        [
+          "LITERAL:-39"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:5F5",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:2214"
+        ],
+        [
+          "LITERAL:1272"
+        ],
+        [
+          "LITERAL:-41"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:657",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:875"
+        ],
+        [
+          "LITERAL:1078"
+        ],
+        [
+          "LITERAL:-143"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:666",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:840"
+        ],
+        [
+          "LITERAL:1088"
+        ],
+        [
+          "LITERAL:-144"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:675",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:852"
+        ],
+        [
+          "LITERAL:1145"
+        ],
+        [
+          "LITERAL:-145"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:684",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:923"
+        ],
+        [
+          "LITERAL:1028"
+        ],
+        [
+          "LITERAL:-153"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7D8:693",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:851"
+        ],
+        [
+          "LITERAL:1080"
+        ],
+        [
+          "LITERAL:-154"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7E2:1DB",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:3"
+        ],
+        [
+          "LITERAL:2248"
+        ],
+        [
+          "LITERAL:823"
+        ],
+        [
+          "LITERAL:-75"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7EE:01E",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:3"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-2"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "7F8:104",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:1635"
+        ],
+        [
+          "LITERAL:1012"
+        ],
+        [
+          "LITERAL:-51"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "809:155",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "ITEM_REFERENCE",
+          "LITERAL:12",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:0",
+          "UNKNOWN"
+        ],
+        [
+          "LITERAL:-1",
+          "UNKNOWN"
+        ],
+        [
+          "ITEM_REFERENCE",
+          "UNKNOWN"
+        ]
+      ],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 809"
+      ],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "8C4:047",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:7"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:2",
+          "POSITION_CAPTURE:8C4:024"
+        ],
+        [
+          "ARRAY_ELEMENT",
+          "LITERAL:1",
+          "POSITION_CAPTURE:8C4:024"
+        ],
+        [
+          "OPAQUE_HELPER_RETURN:8AC@8C4:001"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "8EC:02F",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:15"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "LITERAL:-18"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "901:3C5",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:7"
+        ],
+        [
+          "LITERAL:527"
+        ],
+        [
+          "LITERAL:1550"
+        ],
+        [
+          "LITERAL:-26"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "901:3E2",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:26"
+        ],
+        [
+          "LITERAL:1797"
+        ],
+        [
+          "LITERAL:2236"
+        ],
+        [
+          "LITERAL:-1"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "901:3FF",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:16"
+        ],
+        [
+          "LITERAL:2041"
+        ],
+        [
+          "LITERAL:2462"
+        ],
+        [
+          "LITERAL:-3"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "901:41C",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "LITERAL:1945"
+        ],
+        [
+          "LITERAL:2040"
+        ],
+        [
+          "LITERAL:-2"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "926:078",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:4"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "ARRAY",
+          "LITERAL:-171",
+          "LITERAL:-172",
+          "LITERAL:-173",
+          "LITERAL:-174",
+          "LITERAL:-175",
+          "LOOP_ELEMENT"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "93A:D00",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:7"
+        ],
+        [
+          "LITERAL:1558"
+        ],
+        [
+          "LITERAL:988"
+        ],
+        [
+          "LITERAL:-54"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "93A:DBA",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:7"
+        ],
+        [
+          "LITERAL:1559"
+        ],
+        [
+          "LITERAL:988"
+        ],
+        [
+          "LITERAL:-51"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "93A:10EC",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:7"
+        ],
+        [
+          "LITERAL:1559"
+        ],
+        [
+          "LITERAL:988"
+        ],
+        [
+          "LITERAL:-51"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "93A:1113",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:7"
+        ],
+        [
+          "LITERAL:1558"
+        ],
+        [
+          "LITERAL:988"
+        ],
+        [
+          "LITERAL:-54"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "9B4:176",
+      "callee": "9AC",
+      "movement_sites": [
+        "9AC:0A3"
+      ],
+      "arguments_local_order": [
+        [
+          "LITERAL:12"
+        ],
+        [
+          "LITERAL:0"
+        ],
+        [
+          "LITERAL:-1"
+        ],
+        [
+          "ARGUMENT:0"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    },
+    {
+      "id": "9B5:154",
+      "callee": "9B6",
+      "movement_sites": [
+        "9B6:0B6"
+      ],
+      "arguments_local_order": [
+        [
+          "ARRAY",
+          "LITERAL:0",
+          "LITERAL:2343",
+          "LITERAL:2521",
+          "LITERAL:2967",
+          "LITERAL:32",
+          "LITERAL:429",
+          "LITERAL:78"
+        ],
+        [
+          "LITERAL:-264",
+          "LITERAL:318",
+          "LITERAL:495"
+        ]
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE"
+    }
+  ],
+  "literal_references": [
+    {
+      "id": "9B5:10E",
+      "value": "9AC",
+      "status": "LITERAL_REFERENCE_CANDIDATE; MAY_BE_NON_FUNCTION_DATA"
+    }
+  ]
+}
