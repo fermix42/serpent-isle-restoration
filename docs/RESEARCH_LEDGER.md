@@ -2,6 +2,16 @@
 
 [Machine-readable findings](../research/findings.json) · [Private evidence hashes](../research/evidence-manifest.json)
 
+## Recovered record and component foundation
+
+The [world-record ownership audit](WORLD_RECORD_OWNERSHIP.md) now gives exact
+IFIX/IREG/root identities and separate terrain instances. Original tools reproduce
+all1139856 historical floor cells and all9285 component IDs/bounds/counts exactly.
+This makes component-seed recipes reproducible without publishing raw fixtures.
+It also documents the old model's difference from native roof geometry and the
+1064 broad door candidates versus820 raw-TFA flagged doors. Neither is silently
+promoted to an approved cut or complete traversable-barrier census.
+
 - **F001 — confirmed-static:** Duplicate-map architecture is viable working strategy, not yet an approved conversion specification. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
 - **F002 — confirmed-static:** 322 teleport eggs:312 coordinate and10 marker sources; source/destination map ownership is still conditional. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
 - **F003 — confirmed-runtime:** 43 selected stairs/returns plus adjacent coordinate eggT-021 have observed original-map arrivals. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)

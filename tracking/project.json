@@ -270,5 +270,14 @@
       "publication": "METADATA_ONLY; COPYRIGHTED_RASTERS_AND_IREG_LOCAL",
       "game_implementation": "UNCHANGED"
     }
+  },
+  "research_artifacts": {
+    "world_record_ownership": "docs/WORLD_RECORD_OWNERSHIP.md",
+    "floor_reproduction": "validation/world-record-floor-reproduction-20261205.json",
+    "floor_cells": 1139856,
+    "reconstructed_component_ids_bounds_sizes": 9285,
+    "exact_cell_set_match": true,
+    "native_geometry_equivalence": false,
+    "implementation": "NOT_STARTED"
   }
 }
