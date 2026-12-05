@@ -1,0 +1,107 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "check": "regions count",
+      "pass": true
+    },
+    {
+      "check": "regions IDs unique",
+      "pass": true
+    },
+    {
+      "check": "transitions count",
+      "pass": true
+    },
+    {
+      "check": "transitions IDs unique",
+      "pass": true
+    },
+    {
+      "check": "movements count",
+      "pass": true
+    },
+    {
+      "check": "movements IDs unique",
+      "pass": true
+    },
+    {
+      "check": "candidates count",
+      "pass": true
+    },
+    {
+      "check": "candidates IDs unique",
+      "pass": true
+    },
+    {
+      "check": "computed player sites count",
+      "pass": true
+    },
+    {
+      "check": "computed player sites IDs unique",
+      "pass": true
+    },
+    {
+      "check": "moving function count",
+      "pass": true
+    },
+    {
+      "check": "coordinate/marker partition",
+      "pass": true
+    },
+    {
+      "check": "candidate references exist",
+      "pass": true
+    },
+    {
+      "check": "movement function references exist",
+      "pass": true
+    },
+    {
+      "check": "function sites reconcile",
+      "pass": true
+    },
+    {
+      "check": "computed sites reconcile",
+      "pass": true
+    },
+    {
+      "check": "region transition references exist",
+      "pass": true
+    },
+    {
+      "check": "source XYZ ranges",
+      "pass": true
+    },
+    {
+      "check": "all directed transitions have treatment",
+      "pass": true
+    },
+    {
+      "check": "all movement sites have treatment",
+      "pass": true
+    },
+    {
+      "check": "specific computed semantics",
+      "pass": true
+    },
+    {
+      "check": "eight linked work packages",
+      "pass": true
+    },
+    {
+      "check": "no original/binary/private payload suffixes",
+      "pass": true
+    },
+    {
+      "check": "no prohibited raw snapshot/disassembly fields",
+      "pass": true
+    },
+    {
+      "check": "local Markdown links resolve",
+      "pass": true
+    }
+  ],
+  "broken_links": [],
+  "files_checked": 27
+}
