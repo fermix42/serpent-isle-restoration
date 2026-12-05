@@ -387,3 +387,19 @@ same functions. Repeated branch assignments remain separate. Together with four
 84E consumers,27 of47 computed authored/caller sites have expanded domains;20 still
 need expansion, and covered sites retain full-path/caller/structural gates.
 97 structural checks pass. No engine/game implementation or normal save/config edits.
+
+
+## Additional formation tables and Fawn counter correction
+
+Eight more computed sites have expanded records;36 added assignments/slots
+reproduce from original arrays.6B3's classifier table has five assignments, not
+one; three nine-entry formation tables retain paired index order. Computed totals:
+31domains/116records (49Map0,61Map1,6unresolved). Including four84E consumers,
+35of47 computed authored/caller sites now have expanded domains;12 still need it.
+
+Source inspection corrected the Fawn trial spacing description: counter increment2
+and Y multiplier2 give four tiles per loop iteration, not two. The original script
+is preserved; override text and source-verifier derivation are updated. Native
+party helper can return Avatar+8followers;7DC's eight slots and60C's extra appended
+Avatar therefore retain concrete size/index-domain gates. No party truncation or
+invented extra landing is proposed.99 structural checks pass; no implementation.

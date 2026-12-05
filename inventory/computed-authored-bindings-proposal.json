@@ -2,14 +2,14 @@
   "schema_version": 1,
   "scope": "Proposed bindings of reviewed authored computed subdomains; coverage limits apply per domain",
   "transition_matrix_semantic_sha256": "8bbc89f500e9e1d3896cc12eb7e3d64ade9a15cfc4dda6fdf1a826b50a58208b",
-  "domain_policy_semantic_sha256": "0d6e5138ff0d605db67872e9eda79e16f90dd283ab4105e2aa90cb2385d9eb60",
+  "domain_policy_semantic_sha256": "51245108562814661c7aedfa01515c81ef7586dd278ff45c945b0928e31041fc",
   "counts": {
-    "domains": 23,
-    "points": 80,
+    "domains": 31,
+    "points": 116,
     "proposed_maps": {
-      "0": 29,
+      "0": 49,
       "None": 6,
-      "1": 45
+      "1": 61
     }
   },
   "domains": [
@@ -1486,6 +1486,630 @@
             "map": 0,
             "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
             "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "437:18A",
+      "domain": "BRANCH_REVIEWED_IMMEDIATE_AUTHORED_LOCAL",
+      "coverage": "Fixed authored local10 assigned00E3/00E6; separate from the per-party trial staging formula.",
+      "destinations": [
+        {
+          "label": "assignment_0E3",
+          "xyz": [
+            932,
+            1783,
+            6
+          ],
+          "source_assignment_offset": "0E3",
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "6B3:309",
+      "domain": "BRANCH_REVIEWED_IMMEDIATE_AUTHORED_LOCAL",
+      "coverage": "All five immediate local16 classifier-selected assignments, including fallback/repeated coordinate. Preserve branch selection, Avatar fade/control/scene operations and default behavior.",
+      "destinations": [
+        {
+          "label": "assignment_282",
+          "xyz": [
+            17,
+            1486,
+            0
+          ],
+          "source_assignment_offset": "282",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-082-422"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "assignment_29B",
+          "xyz": [
+            175,
+            1387,
+            0
+          ],
+          "source_assignment_offset": "29B",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-082-422"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "assignment_2B4",
+          "xyz": [
+            139,
+            1113,
+            0
+          ],
+          "source_assignment_offset": "2B4",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-082-422"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "assignment_2CD",
+          "xyz": [
+            2899,
+            1123,
+            0
+          ],
+          "source_assignment_offset": "2CD",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-B22-412"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "assignment_2E6",
+          "xyz": [
+            17,
+            1486,
+            0
+          ],
+          "source_assignment_offset": "2E6",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-082-422"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "7B3:19D",
+      "domain": "BRANCH_REVIEWED_IMMEDIATE_AUTHORED_LOCAL",
+      "coverage": "Fixed local5 XYZ shared by four selected actors; original Z2 is retained.",
+      "destinations": [
+        {
+          "label": "assignment_173",
+          "xyz": [
+            1361,
+            2215,
+            2
+          ],
+          "source_assignment_offset": "173",
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "7DF:02E",
+      "domain": "BRANCH_REVIEWED_IMMEDIATE_AUTHORED_LOCAL",
+      "coverage": "Only early shape259 arm local0 assignment0024 feeds this itemref move. Other later local0 assignments belong to different dispatcher paths.",
+      "destinations": [
+        {
+          "label": "assignment_024",
+          "xyz": [
+            2569,
+            1370,
+            0
+          ],
+          "source_assignment_offset": "024",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-9EC-543"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "8CC:16B",
+      "domain": "BRANCH_REVIEWED_IMMEDIATE_AUTHORED_LOCAL",
+      "coverage": "Fixed local6 assignment015F/0162 in shape224 arm; other live captures in the function do not feed this movement branch.",
+      "destinations": [
+        {
+          "label": "assignment_15F",
+          "xyz": [
+            2439,
+            1527,
+            0
+          ],
+          "source_assignment_offset": "15F",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-995-5F3"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "400:729",
+      "domain": "AUTHORED_BASE_PLUS_NINE_PARALLEL_OFFSETS",
+      "coverage": "Immediate authored base plus nine parallel X/Y offsets. Earlier live captures do not supply this base. Preserve party/list construction, index ordering and out-of-range behavior; enumeration does not certify list length or later schedules/scenes.",
+      "source_array_locals": {
+        "base": 2,
+        "x_offsets": 19,
+        "y_offsets": 20
+      },
+      "destinations": [
+        {
+          "label": "authored_slot_1",
+          "xyz": [
+            2407,
+            1147,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_2",
+          "xyz": [
+            2406,
+            1147,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_3",
+          "xyz": [
+            2408,
+            1147,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_4",
+          "xyz": [
+            2407,
+            1148,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_5",
+          "xyz": [
+            2406,
+            1149,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_6",
+          "xyz": [
+            2408,
+            1149,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_7",
+          "xyz": [
+            2407,
+            1149,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_8",
+          "xyz": [
+            2406,
+            1148,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_9",
+          "xyz": [
+            2408,
+            1148,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "4CF:3BE",
+      "domain": "AUTHORED_BASE_PLUS_NINE_PARALLEL_OFFSETS",
+      "coverage": "Immediate authored base plus nine parallel X/Y offsets. Earlier live captures do not supply this base. Preserve party/list construction, index ordering and out-of-range behavior; enumeration does not certify list length or later schedules/scenes.",
+      "source_array_locals": {
+        "base": 12,
+        "x_offsets": 13,
+        "y_offsets": 14
+      },
+      "destinations": [
+        {
+          "label": "authored_slot_1",
+          "xyz": [
+            2407,
+            1147,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_2",
+          "xyz": [
+            2406,
+            1147,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_3",
+          "xyz": [
+            2408,
+            1147,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_4",
+          "xyz": [
+            2407,
+            1148,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_5",
+          "xyz": [
+            2406,
+            1149,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_6",
+          "xyz": [
+            2408,
+            1149,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_7",
+          "xyz": [
+            2407,
+            1149,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_8",
+          "xyz": [
+            2406,
+            1148,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_9",
+          "xyz": [
+            2408,
+            1148,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "60C:1A0",
+      "domain": "AUTHORED_BASE_PLUS_NINE_PARALLEL_OFFSETS",
+      "coverage": "Immediate authored base plus nine parallel X/Y offsets. Earlier live captures do not supply this base. Preserve party/list construction, index ordering and out-of-range behavior; enumeration does not certify list length or later schedules/scenes.",
+      "source_array_locals": {
+        "base": 3,
+        "x_offsets": 4,
+        "y_offsets": 5
+      },
+      "destinations": [
+        {
+          "label": "authored_slot_1",
+          "xyz": [
+            2727,
+            2802,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AA1-AE0"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_2",
+          "xyz": [
+            2726,
+            2802,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AA1-AE0"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_3",
+          "xyz": [
+            2728,
+            2802,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AA1-AE0"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_4",
+          "xyz": [
+            2727,
+            2803,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AA1-AE0"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_5",
+          "xyz": [
+            2726,
+            2804,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AA1-AE0"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_6",
+          "xyz": [
+            2728,
+            2804,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AA1-AE0"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_7",
+          "xyz": [
+            2727,
+            2804,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AA1-AE0"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_8",
+          "xyz": [
+            2726,
+            2803,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AA1-AE0"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "authored_slot_9",
+          "xyz": [
+            2728,
+            2803,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AA1-AE0"
+            ]
           },
           "conditional_aboveground_components": []
         }

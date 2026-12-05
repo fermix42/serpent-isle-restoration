@@ -153,7 +153,7 @@ def main():
  if (ROOT/'inventory/computed-authored-bindings-proposal.json').exists():
   cp=read('inventory/computed-authored-destination-domains.json');cb=read('inventory/computed-authored-bindings-proposal.json');domains={r['site']:r for r in cp['domains']};bound=cb['domains'];flat=[p for r in bound for p in r['destinations']]
   check('computed authored binding inputs match reviewed domain and transition policies',cp['source_sha256']==intrinsic['source_sha256'] and cb['domain_policy_semantic_sha256']==hashlib.sha256(json.dumps(cp,sort_keys=True,separators=(',',':')).encode()).hexdigest() and cb['transition_matrix_semantic_sha256']==hashlib.sha256(json.dumps(matrix,sort_keys=True,separators=(',',':')).encode()).hexdigest())
-  check('all80 computed authored points preserve reviewed source facts',len(bound)==len(domains)==23 and len(flat)==80 and all([{k:v for k,v in p.items() if k not in ('proposed_binding','conditional_aboveground_components')} for p in r['destinations']]==domains[r['site']]['destinations'] and r['coverage']==domains[r['site']]['coverage'] and r['approval']=='PENDING' for r in bound) and sum(p['proposed_binding']['map'] is None for p in flat)==6)
+  check('all116 computed authored points preserve reviewed source facts',len(bound)==len(domains)==31 and len(flat)==116 and all([{k:v for k,v in p.items() if k not in ('proposed_binding','conditional_aboveground_components')} for p in r['destinations']]==domains[r['site']]['destinations'] and r['coverage']==domains[r['site']]['coverage'] and r['approval']=='PENDING' for r in bound) and sum(p['proposed_binding']['map'] is None for p in flat)==6)
   table=read('validation/authored-7e0-table-20261205.json')
   check('7E0 table assignments independently match original source',table['pass'] and table['expected_assignments']==table['observed_assignments']==19 and table['source_sha256']==cp['source_sha256'] and table['domain_policy_semantic_sha256']==cb['domain_policy_semantic_sha256'])
  if (ROOT/'inventory/npc-placement-table.json').exists():
@@ -171,10 +171,15 @@ def main():
   check('exact reviewed surface anchors remain unique pending point assignments',len(point_maps)==sum(len(r['points_xyz']) for r in anchors)==38 and all(r['proposed_map']==0 and r['approval']=='PENDING' for r in anchors) and {r['npc'] for r in sr if r['proposed_binding']['map'] is None}=={2,237})
  if (ROOT/'inventory/computed-authored-bindings-proposal.json').exists():
   additional=table['additional_immediate_domains']
-  check('additional immediate computed domains match original assignments',len(additional)==18 and sum(r['assignments'] for r in additional)==51 and all(r['pass'] for r in additional) and {r['site'] for r in additional}>={'732:015','8CD:01D','8CE:01F','9B5:057','9B5:08A','9B5:127','9B5:14A','7DC:10A'})
+  check('additional immediate computed domains match original assignments',len(additional)==26 and sum(r['assignments'] for r in additional)==87 and all(r['pass'] for r in additional) and {r['site'] for r in additional}>={'732:015','8CD:01D','8CE:01F','9B5:057','9B5:08A','9B5:127','9B5:14A','7DC:10A'})
  if (ROOT/'inventory/computed-authored-bindings-proposal.json').exists():
   expected_new={'109:14F','207:159','60A:09D','60C:20B','6D7:0FF','6D9:153','6DC:309','6DB:1A9','887:11B','92A:171'}
   check('ten more computed assignment domains preserve source coverage',expected_new<={r['site'] for r in additional} and sum(r['assignments'] for r in additional if r['site'] in expected_new)==36 and next(r for r in cb['domains'] if r['site']=='6D7:0FF')['destinations'][0]['proposed_binding']['map'] is None)
+ if (ROOT/'inventory/computed-authored-bindings-proposal.json').exists():
+  newer={'437:18A','6B3:309','7B3:19D','7DF:02E','8CC:16B','400:729','4CF:3BE','60C:1A0'}
+  check('eight further authored domains preserve source table and slot coverage',newer<={r['site'] for r in additional} and sum(r['assignments'] for r in additional if r['site'] in newer)==36)
+  derivation=table['trial_counter_derivation']
+  check('Fawn trial counter spacing derives from original source',derivation['site']=='437:155' and derivation['source_pattern_pass'] and derivation['counter_step']*derivation['y_counter_multiplier']==derivation['y_step_per_iteration']==4 and '1777+4*k' in overrides['437:155']['basis'])
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]

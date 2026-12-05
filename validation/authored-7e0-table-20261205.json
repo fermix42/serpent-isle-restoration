@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "scope": "7E0 local5 table plus eighteen additional immediate-array domains; not branch/index feasibility or final map binding",
+  "scope": "7E0 local5 table plus26 additional immediate-array domains; not branch/index feasibility or final map binding",
   "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
-  "domain_policy_semantic_sha256": "0d6e5138ff0d605db67872e9eda79e16f90dd283ab4105e2aa90cb2385d9eb60",
+  "domain_policy_semantic_sha256": "51245108562814661c7aedfa01515c81ef7586dd278ff45c945b0928e31041fc",
   "expected_assignments": 19,
   "observed_assignments": 19,
   "additional_immediate_domains": [
@@ -92,11 +92,59 @@
       "assignments": 14
     },
     {
+      "site": "437:18A",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "6B3:309",
+      "pass": true,
+      "assignments": 5
+    },
+    {
+      "site": "7B3:19D",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "7DF:02E",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "8CC:16B",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "400:729",
+      "pass": true,
+      "assignments": 9
+    },
+    {
+      "site": "4CF:3BE",
+      "pass": true,
+      "assignments": 9
+    },
+    {
+      "site": "60C:1A0",
+      "pass": true,
+      "assignments": 9
+    },
+    {
       "site": "7DC:10A",
       "pass": true,
       "assignments": 8
     }
   ],
+  "trial_counter_derivation": {
+    "site": "437:155",
+    "initial_counter": 0,
+    "counter_step": 2,
+    "y_counter_multiplier": 2,
+    "y_step_per_iteration": 4,
+    "source_pattern_pass": true
+  },
   "pass": true,
   "other_domains": "625/8BF/8FA/7DF remain manual source reviews; immediate arrays do not prove branch or index feasibility"
 }

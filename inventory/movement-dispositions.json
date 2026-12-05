@@ -1330,7 +1330,7 @@
       "destination_kind": "COMPUTED",
       "destination_xyz": null,
       "rule": "AUTHORED_COORDINATES",
-      "basis": "Fawn trial remaining-party staging uses937,1777+2*i,6; selected prisoner removal is distinct. Assign the trial staging region's map, subject to aboveground footprint policy.",
+      "basis": "Fawn trial remaining-party staging uses937,1777+2*c,6 where local11 counter c starts0 and increases2 per iteration: Y=1777+4*k for zero-based loop ordinal k. Selected prisoner removal is distinct. Assign trial staging region map subject to aboveground footprint policy; preserve original loop and counter.",
       "status": "CORRECTION_DOMAIN_SPECIFIED; FINAL_SPATIAL_SELECTOR_ASSIGNMENT_PENDING",
       "implementation": "WP5 restoration usecode/data transformation; no game implementation in this ledger",
       "validation": "Rule-specific checks in inventory/movement-correction-rules.json",

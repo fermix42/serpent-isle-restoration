@@ -245,3 +245,35 @@ Current totals:23 explicit computed domains,80 assignment/base records
 computed authored/caller sites have expanded records. Twenty still need expansion.
 This is coverage accounting, not27 closed travel paths; all earlier offset,
 caller, selector, saved-return and final structural gates remain applicable.
+
+
+## Remaining formation tables and corrected trial counter
+
+Eight more computed sites have expanded domains:437:18A,6B3:309,7B3:19D,
+7DF:02E,8CC:16B and the nine paired-offset slots at400:729,4CF:3BE,60C:1A0.
+All36 added assignment/slot records reproduce from original immediate arrays.
+6B3:309 has five classifier-selected assignments, including repeated/fallback
+values, rather than a single destination.7DF:02E uses only the early shape259
+branch assignment; the verifier explicitly excludes later dispatcher assignments.
+
+Current computed totals are31 domains/116 records:49Map0,61Map1,6unresolved.
+With four84E consumers,35 of47 authored/caller computed sites have expanded
+records. Twelve still need expansion; covered domains retain all earlier gates.
+
+The Fawn trial counter description is corrected transparently: local11 starts0,
+increments2 each iteration, and is multiplied by2 in the Y expression. Thus
+437:155 uses937,1777+4*k,6 for zero-based loop ordinal k. The earlier shorthand
+1777+2*i did not distinguish the counter from the ordinal and must not be used
+as a two-tile spacing recipe. Original scripts are unchanged; the source verifier
+checks the initialization, multiplier and increment pattern.437:18A separately
+uses the fixed932,1783,6 destination.
+
+`party.h` allows8 follower slots; `Usecode_internal::get_party` prepends Avatar,
+and both get_party_list/get_party_list2 use that helper. Thus a native returned
+list can contain9 actors. The eight-entry7DC staging table is not automatically
+safe for every supported party size.60C additionally appends Avatar to its returned
+party array before indexing nine slots: duplicate entries and a possible tenth
+index need explicit scene-domain review. Do not redraw, clamp, drop an actor or
+invent an extra landing under the guise of map qualification.400/4CF helper-built
+lists also need their own size/identity review. These source-confirmed limits are
+separate from the correct enumeration of the authored slots.

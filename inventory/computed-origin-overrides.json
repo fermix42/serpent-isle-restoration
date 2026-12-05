@@ -46,7 +46,7 @@
     },
     "437:155": {
       "rule": "AUTHORED_COORDINATES",
-      "basis": "Fawn trial remaining-party staging uses937,1777+2*i,6; selected prisoner removal is distinct. Assign the trial staging region's map, subject to aboveground footprint policy."
+      "basis": "Fawn trial remaining-party staging uses937,1777+2*c,6 where local11 counter c starts0 and increases2 per iteration: Y=1777+4*k for zero-based loop ordinal k. Selected prisoner removal is distinct. Assign trial staging region map subject to aboveground footprint policy; preserve original loop and counter."
     },
     "437:18A": {
       "rule": "AUTHORED_COORDINATES",
