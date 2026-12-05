@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Two proposed Monitor entrance planes have32 original native collar arrivals and low-layer recipes for1126 roots/17 descendants; roof/terrain closure remains pending. All263 movement domains are specified;205 geographic/caller bindings and full partition/transition closure remain.",
+  "snapshot": "All1391 larger-component scope recommendations are explicit;58 upper-layer exceptions have grouped treatments, including actual-site upper architecture retained Map0. Barge reader corrected for27 world members. Native coverage crosswalk, roof/context state policy,322-transition matrix and205 authored/caller bindings remain.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -141,8 +141,8 @@
       "WP2",
       "WP3"
     ],
-    "result": "Two concrete entrance-plane proposals;32 original collar arrivals; typed1065 barrier candidates;581 schedule rows reconciled; no game implementation.",
-    "evidence": "docs/MONITOR_SECTOR_BOUNDARIES.md"
+    "result": "Global component/root/lift batch; explicit1391 recommendations,58 upper exceptions and bounded barge semantic correction. No game implementation.",
+    "evidence": "docs/GLOBAL_PARTITION_LAYERS.md"
   },
   "publication_policy": {
     "project": "public open-source community project",
@@ -227,7 +227,7 @@
       "approved": 0,
       "final_region_selectors_pending": 34
     },
-    "latest_validation": "validation/cut-collars-20261205.json",
+    "latest_validation": "validation/barge-member-correction-20261205.json",
     "aboveground_policy": {
       "actual_geographic_sites": "RETAIN_MAP0",
       "elevation_alone_justifies_migration": false,
@@ -302,6 +302,45 @@
       "load_corrections": 13,
       "hatch_coordinate_rules": 8,
       "implementation": "NOT_STARTED"
+    },
+    "global_component_scope": {
+      "path": "inventory/component-ownership-proposal.json",
+      "components": 1391,
+      "proposed_map0": 113,
+      "proposed_map1": 1278,
+      "conditional_aboveground": 20,
+      "approved": 0
+    },
+    "global_layer_audit": {
+      "path": "inventory/partition-layer-audit.json",
+      "world_roots": 292817,
+      "true_contained_descendants": 3331,
+      "low_map1_candidates": 98124,
+      "tiny_map0_context": 1996,
+      "tiny_map1_context": 5324,
+      "tiny_unseeded": 574,
+      "tiny_unseeded_fixed_anchor_hits": 0,
+      "fixed_anchors_checked": 1737,
+      "low_mixed_domain_roots": 1,
+      "low_roots_crossing_lift5": 663
+    },
+    "upper_layer_proposals": {
+      "path": "inventory/root-layer-rules-proposal.json",
+      "upper_below_stored_roof": 6140,
+      "upper_exceptions": 58,
+      "upper_exception_map0": 6,
+      "upper_exception_scene_map1": 45,
+      "upper_exception_context_copy_pending": 7,
+      "barge_assemblies": 5,
+      "barge_listed_world_members": 27,
+      "barge_correction": "validation/barge-member-correction-20261205.json"
+    },
+    "native_coverage_comparison": {
+      "path": "validation/native-roof-xy-comparison-20261205.json",
+      "removed_cells": 1027,
+      "added_cells": 28,
+      "fixed_anchor_membership_changes": 0,
+      "crosswalk_complete": false
     }
   },
   "research_artifacts": {

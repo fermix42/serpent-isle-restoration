@@ -2,7 +2,7 @@
   "scope": "Proposed structural XY/root closure, not implementation or native geometry certification",
   "cut_definitions_semantic_sha256": "74156003aa2b72eca2514c2929912c0926994d387016803dd4b29e85d5ff65d3",
   "source_sha256": {
-    "records": "4506a9349c0f63c91db5c0b5ef0cbafff59d6da4ca115997ed40acc7a7998ba7",
+    "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
     "inventory": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
     "cuts": "4d262af3486466f307340baf49aaf10d943a84378f84dc3983668df33c747962"
   },

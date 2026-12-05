@@ -1,0 +1,120 @@
+# Global component and layer proposals
+
+WP2/WP3 batch design evidence. These are explicit recommendations and repeatable
+selection rules, not approved complete3D cuts. No world conversion is implemented.
+
+## Component scope
+
+[component-ownership-proposal.json](../inventory/component-ownership-proposal.json)
+makes the existing scope recommendations explicit for all1391 larger components:
+113 Map0 and1278 Map1. It preserves all197 residual decisions and the established
+surface exceptions rather than silently treating review rectangles as cuts.
+Twenty known aboveground recommendations remain conditional on detached-footprint
+eligibility. Original component IDs are retained; they are not canonical room names.
+
+The [global contact/layer audit](../inventory/partition-layer-audit.json) assigns
+1996 tiny components to Map0 context and5324 to Map1 context through shared low-root
+footprint/perimeter contacts. There are no mixed-owner tiny groups under the
+current numeric recommendations.574 tiny components,635 floor cells, have no
+larger-component seed. Recommend preserving their Map0 scope unless positive
+evidence establishes migration. None contains any of1737 recorded fixed anchors:
+all initial NPCs, schedules, teleport sources/destinations, initial marker matches
+and literal movements. This does not prove unreachability or cover every computed
+or later-created destination. No original geometry is deleted by this research.
+
+## Root and upper-layer rules
+
+The audit identifies98124 low roots with proposed Map1 ownership after explicit
+barge-assembly assignments; the general case uses unambiguous floor contact.
+It finds one low mixed-domain root: solid terrain cavern piece
+`TERRAIN:2B983E`, between retained low-evidence C-04C-370 and the authored T-055
+cave C-049-372. The proposed resolution preserves the original Map0 terrain
+instance and includes required wall context on Map1. This is a specified static
+terrain/context case, not permission to duplicate interactive objects.
+
+663 low-root candidates extend above lift5 under raw-TFA height metadata, often
+fire, lamps, trees, bridges or pillars. The proposed rule preserves an indivisible
+root and its descendants with its base/scene owner; it never slices a record at
+lift5. Surface structures and any shared logical state still require their own
+disposition. Height crossing alone neither creates another identity nor proves a
+whole region should move.
+
+[Stored-roof analysis](../inventory/upper-layer-audit.json) classifies6198
+non-mountain upper roots contacting Map1 candidate floors.6140 have a mountain
+roof strictly above the anchor, including89 affected by conditional aboveground
+component recommendations. Their source stored ceilings range above5, so a global
+0..4-only migration would lose genuine upper interior geometry. Stored roof Z is
+not native SI dungeon ceiling: native setup forces ceiling5. This audit uses
+source-derived XY coverage with base original TFA, not a native collision snapshot.
+
+The remaining58 roots have [explicit grouped proposals](../inventory/root-layer-rules-proposal.json):
+
+|Group|Roots|Recommendation|
+|---|---:|---|
+|Actual-site memorial superstructure|6|Keep floor5, walls6 and slate roofs11 on Map0 above the moved cave.|
+|Lorthondo scene raised body/fire props|42|Keep with the Map1 scene; do not mistake raised props for a separate aboveground building.|
+|Cavern/garden door frames|2|Keep single original decorative roots with the Map1 scene.|
+|Cave-edge light|1|Keep the whole original light with its Map1 context.|
+|Mountain-side context|7|Propose retained Map0 scenery plus required Map1 context, subject to mutation/reference disposition.|
+
+Lorthondo association is source-based:7DF quality8 calls8D0;8D0 requires its item
+at2495,1770,0 and operates on the local markers and unique NPC163 Lorthondo, with
+replacement creation and delayed work. The42 raised props share that allocation.
+Their physical height alone is not evidence of an actual-site upper building.
+This recommendation preserves the scene as a whole; visual/campaign fidelity is
+still a converted-candidate gate, not a claimed original quest playthrough.
+
+All seven elevated original type7 sources that contact these Map1 floor domains
+have stored roofs above them: T-015,027,033,072,152,153,209. Their original lifts
+11/5/5/5/6/5/5 must be retained. This classifies their layer evidence, not every
+transition endpoint or natural quest access.
+
+Four mountain roofs are initial IREG records rather than IFIX. They retain one
+mutable scene identity each; do not duplicate them as immutable scenery. Native
+dungeon setup occurs before IREG loading. The40650 IFIX roof records likewise
+must not be presumed immune to scripts merely because they are IFIX. Roof/context
+copies require an explicit mutation/query policy before conversion-ready status.
+
+The [barge semantic correction](../validation/barge-member-correction-20261205.json)
+also distinguishes listed barge members from container inventory. Native
+`Barge_object::add` returnsfalse so members are inserted into world chunks, with
+their original world coordinates. The earlier research reader wrongly treated27
+such records as container descendants. Current counts are292817 world roots and
+3331 true contained descendants; all296148 records/identities are retained. Five
+barge roots and27 listed world members form32 explicitly owned assembly roots:
+the Spinebreaker platform/lever assembly is proposed Map1, and four surface
+assemblies remain Map0. Mobile assemblies do not seed static tiny-fragment
+inheritance. Preserve attachment grouping and native gather/movement separately
+from container closure; do not serialize world members as inventory coordinates.
+The old fixtures/history remain retained. All322 teleport records,93 keys,
+Monitor root selectors and the historical floor/component reproduction are
+unchanged by this correction. No engine/asset repair was made.
+
+## Historical versus source-derived native roof coverage
+
+The [comparison](../validation/native-roof-xy-comparison-20261205.json) uses native
+IFIX-time mountain XY rules with the same historical blocker heuristic. It is not
+a replacement3D pathfinder. Compared with the1139856-cell historical stencil it
+removes1027 cells and adds28, yielding1138857 cells and9295 connected components.
+Only four historical IDs lose cells: C-020-370 loses1024, and three one-cell
+fragments C-B0B-594/598/59C disappear from this alternative stencil. None of the
+1737 fixed anchors changes membership. Initial IREG roofs are excluded from this
+setup-phase coverage; their inclusion as stored geometry does not change this
+particular final stencil.
+
+Keep the historical9285 IDs/evidence intact. Before conversion, reconcile this
+small coverage delta with exact region selectors and structural closure; do not
+renumber the inventory or treat the old stencil as native collision. The batch
+root/contact counts above deliberately reference the historical stencil, so their
+scope remains reproducible while that crosswalk is completed.
+
+## Remaining engineering closure
+
+Apply the native-coverage crosswalk, finish non-roofed special-allocation selectors
+and roof/context state handling, then bind all322 directed transitions and the205
+remaining authored/caller movement bindings to the final proposed definitions.
+Actual-site aboveground retention overrides a blanket dungeon-map recommendation.
+Twenty conditional aboveground component proposals and other consequential scene/
+continuous-cut choices remain for the single consolidated owner review. These
+artifacts reduce individual room inspection; they do not approve M1 or authorize
+ocean restoration, sailing or game implementation.

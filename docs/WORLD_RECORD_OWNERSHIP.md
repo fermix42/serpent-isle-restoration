@@ -6,13 +6,21 @@ initial IREG and optional terrain RLE instances. Contained descendants retain
 their root identities; their gump coordinates are never world coordinates.
 NPC.DAT identities and special barge dimensions remain separate inputs.
 
-Original inputs yield108386 IFIX/IREG records and105028 roots:71986 IFIX,
-36400 IREG, including3358 contained descendants. Terrain adds187762 RLE instances:
-296148 total records and292790 roots. All322 indexed type7 source identities,
+Original inputs yield108386 IFIX/IREG records and105055 roots:71986 IFIX,
+36400 IREG, including3331 true contained descendants. Terrain adds187762 RLE instances:
+296148 total records and292817 roots. All322 indexed type7 source identities,
 XYZ and qualities reconcile; all93 keys are present. Complete decoded records
 remain local. IREG byte offsets exclude the13-byte INITGAME member name. Terrain
 IDs identify unique world tile instances, separately from shared template offsets.
 A partition must assign root closures and distinguish shared terrain instances.
+
+These root/descendant totals correct the earlier292790/3358 report:27 listed
+barge members were incorrectly treated as contained items. Native barge insertion
+keeps them in world chunks; the reader now records world XYZ and a separate
+barge attachment relation. See the [bounded correction audit](../validation/barge-member-correction-20261205.json).
+Original record IDs/counts, accepted floor/Monitor selector evidence and prior
+fixtures/history are preserved. Barge ownership needs assembly closure as well as
+ordinary container closure; barge dimensions come from their dedicated records.
 
 ## Exact historical stencil reproduction
 

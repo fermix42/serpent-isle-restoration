@@ -1,0 +1,1605 @@
+{
+  "scope": "Stored-height evidence for upper roots contacting proposed Map1 floors; native XY coverage, not native ceiling or reachability",
+  "native_si_dungeon_ceiling": 5,
+  "roof_records": 40654,
+  "input_sha256": {
+    "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+    "contacts": "6715a582661c7561178992588aa06e00f4803e7baccf4de1a3da1e68157a2981",
+    "tfa": "36df7ba7cae42ef9fb1f75ddc0636ecdde445a4273f32875de1edccfc839036a"
+  },
+  "counts": {
+    "ANCHOR_BELOW_STORED_ROOF": 6140,
+    "NO_MOUNTAIN_ROOF_AT_ANCHOR": 16,
+    "ANCHOR_AT_OR_ABOVE_STORED_ROOF": 42
+  },
+  "conditional_counts": {
+    "ANCHOR_BELOW_STORED_ROOF": 89
+  },
+  "type7_sources": [
+    {
+      "root_id": "u7ireg09:00108B",
+      "classification": "ANCHOR_BELOW_STORED_ROOF",
+      "stored_roof_lifts_at_anchor": [
+        15
+      ],
+      "footprint_cells_below_stored_roof": 1,
+      "footprint_cell_count": 1,
+      "component_ids": [
+        "C-931-0D1"
+      ],
+      "status": "LAYER_EVIDENCE_ONLY; NOT_MAP_ASSIGNMENT",
+      "source_xyz": [
+        2380,
+        221,
+        11
+      ]
+    },
+    {
+      "root_id": "u7ireg0b:000362",
+      "classification": "ANCHOR_BELOW_STORED_ROOF",
+      "stored_roof_lifts_at_anchor": [
+        10
+      ],
+      "footprint_cells_below_stored_roof": 1,
+      "footprint_cell_count": 1,
+      "component_ids": [
+        "C-B81-060"
+      ],
+      "status": "LAYER_EVIDENCE_ONLY; NOT_MAP_ASSIGNMENT",
+      "source_xyz": [
+        2948,
+        103,
+        5
+      ]
+    },
+    {
+      "root_id": "u7ireg0b:000A29",
+      "classification": "ANCHOR_BELOW_STORED_ROOF",
+      "stored_roof_lifts_at_anchor": [
+        12
+      ],
+      "footprint_cells_below_stored_roof": 1,
+      "footprint_cell_count": 1,
+      "component_ids": [
+        "C-BD5-0E6"
+      ],
+      "status": "LAYER_EVIDENCE_ONLY; NOT_MAP_ASSIGNMENT",
+      "source_xyz": [
+        3030,
+        232,
+        5
+      ]
+    },
+    {
+      "root_id": "u7ireg26:000864",
+      "classification": "ANCHOR_BELOW_STORED_ROOF",
+      "stored_roof_lifts_at_anchor": [
+        9
+      ],
+      "footprint_cells_below_stored_roof": 1,
+      "footprint_cell_count": 1,
+      "component_ids": [
+        "C-2DC-394"
+      ],
+      "status": "LAYER_EVIDENCE_ONLY; NOT_MAP_ASSIGNMENT",
+      "source_xyz": [
+        759,
+        935,
+        5
+      ]
+    },
+    {
+      "root_id": "u7ireg51:000084",
+      "classification": "ANCHOR_BELOW_STORED_ROOF",
+      "stored_roof_lifts_at_anchor": [
+        9
+      ],
+      "footprint_cells_below_stored_roof": 1,
+      "footprint_cell_count": 1,
+      "component_ids": [
+        "C-A16-603"
+      ],
+      "status": "LAYER_EVIDENCE_ONLY; NOT_MAP_ASSIGNMENT",
+      "source_xyz": [
+        2534,
+        1575,
+        6
+      ]
+    },
+    {
+      "root_id": "u7ireg51:000091",
+      "classification": "ANCHOR_BELOW_STORED_ROOF",
+      "stored_roof_lifts_at_anchor": [
+        9
+      ],
+      "footprint_cells_below_stored_roof": 1,
+      "footprint_cell_count": 1,
+      "component_ids": [
+        "C-A16-603"
+      ],
+      "status": "LAYER_EVIDENCE_ONLY; NOT_MAP_ASSIGNMENT",
+      "source_xyz": [
+        2534,
+        1575,
+        5
+      ]
+    },
+    {
+      "root_id": "u7ireg6b:000A17",
+      "classification": "ANCHOR_BELOW_STORED_ROOF",
+      "stored_roof_lifts_at_anchor": [
+        10
+      ],
+      "footprint_cells_below_stored_roof": 1,
+      "footprint_cell_count": 1,
+      "component_ids": [
+        "C-B44-814"
+      ],
+      "status": "LAYER_EVIDENCE_ONLY; NOT_MAP_ASSIGNMENT",
+      "source_xyz": [
+        2871,
+        2215,
+        5
+      ]
+    }
+  ],
+  "limitations": [
+    "Stored roof lift is not native SI ceiling5",
+    "Includes four initial IREG mountain roofs as stored geometry; native IFIX-time setup does not certify their later mutation/loading behavior",
+    "Base original TFA and known SI mountain metadata assumed; native supplemental/patch changes require reconciliation"
+  ],
+  "shape_counts": {
+    "ANCHOR_BELOW_STORED_ROOF": [
+      {
+        "shape": 463,
+        "name": "floor",
+        "count": 1924
+      },
+      {
+        "shape": 1014,
+        "name": "floor",
+        "count": 474
+      },
+      {
+        "shape": 218,
+        "name": "wall",
+        "count": 345
+      },
+      {
+        "shape": 748,
+        "name": "wall",
+        "count": 320
+      },
+      {
+        "shape": 774,
+        "name": "wall",
+        "count": 295
+      },
+      {
+        "shape": 420,
+        "name": "fence",
+        "count": 223
+      },
+      {
+        "shape": 826,
+        "name": "wall",
+        "count": 216
+      },
+      {
+        "shape": 388,
+        "name": "floor",
+        "count": 202
+      },
+      {
+        "shape": 782,
+        "name": "wall",
+        "count": 140
+      },
+      {
+        "shape": 962,
+        "name": "slate roof",
+        "count": 135
+      },
+      {
+        "shape": 871,
+        "name": "wall",
+        "count": 116
+      },
+      {
+        "shape": 513,
+        "name": "floor",
+        "count": 113
+      },
+      {
+        "shape": 269,
+        "name": "carpet",
+        "count": 97
+      },
+      {
+        "shape": 738,
+        "name": "wall",
+        "count": 72
+      },
+      {
+        "shape": 765,
+        "name": "wall",
+        "count": 65
+      },
+      {
+        "shape": 869,
+        "name": "wall",
+        "count": 64
+      },
+      {
+        "shape": 746,
+        "name": "pillar",
+        "count": 60
+      },
+      {
+        "shape": 770,
+        "name": "wall",
+        "count": 59
+      },
+      {
+        "shape": 687,
+        "name": "pillar",
+        "count": 58
+      },
+      {
+        "shape": 294,
+        "name": "carpet",
+        "count": 57
+      },
+      {
+        "shape": 353,
+        "name": "wall",
+        "count": 54
+      },
+      {
+        "shape": 368,
+        "name": "floor",
+        "count": 49
+      },
+      {
+        "shape": 411,
+        "name": "wall",
+        "count": 43
+      },
+      {
+        "shape": 965,
+        "name": "glowing sphere",
+        "count": 41
+      },
+      {
+        "shape": 896,
+        "name": "crenellations",
+        "count": 32
+      },
+      {
+        "shape": 1016,
+        "name": "floor",
+        "count": 32
+      },
+      {
+        "shape": 292,
+        "name": "seat",
+        "count": 32
+      },
+      {
+        "shape": 879,
+        "name": "wall",
+        "count": 31
+      },
+      {
+        "shape": 963,
+        "name": "slate roof",
+        "count": 29
+      },
+      {
+        "shape": 441,
+        "name": "floor",
+        "count": 27
+      },
+      {
+        "shape": 901,
+        "name": "crenellations",
+        "count": 27
+      },
+      {
+        "shape": 769,
+        "name": "wall",
+        "count": 27
+      },
+      {
+        "shape": 369,
+        "name": "floor",
+        "count": 26
+      },
+      {
+        "shape": 155,
+        "name": "door frame",
+        "count": 26
+      },
+      {
+        "shape": 910,
+        "name": "wall",
+        "count": 25
+      },
+      {
+        "shape": 538,
+        "name": "fence",
+        "count": 25
+      },
+      {
+        "shape": 909,
+        "name": "wall",
+        "count": 22
+      },
+      {
+        "shape": 678,
+        "name": "curtain",
+        "count": 22
+      },
+      {
+        "shape": 607,
+        "name": "path",
+        "count": 22
+      },
+      {
+        "shape": 378,
+        "name": "fence",
+        "count": 19
+      },
+      {
+        "shape": 854,
+        "name": "statue",
+        "count": 18
+      },
+      {
+        "shape": 275,
+        "name": "Egg",
+        "count": 18
+      },
+      {
+        "shape": 365,
+        "name": "wall",
+        "count": 17
+      },
+      {
+        "shape": 170,
+        "name": "wood roof",
+        "count": 16
+      },
+      {
+        "shape": 657,
+        "name": "curtain",
+        "count": 16
+      },
+      {
+        "shape": 158,
+        "name": "wall",
+        "count": 15
+      },
+      {
+        "shape": 878,
+        "name": "crenellations",
+        "count": 14
+      },
+      {
+        "shape": 841,
+        "name": "glass wall",
+        "count": 14
+      },
+      {
+        "shape": 376,
+        "name": "door",
+        "count": 13
+      },
+      {
+        "shape": 849,
+        "name": "tapestry",
+        "count": 13
+      },
+      {
+        "shape": 370,
+        "name": "floor",
+        "count": 11
+      },
+      {
+        "shape": 956,
+        "name": "wood roof",
+        "count": 11
+      },
+      {
+        "shape": 246,
+        "name": "door",
+        "count": 11
+      },
+      {
+        "shape": 1011,
+        "name": "bed ",
+        "count": 10
+      },
+      {
+        "shape": 847,
+        "name": "table ",
+        "count": 10
+      },
+      {
+        "shape": 289,
+        "name": "fire",
+        "count": 10
+      },
+      {
+        "shape": 157,
+        "name": "door frame",
+        "count": 10
+      },
+      {
+        "shape": 366,
+        "name": "wall",
+        "count": 9
+      },
+      {
+        "shape": 223,
+        "name": "broken roof",
+        "count": 9
+      },
+      {
+        "shape": 852,
+        "name": "crenellations",
+        "count": 9
+      },
+      {
+        "shape": 851,
+        "name": "cloth",
+        "count": 9
+      },
+      {
+        "shape": 785,
+        "name": "pillar",
+        "count": 8
+      },
+      {
+        "shape": 997,
+        "name": "spent light source",
+        "count": 8
+      },
+      {
+        "shape": 675,
+        "name": "desk item",
+        "count": 8
+      },
+      {
+        "shape": 516,
+        "name": "door",
+        "count": 8
+      },
+      {
+        "shape": 270,
+        "name": "door",
+        "count": 8
+      },
+      {
+        "shape": 904,
+        "name": "wall",
+        "count": 7
+      },
+      {
+        "shape": 899,
+        "name": "wall",
+        "count": 7
+      },
+      {
+        "shape": 696,
+        "name": "bed ",
+        "count": 7
+      },
+      {
+        "shape": 201,
+        "name": "debris",
+        "count": 7
+      },
+      {
+        "shape": 202,
+        "name": "debris",
+        "count": 7
+      },
+      {
+        "shape": 833,
+        "name": "glass wall",
+        "count": 6
+      },
+      {
+        "shape": 633,
+        "name": "table",
+        "count": 6
+      },
+      {
+        "shape": 971,
+        "name": "table",
+        "count": 6
+      },
+      {
+        "shape": 300,
+        "name": "cooking utensil",
+        "count": 6
+      },
+      {
+        "shape": 380,
+        "name": "Wall of Lights",
+        "count": 6
+      },
+      {
+        "shape": 435,
+        "name": "lit sconce",
+        "count": 6
+      },
+      {
+        "shape": 174,
+        "name": "wood roof",
+        "count": 5
+      },
+      {
+        "shape": 667,
+        "name": "cobwebs",
+        "count": 5
+      },
+      {
+        "shape": 293,
+        "name": "tapestry",
+        "count": 5
+      },
+      {
+        "shape": 890,
+        "name": "table",
+        "count": 5
+      },
+      {
+        "shape": 406,
+        "name": "nightstand",
+        "count": 5
+      },
+      {
+        "shape": 959,
+        "name": "mountain",
+        "count": 4
+      },
+      {
+        "shape": 903,
+        "name": "crenellations",
+        "count": 4
+      },
+      {
+        "shape": 873,
+        "name": "chair",
+        "count": 4
+      },
+      {
+        "shape": 473,
+        "name": "Wall of Lights",
+        "count": 4
+      },
+      {
+        "shape": 992,
+        "name": "burning urn",
+        "count": 4
+      },
+      {
+        "shape": 385,
+        "name": "stairs",
+        "count": 3
+      },
+      {
+        "shape": 698,
+        "name": "shears",
+        "count": 3
+      },
+      {
+        "shape": 616,
+        "name": "bottle",
+        "count": 3
+      },
+      {
+        "shape": 827,
+        "name": "bandage",
+        "count": 3
+      },
+      {
+        "shape": 654,
+        "name": "spindle of thread",
+        "count": 3
+      },
+      {
+        "shape": 889,
+        "name": "lamp post",
+        "count": 3
+      },
+      {
+        "shape": 931,
+        "name": "mountain",
+        "count": 2
+      },
+      {
+        "shape": 829,
+        "name": "floor",
+        "count": 2
+      },
+      {
+        "shape": 220,
+        "name": "wall",
+        "count": 2
+      },
+      {
+        "shape": 166,
+        "name": "slate roof",
+        "count": 2
+      },
+      {
+        "shape": 868,
+        "name": "wall mount",
+        "count": 2
+      },
+      {
+        "shape": 291,
+        "name": "shutters",
+        "count": 2
+      },
+      {
+        "shape": 848,
+        "name": "mirror",
+        "count": 2
+      },
+      {
+        "shape": 282,
+        "name": "painting",
+        "count": 2
+      },
+      {
+        "shape": 1002,
+        "name": "table",
+        "count": 2
+      },
+      {
+        "shape": 261,
+        "name": "loom",
+        "count": 2
+      },
+      {
+        "shape": 544,
+        "name": "broken column",
+        "count": 2
+      },
+      {
+        "shape": 471,
+        "name": "door",
+        "count": 2
+      },
+      {
+        "shape": 225,
+        "name": "door",
+        "count": 2
+      },
+      {
+        "shape": 222,
+        "name": "pennant",
+        "count": 2
+      },
+      {
+        "shape": 276,
+        "name": "crossbeam",
+        "count": 2
+      },
+      {
+        "shape": 595,
+        "name": "torch",
+        "count": 2
+      },
+      {
+        "shape": 718,
+        "name": "pedestal",
+        "count": 1
+      },
+      {
+        "shape": 164,
+        "name": "slate roof",
+        "count": 1
+      },
+      {
+        "shape": 982,
+        "name": "chimney",
+        "count": 1
+      },
+      {
+        "shape": 522,
+        "name": "locked chest",
+        "count": 1
+      },
+      {
+        "shape": 679,
+        "name": "drawers",
+        "count": 1
+      },
+      {
+        "shape": 290,
+        "name": "shutters",
+        "count": 1
+      },
+      {
+        "shape": 821,
+        "name": "painting",
+        "count": 1
+      },
+      {
+        "shape": 681,
+        "name": "jar",
+        "count": 1
+      },
+      {
+        "shape": 283,
+        "name": "desk",
+        "count": 1
+      },
+      {
+        "shape": 974,
+        "name": "stairs",
+        "count": 1
+      },
+      {
+        "shape": 973,
+        "name": "stairs",
+        "count": 1
+      },
+      {
+        "shape": 387,
+        "name": "stairs",
+        "count": 1
+      },
+      {
+        "shape": 386,
+        "name": "stairs",
+        "count": 1
+      },
+      {
+        "shape": 1004,
+        "name": "helm",
+        "count": 1
+      },
+      {
+        "shape": 707,
+        "name": "scroll",
+        "count": 1
+      },
+      {
+        "shape": 407,
+        "name": "desk",
+        "count": 1
+      },
+      {
+        "shape": 994,
+        "name": "tongs",
+        "count": 1
+      },
+      {
+        "shape": 819,
+        "name": "barrel",
+        "count": 1
+      },
+      {
+        "shape": 648,
+        "name": "sleeping powder",
+        "count": 1
+      },
+      {
+        "shape": 340,
+        "name": "/potion//s",
+        "count": 1
+      },
+      {
+        "shape": 709,
+        "name": "plaque",
+        "count": 1
+      },
+      {
+        "shape": 243,
+        "name": "coffin",
+        "count": 1
+      },
+      {
+        "shape": 641,
+        "name": "/key//s",
+        "count": 1
+      },
+      {
+        "shape": 416,
+        "name": "drawers",
+        "count": 1
+      },
+      {
+        "shape": 1000,
+        "name": "table",
+        "count": 1
+      }
+    ],
+    "NO_MOUNTAIN_ROOF_AT_ANCHOR": [
+      {
+        "shape": 959,
+        "name": "mountain",
+        "count": 5
+      },
+      {
+        "shape": 931,
+        "name": "mountain",
+        "count": 2
+      },
+      {
+        "shape": 962,
+        "name": "slate roof",
+        "count": 2
+      },
+      {
+        "shape": 871,
+        "name": "wall",
+        "count": 2
+      },
+      {
+        "shape": 369,
+        "name": "floor",
+        "count": 2
+      },
+      {
+        "shape": 155,
+        "name": "door frame",
+        "count": 2
+      },
+      {
+        "shape": 198,
+        "name": "light",
+        "count": 1
+      }
+    ],
+    "ANCHOR_AT_OR_ABOVE_STORED_ROOF": [
+      {
+        "shape": 224,
+        "name": "",
+        "count": 23
+      },
+      {
+        "shape": 825,
+        "name": "fire",
+        "count": 14
+      },
+      {
+        "shape": 799,
+        "name": "body part",
+        "count": 5
+      }
+    ]
+  },
+  "per_component_counts": {
+    "C-082-422": {
+      "ANCHOR_BELOW_STORED_ROOF": 56
+    },
+    "C-090-080": {
+      "ANCHOR_BELOW_STORED_ROOF": 117
+    },
+    "C-091-5A5": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-092-595": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-09C-5BF": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-09F-587": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-09F-5B6": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-0A0-091": {
+      "ANCHOR_BELOW_STORED_ROOF": 52
+    },
+    "C-0A1-581": {
+      "ANCHOR_BELOW_STORED_ROOF": 82
+    },
+    "C-0A1-5A8": {
+      "ANCHOR_BELOW_STORED_ROOF": 73
+    },
+    "C-0A3-5BE": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-0B0-091": {
+      "ANCHOR_BELOW_STORED_ROOF": 216
+    },
+    "C-0BB-57F": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-0C1-5B1": {
+      "ANCHOR_BELOW_STORED_ROOF": 48
+    },
+    "C-0C6-5B4": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-0CA-511": {
+      "ANCHOR_BELOW_STORED_ROOF": 41
+    },
+    "C-0D1-4B1": {
+      "ANCHOR_BELOW_STORED_ROOF": 16
+    },
+    "C-0D1-511": {
+      "ANCHOR_BELOW_STORED_ROOF": 9
+    },
+    "C-0E1-4A1": {
+      "ANCHOR_BELOW_STORED_ROOF": 86
+    },
+    "C-12C-7D2": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-1FE-494": {
+      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 1
+    },
+    "C-25E-4F4": {
+      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 2
+    },
+    "C-2DC-394": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-312-A45": {
+      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 6
+    },
+    "C-33F-572": {
+      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 1
+    },
+    "C-384-884": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-3D2-4D3": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3D2-4D7": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3D2-4DB": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3D3-4D2": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3D7-4D2": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3DB-4D2": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3E2-4C3": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3E2-4C7": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3E2-4CB": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3E3-4C2": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3E7-4C2": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3E8-4F8": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-3E9-4FB": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-3EB-4C2": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-3EE-4D7": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-3F4-4A2": {
+      "ANCHOR_BELOW_STORED_ROOF": 28
+    },
+    "C-3F4-4C1": {
+      "ANCHOR_BELOW_STORED_ROOF": 102
+    },
+    "C-400-4E0": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-464-464": {
+      "ANCHOR_BELOW_STORED_ROOF": 6
+    },
+    "C-470-390": {
+      "ANCHOR_BELOW_STORED_ROOF": 10
+    },
+    "C-4A4-9C3": {
+      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 1
+    },
+    "C-4B1-371": {
+      "ANCHOR_BELOW_STORED_ROOF": 158
+    },
+    "C-4C4-264": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-594-404": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-5C1-9A7": {
+      "ANCHOR_BELOW_STORED_ROOF": 29
+    },
+    "C-5C6-998": {
+      "ANCHOR_BELOW_STORED_ROOF": 56
+    },
+    "C-5CE-9AA": {
+      "ANCHOR_BELOW_STORED_ROOF": 6
+    },
+    "C-5D1-A21": {
+      "ANCHOR_BELOW_STORED_ROOF": 82
+    },
+    "C-5D1-A30": {
+      "ANCHOR_BELOW_STORED_ROOF": 60
+    },
+    "C-5D5-A19": {
+      "ANCHOR_BELOW_STORED_ROOF": 77
+    },
+    "C-5D5-A40": {
+      "ANCHOR_BELOW_STORED_ROOF": 10
+    },
+    "C-5D6-9E8": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-5D7-A0B": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-5D7-A0F": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-5D7-A13": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-5D7-A17": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-5E0-780": {
+      "ANCHOR_BELOW_STORED_ROOF": 18
+    },
+    "C-5E0-A30": {
+      "ANCHOR_BELOW_STORED_ROOF": 24
+    },
+    "C-5F7-A23": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-5F7-A2B": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-5FB-A27": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-5FB-A2B": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-5FF-A1F": {
+      "ANCHOR_BELOW_STORED_ROOF": 6
+    },
+    "C-601-A31": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-603-A23": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-605-A31": {
+      "ANCHOR_BELOW_STORED_ROOF": 34
+    },
+    "C-607-A23": {
+      "ANCHOR_BELOW_STORED_ROOF": 69
+    },
+    "C-60B-A23": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-61B-A33": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-61B-A3B": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-61F-A33": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-61F-A37": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-61F-A3B": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-623-A33": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-623-A37": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-623-A3B": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-627-A33": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-62C-893": {
+      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 2
+    },
+    "C-631-A31": {
+      "ANCHOR_BELOW_STORED_ROOF": 42
+    },
+    "C-635-A29": {
+      "ANCHOR_BELOW_STORED_ROOF": 51
+    },
+    "C-635-A40": {
+      "ANCHOR_BELOW_STORED_ROOF": 6
+    },
+    "C-671-A01": {
+      "ANCHOR_BELOW_STORED_ROOF": 16
+    },
+    "C-671-A10": {
+      "ANCHOR_BELOW_STORED_ROOF": 20
+    },
+    "C-671-A20": {
+      "ANCHOR_BELOW_STORED_ROOF": 20
+    },
+    "C-671-A41": {
+      "ANCHOR_BELOW_STORED_ROOF": 16
+    },
+    "C-671-A50": {
+      "ANCHOR_BELOW_STORED_ROOF": 33
+    },
+    "C-671-A60": {
+      "ANCHOR_BELOW_STORED_ROOF": 20
+    },
+    "C-691-A10": {
+      "ANCHOR_BELOW_STORED_ROOF": 24
+    },
+    "C-691-A20": {
+      "ANCHOR_BELOW_STORED_ROOF": 20
+    },
+    "C-691-A41": {
+      "ANCHOR_BELOW_STORED_ROOF": 20
+    },
+    "C-691-A50": {
+      "ANCHOR_BELOW_STORED_ROOF": 20
+    },
+    "C-691-A60": {
+      "ANCHOR_BELOW_STORED_ROOF": 20
+    },
+    "C-696-A01": {
+      "ANCHOR_BELOW_STORED_ROOF": 36
+    },
+    "C-6A1-991": {
+      "ANCHOR_BELOW_STORED_ROOF": 41
+    },
+    "C-6A1-9A0": {
+      "ANCHOR_BELOW_STORED_ROOF": 168
+    },
+    "C-6A1-9C0": {
+      "ANCHOR_BELOW_STORED_ROOF": 24
+    },
+    "C-6B0-991": {
+      "ANCHOR_BELOW_STORED_ROOF": 77
+    },
+    "C-6B1-9C0": {
+      "ANCHOR_BELOW_STORED_ROOF": 43
+    },
+    "C-6B1-A11": {
+      "ANCHOR_BELOW_STORED_ROOF": 20
+    },
+    "C-6B1-A20": {
+      "ANCHOR_BELOW_STORED_ROOF": 24
+    },
+    "C-6C0-A11": {
+      "ANCHOR_BELOW_STORED_ROOF": 65
+    },
+    "C-6E4-954": {
+      "ANCHOR_BELOW_STORED_ROOF": 418
+    },
+    "C-6F2-A15": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-6F4-A15": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-701-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 32
+    },
+    "C-710-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 30
+    },
+    "C-710-A6D": {
+      "ANCHOR_BELOW_STORED_ROOF": 48
+    },
+    "C-711-991": {
+      "ANCHOR_BELOW_STORED_ROOF": 53
+    },
+    "C-711-9A0": {
+      "ANCHOR_BELOW_STORED_ROOF": 101
+    },
+    "C-711-9B0": {
+      "ANCHOR_BELOW_STORED_ROOF": 63
+    },
+    "C-719-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 20
+    },
+    "C-720-991": {
+      "ANCHOR_BELOW_STORED_ROOF": 104
+    },
+    "C-720-9B0": {
+      "ANCHOR_BELOW_STORED_ROOF": 67
+    },
+    "C-720-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 31
+    },
+    "C-72A-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 75
+    },
+    "C-730-9B0": {
+      "ANCHOR_BELOW_STORED_ROOF": 67
+    },
+    "C-741-9D5": {
+      "ANCHOR_BELOW_STORED_ROOF": 30
+    },
+    "C-746-9E0": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-74A-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 21
+    },
+    "C-750-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 26
+    },
+    "C-751-991": {
+      "ANCHOR_BELOW_STORED_ROOF": 246
+    },
+    "C-751-9B0": {
+      "ANCHOR_BELOW_STORED_ROOF": 16
+    },
+    "C-758-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 32
+    },
+    "C-761-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-764-9B0": {
+      "ANCHOR_BELOW_STORED_ROOF": 53
+    },
+    "C-767-A61": {
+      "ANCHOR_BELOW_STORED_ROOF": 30
+    },
+    "C-771-9B0": {
+      "ANCHOR_BELOW_STORED_ROOF": 16
+    },
+    "C-785-984": {
+      "ANCHOR_BELOW_STORED_ROOF": 227
+    },
+    "C-7F4-234": {
+      "ANCHOR_BELOW_STORED_ROOF": 462
+    },
+    "C-811-281": {
+      "ANCHOR_BELOW_STORED_ROOF": 7
+    },
+    "C-819-281": {
+      "ANCHOR_BELOW_STORED_ROOF": 138
+    },
+    "C-81E-464": {
+      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 1
+    },
+    "C-82E-494": {
+      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 1
+    },
+    "C-860-200": {
+      "ANCHOR_BELOW_STORED_ROOF": 38
+    },
+    "C-861-210": {
+      "ANCHOR_BELOW_STORED_ROOF": 23
+    },
+    "C-864-221": {
+      "ANCHOR_BELOW_STORED_ROOF": 21
+    },
+    "C-880-1F0": {
+      "ANCHOR_BELOW_STORED_ROOF": 28
+    },
+    "C-88B-203": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-88B-20B": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-88F-203": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-88F-207": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-88F-20B": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-893-203": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-893-207": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-893-20B": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-897-203": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-89C-1F0": {
+      "ANCHOR_BELOW_STORED_ROOF": 27
+    },
+    "C-8B0-20F": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-8B1-210": {
+      "ANCHOR_BELOW_STORED_ROOF": 18
+    },
+    "C-8CC-192": {
+      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 1
+    },
+    "C-901-171": {
+      "ANCHOR_BELOW_STORED_ROOF": 125
+    },
+    "C-922-1BB": {
+      "ANCHOR_BELOW_STORED_ROOF": 66
+    },
+    "C-924-1DD": {
+      "ANCHOR_BELOW_STORED_ROOF": 36
+    },
+    "C-931-0D1": {
+      "ANCHOR_BELOW_STORED_ROOF": 69
+    },
+    "C-931-0D5": {
+      "ANCHOR_BELOW_STORED_ROOF": 21
+    },
+    "C-941-181": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-941-190": {
+      "ANCHOR_BELOW_STORED_ROOF": 8
+    },
+    "C-94B-0D1": {
+      "ANCHOR_BELOW_STORED_ROOF": 10
+    },
+    "C-9B4-6C6": {
+      "ANCHOR_AT_OR_ABOVE_STORED_ROOF": 42
+    },
+    "C-9BD-6E1": {
+      "ANCHOR_AT_OR_ABOVE_STORED_ROOF": 2
+    },
+    "C-A16-603": {
+      "ANCHOR_BELOW_STORED_ROOF": 25
+    },
+    "C-A42-AB2": {
+      "ANCHOR_BELOW_STORED_ROOF": 289
+    },
+    "C-A51-AC1": {
+      "ANCHOR_BELOW_STORED_ROOF": 93
+    },
+    "C-A51-AE0": {
+      "ANCHOR_BELOW_STORED_ROOF": 46
+    },
+    "C-A51-AF5": {
+      "ANCHOR_BELOW_STORED_ROOF": 26
+    },
+    "C-A51-B10": {
+      "ANCHOR_BELOW_STORED_ROOF": 111
+    },
+    "C-A56-AFC": {
+      "ANCHOR_BELOW_STORED_ROOF": 41
+    },
+    "C-A58-B21": {
+      "ANCHOR_BELOW_STORED_ROOF": 23
+    },
+    "C-A60-AC1": {
+      "ANCHOR_BELOW_STORED_ROOF": 37
+    },
+    "C-A60-AE0": {
+      "ANCHOR_BELOW_STORED_ROOF": 43
+    },
+    "C-A65-AFC": {
+      "ANCHOR_BELOW_STORED_ROOF": 39
+    },
+    "C-A70-AC1": {
+      "ANCHOR_BELOW_STORED_ROOF": 170
+    },
+    "C-A70-AE0": {
+      "ANCHOR_BELOW_STORED_ROOF": 228
+    },
+    "C-A81-B21": {
+      "ANCHOR_BELOW_STORED_ROOF": 17
+    },
+    "C-A84-B21": {
+      "ANCHOR_BELOW_STORED_ROOF": 30
+    },
+    "C-A84-B30": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-A8D-B21": {
+      "ANCHOR_BELOW_STORED_ROOF": 18
+    },
+    "C-AA1-AC1": {
+      "ANCHOR_BELOW_STORED_ROOF": 119
+    },
+    "C-AA1-AE0": {
+      "ANCHOR_BELOW_STORED_ROOF": 133
+    },
+    "C-AA1-B00": {
+      "ANCHOR_BELOW_STORED_ROOF": 66
+    },
+    "C-AA7-AC1": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-AB1-421": {
+      "ANCHOR_BELOW_STORED_ROOF": 45
+    },
+    "C-AB1-B21": {
+      "ANCHOR_BELOW_STORED_ROOF": 18
+    },
+    "C-ABB-B10": {
+      "ANCHOR_BELOW_STORED_ROOF": 111
+    },
+    "C-AC0-421": {
+      "ANCHOR_BELOW_STORED_ROOF": 9
+    },
+    "C-B22-412": {
+      "ANCHOR_BELOW_STORED_ROOF": 68
+    },
+    "C-B23-66B": {
+      "ANCHOR_BELOW_STORED_ROOF": 30
+    },
+    "C-B2A-58A": {
+      "ANCHOR_BELOW_STORED_ROOF": 69
+    },
+    "C-B2B-653": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B2E-642": {
+      "ANCHOR_BELOW_STORED_ROOF": 62
+    },
+    "C-B2F-653": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-B30-640": {
+      "ANCHOR_BELOW_STORED_ROOF": 24
+    },
+    "C-B31-5B1": {
+      "ANCHOR_BELOW_STORED_ROOF": 35
+    },
+    "C-B32-591": {
+      "ANCHOR_BELOW_STORED_ROOF": 75
+    },
+    "C-B33-5A1": {
+      "ANCHOR_BELOW_STORED_ROOF": 429
+    },
+    "C-B36-58A": {
+      "ANCHOR_BELOW_STORED_ROOF": 26
+    },
+    "C-B37-653": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-B3F-653": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B43-64B": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B43-64F": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B44-7C4": {
+      "ANCHOR_BELOW_STORED_ROOF": 37
+    },
+    "C-B44-814": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-B47-647": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-B47-64B": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-B47-64F": {
+      "ANCHOR_BELOW_STORED_ROOF": 5
+    },
+    "C-B4B-64B": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-B4B-64F": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-B51-431": {
+      "ANCHOR_BELOW_STORED_ROOF": 32
+    },
+    "C-B51-5C0": {
+      "ANCHOR_BELOW_STORED_ROOF": 35
+    },
+    "C-B52-591": {
+      "ANCHOR_BELOW_STORED_ROOF": 107
+    },
+    "C-B68-5C0": {
+      "ANCHOR_BELOW_STORED_ROOF": 15
+    },
+    "C-B6B-65B": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-B6C-592": {
+      "ANCHOR_BELOW_STORED_ROOF": 4
+    },
+    "C-B6C-59D": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-B6C-65C": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B70-5A0": {
+      "ANCHOR_BELOW_STORED_ROOF": 72
+    },
+    "C-B79-592": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-B7A-59C": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B7C-593": {
+      "ANCHOR_BELOW_STORED_ROOF": 23
+    },
+    "C-B81-060": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-B82-59B": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B88-592": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B88-59C": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-B8A-593": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B8A-596": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    },
+    "C-B8B-599": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-B8C-59B": {
+      "ANCHOR_BELOW_STORED_ROOF": 3
+    },
+    "C-B90-5D1": {
+      "ANCHOR_BELOW_STORED_ROOF": 26
+    },
+    "C-B92-512": {
+      "ANCHOR_BELOW_STORED_ROOF": 71
+    },
+    "C-BA1-521": {
+      "ANCHOR_BELOW_STORED_ROOF": 118
+    },
+    "C-BAB-4C5": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-BAB-4C9": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-BAF-4C5": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-BB4-4C9": {
+      "ANCHOR_BELOW_STORED_ROOF": 2
+    },
+    "C-BD5-0E6": {
+      "ANCHOR_BELOW_STORED_ROOF": 1
+    }
+  },
+  "rule": "Aboveground structures at actual sites remain Map0. Stored roof evidence and prior scene semantics must distinguish genuine upper underground layers from detached aboveground/special allocations; no blanket Map1 rule."
+}

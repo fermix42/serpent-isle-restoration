@@ -140,7 +140,7 @@ class WorldRecords:
                               'map_pointer_offset': pointer, 'terrain_chunk_index': template,
                               'terrain_cell_offset': template*512+cell*2})
 
-    def ireg_list(self, data, pos, sc, source, parent, root):
+    def ireg_list(self, data, pos, sc, source, parent, root, barge_members=False):
         last = None
         while pos < len(data):
             start = pos
@@ -184,9 +184,16 @@ class WorldRecords:
             if egg and length not in (12, 14):
                 raise ValueError('Invalid egg record length')
             zindex = 4 if length in (6, 10) else (10 if length == 13 else 9)
-            xyz = [(sc % 12)*256+entry[0], (sc // 12)*256+entry[1], entry[zindex] >> 4] if parent is None else None
+            world_parent = None if barge_members else parent
+            xyz = [(sc % 12)*256+entry[0], (sc // 12)*256+entry[1], entry[zindex] >> 4] if world_parent is None else None
             extra = {'kind': 'IREG', 'encoded_length': length, 'subtree_end': pos,
-                     'contained_gump_xy': list(entry[:2]) if parent else None}
+                     'contained_gump_xy': list(entry[:2]) if world_parent else None}
+            if barge_members:
+                extra['barge_attachment_id'] = parent
+                extra['coordinate_semantics'] = 'WORLD_OBJECT; native Barge_object::add returnsfalse for chunk insertion'
+            if category == 9 and length == 12:
+                extra['barge_dimensions_xy'] = list(entry[4:6])
+                extra['barge_direction'] = (entry[7] >> 1) & 3
             if egg:
                 extra.update({'egg_type': entry[4] & 15,
                               'egg_itype': entry[4]+256*entry[5],
@@ -195,13 +202,15 @@ class WorldRecords:
                               'data3': entry[12]+256*entry[13] if length >= 14 else 0})
             else:
                 extra['quality_encoded'] = entry[5] if length in (6, 10) else entry[7]
-            record = self.add(source, start, shape, frame, xyz, parent, root, extra)
+            record = self.add(source, start, shape, frame, xyz, world_parent,
+                              None if barge_members else root, extra)
             if not egg and length in (12, 13):
                 contains = entry[4]+256*entry[5]
                 if category == 11:
                     contains = 0  # virtue-stone coordinates are not contents
                 if contains:
-                    pos = self.ireg_list(data, pos, sc, source, record['id'], record['root_id'])
+                    pos = self.ireg_list(data, pos, sc, source, record['id'], record['root_id'],
+                                         barge_members=(category == 9))
                     record['subtree_end'] = pos
             last = record
         if parent is not None:
@@ -233,8 +242,9 @@ def main():
               'door_flag_roots': sum(r['door_flag'] for r in roots),
               'keys': sum(r['shape']==641 for r in index.records),
               'special_metadata': dict(index.specials)}
+    counts['barge_world_members'] = sum('barge_attachment_id' in r for r in index.records)
     result = {'scope': 'PRIVATE_ORIGINAL_RECORD_FIXTURE; DO_NOT_COMMIT',
-              'limitations': (['Terrain RLE is separate'] if not args.include_terrain else []) + ['NPC.DAT identity records are separate', 'Contained coordinates are not world coordinates', 'Barge record dimensions need native special handling in ownership analysis', 'TFA fields are raw original metadata; native supplemental shape metadata still requires reconciliation'],
+              'limitations': (['Terrain RLE is separate'] if not args.include_terrain else []) + ['NPC.DAT identity records are separate', 'Contained coordinates are not world coordinates; barge attachments are separate world objects', 'Barge assembly movement/gathering and attachment closure need separate ownership handling', 'TFA fields are raw original metadata; native supplemental shape metadata still requires reconciliation'],
               'source_sha256': index.hashes, 'counts': counts, 'records': index.records}
     target.write_text(json.dumps(result, separators=(',', ':'))+'\n', encoding='utf-8')
     print(json.dumps(counts))

@@ -16,7 +16,7 @@ N = 3072
 
 def contacts(record, labels):
     x, y, _ = record['world_xyz']
-    w, h = record['dimensions_xy']
+    w, h = record.get('barge_dimensions_xy', record['dimensions_xy'])
     found = set()
     for yy in range(max(0, y-h), min(N, y+2)):
         for xx in range(max(0, x-w), min(N, x+2)):
@@ -45,7 +45,7 @@ def audit(entrance, chambers, labels, records):
         selected, neighboring = [], set()
         for record in roots:
             x, y, _ = record['world_xyz']
-            w, h = record['dimensions_xy']
+            w, h = record.get('barge_dimensions_xy', record['dimensions_xy'])
             if x+1 < bounds[0] or y+1 < bounds[1] or x-w > bounds[2] or y-h > bounds[3]:
                 continue
             if record['id'] not in cache:

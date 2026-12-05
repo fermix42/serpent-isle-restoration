@@ -37,6 +37,22 @@ reclassified. All2148 protected entries and directory membership are unchanged.
 
 ## Retained findings
 
+The [global layer batch](GLOBAL_PARTITION_LAYERS.md) makes all1391 larger-component
+scope recommendations explicit (113 Map0/1278 Map1), derives context for7320 tiny
+fragments and isolates574 unseeded fragments with no1737 fixed-anchor hits.
+6140 upper roots lie below stored roofs;58 exceptions now have grouped proposals,
+including six actual-site upper building pieces retained on Map0. Native roof
+coverage differs from the historical stencil by1027 removed/28 added cells, with
+no fixed-anchor membership change; historical IDs/evidence are preserved.
+
+The batch also corrects the research reader's handling of27 listed barge members:
+they are world objects, not inventory. Current world-root count292817 and true
+contained count3331 replace the earlier292790/3358 figures. All296148 original
+record identities,322 teleport rows,93 keys, Monitor root-set hashes and historical
+floor/component reproduction remain unchanged. Five barge assemblies now have
+explicit ownership recommendations. This is a bounded research-tool correction,
+not an engine/game change or a reason to repeat accepted entrance research.
+
 - **F001 — confirmed-static:** Duplicate-map architecture is viable working strategy, not yet an approved conversion specification. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
 - **F002 — confirmed-static:** 322 teleport eggs:312 coordinate and10 marker sources; source/destination map ownership is still conditional. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
 - **F003 — confirmed-runtime:** 43 selected stairs/returns plus adjacent coordinate eggT-021 have observed original-map arrivals. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)

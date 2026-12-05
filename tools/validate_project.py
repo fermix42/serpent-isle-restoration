@@ -100,6 +100,22 @@ def main():
   fixes=read('inventory/native-map-fixups.json')
   check('native load and hatch fixup manifest preserves reviewed coverage',fixes['count']==len(fixes['fixups'])==13 and fixes['hatch_rule_count']==len(fixes['hatch_rules'])==8 and all(len(r['initial_egg_ids'])==1 for r in fixes['hatch_rules']))
   check('sector barrier and native fixup records share one input fixture',sectors['source_sha256']['records']==barriers['record_fixture_sha256']==fixes['original_fixture_sha256'])
+ if (ROOT/'inventory/component-ownership-proposal.json').exists():
+  import build_component_ownership as component_builder
+  component=read('inventory/component-ownership-proposal.json');cr=component['components']
+  check('explicit component recommendations cover all1391 original candidates',{r['id'] for r in cr}=={r['id'] for r in candidates} and len(cr)==1391 and all(r['approval']=='PENDING' for r in cr))
+  check('component recommendations reproduce established scope policies',component==component_builder.build())
+  part=read('inventory/partition-layer-audit.json');upper=read('inventory/upper-layer-audit.json');layer=read('inventory/root-layer-rules-proposal.json');barge=read('validation/barge-member-correction-20261205.json')
+  check('global partition audit uses current component policy',part['ownership_semantic_sha256']==hashlib.sha256(json.dumps(component,sort_keys=True,separators=(',',':')).encode()).hexdigest())
+  check('global assembly audit uses current root rules',part['root_rules_semantic_sha256']==hashlib.sha256(json.dumps(layer,sort_keys=True,separators=(',',':')).encode()).hexdigest())
+  check('tiny component recommendations and fixed-anchor coverage reconcile',sum(part['tiny_component_counts'].values())==7894 and part['fixed_anchor_checks']==1737 and not part['unseeded_tiny_fixed_anchors'])
+  tags=['LOW_NO_CLASSIFIED_FLOOR_CONTACT','LOW_MAP1','LOW_MAP0','LOW_MIXED_MAPS','HIGH_MAP1','HIGH_NO_CLASSIFIED_FLOOR_CONTACT','HIGH_MAP0','HIGH_MIXED_MAPS']
+  check('world-root census accounts separately for barge world members',sum(part['root_counts'][k] for k in tags)==barge['counts']['corrected_roots']==292817 and part['root_counts']['BARGE_ASSEMBLY_WORLD_ROOTS']==barge['counts']['barge_assemblies']+barge['counts']['listed_world_members']==32 and all(barge['checks'].values()))
+  check('upper layer and common-root reports share input and counts',sum(upper['counts'].values())==part['root_counts']['HIGH_MAP1_NON_MOUNTAIN']==6198 and upper['input_sha256']['records']==part['input_sha256']['records']==barge['fixture_sha256']['corrected']==sectors['source_sha256']['records'])
+  exception_ids=[rid for g in layer['upper_exception_groups'] for rid in g['root_ids']]
+  check('all58 upper exception roots have nonduplicated proposed treatment',len(exception_ids)==len(set(exception_ids))==layer['upper_exception_count']==sum(upper['counts'].values())-upper['counts']['ANCHOR_BELOW_STORED_ROOF'])
+  native=read('validation/native-roof-xy-comparison-20261205.json');comparison=native['comparison'];historical=read('validation/world-record-floor-reproduction-20261205.json')
+  check('native coverage delta is bounded and fixed-anchor membership unchanged',native['floor_cells']==historical['floor_cells']-comparison['missing_cells']+comparison['extra_cells'] and sum(r['removed_cells'] for r in comparison['affected_historical_components'])==comparison['missing_cells']==1027 and comparison['extra_cells']==28 and comparison['fixed_anchors_checked']==1737 and not comparison['fixed_anchor_membership_changes'])
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]

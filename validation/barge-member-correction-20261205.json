@@ -1,0 +1,71 @@
+{
+  "scope": "Source/data semantic correction audit; not a native runtime barge or sailing test",
+  "native_source_contract": "gamemap.cc reads barge members through the barge; objs/barge.cc Barge_object::add returnsfalse, preserving world/chunk insertion rather than setting container ownership",
+  "source_sha256": {
+    "gamemap.cc": "c648eb2d6bbe5bf1afb162c1734bf5c02f3b2eb12d04614c32b6579758609904",
+    "objs/barge.cc": "c8a7d4a329753d0db0ef8de006986f38f11d3d33ba5212d534306fa78261f545",
+    "objs/barge.h": "a52c75733ddeb34bbb6509a154818344a175bc03b1bcc663f8bb1b22858ad158"
+  },
+  "fixture_sha256": {
+    "previous": "4506a9349c0f63c91db5c0b5ef0cbafff59d6da4ca115997ed40acc7a7998ba7",
+    "corrected": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b"
+  },
+  "counts": {
+    "records": 296148,
+    "previous_roots": 292790,
+    "corrected_roots": 292817,
+    "previous_contained": 3358,
+    "corrected_contained": 3331,
+    "barge_assemblies": 5,
+    "listed_world_members": 27,
+    "teleports": 322,
+    "keys": 93
+  },
+  "checks": {
+    "record_ids_identical": true,
+    "bounded_parent_coordinate_changes": true,
+    "member_source_relation_preserved": true,
+    "all_other_record_fields_unchanged": true,
+    "five_barge_dimensions_decoded": true,
+    "teleport_id_xyz_fields_unchanged": true,
+    "key_records_unchanged": true
+  },
+  "barge_root_ids": [
+    "u7ireg1b:00011E",
+    "u7ireg20:000172",
+    "u7ireg38:0002D5",
+    "u7ireg5d:000C48",
+    "u7ireg65:000A5E"
+  ],
+  "member_ids": [
+    "u7ireg1b:00012B",
+    "u7ireg1b:000132",
+    "u7ireg1b:000139",
+    "u7ireg1b:000140",
+    "u7ireg1b:000147",
+    "u7ireg1b:00014E",
+    "u7ireg1b:000155",
+    "u7ireg1b:00015C",
+    "u7ireg1b:000163",
+    "u7ireg20:00017F",
+    "u7ireg20:000186",
+    "u7ireg20:00018D",
+    "u7ireg20:000194",
+    "u7ireg20:00019B",
+    "u7ireg5d:000C55",
+    "u7ireg5d:000C5C",
+    "u7ireg5d:000C63",
+    "u7ireg5d:000C6A",
+    "u7ireg5d:000C71",
+    "u7ireg5d:000C78",
+    "u7ireg5d:000C7F",
+    "u7ireg5d:000C86",
+    "u7ireg65:000A6B",
+    "u7ireg65:000A72",
+    "u7ireg65:000A79",
+    "u7ireg65:000A80",
+    "u7ireg65:000A87"
+  ],
+  "game_implementation": "UNCHANGED",
+  "prior_evidence": "PRESERVED; not rewritten to hide the correction"
+}

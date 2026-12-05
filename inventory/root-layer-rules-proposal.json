@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_ROOT_LAYER_RULES; NOT_APPROVED; NO_CONVERSION",
+  "upper_exception_count": 58,
+  "upper_exception_groups": [
+    {
+      "id": "ACTUAL_SITE_MEMORIAL_SUPERSTRUCTURE",
+      "root_ids": [
+        "u7ifix7b:000FC4",
+        "u7ifix7b:000FC8",
+        "u7ifix7b:000FCC",
+        "u7ifix7b:000FDC",
+        "u7ifix7b:000FE0",
+        "u7ifix7b:000FE4"
+      ],
+      "treatment": "RETAIN_MAP0",
+      "basis": "Six original floor5/wall6/slate-roof11 pieces above the memorial mouth; preserve actual-site aboveground structure."
+    },
+    {
+      "id": "LORTHONDO_RAISED_PROPS",
+      "root_ids": [
+        "u7ireg51:000981",
+        "u7ireg51:000988",
+        "u7ireg51:00098F",
+        "u7ireg51:000996",
+        "u7ireg51:00099D",
+        "u7ireg51:0009A4",
+        "u7ireg51:0009AB",
+        "u7ireg51:0009B2",
+        "u7ireg51:0009B9",
+        "u7ireg51:0009C0",
+        "u7ireg51:0009C7",
+        "u7ireg51:000A13",
+        "u7ireg51:000A1A",
+        "u7ireg51:000A21",
+        "u7ireg51:000A28",
+        "u7ireg51:000A2F",
+        "u7ireg51:000A36",
+        "u7ireg51:000A3D",
+        "u7ireg51:000A44",
+        "u7ireg51:000A4B",
+        "u7ireg51:000A52",
+        "u7ireg51:000A59",
+        "u7ireg51:000A60",
+        "u7ireg51:000CF0",
+        "u7ireg51:000CF7",
+        "u7ireg51:000CFE",
+        "u7ireg51:000D12",
+        "u7ireg51:000D19",
+        "u7ireg51:000D20",
+        "u7ireg51:000D43",
+        "u7ireg51:000D4A",
+        "u7ireg51:000D51",
+        "u7ireg51:000D58",
+        "u7ireg51:000D5F",
+        "u7ireg51:000D66",
+        "u7ireg51:000D6D",
+        "u7ireg51:000D74",
+        "u7ireg51:000D7B",
+        "u7ireg51:000D82",
+        "u7ireg51:000D89",
+        "u7ireg51:000D90",
+        "u7ireg51:000D97"
+      ],
+      "treatment": "MAP1_WITH_OWNING_SCENE",
+      "basis": "Raised body/fire props in C-9B4-6C6/C-9BD-6E1. Source7DF quality8 calls8D0, whose exact item guard is2495,1770,0; its marker/actor/replacement work belongs to this scene. Roof height alone does not make these props a separate aboveground building.",
+      "validation": "Original Lorthondo scene including NPC163, markers0/100/150/200, created replacements and delayed scripts; no forced quest state."
+    },
+    {
+      "id": "CAVERN_GARDEN_FRAMES",
+      "root_ids": [
+        "u7ireg66:000295",
+        "u7ireg66:0005BD"
+      ],
+      "treatment": "MAP1_WITH_OWNING_SCENE",
+      "basis": "Two nonsolid door-frame decorations associated with the same cavern/garden allocation; no independent upper floor/roof body at these anchors. Preserve single roots; this is not a generic rule for elevated doors."
+    },
+    {
+      "id": "CAVE_EDGE_LIGHT",
+      "root_ids": [
+        "u7ifix14:000E20"
+      ],
+      "treatment": "MAP1_WITH_OWNING_SCENE",
+      "basis": "One zero-height IFIX light footprint contacting its cave component; retain the whole light, not a clipped footprint."
+    },
+    {
+      "id": "MOUNTAIN_SIDE_CONTEXT",
+      "root_ids": [
+        "u7ifix32:000BB0",
+        "u7ifix32:000D74",
+        "u7ifix38:000920",
+        "u7ifix38:000988",
+        "u7ifix3e:001120",
+        "u7ifix3f:000E7C",
+        "u7ifix70:000FB8"
+      ],
+      "treatment": "RETAIN_MAP0_WITH_PROPOSED_MAP1_CONTEXT_COPY",
+      "basis": "Seven nonsolid mountain-side IFIX pieces, distinct from mountain-top coverage records.",
+      "gate": "Static-context copies require explicit mutation/reference disposition; IFIX alone is not proof of immutability."
+    }
+  ],
+  "rules": [
+    {
+      "id": "LOW_ROOT_OWNER",
+      "selector": "Root anchor lift0..4 and unambiguous proposed floor-contact owner, after explicit overrides",
+      "treatment": "Move the whole root and contained descendants with that owner; do not truncate at lift5.663 low roots extend above the plane under raw TFA; their height alone is not a second identity."
+    },
+    {
+      "id": "UPPER_UNDER_STORED_ROOF",
+      "selector": "Non-mountain root lift>=5, Map1 floor contact, original stored mountain roof strictly above its anchor",
+      "treatment": "Propose Map1 with its interior allocation.6140 roots satisfy this, including89 influenced by conditional aboveground components. Actual-site/specific source overrides and owner eligibility take precedence.",
+      "scope": "Stored roof lift differs from native SI ceiling5; this is an authored-layer rule, not native walkability proof."
+    },
+    {
+      "id": "UPPER_EXCEPTIONS",
+      "selector": "The58 exact roots in upper_exception_groups",
+      "treatment": "Apply the named group; no blanket elevation-based migration."
+    },
+    {
+      "id": "IFIX_MOUNTAIN_CONTEXT",
+      "selector": "Original class14 IFIX mountain-top native XY coverage intersects approved Map1 interior",
+      "treatment": "Propose Map1 roof/context retention with original source metadata; retained Map0 geography must be accounted for separately. Do not assume two independent scripted identities are equivalent.",
+      "gate": "Mutation/query/Map0-context disposition pending before conversion-ready status."
+    },
+    {
+      "id": "IREG_MOUNTAIN_IDENTITY",
+      "root_ids": [
+        "u7ireg81:000E39",
+        "u7ireg81:000E47",
+        "u7ireg81:000E5C",
+        "u7ireg81:000E63"
+      ],
+      "treatment": "One original Map1 scene identity each; never duplicate as immutable roof scenery. Native IFIX-time setup and later IREG behavior need separate validation."
+    },
+    {
+      "id": "SHARED_TERRAIN_EDGE",
+      "root_ids": [
+        "TERRAIN:2B983E"
+      ],
+      "treatment": "Propose retaining original Map0 terrain instance and copying required cave-wall context into Map1; preserve both neighboring floor scopes.",
+      "basis": "The only low-layer mixed-domain root is a solid terrain cavern piece touching retained low-evidence geometry and authored T-055 cave geometry, not a container/NPC/interactive door.",
+      "gate": "Terrain/context-copy mutation and collision policy must be explicit."
+    },
+    {
+      "id": "UNSEEDED_TINY_SCOPE",
+      "selector": "574 tiny components,635 floor cells, without a larger-component seed through low-root contact graph",
+      "treatment": "Recommend retaining Map0 pending any positive authored-domain evidence; preserve bytes and do not declare unreachable.",
+      "validation": "Fixed anchor audit includes initial NPCs, schedules, teleports, initial marker matches and literal movement; computed or later dynamic targets remain separate."
+    }
+  ],
+  "precedence": [
+    "Exact original root/source overrides",
+    "Actual-site aboveground retention and unresolved eligibility gates",
+    "Scene-specific upper exception groups",
+    "Whole-root base/interior-layer rules",
+    "Explicit unresolved special allocations; no automatic Map1 fallback"
+  ],
+  "remaining": [
+    "Complete authored non-stencil allocation selectors",
+    "Native metadata and roof mutation/context disposition",
+    "Full transition and scripted-dependency map binding",
+    "Consolidated owner gate; no implementation acceptance implied"
+  ],
+  "barge_assembly_owner_proposals": [
+    {
+      "root_id": "u7ireg1b:00011E",
+      "proposed_map": 0,
+      "treatment": "Keep barge and its listed world members as one spatial assembly, with contained inventories attached to their own world roots",
+      "basis": "Overworld ice-raft assembly"
+    },
+    {
+      "root_id": "u7ireg20:000172",
+      "proposed_map": 1,
+      "treatment": "Keep barge and its listed world members as one spatial assembly, with contained inventories attached to their own world roots",
+      "basis": "Moving platform/lever assembly inside Spinebreaker allocation"
+    },
+    {
+      "root_id": "u7ireg38:0002D5",
+      "proposed_map": 0,
+      "treatment": "Keep barge and its listed world members as one spatial assembly, with contained inventories attached to their own world roots",
+      "basis": "Surface barge; no underground floor ownership established"
+    },
+    {
+      "root_id": "u7ireg5d:000C48",
+      "proposed_map": 0,
+      "treatment": "Keep barge and its listed world members as one spatial assembly, with contained inventories attached to their own world roots",
+      "basis": "Moonshade surface transport assembly"
+    },
+    {
+      "root_id": "u7ireg65:000A5E",
+      "proposed_map": 0,
+      "treatment": "Keep barge and its listed world members as one spatial assembly, with contained inventories attached to their own world roots",
+      "basis": "Surface voyage/staging barge"
+    }
+  ]
+}
