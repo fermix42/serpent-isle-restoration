@@ -250,6 +250,25 @@
       "region_or_caller_bindings_pending": 205,
       "manual_source_overrides": 31,
       "implementation": "NOT_STARTED"
+    },
+    "native_atlas": {
+      "manifest": "validation/native-atlas-20261205.json",
+      "procedure": "docs/NATIVE_ATLAS.md",
+      "passes": [
+        "roofless",
+        "full_height"
+      ],
+      "sections_per_pass": 144,
+      "native_section_dimensions": [
+        2048,
+        2048
+      ],
+      "local_atlas_dimensions": [
+        3072,
+        3072
+      ],
+      "publication": "METADATA_ONLY; COPYRIGHTED_RASTERS_AND_IREG_LOCAL",
+      "game_implementation": "UNCHANGED"
     }
   }
 }

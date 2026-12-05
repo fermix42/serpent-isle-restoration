@@ -174,3 +174,14 @@ state already exists separately and needs no replacement. Capture helpers can
 use existing container/map intrinsics; no new position intrinsic is necessary.
 
 This is source/design progress, not a converted-world test or M1 acceptance.
+
+## Native atlas evidence
+
+At the owner's suggestion, the ordinary engine's existing buildmap command
+generated two fresh isolated Map0 exports: roofless and full height,144 valid
+2048x2048 sections each, both native exits0. Local3072-pixel atlases and1536-pixel
+previews provide actual stored-world layout. See [native atlas evidence](NATIVE_ATLAS.md).
+Copyrighted raster/IREG payloads remain local; only provenance, procedure and
+aggregate results are public. All2148 protected entries and membership remain
+unchanged. These renders inform aboveground/offsite scope and exact boundaries;
+they do not replace3D collision/actor checks or prove migration eligibility.

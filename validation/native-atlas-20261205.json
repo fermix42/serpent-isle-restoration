@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "scope": "Native original-world raster evidence; not game/map conversion or gameplay validation",
+  "images": "PRIVATE_LOCAL_ONLY; copyrighted game artwork is not included in this repository",
+  "runs": [
+    {
+      "run": "si-native-atlas-20261205-roofless",
+      "native_arguments": [
+        "--buildmap",
+        "2",
+        "--mapnum",
+        "0"
+      ],
+      "skip_lift": 5,
+      "initial_ireg_members": 144,
+      "native_sections": 144,
+      "section_dimensions": [
+        2048,
+        2048
+      ],
+      "native_exit_code": 0,
+      "native_export_complete": true,
+      "section_manifest_sha256": "610e9ddb4c12e56310fa05fb21f872d5241dbef9e1d383c62f5a95cd84468771",
+      "executable_sha256": "0c520ab089a26b1a0035ce4dd81074316c1e7a79af0ad3f54c019431fcd36e6d",
+      "initgame_sha256": "d64be1359fa6b73648e8b17885ced6c2eba91cd81bf421c0ce1d8805291791d6",
+      "local_atlases": [
+        {
+          "name": "si-map0-roofless-3072.png",
+          "width": 3072,
+          "height": 3072,
+          "sha256": "033a359ac5f7f04459da0af3a02e5c0d09853103d86ff2407f51736c75d541dc"
+        },
+        {
+          "name": "si-map0-roofless-preview.png",
+          "width": 1536,
+          "height": 1536,
+          "sha256": "74022704818314f390b8edee1be20ce3f3cbefbf325ad5cbca2f43e31cdd579a"
+        }
+      ]
+    },
+    {
+      "run": "si-native-atlas-20261205-roofed",
+      "native_arguments": [
+        "--buildmap",
+        "0",
+        "--mapnum",
+        "0"
+      ],
+      "skip_lift": 16,
+      "initial_ireg_members": 144,
+      "native_sections": 144,
+      "section_dimensions": [
+        2048,
+        2048
+      ],
+      "native_exit_code": 0,
+      "native_export_complete": true,
+      "section_manifest_sha256": "21c0703033eea7fd45400508ff375a41a811c503b02b7b01037154df5ea739d9",
+      "executable_sha256": "0c520ab089a26b1a0035ce4dd81074316c1e7a79af0ad3f54c019431fcd36e6d",
+      "initgame_sha256": "d64be1359fa6b73648e8b17885ced6c2eba91cd81bf421c0ce1d8805291791d6",
+      "local_atlases": [
+        {
+          "name": "si-map0-roofed-3072.png",
+          "width": 3072,
+          "height": 3072,
+          "sha256": "879494e01e0ecff25e1bd89f74f5b79b64dc51de21b692425b10922e80b96feb"
+        },
+        {
+          "name": "si-map0-roofed-preview.png",
+          "width": 1536,
+          "height": 1536,
+          "sha256": "1f0a5f3efcb99e55d80f6781b26241a4241ea6511a1f924db26bd07c89414d2a"
+        }
+      ]
+    }
+  ],
+  "protection": {
+    "entries": 2148,
+    "changed": 0,
+    "added_paths": 0,
+    "unchanged": true
+  },
+  "limitations": [
+    "Roofless rendering excludes objects at/above lift5, including raised floors as well as roofs",
+    "Full-height rendering uses skip_lift16",
+    "Buildmap renders static/initial world resources; it is not an NPC/schedule simulation",
+    "Atlas image positions do not replace native3D collision/identity observations; elevated art shifts relative to logical tile anchors",
+    "Decorative map artwork and logical region names alone do not establish migration eligibility"
+  ],
+  "game_implementation_changes": false,
+  "m1_acceptance": "NOT_APPROVED"
+}
