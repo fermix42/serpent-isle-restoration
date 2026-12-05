@@ -279,3 +279,18 @@ read. The latter controls an authored party-travel table, which still needs map
 bindings. No game script, engine, save or configuration was changed. The shared
 provenance interpreter keeps its existing movement-analysis defaults; all prior
 movement reproduction checks continue to pass.80 structural checks now pass.
+
+
+All14 directly resolved shape275 quality receiver queries now have local source
+reviews.13 have bounded original-state exclusions (five query-frame filters,
+five downstream frame guards, three fixed quality branches);6B6's dynamic
+itemref-quality comparison remains open. This is narrower than global dependency
+closure: query map domains and indirect/wildcard/mutation consumers still matter.
+
+
+Follow-up on6B6 identifies ten original type5 callers, all quality1, whose nearest
+proposed converted teleport source is200..222 tiles away (wrapped XY Chebyshev).
+None can reach a converted source with its radius30 query in the initial world,
+even without map/lift filtering. Dynamic movement/creation/mutation and indirect
+consumer domains remain open; no engine correction is justified by this bounded
+initial-state result alone.

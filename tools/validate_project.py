@@ -138,6 +138,13 @@ def main():
   check('quality index covers every original syntactic get/set quality call',len(qr)==len({r['id'] for r in qr})==qc['quality_sites']==counts['get_item_quality']+counts['set_item_quality']==625 and all(sum(r['intrinsic']==k for r in qr)==counts[k]==qc['intrinsics'][k] for k in ('get_item_quality','set_item_quality')))
   check('quality index shares original source and query references resolve',quality['source_sha256']==intrinsic['source_sha256'] and all(k in quality['queries'] for r in qr for k in r['receiver_query_sites']) and len({r['id'].split(':')[0] for r in qr})==qc['functions']==263)
   check('quality diagnostics remain explicitly unresolved',len(quality['function_diagnostics'])==qc['functions_with_diagnostics']==21 and all(r['analysis_diagnostics']==quality['function_diagnostics'].get(r['id'].split(':')[0],[]) and r['status']=='CONSERVATIVE_CANDIDATE; NOT_CONSUMER_CLOSURE' for r in qr))
+ if (ROOT/'inventory/quality-consumer-provenance.json').exists():
+  review=read('inventory/teleport-quality-consumer-reviews.json');direct={k for k,v in quality['queries'].items() if len(v['arguments'])>1 and v['arguments'][1]==['LITERAL:275']}
+  reviewed={r['function']+':'+r['query_offset'].lstrip('0').zfill(3) for r in review['reviews']}
+  check('all14 direct egg receiver queries have bounded source reviews',len(direct)==review['direct_shape275_query_review']['queries']==14 and direct<=reviewed and review['direct_shape275_query_review']['dynamic_receiver_quality_comparison_open']==['6B6:159'])
+ if (ROOT/'inventory/quality-6b6-initial-domain.json').exists():
+  domain=read('inventory/quality-6b6-initial-domain.json');dr=domain['initial_type5_callers'];converted=[r for r in mr if r['treatment']=='CONVERT_TO_NATIVE_INTERMAP_TYPE11']
+  check('6B6 initial caller separation reproduces from reviewed coordinates',len(dr)==10 and domain['converted_source_count']==len(converted)==83 and domain['transition_policy_semantic_sha256']==hashlib.sha256(json.dumps(matrix,sort_keys=True,separators=(',',':')).encode()).hexdigest() and all(r['initial_quality']==1 and r['wrapped_xy_chebyshev_distance']==min(max(min(abs(r['xyz'][i]-t['source_xyz'][i]),3072-abs(r['xyz'][i]-t['source_xyz'][i])) for i in (0,1)) for t in converted) and r['wrapped_xy_chebyshev_distance']>domain['query_radius']==30 and not r['within_query_radius30'] for r in dr))
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]

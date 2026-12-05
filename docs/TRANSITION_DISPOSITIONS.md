@@ -109,3 +109,28 @@ Additional source review excludes original frame5 converted sources from32C's
 frame7/quality200 downstream branch and7E0's frame6 selector read.7E0's selector
 chooses an authored travel table; its destination-map and marker-query domains
 remain required even though converted source quality cannot supply that selector.
+
+
+All14 directly resolved egg-shape receiver queries now have local source reviews.
+Thirteen have bounded original-state exclusions: five explicitly use native frame6
+query filters (1C3,4A9,8AE,8C2,8D0), five guard their downstream quality effect by
+frame6/7 (0A0,313,32C,4A0,7E0), and three compare fixed quality210,150/152 or13
+(605,62A,70E). The five-element query interpretation is verified in
+`Usecode_internal::find_nearby`; it is not a four-element map argument. Preserve
+frame5 on converted sources. These exclusions do not cover arbitrary later
+frame/quality mutation or solve the marker query's map domain.
+
+6B6:159/175 remains a direct candidate: its unfiltered egg query compares result
+quality with itemref quality captured at0009. Resolve caller quality domains and
+spatial overlap before proposing a correction or certifying this consumer. The
+broader625-site index retains indirect/wildcard/helper coverage requirements.
+
+
+The [6B6 initial caller-domain audit](../inventory/quality-6b6-initial-domain.json)
+finds ten original type5 caller eggs, all quality1. Their nearest proposed converted
+source is200..222 tiles away in wrapped XY Chebyshev distance, outside the query's
+radius30 even before map/lift filtering. Thus no initial authored caller can select
+one of the83 converted sources. No direct external-table call or literal6B6
+reference was found in the original instruction scan. Dynamic dispatch, later
+caller/egg movement/creation/mutation and map-domain correctness remain separate;
+this bounded result does not certify the broader625-site consumer set.

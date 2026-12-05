@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "status": "INITIAL_AUTHORED_CALLER_DOMAIN_ONLY",
+  "function": "6B6",
+  "query_site": "6B6:159",
+  "query_radius": 30,
+  "fixture_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+  "transition_policy_semantic_sha256": "96c32cd0c967aeb2c9c57f88a5b47c8e8fd8a65a4f090063376e6b4bf407d956",
+  "initial_type5_callers": [
+    {
+      "caller_root_id": "u7ireg5a:00006F",
+      "xyz": [
+        1725,
+        1879,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 203,
+      "within_query_radius30": false
+    },
+    {
+      "caller_root_id": "u7ireg5a:000083",
+      "xyz": [
+        1716,
+        1879,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 203,
+      "within_query_radius30": false
+    },
+    {
+      "caller_root_id": "u7ireg5a:0000A5",
+      "xyz": [
+        1738,
+        1882,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 206,
+      "within_query_radius30": false
+    },
+    {
+      "caller_root_id": "u7ireg5a:0000E2",
+      "xyz": [
+        1730,
+        1876,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 200,
+      "within_query_radius30": false
+    },
+    {
+      "caller_root_id": "u7ireg5a:0000F0",
+      "xyz": [
+        1755,
+        1883,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 207,
+      "within_query_radius30": false
+    },
+    {
+      "caller_root_id": "u7ireg5a:000151",
+      "xyz": [
+        1746,
+        1878,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 202,
+      "within_query_radius30": false
+    },
+    {
+      "caller_root_id": "u7ireg5a:0001C7",
+      "xyz": [
+        1716,
+        1898,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 222,
+      "within_query_radius30": false
+    },
+    {
+      "caller_root_id": "u7ireg5a:0001DB",
+      "xyz": [
+        1720,
+        1890,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 214,
+      "within_query_radius30": false
+    },
+    {
+      "caller_root_id": "u7ireg5a:000244",
+      "xyz": [
+        1731,
+        1898,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 222,
+      "within_query_radius30": false
+    },
+    {
+      "caller_root_id": "u7ireg5a:000251",
+      "xyz": [
+        1739,
+        1890,
+        0
+      ],
+      "initial_quality": 1,
+      "nearest_converted_source": "T-146",
+      "wrapped_xy_chebyshev_distance": 214,
+      "within_query_radius30": false
+    }
+  ],
+  "converted_source_count": 83,
+  "minimum_wrapped_xy_distance": 200,
+  "finding": "No proposed converted source lies within radius30 of any of the ten original type5 callers, even before map or lift filtering. All initial caller qualities are1.",
+  "limits": [
+    "Initial authored positions only; later caller/egg movement, creation or quality/frame mutation requires separate review",
+    "No direct external-table calls or literal function6B6 references found in the original instruction scan; dynamic dispatch completeness is not asserted",
+    "This does not certify the query map domain or all indirect quality consumers"
+  ]
+}
