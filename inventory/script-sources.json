@@ -1,0 +1,1600 @@
+{
+  "schema_version": 1,
+  "moving_functions": [
+    {
+      "function": "0E4",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "0E4:B4C",
+        "0E4:BA4",
+        "0E4:BE4"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "0E6",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "0E6:1BF",
+        "0E6:1D2",
+        "0E6:11C8",
+        "0E6:1220",
+        "0E6:1278",
+        "0E6:12D0",
+        "0E6:1328"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "109",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "109:14F"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "124",
+      "role": "Filbercio barge seat: cyclic XY route, preserves party relative offsets and facing",
+      "move_site_ids": [
+        "124:231",
+        "124:277"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "13D",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "13D:318",
+        "13D:32C"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "17D",
+      "role": "Fawn guard arrest: Avatar arrival3DC,625,0; separate NPC staging",
+      "move_site_ids": [
+        "17D:12E",
+        "17D:218"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "1C3",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "1C3:7A2",
+        "1C3:D79",
+        "1C3:E0B",
+        "1C3:113A",
+        "1C3:118C",
+        "1C3:11BB",
+        "1C3:11F4"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "1C7",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "1C7:128",
+        "1C7:1BF",
+        "1C7:BF9",
+        "1C7:10D0",
+        "1C7:1104",
+        "1C7:1161",
+        "1C7:1199",
+        "1C7:11D1",
+        "1C7:1209",
+        "1C7:124B"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "1E3",
+      "role": "Rug / Ethicality staging and return; relative and fixed Avatar moves",
+      "move_site_ids": [
+        "1E3:363",
+        "1E3:3F7"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "202",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "202:0AF"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "207",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "207:159"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "235",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "235:4EB",
+        "235:72E",
+        "235:74B"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "28C",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "28C:06C"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "2AF",
+      "role": "Pillar handler: Avatar arrival066,66F,0",
+      "move_site_ids": [
+        "2AF:1E9"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "2C1",
+      "role": "Book handler: conditional party transfer121,3B7,0",
+      "move_site_ids": [
+        "2C1:6D7"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "2C5",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "2C5:72B"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "2E6",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "2E6:62A",
+        "2E6:63D",
+        "2E6:6FC"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "2F7",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "2F7:0DE"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "32B",
+      "role": "Natural SI opening: Avatar arrival18E,9B3,1",
+      "move_site_ids": [
+        "32B:041"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "32C",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "32C:1F9"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "32E",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "32E:217",
+        "32E:ADA"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "346",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "346:0E1"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "347",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "347:0BD"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "363",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "363:37F"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "370",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "370:098",
+        "370:0C0"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "38A",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "38A:098",
+        "38A:0AC"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "3BB",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "3BB:13C"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "3E6",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "3E6:02B"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "400",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "400:320",
+        "400:729",
+        "400:7FE"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "411",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "411:A45",
+        "411:AAE"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "412",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "412:3F3"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "41A",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "41A:4DE"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "41F",
+      "role": "Rotoluncia travel and companion abduction: Avatar862,835,0; companions858,837,0 plus individual actor staging",
+      "move_site_ids": [
+        "41F:22F",
+        "41F:242",
+        "41F:67D",
+        "41F:91C"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "421",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "421:5A2"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "423",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "423:1C6"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "428",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "428:163"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "437",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "437:155",
+        "437:18A"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "43F",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "43F:A8A",
+        "43F:AD7"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "440",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "440:18C"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "44C",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "44C:0CB",
+        "44C:8A7"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "464",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "464:12B",
+        "464:189",
+        "464:219",
+        "464:2AE",
+        "464:360",
+        "464:3A7",
+        "464:3EE",
+        "464:4AD",
+        "464:54D",
+        "464:5FA",
+        "464:654",
+        "464:72A"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "47F",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "47F:06F"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "480",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "480:067"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "496",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "496:B52",
+        "496:B9F"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "49F",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "49F:086"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "4A3",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "4A3:5D9"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "4A8",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "4A8:AB6"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "4B4",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "4B4:0B8"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "4B6",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "4B6:14A",
+        "4B6:3AF",
+        "4B6:538",
+        "4B6:89B"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "4CF",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "4CF:3BE",
+        "4CF:449"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "4D3",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "4D3:0F3"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "510",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "510:067"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "526",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "526:4F0"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "60A",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "60A:09D"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "60C",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "60C:1A0",
+        "60C:20B"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "625",
+      "role": "Arrest/trial dispatcher: selects Monitor/Fawn/Moonshade holding destinations",
+      "move_site_ids": [
+        "625:3D4"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "68C",
+      "role": "World-object cleanup scans four region centers with Avatar; restores saved XYZ",
+      "move_site_ids": [
+        "68C:048",
+        "68C:08A",
+        "68C:0CC",
+        "68C:10E",
+        "68C:147"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6B1",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6B1:07D"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 54,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6B3",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6B3:240",
+        "6B3:309"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6B6",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6B6:0F4",
+        "6B6:1E0"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 10,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6C0",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6C0:05A",
+        "6C0:0AF",
+        "6C0:0F0",
+        "6C0:131",
+        "6C0:172"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6D1",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6D1:115"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6D7",
+      "role": "Remote forest detour: quality2 outboundA26,01A,0; quality3 low-lift return508,62F,0 then path508,636",
+      "move_site_ids": [
+        "6D7:0FF",
+        "6D7:152"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 5,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6D9",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6D9:0E5",
+        "6D9:153",
+        "6D9:18D"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 6,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6DB",
+      "role": "Crypt maze: qualities1..10 destination dispatch; adds100 and schedules self for reentry suppression",
+      "move_site_ids": [
+        "6DB:1A9"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 9,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6DC",
+      "role": "Spinebreaker puzzle: guarded party arrival8F7,263,1",
+      "move_site_ids": [
+        "6DC:309"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 2,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6E3",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6E3:070"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 2,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6E4",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6E4:065"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6E5",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6E5:065"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6E6",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6E6:0A2",
+        "6E6:113",
+        "6E6:184",
+        "6E6:1F5",
+        "6E6:266",
+        "6E6:2D7",
+        "6E6:348",
+        "6E6:3B9",
+        "6E6:42A"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 9,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6E7",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6E7:065"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6EB",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6EB:07D"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6EC",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6EC:084",
+        "6EC:0C6",
+        "6EC:108",
+        "6EC:14A"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 4,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6EF",
+      "role": "Crypt passage item requirement: guarded party arrival1B2,3AD,0",
+      "move_site_ids": [
+        "6EF:024"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6F1",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6F1:0C3"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6FA",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6FA:24A",
+        "6FA:278",
+        "6FA:2A6",
+        "6FA:2D4"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6FB",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6FB:01F",
+        "6FB:0AF",
+        "6FB:0EB"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "6FD",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "6FD:058",
+        "6FD:0D4",
+        "6FD:1B7"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "71D",
+      "role": "Sunrise puzzle: Avatar staged68E,100 or68E,11D depending branch",
+      "move_site_ids": [
+        "71D:06A"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 4,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "725",
+      "role": "Sunrise / Balance trial Avatar transfer93C,046,1",
+      "move_site_ids": [
+        "725:1DB"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "726",
+      "role": "Balance return684,07B,0 on callback event2",
+      "move_site_ids": [
+        "726:040"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "72B",
+      "role": "Balance / Eye of Order return687,072,0 under event/quest guards",
+      "move_site_ids": [
+        "72B:3BC"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "72C",
+      "role": "Balance return687,072,0 under event/quest guards",
+      "move_site_ids": [
+        "72C:08B"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 2,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "732",
+      "role": "Crypt return125,3B7,0",
+      "move_site_ids": [
+        "732:015"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "73A",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "73A:02D",
+        "73A:116",
+        "73A:17E",
+        "73A:1E6"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "73B",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "73B:862",
+        "73B:900",
+        "73B:99E"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 2,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "73C",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "73C:057"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "759",
+      "role": "Opening magic-storm party separation; individual companion moves and relative Avatar X offset",
+      "move_site_ids": [
+        "759:0DC",
+        "759:2B7",
+        "759:2F1"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "75A",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "75A:047"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "76B",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "76B:03A"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "77E",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "77E:04E",
+        "77E:130"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7AB",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7AB:07F",
+        "7AB:0AB"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7B3",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7B3:19D"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 1,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7D5",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7D5:01D"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7D8",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7D8:18D",
+        "7D8:538"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7DA",
+      "role": "Ethicality callback arrivalA25,379,0",
+      "move_site_ids": [
+        "7DA:037"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7DC",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7DC:10A",
+        "7DC:18F",
+        "7DC:1A2",
+        "7DC:1B5",
+        "7DC:1C8",
+        "7DC:1DB"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7DE",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7DE:0D0"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7DF",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7DF:02E",
+        "7DF:45A",
+        "7DF:4A6",
+        "7DF:50A"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 65,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7E0",
+      "role": "Serpent gate marker quality dispatch,18 outbound destinations plus default hub",
+      "move_site_ids": [
+        "7E0:2EA"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7E2",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7E2:26B"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 16,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7F0",
+      "role": "Alternative Freedom party separation and Avatar91D,63C arrival",
+      "move_site_ids": [
+        "7F0:057",
+        "7F0:088"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7F6",
+      "role": "Marker/actor-based return: event14 moves Avatar to callback item XYZ",
+      "move_site_ids": [
+        "7F6:16E"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7F7",
+      "role": "Scripted actor staging: NPC170 to74A,A03,0; Avatar747,9ED,0",
+      "move_site_ids": [
+        "7F7:1A7",
+        "7F7:1DE"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7FB",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7FB:C7E"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "7FF",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "7FF:34A"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "830",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "830:0B6",
+        "830:0F2"
+      ],
+      "direct_callers": [
+        "412"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "85D",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "85D:057"
+      ],
+      "direct_callers": [
+        "4B5"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "864",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "864:138"
+      ],
+      "direct_callers": [
+        "294"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "86C",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "86C:0BE"
+      ],
+      "direct_callers": [
+        "86D"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "887",
+      "role": "Silver Seed lift frame branches / Up-Down menu",
+      "move_site_ids": [
+        "887:11B"
+      ],
+      "direct_callers": [
+        "289",
+        "3BE"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8B8",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8B8:061",
+        "8B8:0B6",
+        "8B8:10B",
+        "8B8:160"
+      ],
+      "direct_callers": [
+        "400"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8BF",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8BF:4B5"
+      ],
+      "direct_callers": [
+        "7E7"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8C2",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8C2:205"
+      ],
+      "direct_callers": [
+        "7F8"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8C4",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8C4:031"
+      ],
+      "direct_callers": [
+        "7F8"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8CC",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8CC:16B"
+      ],
+      "direct_callers": [
+        "7DF"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8CD",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8CD:01D"
+      ],
+      "direct_callers": [
+        "7DF"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8CE",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8CE:01F"
+      ],
+      "direct_callers": [
+        "7DF"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8CF",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8CF:04D"
+      ],
+      "direct_callers": [
+        "7DF"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8D0",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8D0:094"
+      ],
+      "direct_callers": [
+        "7DF"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8D2",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8D2:081"
+      ],
+      "direct_callers": [
+        "7DF"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8DA",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8DA:30D"
+      ],
+      "direct_callers": [
+        "313"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8E2",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8E2:325"
+      ],
+      "direct_callers": [
+        "8DA"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8E9",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8E9:023"
+      ],
+      "direct_callers": [
+        "71C"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8EC",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8EC:041"
+      ],
+      "direct_callers": [
+        "0E6"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8F2",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8F2:075",
+        "8F2:09F"
+      ],
+      "direct_callers": [],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8F4",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8F4:032"
+      ],
+      "direct_callers": [
+        "88A"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "8FA",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "8FA:164"
+      ],
+      "direct_callers": [
+        "4CF"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "92A",
+      "role": "Sleeping Bull wardrobe: arguments201..207 and211..217",
+      "move_site_ids": [
+        "92A:171"
+      ],
+      "direct_callers": [
+        "314"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "939",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "939:01D"
+      ],
+      "direct_callers": [
+        "7F8"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "93A",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "93A:5CE",
+        "93A:766",
+        "93A:887",
+        "93A:92E",
+        "93A:C66",
+        "93A:E85",
+        "93A:1016"
+      ],
+      "direct_callers": [
+        "7F8"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "9A2",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "9A2:03E"
+      ],
+      "direct_callers": [
+        "7E2",
+        "9A1"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "9AC",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "9AC:0A3"
+      ],
+      "direct_callers": [
+        "0E4",
+        "0E6",
+        "1C3",
+        "1DF",
+        "235",
+        "41F",
+        "42D",
+        "440",
+        "443",
+        "445",
+        "448",
+        "44B",
+        "450",
+        "49F",
+        "4A8",
+        "4B3",
+        "4D4",
+        "62F",
+        "633",
+        "66F",
+        "6C4",
+        "6FD",
+        "700",
+        "73B",
+        "759",
+        "766",
+        "76B",
+        "7AB",
+        "7D8",
+        "7E2",
+        "7EE",
+        "7F8",
+        "809",
+        "8C4",
+        "8EC",
+        "901",
+        "926",
+        "93A",
+        "9B4"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "9B5",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "9B5:057",
+        "9B5:08A",
+        "9B5:127",
+        "9B5:14A"
+      ],
+      "direct_callers": [
+        "1F9",
+        "207",
+        "310"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "9B6",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "9B6:0B6"
+      ],
+      "direct_callers": [
+        "207",
+        "9B5"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    },
+    {
+      "function": "9B8",
+      "role": "Object/NPC/variable motion; call-site operands retained, runtime targets unverified",
+      "move_site_ids": [
+        "9B8:016",
+        "9B8:044",
+        "9B8:072"
+      ],
+      "direct_callers": [
+        "6E3",
+        "6E4",
+        "6E5",
+        "6E6",
+        "6E7",
+        "6E8",
+        "6EB",
+        "6EC"
+      ],
+      "initial_trigger_site_count": 0,
+      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+    }
+  ]
+}

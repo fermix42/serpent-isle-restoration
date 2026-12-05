@@ -1,0 +1,46 @@
+# Research and evidence ledger
+
+[Machine-readable findings](../research/findings.json) · [Private evidence hashes](../research/evidence-manifest.json)
+
+- **F001 — confirmed-static:** Duplicate-map architecture is viable working strategy, not yet an approved conversion specification. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
+- **F002 — confirmed-static:** 322 teleport eggs:312 coordinate and10 marker sources; source/destination map ownership is still conditional. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
+- **F003 — confirmed-runtime:** 43 selected stairs/returns plus adjacent coordinate eggT-021 have observed original-map arrivals. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
+- **F004 — confirmed-runtime:** T-022/T-188 hatch without destination in tested baseline; ignored coordinate payload is not an active return. Later dynamic state/intended purpose remains unresolved. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
+- **F005 — confirmed-runtime:** Six Bull/Monitor Tower cells and cache quality98 door have native keyed inward/return crossings. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
+- **F006 — confirmed-runtime-and-static:** Kosric plaque80 identity; memorial northern doorway route and reverse trace observed.105 sampled southern tiles blocked; full network outline remains open. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
+- **F007 — confirmed-runtime:** Hawk release, boarding, actual voyage and disembarkation observed. No sailing restoration implemented. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
+- **F008 — confirmed-runtime-and-static:** Generic Fawn arrest observed; story trial separately decoded. Avatar932,1783,6 is not the removed prisoner destination. Full story trial not played. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
+- **F009 — confirmed-static:** 263 move_object sites across136 functions;158 literal and105 variable/computed.21 explicit computed player sites now have specific semantics. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
+- **F010 — confirmed-static:** get_object_position returnsXYZ only. move_object optional fourth value is map; two values defaultZ0, fewer than4 retain current map. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
+- **F011 — confirmed-static:** 993/994 area classifiers useXY only;56 direct callers require map-policy review, not automatic global rewriting. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
+- **F012 — confirmed-static:** Initial NPC loading forces map0; global unique NPC identities and581 XY/time/activity schedules need coherent migration ownership. Complete raw actor/schedule records remain local. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
+- **F013 — confirmed-static:** Silver Seed saved-return engine state contains map; original arrays/helpers may lose it. Lift/maze/iron-maiden and other travel branches remain separately tracked. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
+- **F014 — confirmed-runtime:** Both forest detour directions and all9 initial crypt-maze placements observed; qualities6..10 and extra forest source eggs remain untested. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
+- **F015 — confirmed-model-limit:** 1391 larger components are not1391 proven rooms;7894 tiny fragments are retained locally.197 full-component ownership decisions remain unresolved. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
+- **F016 — confirmed-tooling:** Native isolated CLI teleport setup implemented; Release/x64 SI suite18 assertions passed, startup guard checked. No second engine build/executable. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
+- **F017 — confirmed-preservation:** 2148 protected entries and protected directory membership unchanged at last checkpoint. [WP6](https://github.com/fermix42/serpent-isle-restoration/issues/7)
+- **F018 — not-implemented:** No separated maps, ocean reconstruction, sailing, usecode rewrite or NPC migration has been implemented. No converted-campaign compatibility or owner acceptance claimed. [WP4](https://github.com/fermix42/serpent-isle-restoration/issues/5)
+
+## Inventory contracts
+
+Regions are review envelopes. Transition rows are directed authored sources;
+coordinate destinations are hexadecimal strings and source numericXYZ is decimal.
+Marker rows retain marker matches; unmatched rows stay explicitly unmatched.
+Movement-site IDs are FUNCTION:BYTECODE_OFFSET, retaining literal targets or an
+explicit unresolved expression. Computed-player rows give reviewed semantics.
+No inventory polygon or candidate label is an approved migration rule.
+
+All322 teleport rows,263 movement rows,136 moving-function records,45 regions,
+1391 larger candidate records and21 computed player sites are reconciled. Complete
+NPC/schedule extracts, geometry spans, object snapshots and original code excerpts
+stay local because they are complete extracted game data, not appropriate payloads.
+Their totals, relevant dependency findings and evidence hashes remain reviewable.
+
+## Remaining research
+
+Continue bounded source checks where observation changes classification. Next small
+check: the two remaining quality2 forest-detour source placements; representative
+outbound behavior is already established. Do not repeat all other accepted checks.
+Crypt qualities6..10 need a real reachable script state if runtime evidence is
+necessary; never force egg qualities to manufacture coverage. Full special-state,
+companion and future-map tests belong to later validation gates.

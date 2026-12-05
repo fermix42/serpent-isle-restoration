@@ -1,0 +1,20 @@
+# Architecture and decision ledger
+
+| ID | Status | Decision / rationale | Consequence / open gate |
+|---|---|---|---|
+|ADR001|Working strategy|Map0 overworld plus copied secondary world; preserveXYZ|Final partitions, lifts, map IDs and specials need review|
+|ADR002|Accepted investigation method|Teleport setup, then native entrance walk; static NPC/quest analysis|No authentic full quest gameplay needed for basic entrance classification|
+|ADR003|Accepted evidence policy|Keep raw proprietary evidence private; commit curated facts/tools/procedures|Private GitHub visibility does not authorize uploading original resources|
+|ADR004|Engineering constraint|One ordinary DWD executable/build with explicit CLI activation|No separate CLI engine, rule set, compilation tree or control service|
+|ADR005|Open design|Global unique NPC identities; no cloning through map copy|Initial map0 forcing, schedules and persistence need approved migration policy|
+|ADR006|Open design|Spatial reference isXYZ plus map|get_object_position returnsXYZ only; dynamic/relative saves can lose map|
+|ADR007|Accepted scope sequence|Original campaign fidelity before sailing|Ocean and shipping do not excuse regressions or sequence breaks|
+|ADR008|Open design|Keep observed marker no-ops unless deliberately repaired|Do not infer an active destination from ignored coordinate payload|
+|ADR009|Confirmed local classification|Kosric memorial belongs to northern observed route, not an open cache branch|Local southern barrier proven; whole crypt network outline remains open|
+|ADR010|Publication gate|Public DWD issue/push rejected by automatic approval review|Prepare exact local commit/body; owner approval required for public disclosure|
+
+Potential data/usecode work: explicit destination map, branch-aware local/remote
+searches and markers, NPC/schedule ownership, quest staging and return pairs.
+Potential engine work: initial NPC map loading, genuinely unsupported map-aware
+schedule/reference/save semantics, or reusable CLI inspection gaps. These are
+audit candidates, not authorization to modify global engine behavior.

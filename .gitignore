@@ -1,0 +1,20 @@
+# Private inputs, evidence and generated world data must never enter Git.
+/local/
+/evidence/
+/original/
+/generated/
+/runs/
+/build/
+*.sav
+*.dat
+*.flx
+*.vga
+*.cfg
+*.exe
+*.dll
+*.zip
+*.log
+*.pyc
+__pycache__/
+.env
+.env.*

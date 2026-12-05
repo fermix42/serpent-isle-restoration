@@ -1,0 +1,130 @@
+{
+  "repository": "fermix42/serpent-isle-restoration",
+  "repository_url": "https://github.com/fermix42/serpent-isle-restoration",
+  "branch": "codex/restoration-baseline",
+  "milestones": {
+    "0": {
+      "number": 1,
+      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/1",
+      "title": "M0 \u2014 Research baseline"
+    },
+    "1": {
+      "number": 2,
+      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/2",
+      "title": "M1 \u2014 Classified geography and spatial design"
+    },
+    "2": {
+      "number": 3,
+      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/3",
+      "title": "M2 \u2014 Reproducible separated-world candidate"
+    },
+    "3": {
+      "number": 4,
+      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/4",
+      "title": "M3 \u2014 Original campaign fidelity"
+    },
+    "4": {
+      "number": 5,
+      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/5",
+      "title": "M4 \u2014 Ocean and coastline restoration"
+    },
+    "5": {
+      "number": 6,
+      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/6",
+      "title": "M5 \u2014 Sailing acceptance"
+    }
+  },
+  "issues": {
+    "WP1": 2,
+    "WP2": 3,
+    "WP3": 4,
+    "WP4": 5,
+    "WP5": 6,
+    "WP6": 7,
+    "WP7": 8,
+    "WP8": 9
+  },
+  "master": {
+    "number": 1,
+    "url": "https://github.com/fermix42/serpent-isle-restoration/issues/1"
+  },
+  "engine_issue": {
+    "number": 10,
+    "url": "https://github.com/fermix42/serpent-isle-restoration/issues/10",
+    "visibility": "private",
+    "public_issue": null,
+    "public_push": "pending explicit disclosure approval"
+  },
+  "snapshot": "Initial baseline; live master issue is current authority until next progress commit.",
+  "work_packages": {
+    "WP1": {
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
+      "status": "BASELINE_CONTENT_READY_REMOTE_VERIFICATION_PENDING",
+      "dependencies": []
+    },
+    "WP2": {
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3",
+      "status": "RESEARCH_PARTIAL",
+      "dependencies": [
+        "WP1"
+      ]
+    },
+    "WP3": {
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4",
+      "status": "RESEARCH_PARTIAL",
+      "dependencies": [
+        "WP1",
+        "WP2"
+      ]
+    },
+    "WP4": {
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/5",
+      "status": "NOT_STARTED",
+      "dependencies": [
+        "WP2",
+        "WP3"
+      ]
+    },
+    "WP5": {
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/6",
+      "status": "NOT_STARTED",
+      "dependencies": [
+        "WP3",
+        "WP4"
+      ]
+    },
+    "WP6": {
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/7",
+      "status": "NOT_STARTED",
+      "dependencies": [
+        "WP4",
+        "WP5"
+      ]
+    },
+    "WP7": {
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
+      "status": "NOT_STARTED",
+      "dependencies": [
+        "WP4",
+        "WP5",
+        "WP6"
+      ]
+    },
+    "WP8": {
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/9",
+      "status": "NOT_STARTED",
+      "dependencies": [
+        "WP6",
+        "WP7"
+      ]
+    }
+  },
+  "engine": {
+    "repository": "https://github.com/fermix42/dwd-exult",
+    "base_commit": "80175c4b3917b0bcbc7ab3602d9bb254aecacbb0",
+    "branch": "codex/si-restoration-cli",
+    "candidate_commit": "bb74cbd4fb691b22a7e354737d425f8930b40429",
+    "remote_push": "BLOCKED_PENDING_PUBLIC_DISCLOSURE_APPROVAL",
+    "tracker": "https://github.com/fermix42/serpent-isle-restoration/issues/10"
+  }
+}

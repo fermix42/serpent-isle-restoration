@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "sites": [
+    {
+      "function": "124",
+      "offset": "231",
+      "target": "party",
+      "static_class": "FINITE_ROUTE_OR_BRANCH_DISPATCH",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Seat/barge route",
+        "destination_semantics": "Route pairs are (2791,2517),(2615,2517),(2727,2277),(2615,2469); exact currentXY selects a pair through88E. Local6 is built by indexed writes, not a pop of a complete literal array. Party offsets/frames are saved and later restored.",
+        "migration_implication": "Two-element destination defaults Z0 and retains current map; surface boat route and any relocated staging must be reviewed together."
+      },
+      "id": "124:231"
+    },
+    {
+      "function": "1E3",
+      "offset": "363",
+      "target": "Avatar",
+      "static_class": "LIVE_POSITION_OR_RELATIVE_RETURN",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Rug / Ethicality callback",
+        "destination_semantics": "Event14 obtains callback itemXYZ, then moves Avatar to(itemX-3,itemY-3,0).",
+        "migration_implication": "Local relative movement if callback item shares map; get_object_position returnsXYZ only, so it does not carry that itemâ€™s map."
+      },
+      "id": "1E3:363"
+    },
+    {
+      "function": "32C",
+      "offset": "1F9",
+      "target": "Avatar",
+      "static_class": "LIVE_POSITION_OR_RELATIVE_RETURN",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Iron maiden local exit",
+        "destination_semantics": "Callback itemXYZ copied to local13; Y incremented2 before Avatar move.",
+        "migration_implication": "Keep return tied to source itemâ€™s map; coordinate identity alone is insufficient after map duplication."
+      },
+      "id": "32C:1F9"
+    },
+    {
+      "function": "437",
+      "offset": "18A",
+      "target": "Avatar",
+      "static_class": "FIXED_DESTINATION_STORED_IN_LOCAL",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Fawn story trial",
+        "destination_semantics": "Avatar932,1783,6. Selected companion removal and remaining-party staging are distinct sites.",
+        "migration_implication": "Fixed interior staging needs chosen map. Trial prerequisites are static; no full quest replay claimed."
+      },
+      "id": "437:18A"
+    },
+    {
+      "function": "60A",
+      "offset": "09D",
+      "target": "party",
+      "static_class": "FIXED_DESTINATION_STORED_IN_LOCAL",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Silver Seed iron maiden",
+        "destination_semantics": "Party1703,3013,0 on event11 callback after nearby iron maiden frame handling.",
+        "migration_implication": "Fixed destination map plus callback-created actor/script state must remain coherent."
+      },
+      "id": "60A:09D"
+    },
+    {
+      "function": "625",
+      "offset": "3D4",
+      "target": "party",
+      "static_class": "FINITE_ROUTE_OR_BRANCH_DISPATCH",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Generic arrest dispatcher",
+        "destination_semantics": "994 area13â†’1063,2520,0; area3â†’992,1568,0; area14â†’2353,1850,0.",
+        "migration_implication": "Map-qualified arrest destinations andXY-only area classification require review; original generic Fawn arrest was observed separately."
+      },
+      "id": "625:3D4"
+    },
+    {
+      "function": "68C",
+      "offset": "147",
+      "target": "Avatar",
+      "static_class": "LIVE_POSITION_OR_RELATIVE_RETURN",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Cleanup scan and restoration",
+        "destination_semantics": "Saves AvatarXYZ before scanning region centers/removing objects, then restores savedXYZ.",
+        "migration_implication": "Save/restore currently lacks map; preserve original map while visiting/removing objects in selected map domains. This is an internal cleanup path, not an ordinary entrance."
+      },
+      "id": "68C:147"
+    },
+    {
+      "function": "6B3",
+      "offset": "309",
+      "target": "Avatar",
+      "static_class": "FINITE_ROUTE_OR_BRANCH_DISPATCH",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Gorlab sleep / Dream World random displacement",
+        "destination_semantics": "Roll1â†’175,1387,0;2â†’139,1113,0;3â†’2899,1123,0;4â†’17,1486,0; default initially17,1486,0.",
+        "migration_implication": "Finite destinations resolved statically; random branch not forced or exhaustively played."
+      },
+      "id": "6B3:309"
+    },
+    {
+      "function": "6D7",
+      "offset": "0FF",
+      "target": "party",
+      "static_class": "FIXED_DESTINATION_STORED_IN_LOCAL",
+      "runtime_status": "OBSERVED: representative quality2 outbound source1292,1579; quality3 return source2599,34 final arrival1288,1590. Other quality2 placements not individually traversed.",
+      "static_resolution": {
+        "label": "Forest detour outbound",
+        "destination_semantics": "Quality2 moves party2598,26,0. Quality1 local4 assignments create hostile creatures; they are not the destination consumed at0FF.",
+        "migration_implication": "Outbound and quality3 return form a pair; return stages1288,1583,0 then paths to1288,1590,0."
+      },
+      "id": "6D7:0FF"
+    },
+    {
+      "function": "6DB",
+      "offset": "1A9",
+      "target": "party",
+      "static_class": "FINITE_ROUTE_OR_BRANCH_DISPATCH",
+      "runtime_status": "OBSERVED: all9 initial trigger placements, selecting qualities1..5. Qualities6..10 NOT TESTED.",
+      "static_resolution": {
+        "label": "Crypt maze quality dispatch",
+        "destination_semantics": "Quality1..10 selects ten fixed triples. Quality>100 schedules delayed self-call and subtracts100; normal branch adds100 before transfer.",
+        "migration_implication": "Reentry suppression is scripted quality/callback state, not quest flags to force. All destination maps depend on assigned crypt ownership."
+      },
+      "id": "6DB:1A9"
+    },
+    {
+      "function": "6DC",
+      "offset": "309",
+      "target": "party",
+      "static_class": "FIXED_DESTINATION_STORED_IN_LOCAL",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Spinebreaker item puzzle",
+        "destination_semantics": "The movement site is dominated by local0 assignment2295,611,1, despite earlier local0 object/door coordinate assignments.",
+        "migration_implication": "Resolve fixed destination map; puzzle item/shape/quality guards remain intact."
+      },
+      "id": "6DC:309"
+    },
+    {
+      "function": "71D",
+      "offset": "06A",
+      "target": "Avatar",
+      "static_class": "FINITE_ROUTE_OR_BRANCH_DISPATCH",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Sunrise staging",
+        "destination_semantics": "Branches select Avatar1678,256,0 or1678,285,0.",
+        "migration_implication": "Assign trial-space ownership; this is not an arbitrary live-position return."
+      },
+      "id": "71D:06A"
+    },
+    {
+      "function": "732",
+      "offset": "015",
+      "target": "party",
+      "static_class": "FIXED_DESTINATION_STORED_IN_LOCAL",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Crypt return",
+        "destination_semantics": "Party293,951,0.",
+        "migration_implication": "Fixed return map must match selected surface/crypt ownership."
+      },
+      "id": "732:015"
+    },
+    {
+      "function": "759",
+      "offset": "2F1",
+      "target": "Avatar",
+      "static_class": "LIVE_POSITION_OR_RELATIVE_RETURN",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Opening storm separation",
+        "destination_semantics": "Avatar destination is copied position local8 with X+176; individual companions move at other sites.",
+        "migration_implication": "Local position array hasXYZ only. Opening coast and companion staging need coordinated ownership."
+      },
+      "id": "759:2F1"
+    },
+    {
+      "function": "7DF",
+      "offset": "4A6",
+      "target": "party",
+      "static_class": "FIXED_DESTINATION_WITH_QUEST_GUARDS",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Serpent gate quest-specific move",
+        "destination_semantics": "This site requires quality207, !flag569 and NPC168 in-party flag6. Quality207 earlier stores2359,1842,1. The quality212 relative-offset loop belongs to the general50A path, not this guarded site.",
+        "migration_implication": "Track which local0 assignment dominates each movement; qualify gate markers and moving actors by map."
+      },
+      "id": "7DF:4A6"
+    },
+    {
+      "function": "7DF",
+      "offset": "50A",
+      "target": "party",
+      "static_class": "MIXED_DISPATCH_OR_RELATIVE_FORMULA",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Serpent gate general move",
+        "destination_semantics": "Shares quality dispatch and mutable local0. The212 loop preserves actor offsets through indexedXY writes; party move occurs after that branch.",
+        "migration_implication": "Last-writer/loop semantics need retained exact behavior; do not flatten all destinations to fixed constants or blindly copy the whole source array."
+      },
+      "id": "7DF:50A"
+    },
+    {
+      "function": "7E0",
+      "offset": "2EA",
+      "target": "party",
+      "static_class": "FINITE_ROUTE_OR_BRANCH_DISPATCH",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Serpent gate return dispatcher",
+        "destination_semantics": "Nearby frame6 marker quality selects fixed return triples; fallback2808,504,1.",
+        "migration_implication": "Marker search currently local to active map; separate-map return requires map-aware marker ownership and destination."
+      },
+      "id": "7E0:2EA"
+    },
+    {
+      "function": "7F6",
+      "offset": "16E",
+      "target": "Avatar",
+      "static_class": "LIVE_POSITION_OR_RELATIVE_RETURN",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Callback item return",
+        "destination_semantics": "Event14 reads callback itemXYZ then moves Avatar there.",
+        "migration_implication": "XYZ does not identify callback itemâ€™s map; source reference/map must be retained explicitly if crossing maps."
+      },
+      "id": "7F6:16E"
+    },
+    {
+      "function": "887",
+      "offset": "11B",
+      "target": "party",
+      "static_class": "FINITE_ROUTE_OR_BRANCH_DISPATCH",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Silver Seed lift",
+        "destination_semantics": "Frame0/2/3â†’2335,2977,0; frame1 menu Upâ†’2349,2929,0; Downâ†’2381,3009,0.",
+        "migration_implication": "Menu/frame and quest state remain native; destination map depends on chosen lift-floor allocation."
+      },
+      "id": "887:11B"
+    },
+    {
+      "function": "8CC",
+      "offset": "16B",
+      "target": "party",
+      "static_class": "FIXED_DESTINATION_STORED_IN_LOCAL",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Shape224 transport branch",
+        "destination_semantics": "Site16B is dominated by fixed2439,1527,0; earlier local6 live-position values belong to other shape branches.",
+        "migration_implication": "Fixed destination map required for this branch; do not misclassify it as a live return."
+      },
+      "id": "8CC:16B"
+    },
+    {
+      "function": "92A",
+      "offset": "171",
+      "target": "party",
+      "static_class": "FINITE_ROUTE_OR_BRANCH_DISPATCH",
+      "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
+      "static_resolution": {
+        "label": "Argument-selected transport helper",
+        "destination_semantics": "Argument201..207 chooses local fixed cells;211..217 chooses lift6 staging locations. Full conditional triples retained in prior definitions.",
+        "migration_implication": "Caller supplies branch selector; helper destinations and caller staging need common map policy."
+      },
+      "id": "92A:171"
+    }
+  ]
+}

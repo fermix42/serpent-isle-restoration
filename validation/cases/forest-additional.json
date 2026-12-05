@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "work_package": "WP2",
+  "cases": [
+    {
+      "id": "6D7-quality2-middle",
+      "function": "6D7",
+      "quality": 2,
+      "setup": [
+        1287,
+        1584,
+        0
+      ],
+      "source": [
+        1287,
+        1579,
+        0
+      ],
+      "expected": [
+        2598,
+        26,
+        0
+      ],
+      "map": 0
+    },
+    {
+      "id": "6D7-quality2-west",
+      "function": "6D7",
+      "quality": 2,
+      "setup": [
+        1283,
+        1584,
+        0
+      ],
+      "source": [
+        1283,
+        1579,
+        0
+      ],
+      "expected": [
+        2598,
+        26,
+        0
+      ],
+      "map": 0
+    }
+  ]
+}

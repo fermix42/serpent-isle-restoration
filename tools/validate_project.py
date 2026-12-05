@@ -1,0 +1,46 @@
+"""Validate curated research contracts without requiring original game assets."""
+import ast,json,pathlib,re,sys
+
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+def read(name):return json.loads((ROOT/name).read_text(encoding='utf-8'))
+def main():
+ checks=[]
+ def check(name,value):
+  checks.append({'check':name,'pass':bool(value)})
+ data={p:read(p) for p in ['inventory/regions.json','inventory/transitions.json','inventory/movement-sites.json','inventory/architectural-candidates.json','inventory/computed-player-travel.json','inventory/script-sources.json','tracking/project.json']}
+ regions=data['inventory/regions.json']['regions'];transitions=data['inventory/transitions.json']['teleport_eggs'];moves=data['inventory/movement-sites.json']['sites'];candidates=data['inventory/architectural-candidates.json']['candidates'];computed=data['inventory/computed-player-travel.json']['sites'];functions=data['inventory/script-sources.json']['moving_functions']
+ for label,rows,count in [('regions',regions,45),('transitions',transitions,322),('movements',moves,263),('candidates',candidates,1391),('computed player sites',computed,21)]:
+  check(label+' count',len(rows)==count);check(label+' IDs unique',len({r['id'] for r in rows})==count)
+ check('moving function count',len(functions)==136)
+ check('coordinate/marker partition',sum(t['mode']=='coordinate' for t in transitions)==312 and sum(t['mode']=='marker' for t in transitions)==10)
+ check('candidate references exist',all(c in {r['id'] for r in candidates} for u in regions for c in u['architectural_candidate_ids']))
+ check('movement function references exist',{m['function'] for m in moves}=={f['function'] for f in functions})
+ check('function sites reconcile',{s for f in functions for s in f['move_site_ids']}=={m['id'] for m in moves})
+ check('computed sites reconcile',{s['id'] for s in computed}<={m['id'] for m in moves})
+ check('region transition references exist',all(u in {r['id'] for r in regions} for t in transitions for u in t['review_units']))
+ check('source XYZ ranges',all(len(t['source_xyz'])==3 and all(0<=n<3072 for n in t['source_xyz'][:2]) and 0<=t['source_xyz'][2]<=255 for t in transitions))
+ check('all directed transitions have treatment',all(t['directionality'] and t['treatment'] for t in transitions))
+ check('all movement sites have treatment',all(s['directionality'] and s['review_treatment'] for s in moves))
+ check('specific computed semantics',all(s['static_resolution']['destination_semantics'] for s in computed))
+ check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
+ prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
+ files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]
+ check('no original/binary/private payload suffixes',all(p.suffix.lower() not in prohibited for p in files))
+ raw_keys={'floor_spans','original_source_excerpt','position_expression_tail','prior_local_definitions','instruction_context','initial_npcs','game_time_events','equipment','gumps'}
+ def contains_raw(v):
+  if isinstance(v,dict):return bool(set(v)&raw_keys) or any(contains_raw(x) for x in v.values())
+  if isinstance(v,list):return any(contains_raw(x) for x in v)
+  return False
+ check('no prohibited raw snapshot/disassembly fields',all(not contains_raw(json.loads(p.read_text(encoding='utf-8'))) for p in files if p.suffix=='.json'))
+ broken=[]
+ for p in files:
+  if p.suffix=='.py':ast.parse(p.read_text(encoding='utf-8'),filename=str(p))
+  if p.suffix!='.md':continue
+  for target in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):
+   if '://' in target or target.startswith(('#','mailto:')):continue
+   path=target.split('#')[0]
+   if path and not (p.parent/path).exists():broken.append(str(p.relative_to(ROOT))+':'+target)
+ check('local Markdown links resolve',not broken)
+ report={'pass':all(c['pass'] for c in checks),'checks':checks,'broken_links':broken,'files_checked':len(files)}
+ print(json.dumps(report,indent=2));return 0 if report['pass'] else 1
+if __name__=='__main__':sys.exit(main())

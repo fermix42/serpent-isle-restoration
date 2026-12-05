@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "findings": [
+    {
+      "id": "F001",
+      "status": "confirmed-static",
+      "summary": "Duplicate-map architecture is viable working strategy, not yet an approved conversion specification.",
+      "work_package": "WP3",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4"
+    },
+    {
+      "id": "F002",
+      "status": "confirmed-static",
+      "summary": "322 teleport eggs:312 coordinate and10 marker sources; source/destination map ownership is still conditional.",
+      "work_package": "WP2",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
+    },
+    {
+      "id": "F003",
+      "status": "confirmed-runtime",
+      "summary": "43 selected stairs/returns plus adjacent coordinate eggT-021 have observed original-map arrivals.",
+      "work_package": "WP2",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
+    },
+    {
+      "id": "F004",
+      "status": "confirmed-runtime",
+      "summary": "T-022/T-188 hatch without destination in tested baseline; ignored coordinate payload is not an active return. Later dynamic state/intended purpose remains unresolved.",
+      "work_package": "WP2",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
+    },
+    {
+      "id": "F005",
+      "status": "confirmed-runtime",
+      "summary": "Six Bull/Monitor Tower cells and cache quality98 door have native keyed inward/return crossings.",
+      "work_package": "WP2",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
+    },
+    {
+      "id": "F006",
+      "status": "confirmed-runtime-and-static",
+      "summary": "Kosric plaque80 identity; memorial northern doorway route and reverse trace observed.105 sampled southern tiles blocked; full network outline remains open.",
+      "work_package": "WP2",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
+    },
+    {
+      "id": "F007",
+      "status": "confirmed-runtime",
+      "summary": "Hawk release, boarding, actual voyage and disembarkation observed. No sailing restoration implemented.",
+      "work_package": "WP2",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
+    },
+    {
+      "id": "F008",
+      "status": "confirmed-runtime-and-static",
+      "summary": "Generic Fawn arrest observed; story trial separately decoded. Avatar932,1783,6 is not the removed prisoner destination. Full story trial not played.",
+      "work_package": "WP3",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4"
+    },
+    {
+      "id": "F009",
+      "status": "confirmed-static",
+      "summary": "263 move_object sites across136 functions;158 literal and105 variable/computed.21 explicit computed player sites now have specific semantics.",
+      "work_package": "WP3",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4"
+    },
+    {
+      "id": "F010",
+      "status": "confirmed-static",
+      "summary": "get_object_position returnsXYZ only. move_object optional fourth value is map; two values defaultZ0, fewer than4 retain current map.",
+      "work_package": "WP3",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4"
+    },
+    {
+      "id": "F011",
+      "status": "confirmed-static",
+      "summary": "993/994 area classifiers useXY only;56 direct callers require map-policy review, not automatic global rewriting.",
+      "work_package": "WP3",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4"
+    },
+    {
+      "id": "F012",
+      "status": "confirmed-static",
+      "summary": "Initial NPC loading forces map0; global unique NPC identities and581 XY/time/activity schedules need coherent migration ownership. Complete raw actor/schedule records remain local.",
+      "work_package": "WP3",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4"
+    },
+    {
+      "id": "F013",
+      "status": "confirmed-static",
+      "summary": "Silver Seed saved-return engine state contains map; original arrays/helpers may lose it. Lift/maze/iron-maiden and other travel branches remain separately tracked.",
+      "work_package": "WP3",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4"
+    },
+    {
+      "id": "F014",
+      "status": "confirmed-runtime",
+      "summary": "Both forest detour directions and all9 initial crypt-maze placements observed; qualities6..10 and extra forest source eggs remain untested.",
+      "work_package": "WP2",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
+    },
+    {
+      "id": "F015",
+      "status": "confirmed-model-limit",
+      "summary": "1391 larger components are not1391 proven rooms;7894 tiny fragments are retained locally.197 full-component ownership decisions remain unresolved.",
+      "work_package": "WP2",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
+    },
+    {
+      "id": "F016",
+      "status": "confirmed-tooling",
+      "summary": "Native isolated CLI teleport setup implemented; Release/x64 SI suite18 assertions passed, startup guard checked. No second engine build/executable.",
+      "work_package": "WP3",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4"
+    },
+    {
+      "id": "F017",
+      "status": "confirmed-preservation",
+      "summary": "2148 protected entries and protected directory membership unchanged at last checkpoint.",
+      "work_package": "WP6",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/7"
+    },
+    {
+      "id": "F018",
+      "status": "not-implemented",
+      "summary": "No separated maps, ocean reconstruction, sailing, usecode rewrite or NPC migration has been implemented. No converted-campaign compatibility or owner acceptance claimed.",
+      "work_package": "WP4",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/5"
+    }
+  ]
+}

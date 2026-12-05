@@ -1,0 +1,4372 @@
+{
+  "schema_version": 1,
+  "coordinate_system": "numeric arrays decimal original map0; review_boxes are envelopes, not migration polygons",
+  "regions": [
+    {
+      "id": "U01",
+      "title": "Opening-coast cavern: ankh altar and storage",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          656,
+          2627,
+          684,
+          2655
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "759"
+      ],
+      "design_question": "Choose a walking transition near the actual cave mouth; the full perimeter is not verified.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-29E-A44",
+        "C-2A0-A50"
+      ],
+      "candidate_count": 2,
+      "boundary_flags": [
+        "Choose a walking transition near the actual cave mouth; the full perimeter is not verified.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "759",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7AE",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U02",
+      "title": "Curtained memorial passage and Kosric chamber",
+      "kind": "identity unresolved",
+      "review_boxes": [
+        [
+          794,
+          2624,
+          806,
+          2640
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [],
+      "design_question": "Establish whether this is a real entrance and which interior it serves before proposing a cut.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-312-A45"
+      ],
+      "candidate_count": 1,
+      "boundary_flags": [
+        "Establish whether this is a real entrance and which interior it serves before proposing a cut.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "6F5",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U03",
+      "title": "Hidden Monitor cache",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          794,
+          2672,
+          815,
+          2687
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [],
+      "design_question": "Choose a threshold relative to quality98 door31C,A7A.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-2D6-A56",
+        "C-31F-A74"
+      ],
+      "candidate_count": 2,
+      "boundary_flags": [
+        "Choose a threshold relative to quality98 door31C,A7A.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam.",
+        "Nearby northern urn room identified as Kosric memorial chamber on U02 northern route. Southern sampled strip blocked; do not merge into cache from visibility alone."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": []
+    },
+    {
+      "id": "U04",
+      "title": "Knight Test",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          784,
+          2048,
+          1024,
+          2280
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [],
+      "design_question": "Place any map cut relative to quality72 door339,8BF and Shmed staging, preserving the test sequence.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-354-804",
+        "C-351-810",
+        "C-370-811",
+        "C-351-814",
+        "C-351-818",
+        "C-351-81C",
+        "C-351-820",
+        "C-361-820",
+        "C-351-824",
+        "C-361-824",
+        "C-351-828",
+        "C-361-828",
+        "C-351-82C",
+        "C-361-82C",
+        "C-331-830",
+        "C-341-830",
+        "C-351-830",
+        "C-361-830",
+        "C-371-830",
+        "C-331-834",
+        "C-341-834",
+        "C-351-834",
+        "C-361-834",
+        "C-371-834",
+        "C-331-838",
+        "C-341-838",
+        "C-351-838",
+        "C-361-838",
+        "C-371-838",
+        "C-331-83C",
+        "C-361-83C",
+        "C-360-841",
+        "C-390-841",
+        "C-390-851",
+        "C-394-851",
+        "C-398-851",
+        "C-39C-851",
+        "C-35D-854",
+        "C-394-854",
+        "C-39D-854",
+        "C-391-860",
+        "C-3B1-860",
+        "C-324-864",
+        "C-374-864",
+        "C-391-864",
+        "C-3B1-864",
+        "C-33B-865",
+        "C-391-868",
+        "C-3B1-868",
+        "C-33B-86A",
+        "C-391-86C",
+        "C-3B1-86C",
+        "C-33E-871",
+        "C-38E-871",
+        "C-354-874",
+        "C-3B1-880",
+        "C-3C1-880",
+        "C-384-884",
+        "C-3B1-884",
+        "C-3C1-884",
+        "C-3B1-888",
+        "C-3C1-888",
+        "C-3B1-88C",
+        "C-3C1-88C",
+        "C-371-890",
+        "C-3B1-890",
+        "C-350-891",
+        "C-324-894",
+        "C-371-894",
+        "C-3B1-894",
+        "C-371-898",
+        "C-3B1-898",
+        "C-3B1-89C",
+        "C-321-8A0",
+        "C-3C1-8A0",
+        "C-3D1-8A0",
+        "C-360-8A1",
+        "C-364-8A1",
+        "C-368-8A1",
+        "C-36C-8A1",
+        "C-3A4-8A1",
+        "C-321-8A4",
+        "C-334-8A4",
+        "C-3C1-8A4",
+        "C-3D1-8A4",
+        "C-321-8A8",
+        "C-3C1-8A8",
+        "C-3D1-8A8",
+        "C-321-8AC",
+        "C-3C1-8AC",
+        "C-3A4-8AD",
+        "C-3A1-8B0",
+        "C-3B1-8B0",
+        "C-3C1-8B0",
+        "C-3A1-8B4",
+        "C-3B1-8B4",
+        "C-3C1-8B4",
+        "C-3A1-8B8",
+        "C-3B1-8B8",
+        "C-3C1-8B8",
+        "C-3A1-8BC",
+        "C-3B1-8BC",
+        "C-3C1-8BC",
+        "C-331-8BE",
+        "C-33E-8BE",
+        "C-3B1-8C0",
+        "C-3B2-8C8"
+      ],
+      "candidate_count": 107,
+      "boundary_flags": [
+        "Place any map cut relative to quality72 door339,8BF and Shmed staging, preserving the test sequence."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 6,
+      "schedule_record_count": 15,
+      "script_dependencies": [
+        {
+          "function": "7AD",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6F6",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "72D",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DA",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "781",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7E2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U05",
+      "title": "Monitor Tower cells",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          2848,
+          176,
+          2863,
+          207
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1111,
+          2396
+        ]
+      ],
+      "explicit_functions": [
+        "625"
+      ],
+      "design_question": "Keep the detached holding cells and their surface stair correctly paired.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-B21-0B1",
+        "C-B2A-0B1",
+        "C-B21-0BA",
+        "C-B21-0C3",
+        "C-B21-0CB"
+      ],
+      "candidate_count": 5,
+      "boundary_flags": [
+        "Keep the detached holding cells and their surface stair correctly paired."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "625",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U06",
+      "title": "Goblin-occupied tower cells",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          2752,
+          192,
+          2767,
+          223
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1004,
+          2092
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Preserve the separate tower stair connection; do not merge it into the Knight Test.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-AC1-0C1",
+        "C-ACA-0C1",
+        "C-AC1-0DB"
+      ],
+      "candidate_count": 3,
+      "boundary_flags": [
+        "Preserve the separate tower stair connection; do not merge it into the Knight Test."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": []
+    },
+    {
+      "id": "U07",
+      "title": "Bull Tower cells",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          2800,
+          192,
+          2815,
+          223
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1223,
+          2119
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Keep tower/cell access and Hawk-related placements on the intended side.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-AF1-0C1",
+        "C-AFA-0C1",
+        "C-AF1-0CA",
+        "C-AF1-0D3",
+        "C-AF1-0DB"
+      ],
+      "candidate_count": 5,
+      "boundary_flags": [
+        "Keep tower/cell access and Hawk-related placements on the intended side."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 2,
+      "script_dependencies": []
+    },
+    {
+      "id": "U08",
+      "title": "Fawn inn cellar",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          32,
+          1712,
+          63,
+          1743
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1058,
+          1875
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Preserve the stair pair and classify any onward link independently.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-024-6B4",
+        "C-024-6C1",
+        "C-030-6C4"
+      ],
+      "candidate_count": 3,
+      "boundary_flags": [
+        "Preserve the stair pair and classify any onward link independently."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": []
+    },
+    {
+      "id": "U09",
+      "title": "Fawn treasury",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          339,
+          1363,
+          396,
+          1405
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1052,
+          1729
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Keep treasury access and quest-object placement together.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-154-554",
+        "C-168-554",
+        "C-181-560",
+        "C-181-564",
+        "C-181-568"
+      ],
+      "candidate_count": 5,
+      "boundary_flags": [
+        "Keep treasury access and quest-object placement together."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": []
+    },
+    {
+      "id": "U10",
+      "title": "Fawn palace / temple connector",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          275,
+          1427,
+          316,
+          1500
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1013,
+          1734
+        ],
+        [
+          1080,
+          1575
+        ]
+      ],
+      "explicit_functions": [
+        "17D",
+        "625",
+        "437"
+      ],
+      "design_question": "Resolve the two surface access points as one connected connector or separate sections through actual walking.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-124-594",
+        "C-121-5A6"
+      ],
+      "candidate_count": 2,
+      "boundary_flags": [
+        "Resolve the two surface access points as one connected connector or separate sections through actual walking."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 1,
+      "script_dependencies": [
+        {
+          "function": "17D",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "625",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "437",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U11",
+      "title": "Sleeping Bull cellar, catacombs and wardrobe rooms",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          99,
+          1539,
+          428,
+          1774
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1297,
+          2194
+        ]
+      ],
+      "explicit_functions": [
+        "314",
+        "92A"
+      ],
+      "design_question": "Decide the scope of the whole connected complex while keeping elevated inn rooms on their intended map.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-18F-604",
+        "C-19E-604",
+        "C-12F-614",
+        "C-094-624",
+        "C-19F-634",
+        "C-061-641",
+        "C-0A4-641",
+        "C-064-660",
+        "C-0A4-660",
+        "C-173-693",
+        "C-168-697",
+        "C-06E-6A4",
+        "C-082-6BA",
+        "C-08E-6BA",
+        "C-079-6C2",
+        "C-08F-6C2",
+        "C-162-6C2",
+        "C-179-6C2",
+        "C-083-6C3",
+        "C-080-6C6",
+        "C-079-6CE",
+        "C-082-6CF",
+        "C-08E-6CF",
+        "C-169-6CF",
+        "C-11E-6D4",
+        "C-112-6E3",
+        "C-162-6EA"
+      ],
+      "candidate_count": 27,
+      "boundary_flags": [
+        "Decide the scope of the whole connected complex while keeping elevated inn rooms on their intended map.",
+        "Review envelope cuts modeled components; ownership/outline unresolved."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 1,
+      "schedule_record_count": 2,
+      "script_dependencies": [
+        {
+          "function": "314",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "92A",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "2AF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "4B4",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7B2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U12",
+      "title": "Goblin Passage and side rooms",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          384,
+          1680,
+          559,
+          1775
+        ],
+        [
+          384,
+          1760,
+          543,
+          2047
+        ],
+        [
+          560,
+          1728,
+          607,
+          1759
+        ],
+        [
+          464,
+          1632,
+          495,
+          1663
+        ],
+        [
+          304,
+          1824,
+          351,
+          1871
+        ]
+      ],
+      "known_access_sources": [
+        [
+          600,
+          1831
+        ],
+        [
+          682,
+          1592
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Keep both surface mouths, guarded door209,7A3 quality121, and detached side-room links in one audited network.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-1DC-662",
+        "C-1CE-692",
+        "C-1F0-6AD",
+        "C-240-6C0",
+        "C-179-6C2",
+        "C-23C-6C2",
+        "C-234-6C3",
+        "C-1EA-6C5",
+        "C-1D4-6E5",
+        "C-13E-724",
+        "C-206-785",
+        "C-19E-794",
+        "C-1FF-7A4"
+      ],
+      "candidate_count": 13,
+      "boundary_flags": [
+        "Keep both surface mouths, guarded door209,7A3 quality121, and detached side-room links in one audited network.",
+        "Review envelope cuts modeled components; ownership/outline unresolved."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "7B2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A1",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "797",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U13",
+      "title": "Furnace and detached puzzle rooms",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          1152,
+          2560,
+          1407,
+          2735
+        ],
+        [
+          1408,
+          2416,
+          1999,
+          2751
+        ],
+        [
+          1936,
+          2736,
+          2028,
+          2812
+        ],
+        [
+          2848,
+          1808,
+          3039,
+          1980
+        ],
+        [
+          13,
+          1567,
+          171,
+          1659
+        ],
+        [
+          2573,
+          94,
+          2623,
+          127
+        ],
+        [
+          2611,
+          159,
+          2655,
+          175
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "2AF"
+      ],
+      "design_question": "Identify the real surface approach and all detached puzzle rooms; two marker-quality0 cases must remain unresolved until activated.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-A51-0A0",
+        "C-A34-0A4",
+        "C-A41-0A4",
+        "C-094-624",
+        "C-061-641",
+        "C-0A4-641",
+        "C-064-660",
+        "C-0A4-660",
+        "C-014-664",
+        "C-024-664",
+        "C-BA0-710",
+        "C-BC0-710",
+        "C-B44-714",
+        "C-B24-724",
+        "C-B5D-724",
+        "C-BA0-730",
+        "C-BC0-730",
+        "C-B24-734",
+        "C-B5D-734",
+        "C-B24-744",
+        "C-B5D-744",
+        "C-BA0-750",
+        "C-BC0-750",
+        "C-B24-754",
+        "C-B5D-754",
+        "C-B24-764",
+        "C-B5D-764",
+        "C-BA0-770",
+        "C-BC0-770",
+        "C-B24-774",
+        "C-B5D-774",
+        "C-B24-784",
+        "C-B5D-784",
+        "C-BA0-790",
+        "C-BC0-790",
+        "C-BA0-7B0",
+        "C-BC0-7B0",
+        "C-5CF-954",
+        "C-6E4-954",
+        "C-5C2-980",
+        "C-5CC-980",
+        "C-5D0-980",
+        "C-771-981",
+        "C-785-984",
+        "C-5C7-989",
+        "C-641-990",
+        "C-6A1-991",
+        "C-6B0-991",
+        "C-711-991",
+        "C-720-991",
+        "C-751-991",
+        "C-5C6-998",
+        "C-614-99A",
+        "C-5FC-99C",
+        "C-5E0-99E",
+        "C-6A1-9A0",
+        "C-711-9A0",
+        "C-5E4-9A2",
+        "C-5FC-9A4",
+        "C-5E4-9A6",
+        "C-5C1-9A7",
+        "C-5CE-9AA",
+        "C-5E4-9AB",
+        "C-5F7-9AB",
+        "C-5FC-9AD",
+        "C-5D5-9B0",
+        "C-711-9B0",
+        "C-720-9B0",
+        "C-730-9B0",
+        "C-751-9B0",
+        "C-764-9B0",
+        "C-771-9B0",
+        "C-651-9B1",
+        "C-5FC-9BC",
+        "C-5C1-9BD",
+        "C-5CF-9BD",
+        "C-5FF-9C0",
+        "C-651-9C0",
+        "C-6A1-9C0",
+        "C-6B1-9C0",
+        "C-5C4-9C1",
+        "C-671-9C1",
+        "C-6A7-9C1",
+        "C-6C6-9C1",
+        "C-60D-9C2",
+        "C-4A4-9C3",
+        "C-5CC-9D0",
+        "C-5D2-9D0",
+        "C-651-9D0",
+        "C-5E0-9D1",
+        "C-5BE-9D2",
+        "C-617-9D3",
+        "C-741-9D5",
+        "C-625-9D9",
+        "C-5D8-9DA",
+        "C-746-9E0",
+        "C-5AE-9E2",
+        "C-5C7-9E3",
+        "C-5D6-9E8",
+        "C-61C-9F0",
+        "C-622-9F5",
+        "C-5B0-9FE",
+        "C-710-A00",
+        "C-671-A01",
+        "C-696-A01",
+        "C-510-A04",
+        "C-504-A05",
+        "C-630-A05",
+        "C-637-A05",
+        "C-63C-A10",
+        "C-671-A10",
+        "C-691-A10",
+        "C-6B1-A11",
+        "C-6C0-A11",
+        "C-5C7-A13",
+        "C-640-A14",
+        "C-6F2-A15",
+        "C-6F4-A15",
+        "C-5D5-A19",
+        "C-791-A1E",
+        "C-5FF-A1F",
+        "C-560-A20",
+        "C-590-A20",
+        "C-671-A20",
+        "C-691-A20",
+        "C-6B1-A20",
+        "C-582-A21",
+        "C-58C-A21",
+        "C-5D1-A21",
+        "C-607-A23",
+        "C-627-A23",
+        "C-657-A23",
+        "C-747-A23",
+        "C-635-A29",
+        "C-588-A2A",
+        "C-76C-A2D",
+        "C-5D1-A30",
+        "C-5E0-A30",
+        "C-601-A31",
+        "C-605-A31",
+        "C-631-A31",
+        "C-567-A33",
+        "C-575-A39",
+        "C-58D-A39",
+        "C-657-A3B",
+        "C-76C-A3C",
+        "C-594-A40",
+        "C-5D5-A40",
+        "C-635-A40",
+        "C-671-A41",
+        "C-691-A41",
+        "C-6BF-A41",
+        "C-6E1-A41",
+        "C-65B-A43",
+        "C-727-A43",
+        "C-615-A49",
+        "C-76C-A4C",
+        "C-5C6-A50",
+        "C-671-A50",
+        "C-691-A50",
+        "C-657-A53",
+        "C-5C5-A58",
+        "C-5CD-A59",
+        "C-5DD-A59",
+        "C-5F0-A5E",
+        "C-671-A60",
+        "C-691-A60",
+        "C-6E1-A61",
+        "C-701-A61",
+        "C-710-A61",
+        "C-719-A61",
+        "C-720-A61",
+        "C-72A-A61",
+        "C-74A-A61",
+        "C-750-A61",
+        "C-758-A61",
+        "C-761-A61",
+        "C-767-A61",
+        "C-65B-A63",
+        "C-6B2-A65",
+        "C-65C-A6D",
+        "C-710-A6D",
+        "C-4D4-A6E",
+        "C-5D4-A6E",
+        "C-47A-A70",
+        "C-5E0-A70",
+        "C-65C-A70",
+        "C-794-A70",
+        "C-5DE-A72",
+        "C-7B1-A7E",
+        "C-4F0-A80",
+        "C-5B0-A80",
+        "C-5AE-A82",
+        "C-5E7-A83",
+        "C-701-A84",
+        "C-544-A8E",
+        "C-5B7-A93",
+        "C-4F3-A9E",
+        "C-790-AA1",
+        "C-502-AAB",
+        "C-4E4-AAE",
+        "C-790-AB1",
+        "C-790-AC1",
+        "C-790-AD1"
+      ],
+      "candidate_count": 204,
+      "boundary_flags": [
+        "Identify the real surface approach and all detached puzzle rooms; two marker-quality0 cases must remain unresolved until activated.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 17,
+      "schedule_record_count": 16,
+      "script_dependencies": [
+        {
+          "function": "2AF",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "4B4",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6FA",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7F7",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A0",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6AE",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "705",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6AF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7B2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6AC",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6AB",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6FF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U14",
+      "title": "Moonshade catacombs: primary stair",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          2096,
+          2128,
+          2495,
+          2191
+        ]
+      ],
+      "known_access_sources": [
+        [
+          2260,
+          2086
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Determine the connected catacomb extent starting from the964,877 landing.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-855-852",
+        "C-838-854",
+        "C-868-854",
+        "C-831-860",
+        "C-8C8-864",
+        "C-8D8-864",
+        "C-8C8-874",
+        "C-8E8-874",
+        "C-8A4-875",
+        "C-90F-879",
+        "C-8C8-884",
+        "C-8D8-884",
+        "C-923-886"
+      ],
+      "candidate_count": 13,
+      "boundary_flags": [
+        "Determine the connected catacomb extent starting from the964,877 landing.",
+        "Review envelope cuts modeled components; ownership/outline unresolved."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "797",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U15",
+      "title": "Western Moonshade charnel stair chamber",
+      "kind": "identity unresolved",
+      "review_boxes": [
+        [
+          2016,
+          1760,
+          2063,
+          1807
+        ]
+      ],
+      "known_access_sources": [
+        [
+          2266,
+          2119
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Identify the room/complex reached at7FB,6F2; keep it separate until a connection to U14 is proven.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [],
+      "candidate_count": 0,
+      "boundary_flags": [
+        "Identify the room/complex reached at7FB,6F2; keep it separate until a connection to U14 is proven."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": []
+    },
+    {
+      "id": "U16",
+      "title": "Pothos basement and transport corridor",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          288,
+          2096,
+          303,
+          2175
+        ],
+        [
+          336,
+          2160,
+          351,
+          2175
+        ]
+      ],
+      "known_access_sources": [
+        [
+          2321,
+          1919
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Preserve basement door quality189 and classify onward128,838 to157,876 independently.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-122-832",
+        "C-126-840",
+        "C-122-871"
+      ],
+      "candidate_count": 3,
+      "boundary_flags": [
+        "Preserve basement door quality189 and classify onward128,838 to157,876 independently."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": []
+    },
+    {
+      "id": "U17",
+      "title": "Melino basement",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          2320,
+          2048,
+          2335,
+          2063
+        ]
+      ],
+      "known_access_sources": [
+        [
+          2394,
+          1991
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Keep the private basement and its quality199 lock/key relationships together.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-910-800",
+        "C-912-801"
+      ],
+      "candidate_count": 2,
+      "boundary_flags": [
+        "Keep the private basement and its quality199 lock/key relationships together."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "7B1",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U18",
+      "title": "Eastern Moonshade stair cellar",
+      "kind": "identity unresolved",
+      "review_boxes": [
+        [
+          2320,
+          2080,
+          2335,
+          2095
+        ]
+      ],
+      "known_access_sources": [
+        [
+          2482,
+          2018
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Establish ownership and room purpose; use coordinate identity until resolved.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-911-821",
+        "C-911-827"
+      ],
+      "candidate_count": 2,
+      "boundary_flags": [
+        "Establish ownership and room purpose; use coordinate identity until resolved.",
+        "Review envelope cuts modeled components; ownership/outline unresolved."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": []
+    },
+    {
+      "id": "U19",
+      "title": "Rotoluncia abduction complex: workroom and torture cells",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          2128,
+          2080,
+          2175,
+          2111
+        ]
+      ],
+      "known_access_sources": [
+        [
+          2232,
+          1986
+        ],
+        [
+          2310,
+          1828
+        ]
+      ],
+      "explicit_functions": [
+        "41F"
+      ],
+      "design_question": "Preserve both access routes and Rotoluncia companion-abduction staging; do not infer that every overlapping chamber is one room.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-871-821",
+        "C-86E-822",
+        "C-87A-830",
+        "C-85A-833",
+        "C-85F-838",
+        "C-871-83B"
+      ],
+      "candidate_count": 6,
+      "boundary_flags": [
+        "Preserve both access routes and Rotoluncia companion-abduction staging; do not infer that every overlapping chamber is one room."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "41F",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "32E",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "702",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U20",
+      "title": "Freedom Mountains and arrivals",
+      "kind": "state-heavy travel",
+      "review_boxes": [
+        [
+          2016,
+          1408,
+          2256,
+          1680
+        ],
+        [
+          2160,
+          1312,
+          2320,
+          1504
+        ],
+        [
+          2240,
+          1312,
+          2592,
+          1425
+        ],
+        [
+          2400,
+          1424,
+          2656,
+          1616
+        ],
+        [
+          2544,
+          1600,
+          2656,
+          1744
+        ],
+        [
+          2480,
+          1696,
+          2576,
+          1808
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "1C7",
+        "7DF",
+        "7EF",
+        "7F0",
+        "3B5",
+        "3B6",
+        "631",
+        "9BB",
+        "9BE",
+        "8CC"
+      ],
+      "design_question": "Choose relocated interior scope independently from surface staging; preserve distinct court and winch arrival states.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-8C2-522",
+        "C-A0E-533",
+        "C-8C5-540",
+        "C-98E-540",
+        "C-9C9-540",
+        "C-9F1-541",
+        "C-A10-541",
+        "C-981-542",
+        "C-9EC-543",
+        "C-9C7-544",
+        "C-9AB-545",
+        "C-9AC-548",
+        "C-9C9-54B",
+        "C-9F1-54B",
+        "C-A12-54B",
+        "C-945-54D",
+        "C-9C9-54E",
+        "C-8FC-552",
+        "C-925-553",
+        "C-9C7-554",
+        "C-93D-557",
+        "C-9E4-559",
+        "C-9F1-55A",
+        "C-A10-55A",
+        "C-9C9-55B",
+        "C-9AA-55C",
+        "C-88C-563",
+        "C-9F1-565",
+        "C-A10-565",
+        "C-8F4-56E",
+        "C-9B4-56E",
+        "C-91E-570",
+        "C-A04-570",
+        "C-911-572",
+        "C-9C7-574",
+        "C-89D-57B",
+        "C-8AE-57B",
+        "C-9C9-57B",
+        "C-9C9-57E",
+        "C-9F1-581",
+        "C-8DE-584",
+        "C-9C7-584",
+        "C-9AB-585",
+        "C-884-58E",
+        "C-8FE-594",
+        "C-8A5-5A2",
+        "C-858-5A4",
+        "C-878-5A4",
+        "C-858-5C4",
+        "C-9E5-5D0",
+        "C-9D0-5D1",
+        "C-9DF-5D1",
+        "C-9ED-5D5",
+        "C-9ED-5DB",
+        "C-9D0-5DD",
+        "C-866-5E9",
+        "C-9ED-5EB",
+        "C-9E0-5EC",
+        "C-995-5F3",
+        "C-992-600",
+        "C-A16-603",
+        "C-879-606",
+        "C-869-607",
+        "C-864-61E",
+        "C-9A6-620",
+        "C-878-624",
+        "C-9AD-62B",
+        "C-99F-62C",
+        "C-868-634",
+        "C-80E-640",
+        "C-9E2-641",
+        "C-801-642",
+        "C-A1C-643",
+        "C-868-644",
+        "C-A28-644",
+        "C-850-651",
+        "C-85D-655",
+        "C-85D-65B",
+        "C-87E-660",
+        "C-873-662",
+        "C-7E9-67A",
+        "C-A2C-683",
+        "C-9FC-692",
+        "C-9CC-6A2",
+        "C-9F4-6AE",
+        "C-A24-6AE",
+        "C-9C2-6B1",
+        "C-A18-6C4",
+        "C-9B4-6C6",
+        "C-9BD-6E1",
+        "C-9B4-6EE",
+        "C-9C8-6F4",
+        "C-9E0-6F4"
+      ],
+      "candidate_count": 93,
+      "boundary_flags": [
+        "Choose relocated interior scope independently from surface staging; preserve distinct court and winch arrival states.",
+        "Review envelope cuts modeled components; ownership/outline unresolved."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 14,
+      "schedule_record_count": 15,
+      "script_dependencies": [
+        {
+          "function": "1C7",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7DF",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7EF",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7F0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "3B5",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "3B6",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "631",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "9BB",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "9BE",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "8CC",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "68C",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7B2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6CE",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A7",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A8",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A1",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U21",
+      "title": "White Dragon Castle subfloor",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          2442,
+          27,
+          2532,
+          127
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1766,
+          1361
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Separate subfloor from surface castle while preserving Anti-companion placements and linked sections.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-98B-01C",
+        "C-990-020",
+        "C-9B0-020",
+        "C-9B7-020",
+        "C-9C0-020",
+        "C-9E0-020",
+        "C-990-030",
+        "C-9C1-030",
+        "C-98B-040",
+        "C-990-040",
+        "C-9B0-040",
+        "C-9C0-040",
+        "C-98B-05C",
+        "C-990-060"
+      ],
+      "candidate_count": 14,
+      "boundary_flags": [
+        "Separate subfloor from surface castle while preserving Anti-companion placements and linked sections."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 3,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "6E6",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6EB",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6EC",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "9B8",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6E9",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6E8",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6EA",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U22",
+      "title": "Shamino Castle detached interior",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          2963,
+          67,
+          3052,
+          236
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1841,
+          961
+        ],
+        [
+          1846,
+          1111
+        ]
+      ],
+      "explicit_functions": [],
+      "design_question": "Preserve primary and alternate access routes, and identify their shared or separate interior portions.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-BBF-044",
+        "C-BD5-0E6"
+      ],
+      "candidate_count": 2,
+      "boundary_flags": [
+        "Preserve primary and alternate access routes, and identify their shared or separate interior portions."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": []
+    },
+    {
+      "id": "U23",
+      "title": "Monk Isle detached underground/interior sections",
+      "kind": "scope decision",
+      "review_boxes": [
+        [
+          2592,
+          1024,
+          2815,
+          1247
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "2F7",
+        "4CF",
+        "8F7",
+        "8F9",
+        "8FA"
+      ],
+      "design_question": "Separate actual underground rooms from surface/resurrection staging; do not move the entire classifier region.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-A9C-403",
+        "C-A5E-404",
+        "C-AA8-404",
+        "C-AB8-404",
+        "C-AC8-404",
+        "C-A37-415",
+        "C-AB1-421",
+        "C-AC0-421",
+        "C-A7C-423",
+        "C-AE8-424",
+        "C-AEF-424",
+        "C-AB4-451",
+        "C-A75-464",
+        "C-A6E-494",
+        "C-A80-494",
+        "C-A34-4A4",
+        "C-A31-4B0",
+        "C-A4E-4B1",
+        "C-AEC-4B3",
+        "C-A31-4B4",
+        "C-A31-4B8",
+        "C-A31-4BC"
+      ],
+      "candidate_count": 22,
+      "boundary_flags": [
+        "Separate actual underground rooms from surface/resurrection staging; do not move the entire classifier region."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "2F7",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "4CF",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "8F7",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "8F9",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "8FA",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U24",
+      "title": "Glacier Mountains and Logic transfer",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          1328,
+          529,
+          1600,
+          880
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "71C",
+        "8E8",
+        "8E9"
+      ],
+      "design_question": "Identify the walkable ice entrance in3D and preserve puzzle transfer to the detached Logic temple.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-550-220",
+        "C-569-232",
+        "C-53D-23B",
+        "C-570-24C",
+        "C-5CC-280",
+        "C-5C9-282",
+        "C-5E9-2A2",
+        "C-61C-2E0",
+        "C-599-2F2",
+        "C-63C-340",
+        "C-639-342"
+      ],
+      "candidate_count": 11,
+      "boundary_flags": [
+        "Identify the walkable ice entrance in3D and preserve puzzle transfer to the detached Logic temple.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 2,
+      "script_dependencies": [
+        {
+          "function": "71C",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "8E8",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "8E9",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "000",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "797",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7AD",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7AF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "718",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DA",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U25",
+      "title": "Skullcrusher and detached sections",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          928,
+          976,
+          1103,
+          1327
+        ],
+        [
+          1104,
+          1008,
+          1391,
+          1183
+        ],
+        [
+          1184,
+          624,
+          1295,
+          1023
+        ],
+        [
+          1104,
+          608,
+          1231,
+          767
+        ],
+        [
+          0,
+          1792,
+          192,
+          2048
+        ],
+        [
+          2832,
+          2048,
+          3071,
+          2288
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "6B9"
+      ],
+      "design_question": "Confirm entrance/password boundary and identify detached regions by actual authored links, not the legacy malformed rectangle.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-4C4-264",
+        "C-4C4-26C",
+        "C-4B1-27E",
+        "C-474-280",
+        "C-4C1-29E",
+        "C-4C1-2BE",
+        "C-501-2CE",
+        "C-4F1-2DE",
+        "C-501-2FE",
+        "C-4E1-32E",
+        "C-4B1-371",
+        "C-470-390",
+        "C-4ED-3CE",
+        "C-400-3E0",
+        "C-40A-3E0",
+        "C-460-3E2",
+        "C-432-3E4",
+        "C-4A2-3E5",
+        "C-4A8-3E8",
+        "C-3AE-414",
+        "C-3CC-434",
+        "C-3EC-434",
+        "C-454-450",
+        "C-464-464",
+        "C-54C-48C",
+        "C-515-48F",
+        "C-54C-49C",
+        "C-441-49E",
+        "C-461-49E",
+        "C-4F1-49E",
+        "C-3F4-4A2",
+        "C-3F4-4C1",
+        "C-3EE-4D7",
+        "C-441-4DE",
+        "C-400-4E0",
+        "C-3F4-4EA",
+        "C-3E8-4F8",
+        "C-034-714",
+        "C-06D-714",
+        "C-0B1-72E",
+        "C-041-75E",
+        "C-061-7CE",
+        "C-0A1-7FE",
+        "C-B44-814",
+        "C-BE5-814",
+        "C-B71-81E",
+        "C-BA1-82E",
+        "C-BE1-83E",
+        "C-BB1-84E",
+        "C-B31-85E",
+        "C-B51-87E",
+        "C-BB1-87E",
+        "C-BD1-8BE",
+        "C-B61-8CE",
+        "C-B91-8CE"
+      ],
+      "candidate_count": 55,
+      "boundary_flags": [
+        "Confirm entrance/password boundary and identify detached regions by actual authored links, not the legacy malformed rectangle.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 8,
+      "schedule_record_count": 5,
+      "script_dependencies": [
+        {
+          "function": "6B9",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "797",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7E7",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6C6",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7B2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6CC",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6D2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6D0",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6D3",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U26",
+      "title": "Spinebreaker and Grand Shrine approaches",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          1840,
+          520,
+          2398,
+          760
+        ],
+        [
+          2174,
+          360,
+          2398,
+          520
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "6DC",
+        "4CA"
+      ],
+      "design_question": "Choose actual cave boundary versus exterior story staging; preserve companion restrictions and guarded puzzle movement.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-901-171",
+        "C-941-181",
+        "C-941-190",
+        "C-8CC-192",
+        "C-8AA-1A0",
+        "C-88D-1A1",
+        "C-915-1A5",
+        "C-935-1A5",
+        "C-922-1BB",
+        "C-924-1DD",
+        "C-8C4-1E1",
+        "C-880-1F0",
+        "C-89C-1F0",
+        "C-860-200",
+        "C-82F-202",
+        "C-861-210",
+        "C-8B1-210",
+        "C-921-220",
+        "C-864-221",
+        "C-8C1-231",
+        "C-7F4-234",
+        "C-896-234",
+        "C-900-234",
+        "C-811-23E",
+        "C-734-244",
+        "C-761-244",
+        "C-900-244",
+        "C-771-24E",
+        "C-7B4-254",
+        "C-794-261",
+        "C-8B1-261",
+        "C-761-271",
+        "C-794-271",
+        "C-761-280",
+        "C-811-281",
+        "C-819-281",
+        "C-8E0-281",
+        "C-921-291",
+        "C-871-2A0",
+        "C-783-2B4",
+        "C-7D4-2CA",
+        "C-790-2DC",
+        "C-791-2E2",
+        "C-83F-2E2",
+        "C-791-2EE",
+        "C-87E-2EE"
+      ],
+      "candidate_count": 46,
+      "boundary_flags": [
+        "Choose actual cave boundary versus exterior story staging; preserve companion restrictions and guarded puzzle movement.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 6,
+      "schedule_record_count": 6,
+      "script_dependencies": [
+        {
+          "function": "6DC",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "4CA",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "47F",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "480",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "510",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "73A",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "73B",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "73C",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6CC",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DA",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DD",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7B2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "797",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "72F",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A0",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "798",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A3",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U27",
+      "title": "Temple of Emotion",
+      "kind": "scope decision",
+      "review_boxes": [
+        [
+          1408,
+          912,
+          1471,
+          1007
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "7E0"
+      ],
+      "design_question": "Establish which portions are underground and which surface temple/staging geometry should stay.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-587-3B1",
+        "C-581-3C5",
+        "C-591-3C8",
+        "C-5B1-3D1",
+        "C-5B6-3D4",
+        "C-58C-3DF"
+      ],
+      "candidate_count": 6,
+      "boundary_flags": [
+        "Establish which portions are underground and which surface temple/staging geometry should stay.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "7E0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "762",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "763",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U28",
+      "title": "Temple of Enthusiasm",
+      "kind": "scope decision",
+      "review_boxes": [
+        [
+          2240,
+          288,
+          2367,
+          335
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "7E0"
+      ],
+      "design_question": "Choose scope from3D access rather than snow roof edges.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [],
+      "candidate_count": 0,
+      "boundary_flags": [
+        "Choose scope from3D access rather than snow roof edges."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "7E0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "75C",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7E2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U29",
+      "title": "Temple of Tolerance and lower section",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          1472,
+          476,
+          1784,
+          566
+        ],
+        [
+          1360,
+          464,
+          1424,
+          528
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "7E0"
+      ],
+      "design_question": "Identify relationship between the upper approach and detached lower section; original classifier context alone is insufficient.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-572-1D1",
+        "C-580-1D1",
+        "C-570-1DC",
+        "C-552-1E1",
+        "C-575-1E3",
+        "C-57C-1E3",
+        "C-587-1E3",
+        "C-566-1EC",
+        "C-571-1EE",
+        "C-575-1FD"
+      ],
+      "candidate_count": 10,
+      "boundary_flags": [
+        "Identify relationship between the upper approach and detached lower section; original classifier context alone is insufficient."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 5,
+      "schedule_record_count": 2,
+      "script_dependencies": [
+        {
+          "function": "7E0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "073",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7E2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "075",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7AF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "718",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "706",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U30",
+      "title": "Temple of Logic",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          2703,
+          79,
+          2784,
+          160
+        ]
+      ],
+      "known_access_sources": [
+        [
+          2743,
+          155
+        ]
+      ],
+      "explicit_functions": [
+        "71C",
+        "8E8",
+        "8E9",
+        "7E0"
+      ],
+      "design_question": "Preserve the Glacier puzzle arrival and its return while identifying any other gate entry separately.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-AB1-051",
+        "C-AA1-061",
+        "C-AAE-061",
+        "C-AC3-061",
+        "C-A91-071",
+        "C-AD0-071",
+        "C-AB4-074",
+        "C-AA1-080",
+        "C-AC3-080",
+        "C-AB1-090"
+      ],
+      "candidate_count": 10,
+      "boundary_flags": [
+        "Preserve the Glacier puzzle arrival and its return while identifying any other gate entry separately."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 6,
+      "schedule_record_count": 6,
+      "script_dependencies": [
+        {
+          "function": "71C",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "8E8",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "8E9",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7E0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "71B",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "71A",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U31",
+      "title": "Temple of Discipline and detached trial rooms",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          1760,
+          592,
+          1839,
+          687
+        ],
+        [
+          2816,
+          80,
+          2959,
+          159
+        ],
+        [
+          2896,
+          208,
+          2927,
+          239
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "7E0"
+      ],
+      "design_question": "Trace which detached trial rooms belong to the temple and retain their individual links.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-B01-051",
+        "C-B04-051",
+        "C-B0A-051",
+        "C-B10-051",
+        "C-B16-051",
+        "C-B41-051",
+        "C-B85-051",
+        "C-B81-060",
+        "C-B05-063",
+        "C-B11-070",
+        "C-B41-070",
+        "C-B81-071",
+        "C-B01-081",
+        "C-B41-081",
+        "C-B04-088",
+        "C-B08-08B",
+        "C-B54-0D4",
+        "C-701-251",
+        "C-6F1-261",
+        "C-6FE-261",
+        "C-6E1-271",
+        "C-6F1-271",
+        "C-6F8-271",
+        "C-714-271",
+        "C-71B-271",
+        "C-720-271",
+        "C-704-274",
+        "C-6F1-27B",
+        "C-714-27B",
+        "C-704-2A0"
+      ],
+      "candidate_count": 30,
+      "boundary_flags": [
+        "Trace which detached trial rooms belong to the temple and retain their individual links.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 8,
+      "schedule_record_count": 8,
+      "script_dependencies": [
+        {
+          "function": "7E0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6FD",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "710",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6FE",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "70E",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "70F",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "711",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "70A",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U32",
+      "title": "Temple of Ethicality and remote staging",
+      "kind": "state-heavy travel",
+      "review_boxes": [
+        [
+          2224,
+          784,
+          2303,
+          863
+        ],
+        [
+          2464,
+          768,
+          2815,
+          911
+        ],
+        [
+          2720,
+          944,
+          2751,
+          975
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "1E3",
+        "464",
+        "7DA",
+        "7E0"
+      ],
+      "design_question": "Decide which remote trial/staging spaces move together while preserving individual Avatar/NPC moves.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-A54-31A",
+        "C-9D4-324",
+        "C-9E4-33D",
+        "C-A21-371",
+        "C-AB4-374",
+        "C-A64-3A4"
+      ],
+      "candidate_count": 6,
+      "boundary_flags": [
+        "Decide which remote trial/staging spaces move together while preserving individual Avatar/NPC moves.",
+        "Review envelope cuts modeled components; ownership/outline unresolved."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 2,
+      "schedule_record_count": 2,
+      "script_dependencies": [
+        {
+          "function": "1E3",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "464",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7DA",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7E0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "2C5",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6B0",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6BA",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6A5",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6A7",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6A9",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6A8",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U33",
+      "title": "Isle of Crypts and crypt maze",
+      "kind": "state-heavy travel",
+      "review_boxes": [
+        [
+          112,
+          800,
+          560,
+          1040
+        ],
+        [
+          24,
+          720,
+          255,
+          799
+        ],
+        [
+          720,
+          144,
+          1039,
+          335
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "2C1",
+        "6DB",
+        "6EF",
+        "732"
+      ],
+      "design_question": "Keep island surface separate from crypt interiors and all detached maze/reset rooms.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-2D0-090",
+        "C-379-092",
+        "C-3D9-092",
+        "C-409-0A2",
+        "C-2F6-0A4",
+        "C-3A6-0C4",
+        "C-38D-10C",
+        "C-2F9-112",
+        "C-339-132",
+        "C-0A0-2C0",
+        "C-0D9-2C2",
+        "C-0AD-2CB",
+        "C-020-2D0",
+        "C-04C-2D0",
+        "C-0EC-2D0",
+        "C-049-2D2",
+        "C-049-312",
+        "C-0C4-364",
+        "C-020-370",
+        "C-0E4-384",
+        "C-134-384",
+        "C-14D-384",
+        "C-0EA-38B",
+        "C-121-38E",
+        "C-151-38E",
+        "C-104-393",
+        "C-170-394",
+        "C-170-396",
+        "C-104-399",
+        "C-170-3A3",
+        "C-151-3AE",
+        "C-1BB-3B4",
+        "C-134-3CA",
+        "C-13C-3DA",
+        "C-171-3DE",
+        "C-1A1-3DE",
+        "C-1E1-3DE",
+        "C-13B-3F0",
+        "C-141-3F0",
+        "C-147-3F0",
+        "C-154-3F0",
+        "C-156-3F0",
+        "C-156-3FB",
+        "C-184-40D"
+      ],
+      "candidate_count": 44,
+      "boundary_flags": [
+        "Keep island surface separate from crypt interiors and all detached maze/reset rooms.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "2C1",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DB",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6EF",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "732",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6F1",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DA",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6CC",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "731",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6F0",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "000",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6ED",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6EE",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U34",
+      "title": "Sunrise Isle and Balance trial spaces",
+      "kind": "state-heavy travel",
+      "review_boxes": [
+        [
+          1280,
+          0,
+          2030,
+          400
+        ],
+        [
+          2352,
+          16,
+          2383,
+          95
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "71D",
+        "725",
+        "726",
+        "72B",
+        "72C",
+        "7E0"
+      ],
+      "design_question": "Choose surface versus underground/trial scope; never move all Sunrise geometry merely because it has roof coverage.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-622-002",
+        "C-631-011",
+        "C-762-012",
+        "C-6E0-02B",
+        "C-79B-02B",
+        "C-6A8-030",
+        "C-7AE-030",
+        "C-79F-031",
+        "C-777-034",
+        "C-665-035",
+        "C-7A0-036",
+        "C-577-038",
+        "C-62D-03D",
+        "C-577-044",
+        "C-6B0-050",
+        "C-5D7-054",
+        "C-661-070",
+        "C-6A1-070",
+        "C-6AA-070",
+        "C-621-071",
+        "C-6C1-071",
+        "C-661-074",
+        "C-661-07C",
+        "C-6A1-07D",
+        "C-6D7-07F",
+        "C-685-082",
+        "C-517-084",
+        "C-5BF-084",
+        "C-661-088",
+        "C-6A1-089",
+        "C-632-0C2",
+        "C-672-0C2",
+        "C-587-0C4",
+        "C-65F-0D4",
+        "C-7B7-0D9",
+        "C-668-0F8",
+        "C-53F-104",
+        "C-517-154",
+        "C-597-174",
+        "C-667-174",
+        "C-777-174",
+        "C-537-184",
+        "C-54F-184"
+      ],
+      "candidate_count": 43,
+      "boundary_flags": [
+        "Choose surface versus underground/trial scope; never move all Sunrise geometry merely because it has roof coverage."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "71D",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "725",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "726",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "72B",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "72C",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7E0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "721",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "720",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "71F",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "733",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "724",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "723",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7B2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "71E",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "722",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "72F",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U35",
+      "title": "Serpent Path / gate hub",
+      "kind": "state-heavy travel",
+      "review_boxes": [
+        [
+          2704,
+          400,
+          2911,
+          607
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "0A0",
+        "7DE",
+        "7E0"
+      ],
+      "design_question": "Assign each gate destination separately; hub travel is not equivalent to temple/surface travel.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-AC1-191",
+        "C-B21-191",
+        "C-AF1-1A1",
+        "C-AA1-1B1",
+        "C-B41-1B1",
+        "C-AC5-1B5",
+        "C-B25-1B5",
+        "C-A91-1D1",
+        "C-AB1-1D1",
+        "C-B31-1D1",
+        "C-B51-1D1",
+        "C-AE2-1E1",
+        "C-A96-1F5",
+        "C-B35-1F5",
+        "C-AB3-1FB",
+        "C-B33-1FB",
+        "C-A96-1FC",
+        "C-AB6-1FC",
+        "C-B36-1FC",
+        "C-B56-1FC",
+        "C-AE6-210",
+        "C-AF6-210",
+        "C-B06-210",
+        "C-AA1-231",
+        "C-B41-231",
+        "C-AC6-23C",
+        "C-B26-23C"
+      ],
+      "candidate_count": 27,
+      "boundary_flags": [
+        "Assign each gate destination separately; hub travel is not equivalent to temple/surface travel."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "0A0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7DE",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7E0",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7DF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DF",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U36",
+      "title": "Gorlab and Dream World",
+      "kind": "state-heavy travel",
+      "review_boxes": [
+        [
+          2811,
+          1025,
+          3070,
+          1535
+        ],
+        [
+          1,
+          1026,
+          254,
+          1534
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1439,
+          1591
+        ]
+      ],
+      "explicit_functions": [
+        "6B3",
+        "400",
+        "4B6",
+        "7F6"
+      ],
+      "design_question": "Choose whether dream interiors are relocated at all and preserve Avatar-only entry, companion/inventory state and waking return.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-B22-412",
+        "C-BD7-414",
+        "C-082-422",
+        "C-AEF-424",
+        "C-B17-424",
+        "C-B51-431",
+        "C-BA6-444",
+        "C-BDF-444",
+        "C-041-461",
+        "C-B77-484",
+        "C-03D-48D",
+        "C-0E1-4A1",
+        "C-0D1-4B1",
+        "C-AEC-4B3",
+        "C-0CA-511",
+        "C-0D1-511",
+        "C-B92-512",
+        "C-BA1-521",
+        "C-037-530",
+        "C-067-530",
+        "C-B50-530",
+        "C-B5A-530",
+        "C-097-554",
+        "C-0A1-581",
+        "C-06F-584",
+        "C-B2A-58A",
+        "C-B36-58A",
+        "C-B32-591",
+        "C-B52-591",
+        "C-B6C-592",
+        "C-B7C-593",
+        "C-B6C-59D",
+        "C-B70-5A0",
+        "C-B33-5A1",
+        "C-BD7-5A4",
+        "C-091-5A5",
+        "C-0A1-5A8",
+        "C-0C1-5B1",
+        "C-B31-5B1",
+        "C-066-5B4",
+        "C-0C6-5B4",
+        "C-09C-5BF",
+        "C-B51-5C0",
+        "C-B68-5C0",
+        "C-B06-5C4",
+        "C-B90-5D1"
+      ],
+      "candidate_count": 46,
+      "boundary_flags": [
+        "Choose whether dream interiors are relocated at all and preserve Avatar-only entry, companion/inventory state and waking return.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 9,
+      "schedule_record_count": 9,
+      "script_dependencies": [
+        {
+          "function": "6B3",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "400",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "4B6",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7F6",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "728",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6D9",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6D8",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6B4",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6CE",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "738",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U37",
+      "title": "Silver Seed: hub, Maze, lifts, iron maiden and remote dungeons",
+      "kind": "state-heavy travel",
+      "review_boxes": [
+        [
+          0,
+          2816,
+          2303,
+          3071
+        ],
+        [
+          2304,
+          2560,
+          3071,
+          3071
+        ],
+        [
+          2928,
+          2496,
+          3071,
+          2559
+        ],
+        [
+          288,
+          3024,
+          303,
+          3039
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "3BB",
+        "7D3",
+        "7D4",
+        "7D5",
+        "4CF",
+        "612",
+        "32C",
+        "60A",
+        "289",
+        "3BE",
+        "887",
+        "8B8"
+      ],
+      "design_question": "Decide expansion surface/hub versus underground scope; preserve saved return map, first-entry chain and all scripted actor creation.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-BDE-9D4",
+        "C-B86-9F5",
+        "C-BC4-A00",
+        "C-B84-A01",
+        "C-B1F-A04",
+        "C-B7E-A04",
+        "C-B90-A04",
+        "C-910-A10",
+        "C-930-A10",
+        "C-940-A10",
+        "C-950-A10",
+        "C-960-A10",
+        "C-990-A10",
+        "C-9B0-A10",
+        "C-9C0-A10",
+        "C-B74-A10",
+        "C-B90-A10",
+        "C-ACC-A13",
+        "C-A44-A14",
+        "C-A52-A14",
+        "C-A61-A14",
+        "C-B45-A15",
+        "C-920-A20",
+        "C-930-A20",
+        "C-940-A20",
+        "C-950-A20",
+        "C-960-A20",
+        "C-9B0-A20",
+        "C-9D0-A20",
+        "C-9E0-A20",
+        "C-B74-A20",
+        "C-B90-A20",
+        "C-A25-A22",
+        "C-BC4-A2E",
+        "C-940-A30",
+        "C-950-A30",
+        "C-960-A30",
+        "C-9A0-A30",
+        "C-9D0-A30",
+        "C-9E0-A30",
+        "C-B74-A30",
+        "C-B90-A30",
+        "C-A84-A34",
+        "C-AD8-A34",
+        "C-910-A40",
+        "C-930-A40",
+        "C-960-A40",
+        "C-990-A40",
+        "C-B74-A40",
+        "C-B90-A40",
+        "C-BB4-A41",
+        "C-A20-A42",
+        "C-A00-A48",
+        "C-A33-A48",
+        "C-A9C-A4B",
+        "C-B84-A4F",
+        "C-960-A50",
+        "C-990-A50",
+        "C-9E0-A50",
+        "C-A24-A55",
+        "C-A20-A56",
+        "C-A94-A5A",
+        "C-A2F-A5B",
+        "C-930-A60",
+        "C-940-A60",
+        "C-960-A60",
+        "C-990-A60",
+        "C-9A0-A60",
+        "C-9B0-A60",
+        "C-9C0-A60",
+        "C-9E0-A60",
+        "C-B64-A64",
+        "C-B3E-A72",
+        "C-B40-A72",
+        "C-B14-A74",
+        "C-AB4-A80",
+        "C-A28-A84",
+        "C-A38-A84",
+        "C-A48-A84",
+        "C-A58-A84",
+        "C-A68-A84",
+        "C-A78-A84",
+        "C-A88-A84",
+        "C-A98-A84",
+        "C-AA8-A84",
+        "C-BA4-A84",
+        "C-910-A90",
+        "C-920-A90",
+        "C-930-A90",
+        "C-940-A90",
+        "C-950-A90",
+        "C-960-A90",
+        "C-990-A90",
+        "C-9A0-A90",
+        "C-9B0-A90",
+        "C-9C0-A90",
+        "C-9D0-A90",
+        "C-9E0-A90",
+        "C-B54-A94",
+        "C-910-AA0",
+        "C-930-AA0",
+        "C-940-AA0",
+        "C-950-AA0",
+        "C-990-AA0",
+        "C-9A0-AA0",
+        "C-9B0-AA0",
+        "C-9C0-AA0",
+        "C-9D0-AA0",
+        "C-9E0-AA0",
+        "C-A40-AA0",
+        "C-AAA-AA0",
+        "C-B7E-AA2",
+        "C-AA6-AA4",
+        "C-910-AB0",
+        "C-930-AB0",
+        "C-960-AB0",
+        "C-990-AB0",
+        "C-9A0-AB0",
+        "C-9B0-AB0",
+        "C-9C0-AB0",
+        "C-9D0-AB0",
+        "C-B50-AB0",
+        "C-BA4-AB0",
+        "C-BE4-AB0",
+        "C-B52-AB1",
+        "C-A42-AB2",
+        "C-B2C-AB4",
+        "C-910-AC0",
+        "C-920-AC0",
+        "C-940-AC0",
+        "C-950-AC0",
+        "C-960-AC0",
+        "C-990-AC0",
+        "C-9A0-AC0",
+        "C-9B0-AC0",
+        "C-9C0-AC0",
+        "C-9D0-AC0",
+        "C-9E0-AC0",
+        "C-B50-AC0",
+        "C-A51-AC1",
+        "C-A60-AC1",
+        "C-A70-AC1",
+        "C-AA1-AC1",
+        "C-B52-AC1",
+        "C-B7A-AC5",
+        "C-910-AD0",
+        "C-920-AD0",
+        "C-930-AD0",
+        "C-940-AD0",
+        "C-950-AD0",
+        "C-960-AD0",
+        "C-990-AD0",
+        "C-9A0-AD0",
+        "C-9B0-AD0",
+        "C-9C0-AD0",
+        "C-9D0-AD0",
+        "C-9E0-AD0",
+        "C-B50-AD0",
+        "C-B52-AD1",
+        "C-BDB-AD2",
+        "C-B74-ADF",
+        "C-910-AE0",
+        "C-950-AE0",
+        "C-960-AE0",
+        "C-990-AE0",
+        "C-9A0-AE0",
+        "C-9B0-AE0",
+        "C-9C0-AE0",
+        "C-9D0-AE0",
+        "C-9E0-AE0",
+        "C-A51-AE0",
+        "C-A60-AE0",
+        "C-A70-AE0",
+        "C-AA1-AE0",
+        "C-B52-AE0",
+        "C-A51-AF5",
+        "C-A56-AFC",
+        "C-A65-AFC",
+        "C-910-B00",
+        "C-AA1-B00",
+        "C-914-B02",
+        "C-92C-B02",
+        "C-B45-B02",
+        "C-B58-B04",
+        "C-931-B0E",
+        "C-A51-B10",
+        "C-ABB-B10",
+        "C-0C4-B13",
+        "C-984-B14",
+        "C-99B-B14",
+        "C-9D4-B14",
+        "C-04A-B15",
+        "C-991-B1E",
+        "C-A58-B21",
+        "C-A81-B21",
+        "C-A84-B21",
+        "C-A8D-B21",
+        "C-AB1-B21",
+        "C-33E-B22",
+        "C-954-B24",
+        "C-B68-B24",
+        "C-93D-B26",
+        "C-9EB-B27",
+        "C-914-B2A",
+        "C-961-B2E",
+        "C-A84-B30",
+        "C-65E-B34",
+        "C-694-B34",
+        "C-B1F-B42",
+        "C-BDF-B42",
+        "C-6C4-B44",
+        "C-6C8-B44",
+        "C-BAE-B44",
+        "C-321-B46",
+        "C-384-B50",
+        "C-991-B51",
+        "C-536-B64",
+        "C-136-B66",
+        "C-B50-B70",
+        "C-9E4-B71",
+        "C-366-B72",
+        "C-01F-B74",
+        "C-289-B74",
+        "C-5A6-B74",
+        "C-344-B7E",
+        "C-A11-B81",
+        "C-A51-B81",
+        "C-25C-B83",
+        "C-B94-B84",
+        "C-AE4-B8A",
+        "C-376-B92",
+        "C-125-B94",
+        "C-145-B94",
+        "C-299-B94",
+        "C-914-B94",
+        "C-B81-B96",
+        "C-BE1-B96",
+        "C-2A1-B9E",
+        "C-394-B9E",
+        "C-A14-BA4",
+        "C-A1D-BA4",
+        "C-A64-BA4",
+        "C-A75-BA4",
+        "C-3C1-BA6",
+        "C-BF1-BA6",
+        "C-A44-BAA",
+        "C-A46-BAA",
+        "C-A4A-BAA",
+        "C-354-BAE",
+        "C-5A4-BB4",
+        "C-694-BB4",
+        "C-944-BB4",
+        "C-03A-BB5",
+        "C-6A1-BBE",
+        "C-376-BC2",
+        "C-A14-BC4",
+        "C-A64-BC4",
+        "C-A94-BC4",
+        "C-AA0-BC4",
+        "C-AC1-BC4",
+        "C-03E-BC5",
+        "C-321-BC6",
+        "C-2A4-BCC",
+        "C-3C4-BCE",
+        "C-B54-BCE",
+        "C-BF4-BCE",
+        "C-A64-BD0",
+        "C-0E4-BD3",
+        "C-A44-BD3",
+        "C-914-BD4",
+        "C-A94-BD4",
+        "C-AC1-BD4",
+        "C-B7E-BD4",
+        "C-015-BD7",
+        "C-2A4-BDC",
+        "C-AE1-BE1",
+        "C-9D1-BE4",
+        "C-A94-BE4",
+        "C-AC1-BE4",
+        "C-B2E-BE4",
+        "C-9D1-BF4"
+      ],
+      "candidate_count": 281,
+      "boundary_flags": [
+        "Decide expansion surface/hub versus underground scope; preserve saved return map, first-entry chain and all scripted actor creation.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 4,
+      "script_dependencies": [
+        {
+          "function": "3BB",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7D3",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7D4",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7D5",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "4CF",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "612",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "32C",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "60A",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "289",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "3BE",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "887",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "8B8",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6CA",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "767",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "766",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "768",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "765",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "76A",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A7",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "769",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "76B",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "764",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "762",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "761",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "75F",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6CE",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A8",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "75E",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "760",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "000",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7B2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7B1",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7A1",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "781",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U38",
+      "title": "Remote forest detour",
+      "kind": "travel dependency",
+      "review_boxes": [
+        [
+          2579,
+          20,
+          2623,
+          61
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1287,
+          1581
+        ],
+        [
+          1292,
+          1579
+        ],
+        [
+          1287,
+          1579
+        ],
+        [
+          1283,
+          1579
+        ]
+      ],
+      "explicit_functions": [
+        "6D7"
+      ],
+      "design_question": "Decide whether this remote space belongs in relocation scope; preserve return to surface forest.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [],
+      "candidate_count": 0,
+      "boundary_flags": [
+        "Decide whether this remote space belongs in relocation scope; preserve return to surface forest."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "6D7",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U39",
+      "title": "Filbercio scripted barge route",
+      "kind": "travel dependency",
+      "review_boxes": [],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "124",
+        "88D",
+        "88E"
+      ],
+      "design_question": "Preserve existing scripted travel; unrestricted sailing is a separate design proposal.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [],
+      "candidate_count": 0,
+      "boundary_flags": [
+        "Preserve existing scripted travel; unrestricted sailing is a separate design proposal."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "124",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "88D",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "88E",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U40",
+      "title": "Claw: candidate region requiring ownership confirmation",
+      "kind": "identity unresolved",
+      "review_boxes": [
+        [
+          592,
+          831,
+          816,
+          1153
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "646"
+      ],
+      "design_question": "Confirm that the teleport maze in this candidate envelope is the Claw; the spell label alone does not prove the region.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-282-361",
+        "C-2A2-361",
+        "C-2C2-361",
+        "C-280-368",
+        "C-2A0-368",
+        "C-2C0-368",
+        "C-29F-382",
+        "C-272-392",
+        "C-2DC-394",
+        "C-285-39B",
+        "C-296-3C6",
+        "C-2D4-433"
+      ],
+      "candidate_count": 12,
+      "boundary_flags": [
+        "Confirm that the teleport maze in this candidate envelope is the Claw; the spell label alone does not prove the region.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "646",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6CE",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "7B2",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U41",
+      "title": "Hazard-occupied cavern",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          1168,
+          448,
+          1263,
+          527
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [],
+      "design_question": "Confirm the real3D mouth and scope of the NPC-occupied cavern.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-4C0-1C0",
+        "C-4EC-1C0",
+        "C-4E9-1C2",
+        "C-4A5-208"
+      ],
+      "candidate_count": 4,
+      "boundary_flags": [
+        "Confirm the real3D mouth and scope of the NPC-occupied cavern.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 1,
+      "schedule_record_count": 0,
+      "script_dependencies": [
+        {
+          "function": "72E",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U42",
+      "title": "Gwani Village cave interiors",
+      "kind": "scope decision",
+      "review_boxes": [
+        [
+          880,
+          816,
+          1168,
+          912
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "6B1",
+        "744"
+      ],
+      "design_question": "Distinguish individual inhabited caves from exterior snow/village space.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-430-342",
+        "C-485-34B",
+        "C-3B0-352",
+        "C-3EC-352",
+        "C-405-35B",
+        "C-424-35E",
+        "C-464-35E",
+        "C-3E4-36E",
+        "C-470-390"
+      ],
+      "candidate_count": 9,
+      "boundary_flags": [
+        "Distinguish individual inhabited caves from exterior snow/village space.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 6,
+      "schedule_record_count": 18,
+      "script_dependencies": [
+        {
+          "function": "6B1",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "744",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U43",
+      "title": "Erstam / Mad Mage Island interior candidates",
+      "kind": "scope decision",
+      "review_boxes": [
+        [
+          1920,
+          1264,
+          2128,
+          1393
+        ],
+        [
+          2000,
+          1090,
+          2176,
+          1270
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "423"
+      ],
+      "design_question": "Identify genuine interior/cave scope while preserving surface-island travel and Erstam staging.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-81E-464",
+        "C-859-490",
+        "C-861-490",
+        "C-86E-490",
+        "C-85C-491",
+        "C-864-491",
+        "C-86B-491",
+        "C-867-493",
+        "C-82E-494",
+        "C-858-494",
+        "C-85C-498",
+        "C-859-499",
+        "C-85D-49D",
+        "C-863-4AB",
+        "C-7A0-510",
+        "C-7A4-512",
+        "C-7C1-520",
+        "C-7BC-53C"
+      ],
+      "candidate_count": 18,
+      "boundary_flags": [
+        "Identify genuine interior/cave scope while preserving surface-island travel and Erstam staging.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 2,
+      "schedule_record_count": 8,
+      "script_dependencies": [
+        {
+          "function": "423",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "77E",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": true,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6C6",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "75D",
+          "explicitly_reviewed_dependency": false,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U44",
+      "title": "Northern Forest cavern with detached northern section",
+      "kind": "dungeon network",
+      "review_boxes": [
+        [
+          1572,
+          1027,
+          1743,
+          1087
+        ],
+        [
+          2068,
+          18,
+          2300,
+          188
+        ]
+      ],
+      "known_access_sources": [
+        [
+          1655,
+          1083
+        ],
+        [
+          2184,
+          99
+        ]
+      ],
+      "explicit_functions": [
+        "744"
+      ],
+      "design_question": "Resolve continuous mouth(s) and preserve the exact remote pair rather than assuming both boxes are surface dungeons.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-835-012",
+        "C-898-014",
+        "C-888-034",
+        "C-888-044",
+        "C-858-054",
+        "C-888-0B4",
+        "C-6A6-403",
+        "C-6AF-434"
+      ],
+      "candidate_count": 8,
+      "boundary_flags": [
+        "Resolve continuous mouth(s) and preserve the exact remote pair rather than assuming both boxes are surface dungeons.",
+        "Review envelope cuts modeled components; ownership/outline unresolved.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 0,
+      "schedule_record_count": 1,
+      "script_dependencies": [
+        {
+          "function": "744",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    },
+    {
+      "id": "U45",
+      "title": "Fitch-occupied forest cavern",
+      "kind": "bounded interior",
+      "review_boxes": [
+        [
+          836,
+          1331,
+          955,
+          1387
+        ]
+      ],
+      "known_access_sources": [],
+      "explicit_functions": [
+        "6CF",
+        "744",
+        "6DF"
+      ],
+      "design_question": "Confirm the inhabited cavern mouth and which linked rooms belong to it.",
+      "scope_status": "Review envelopes and named anchors only; no final polygons or destination map IDs assigned.",
+      "architectural_candidate_ids": [
+        "C-364-533"
+      ],
+      "candidate_count": 1,
+      "boundary_flags": [
+        "Confirm the inhabited cavern mouth and which linked rooms belong to it.",
+        "Continuous model seams: confirm real3D approaches; do not convert every seam."
+      ],
+      "treatment": "UNAPPROVED: preserveXYZ where practical; decide Map0 versus secondary-map ownership after cuts/lifts reviewed",
+      "npc_initial_record_count": 1,
+      "schedule_record_count": 2,
+      "script_dependencies": [
+        {
+          "function": "6CF",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "744",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        },
+        {
+          "function": "6DF",
+          "explicitly_reviewed_dependency": true,
+          "has_variable_move_destinations": false,
+          "caution": "Review dependency, not a mandatory rewrite."
+        }
+      ]
+    }
+  ]
+}

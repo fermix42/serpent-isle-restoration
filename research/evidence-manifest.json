@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "raw_evidence_location": "Local private investigation directory; configure local/evidence-location.json (ignored). Raw files are not in this repository.",
+  "files": [
+    {
+      "name": "final-inventory.json",
+      "bytes": 20004585,
+      "sha256": "7991f988c0aa100568201b2d2425a6e4ef0873e555280459c941656182568e47",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "final-inventory-validation.json",
+      "bytes": 1645,
+      "sha256": "2d3cf442da3cad17908a2f3987cff98decc4c42a4a23c4732bb3ad61e79e54c8",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "cli-teleport-validation.json",
+      "bytes": 2373,
+      "sha256": "e2aeb17daf6875aafba26f6e266ee01365fb9ab5f147eb37ab16dd82b8d05f26",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "named-entrance-native-results.json",
+      "bytes": 52868,
+      "sha256": "e5c23bbbdaab415cb9b31413b29c1af3d7f5115e86cb731b439ecd298ef21ae6",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "room-context-native-results.json",
+      "bytes": 1382818,
+      "sha256": "239c9366d8fbb39fc61592ef3fda2309240a4a30fa38b3bbde881e3af9447631",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "room-context-validation.json",
+      "bytes": 2349,
+      "sha256": "22e1d8b24015372d88e4f01fbdbe836dd00b2de1beb2875a9906150267043c00",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "hawk-release-and-cell-inventory.json",
+      "bytes": 16951,
+      "sha256": "42972d1dae4437763ec275fe73a0b6f0acf49bf1d4546706e4d05b72cebe6aaf",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "voyage-cache-arrest-addendum.json",
+      "bytes": 13468,
+      "sha256": "6a944fa29472df09c5d74f32d4fdffecbef8393d29982852a263f9b1dfeeab85",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "cache-marker-followup.json",
+      "bytes": 57868,
+      "sha256": "79d6e81b084e8b093ccb3b92e9a8ae29a16aa0c457bc731fc0949a1c80e73518",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "annex-travel-followup.json",
+      "bytes": 19979,
+      "sha256": "9817c2d70988406d08fb2921dde9b6b544247ed2b32540a30b6a774ac83af3be",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "computed-player-travel-review.json",
+      "bytes": 183539,
+      "sha256": "dc5f73cef699520295f8516015d0d032f259067b860c2d22781a2b63ae05315e",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "annex-travel-preservation-validation.json",
+      "bytes": 114,
+      "sha256": "36156743936dc25cf70a4ab4cc65e5f3da231c0ce687de29122c86bfab915db5",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_native_entrances.py",
+      "bytes": 4103,
+      "sha256": "d5db3c293251e8693962b19ff342a8760fbb8fc332a32673c0b1d07c53b0ca26",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_room_context.py",
+      "bytes": 2632,
+      "sha256": "3ade86ee371bb89ddffc3008b3d7f0cc4c59d50fa74102f95bbf5e770f28143f",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_cache_markers_b.py",
+      "bytes": 3607,
+      "sha256": "77055aa4d3fa41709184e82ffc52d66c1caf77c97efdb072cb3109df340f906a",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_cache_markers_c.py",
+      "bytes": 3040,
+      "sha256": "543d0f9719042c3a13d32093d461fc780f2582870220731630debb6fd6f5c58b",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_cache_markers_d.py",
+      "bytes": 3100,
+      "sha256": "872e4a05f1e3c8a84f7f457b6b6bd8d3150fddd80b0914e15a7c76f94f706e4d",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_cache_markers_e.py",
+      "bytes": 2705,
+      "sha256": "d19f030916dbb0bcd800a6441fcc3e25765d3ef2f32edb393511b3830c769a0d",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_cache_markers_f.py",
+      "bytes": 2286,
+      "sha256": "604eb694ba89c62deeb3884d8b8b3475442485971268adc3e6f1f3cf7f675761",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_cache_markers_g.py",
+      "bytes": 1804,
+      "sha256": "2899927138fac17b7c3211838425f8ada0bb7720a56c55caabf16ee8fe7e6d94",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_cache_markers_h.py",
+      "bytes": 1817,
+      "sha256": "8df8a9bd51a7a9ab6dc5ed62ed70540291c2572eec77303e46fd14aae1cd8e54",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_annex_travel.py",
+      "bytes": 2628,
+      "sha256": "1b0e49b1b58691363cc3016b4750f412ea3cbe787a06cd8ff4829693a07b826e",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_annex_travel_b.py",
+      "bytes": 2314,
+      "sha256": "1bc2c2820cec3d9e8f94bc19fc4b668884506d8c8f8ca0e33501af089e613ef4",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_annex_travel_c.py",
+      "bytes": 1513,
+      "sha256": "bcd814ac25c7df16e3afcb726ab767961d664db5957261cb5b8a0b7bb9215969",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_annex_travel_d.py",
+      "bytes": 1721,
+      "sha256": "fa608b6b52aa469d4c98f7047597738bcd76558e48ca6fdb9ea904d4857e3481",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_annex_travel_e.py",
+      "bytes": 1539,
+      "sha256": "baf547ce3c842111224fb6321e426119c2ea3b8da0dd89355e8c0f24c878efa0",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "probe_annex_travel_f.py",
+      "bytes": 1393,
+      "sha256": "a42992e352aad1f5d90c2cbdd1e4e35d69e776f2d9def1b3f309fc446e083796",
+      "availability": "LOCAL_ONLY"
+    }
+  ],
+  "original_input_hashes": {
+    "USECODE": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+    "INITGAME.DAT": "d64be1359fa6b73648e8b17885ced6c2eba91cd81bf421c0ce1d8805291791d6",
+    "U7MAP": "c6d4592f841cb71f4a09b80b2379ff28a8d0a3ffc4729f3d5b0a7787cd2c9488",
+    "U7CHUNKS": "edfb1e095d2da7f0d106763512375cf71bd8c0a399744f8b354cf22728dcd61d",
+    "TFA.DAT": "36df7ba7cae42ef9fb1f75ddc0636ecdde445a4273f32875de1edccfc839036a",
+    "SCHEDULE.DAT": "e09a7bd9cf401d079ea273b31f8e4048946b818e3eae2c4966f0b093e5e07a8e",
+    "WEAPONS.DAT": "df3cb094349e018fa277c82e1e2451682ce73a520ed6096db1859d8d83b5b684",
+    "SHAPES.VGA": "93d13e4856e1df6de9c6e2b1a707af46fbede4b170c29eaf22bd474eea9419dc"
+  },
+  "protection": {
+    "entries": 2148,
+    "changed": 0,
+    "added_paths": 0,
+    "status": "VERIFIED at last investigation checkpoint"
+  },
+  "snapshot_date": "2026-12-05",
+  "restriction": "Hashes and curated summaries only. No full original resources, disassembly, saves, personal config, runtime snapshots or complete NPC/schedule exports."
+}

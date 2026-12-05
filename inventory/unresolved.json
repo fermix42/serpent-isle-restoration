@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "design": [
+    {
+      "id": "D01",
+      "issue": "Choose exact3D cuts for continuous cavern/seam entrances;102 model seams and6899 model edges are candidates, not automatic portals.",
+      "units": [
+        "U01",
+        "U02",
+        "U03",
+        "U12",
+        "U20",
+        "U24",
+        "U25",
+        "U26",
+        "U41",
+        "U42",
+        "U44",
+        "U45"
+      ]
+    },
+    {
+      "id": "D02",
+      "issue": "Choose map ownership for aboveground detached interiors, temples, dream/trial spaces, Silver Seed and barge staging. Underground-only scope is not determined by coordinates.",
+      "units": [
+        "U21",
+        "U22",
+        "U23",
+        "U27",
+        "U28",
+        "U29",
+        "U30",
+        "U31",
+        "U32",
+        "U33",
+        "U34",
+        "U35",
+        "U36",
+        "U37",
+        "U38",
+        "U39",
+        "U40"
+      ]
+    },
+    {
+      "id": "D03",
+      "issue": "197 residual floor candidates have descriptive records but no assigned migration owner.137 are low-evidence geometry; do not move them as assumed rooms."
+    },
+    {
+      "id": "D04",
+      "issue": "34 teleport records outside original review envelopes remain an explicit off-envelope register. They must be assigned to chosen map ownership or explicitly retained on surface; no nearest-room guess is made."
+    },
+    {
+      "id": "D05",
+      "issue": "Cache western corridor exceeds prior U03 envelope. Use observed trace; neither full model component nor visible north urn annex is a certified boundary."
+    }
+  ],
+  "static_dynamic": [
+    {
+      "id": "S01",
+      "issue": "105 variable/computed movement sites retain operands. All21 explicit Avatar/party sites now have specific destination/formula semantics; dynamic actors, caller branches and future map ownership remain conditional. Forest routes and all9 initial crypt-maze sources observed; not all quest branches played."
+    },
+    {
+      "id": "S02",
+      "issue": "T-022 andT-188 exact-lift hatches observed with no destination and no transfer in original baseline. Initial local matching markers absent. Intended purpose and later dynamic requalification/repositioning remain unresolved."
+    },
+    {
+      "id": "S03",
+      "issue": "993/994 area classifiers useXY only;56 direct callers require review against chosen map split, not necessarily rewriting every caller."
+    },
+    {
+      "id": "S04",
+      "issue": "Initial NPC load forces map0. NPC identities are unique; copying a map must not clone NPCs.581 schedules carryXY/time/activity without explicit destination-map ownership."
+    },
+    {
+      "id": "S05",
+      "issue": "Silver Seed saved return positions include map in engine state. Original script arrays and helper lookups may omit map; review both outbound and return behavior."
+    }
+  ],
+  "runtime_not_tested": [
+    {
+      "id": "R01",
+      "issue": "Cache inner door and Kosric chamber northern access now observed. Southern strip752..766,2684..2690 is locally blocked. Full connected memorial-network perimeter and selected map cut remain unverified/design decisions."
+    },
+    {
+      "id": "R02",
+      "issue": "43 selected stair sources plus additional coordinate eggT-021 have observed arrivals. Two marker eggs have observed no-destination/no-transfer behavior. Other276 eggs lack latest-suite runtime certification; prior evidence retained separately."
+    },
+    {
+      "id": "R03",
+      "issue": "Full companion transfer/formation at every portal, gated quest state and future separate-map traversal are not certified."
+    },
+    {
+      "id": "R04",
+      "issue": "Fawn story trial prerequisite chain and actor staging analyzed statically, not played through. Selected prisoner is removed; Avatar932,1783,z6 is not the prisoner destination."
+    },
+    {
+      "id": "R05",
+      "issue": "Kosric memorial identity and northern approach resolved. Full memorial/crypt network boundary, other seam perimeters and197 residual full-component ownership decisions remain open."
+    }
+  ],
+  "residual_components": 197,
+  "off_envelope_teleport_records": 34,
+  "overlapping_candidate_references": 9,
+  "scope_note": "Residual means full-component migration ownership unresolved; Kosric subregion of C-27F-9A4 is identified without assigning the whole network."
+}
