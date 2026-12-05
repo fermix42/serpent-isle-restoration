@@ -46,3 +46,7 @@ companion and future-map tests belong to later validation gates.
 ## Resumed WP2 under formal tracking
 
 Two remaining forest quality2 placements passed in a fresh disposable run,2 assertions and normal shutdown. All2148 protected entries and directory membership remain unchanged. Raw evidence remains local; [curated result](../validation/forest-additional-20261205.json) is committed. No game implementation changes.
+
+## Fawn off-envelope progress after public publication
+
+Eight directed sources now have observed arrivals and four paired return relationships. Native intermap egg support can encode future cross-map treatment; final region ownership remains unapproved. See [Fawn audit](FAWN_TRANSITIONS.md). Failed approach evidence retained, no game changes,2148 protected entries unchanged.

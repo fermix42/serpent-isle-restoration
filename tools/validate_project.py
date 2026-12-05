@@ -22,6 +22,21 @@ def main():
  check('all directed transitions have treatment',all(t['directionality'] and t['treatment'] for t in transitions))
  check('all movement sites have treatment',all(s['directionality'] and s['review_treatment'] for s in moves))
  check('specific computed semantics',all(s['static_resolution']['destination_semantics'] for s in computed))
+ groups_path=ROOT/'inventory/transition-groups.json'
+ if groups_path.exists():
+  groups=read('inventory/transition-groups.json')['groups'];by_id={t['id']:t for t in transitions}
+  directed=[id for g in groups for id in g['directed_sources']]
+  check('transition group IDs unique',len({g['id'] for g in groups})==len(groups))
+  check('paired sources are distinct and nonduplicated',all(len(g['directed_sources'])==2 for g in groups) and len(directed)==len(set(directed)))
+  check('paired sources exist and were observed',all(id in by_id and by_id[id]['runtime_status']=='OBSERVED_NATIVE_ARRIVAL' for id in directed))
+  def reciprocal(g):
+   a,b=(by_id[id] for id in g['directed_sources'])
+   def near(a,b):
+    if a['mode']!='coordinate' or not a['destination']:return False
+    destination=[int(v,16) for v in a['destination'].split(',')]
+    return max(abs(destination[n]-b['source_xyz'][n]) for n in [0,1])<=4
+   return near(a,b) and near(b,a)
+  check('reciprocal landing relationship matches authored coordinates',all(reciprocal(g) for g in groups))
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]

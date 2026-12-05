@@ -3668,10 +3668,18 @@
       "source_map": 0,
       "mechanism": "authored_teleport_egg",
       "directionality": "Directed source record; do not infer a reverse link without its own record.",
-      "runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "runtime_run": null,
+      "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "runtime_run": "si-restoration-wp2-fawn-20261205-a",
       "treatment": "Destination map depends on ownership of both endpoints; encoded XYZ alone does not decide map.",
-      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included."
+      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included.",
+      "runtime_actual": {
+        "x": 984,
+        "y": 1800,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      },
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
     },
     {
       "id": "T-137",
@@ -3693,10 +3701,18 @@
       "source_map": 0,
       "mechanism": "authored_teleport_egg",
       "directionality": "Directed source record; do not infer a reverse link without its own record.",
-      "runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "runtime_run": null,
+      "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "runtime_run": "si-restoration-wp2-fawn-20261205-b",
       "treatment": "Destination map depends on ownership of both endpoints; encoded XYZ alone does not decide map.",
-      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included."
+      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included.",
+      "runtime_actual": {
+        "x": 948,
+        "y": 1778,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      },
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
     },
     {
       "id": "T-138",
@@ -3718,10 +3734,18 @@
       "source_map": 0,
       "mechanism": "authored_teleport_egg",
       "directionality": "Directed source record; do not infer a reverse link without its own record.",
-      "runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "runtime_run": null,
+      "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "runtime_run": "si-restoration-wp2-fawn-20261205-a",
       "treatment": "Destination map depends on ownership of both endpoints; encoded XYZ alone does not decide map.",
-      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included."
+      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included.",
+      "runtime_actual": {
+        "x": 1127,
+        "y": 1547,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      },
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
     },
     {
       "id": "T-139",
@@ -3743,10 +3767,18 @@
       "source_map": 0,
       "mechanism": "authored_teleport_egg",
       "directionality": "Directed source record; do not infer a reverse link without its own record.",
-      "runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "runtime_run": null,
+      "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "runtime_run": "si-restoration-wp2-fawn-20261205-a",
       "treatment": "Destination map depends on ownership of both endpoints; encoded XYZ alone does not decide map.",
-      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included."
+      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included.",
+      "runtime_actual": {
+        "x": 1127,
+        "y": 1570,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      },
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
     },
     {
       "id": "T-140",
@@ -3795,10 +3827,18 @@
       "source_map": 0,
       "mechanism": "authored_teleport_egg",
       "directionality": "Directed source record; do not infer a reverse link without its own record.",
-      "runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "runtime_run": null,
+      "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "runtime_run": "si-restoration-wp2-fawn-20261205-a",
       "treatment": "Destination map depends on ownership of both endpoints; encoded XYZ alone does not decide map.",
-      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included."
+      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included.",
+      "runtime_actual": {
+        "x": 938,
+        "y": 1605,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      },
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
     },
     {
       "id": "T-142",
@@ -3820,10 +3860,18 @@
       "source_map": 0,
       "mechanism": "authored_teleport_egg",
       "directionality": "Directed source record; do not infer a reverse link without its own record.",
-      "runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "runtime_run": null,
+      "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "runtime_run": "si-restoration-wp2-fawn-20261205-b",
       "treatment": "Destination map depends on ownership of both endpoints; encoded XYZ alone does not decide map.",
-      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included."
+      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included.",
+      "runtime_actual": {
+        "x": 1015,
+        "y": 1637,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      },
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
     },
     {
       "id": "T-143",
@@ -3872,10 +3920,18 @@
       "source_map": 0,
       "mechanism": "authored_teleport_egg",
       "directionality": "Directed source record; do not infer a reverse link without its own record.",
-      "runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "runtime_run": null,
+      "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "runtime_run": "si-restoration-wp2-fawn-20261205-b",
       "treatment": "Destination map depends on ownership of both endpoints; encoded XYZ alone does not decide map.",
-      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included."
+      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included.",
+      "runtime_actual": {
+        "x": 1015,
+        "y": 1669,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      },
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
     },
     {
       "id": "T-145",
@@ -4647,10 +4703,18 @@
       "source_map": 0,
       "mechanism": "authored_teleport_egg",
       "directionality": "Directed source record; do not infer a reverse link without its own record.",
-      "runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "runtime_run": null,
+      "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "runtime_run": "si-restoration-wp2-fawn-20261205-a",
       "treatment": "Destination map depends on ownership of both endpoints; encoded XYZ alone does not decide map.",
-      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included."
+      "source_provenance": "Original INITGAME IREG technical observation; no original binary records included.",
+      "runtime_actual": {
+        "x": 1013,
+        "y": 1574,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      },
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
     },
     {
       "id": "T-174",

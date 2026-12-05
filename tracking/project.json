@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "After corrected baseline remote verification and resumed WP2 forest-source checks.",
+  "snapshot": "After public visibility/engine publication and resumed Fawn transition research.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -137,9 +137,12 @@
     "WP3"
   ],
   "latest_research": {
-    "work_package": "WP2",
-    "result": "Two additional forest sources PASS; all initial travel placements covered",
-    "evidence": "validation/forest-additional-20261205.json"
+    "work_packages": [
+      "WP2",
+      "WP3"
+    ],
+    "result": "Eight Fawn directed source arrivals observed across two disposable runs; four return groups; ownership still unresolved.",
+    "evidence": "validation/fawn-off-envelope-20261205.json"
   },
   "publication_policy": {
     "project": "public open-source community project",

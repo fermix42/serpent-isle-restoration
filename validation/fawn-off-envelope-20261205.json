@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-05",
+  "work_packages": [
+    "WP2",
+    "WP3"
+  ],
+  "scope": "Original-map directed Fawn source checks; not approved relocation boundaries or converted-world certification.",
+  "observed_directed_sources": 8,
+  "cases": [
+    {
+      "id": "T-136",
+      "source": [
+        1013,
+        1578,
+        4
+      ],
+      "setup": [
+        1017,
+        1578,
+        0
+      ],
+      "expected": [
+        984,
+        1800,
+        0
+      ],
+      "run": "si-restoration-wp2-fawn-20261205-a",
+      "actual": {
+        "x": 984,
+        "y": 1800,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-173",
+      "source": [
+        984,
+        1798,
+        0
+      ],
+      "setup": [
+        984,
+        1803,
+        0
+      ],
+      "expected": [
+        1013,
+        1574,
+        0
+      ],
+      "run": "si-restoration-wp2-fawn-20261205-a",
+      "actual": {
+        "x": 1013,
+        "y": 1574,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-137",
+      "source": [
+        939,
+        1605,
+        1
+      ],
+      "setup": [
+        938,
+        1605,
+        0
+      ],
+      "expected": [
+        948,
+        1778,
+        0
+      ],
+      "run": "si-restoration-wp2-fawn-20261205-b",
+      "actual": {
+        "x": 948,
+        "y": 1778,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-141",
+      "source": [
+        945,
+        1778,
+        0
+      ],
+      "setup": [
+        940,
+        1778,
+        0
+      ],
+      "expected": [
+        938,
+        1605,
+        0
+      ],
+      "run": "si-restoration-wp2-fawn-20261205-a",
+      "actual": {
+        "x": 938,
+        "y": 1605,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-138",
+      "source": [
+        1015,
+        1640,
+        0
+      ],
+      "setup": [
+        1018,
+        1640,
+        0
+      ],
+      "expected": [
+        1127,
+        1547,
+        0
+      ],
+      "run": "si-restoration-wp2-fawn-20261205-a",
+      "actual": {
+        "x": 1127,
+        "y": 1547,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-142",
+      "source": [
+        1127,
+        1543,
+        4
+      ],
+      "setup": [
+        1127,
+        1547,
+        0
+      ],
+      "expected": [
+        1015,
+        1637,
+        0
+      ],
+      "run": "si-restoration-wp2-fawn-20261205-b",
+      "actual": {
+        "x": 1015,
+        "y": 1637,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-139",
+      "source": [
+        1015,
+        1666,
+        0
+      ],
+      "setup": [
+        1018,
+        1666,
+        0
+      ],
+      "expected": [
+        1127,
+        1570,
+        0
+      ],
+      "run": "si-restoration-wp2-fawn-20261205-a",
+      "actual": {
+        "x": 1127,
+        "y": 1570,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-144",
+      "source": [
+        1127,
+        1574,
+        4
+      ],
+      "setup": [
+        1127,
+        1570,
+        0
+      ],
+      "expected": [
+        1015,
+        1669,
+        0
+      ],
+      "run": "si-restoration-wp2-fawn-20261205-b",
+      "actual": {
+        "x": 1015,
+        "y": 1669,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "run": "si-restoration-wp2-fawn-20261205-a",
+      "assertions": 8,
+      "failures": 3,
+      "result": "FAIL",
+      "normal_shutdown": true
+    },
+    {
+      "run": "si-restoration-wp2-fawn-20261205-b",
+      "assertions": 3,
+      "failures": 0,
+      "result": "PASS",
+      "normal_shutdown": true
+    }
+  ],
+  "interpretation": "RunA retained overallFAIL: five actual arrivals, three no-path approach failures. RunB used paired-landing approaches and passed all three remaining arrivals. Eight unique sources verified; no claim of one eight-assertion passing suite.",
+  "preservation": {
+    "entries": 2148,
+    "changed": 0,
+    "added_paths": 0
+  },
+  "boundary_status": "Original review-envelope ownership remains unresolved; mechanism/return relationships now observed."
+}

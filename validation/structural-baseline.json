@@ -86,6 +86,22 @@
       "pass": true
     },
     {
+      "check": "transition group IDs unique",
+      "pass": true
+    },
+    {
+      "check": "paired sources are distinct and nonduplicated",
+      "pass": true
+    },
+    {
+      "check": "paired sources exist and were observed",
+      "pass": true
+    },
+    {
+      "check": "reciprocal landing relationship matches authored coordinates",
+      "pass": true
+    },
+    {
       "check": "eight linked work packages",
       "pass": true
     },
@@ -103,5 +119,5 @@
     }
   ],
   "broken_links": [],
-  "files_checked": 31
+  "files_checked": 34
 }

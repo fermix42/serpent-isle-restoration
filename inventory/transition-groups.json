@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "FG1",
+      "provisional_name": "Fawn north stair / barrel landing",
+      "directed_sources": [
+        "T-136",
+        "T-173"
+      ],
+      "mechanism": "coordinate teleport egg pair",
+      "original_map": 0,
+      "directionality": "Both directed sources have actual observed arrivals; encoded destination landings lie within fourXY tiles of opposite stair source, with authored lift differences retained.",
+      "boundary_status": "OFF_ORIGINAL_REVIEW_ENVELOPES; FULL_REGION/MAP_OWNERSHIP_UNAPPROVED",
+      "treatment": "If both endpoints remain in one map, preserve native same-map behavior. If approved cuts separate them, native intermap egg(type11) can encode destination map and originalXYZ; review source lift, party handling and surrounding dependencies separately.",
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
+    },
+    {
+      "id": "FG2",
+      "provisional_name": "Fawn west stair / bookshelf landing",
+      "directed_sources": [
+        "T-137",
+        "T-141"
+      ],
+      "mechanism": "coordinate teleport egg pair",
+      "original_map": 0,
+      "directionality": "Both directed sources have actual observed arrivals; encoded destination landings lie within fourXY tiles of opposite stair source, with authored lift differences retained.",
+      "boundary_status": "OFF_ORIGINAL_REVIEW_ENVELOPES; FULL_REGION/MAP_OWNERSHIP_UNAPPROVED",
+      "treatment": "If both endpoints remain in one map, preserve native same-map behavior. If approved cuts separate them, native intermap egg(type11) can encode destination map and originalXYZ; review source lift, party handling and surrounding dependencies separately.",
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
+    },
+    {
+      "id": "FG3",
+      "provisional_name": "Fawn east stair A / tapestry landing",
+      "directed_sources": [
+        "T-138",
+        "T-142"
+      ],
+      "mechanism": "coordinate teleport egg pair",
+      "original_map": 0,
+      "directionality": "Both directed sources have actual observed arrivals; encoded destination landings lie within fourXY tiles of opposite stair source, with authored lift differences retained.",
+      "boundary_status": "OFF_ORIGINAL_REVIEW_ENVELOPES; FULL_REGION/MAP_OWNERSHIP_UNAPPROVED",
+      "treatment": "If both endpoints remain in one map, preserve native same-map behavior. If approved cuts separate them, native intermap egg(type11) can encode destination map and originalXYZ; review source lift, party handling and surrounding dependencies separately.",
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
+    },
+    {
+      "id": "FG4",
+      "provisional_name": "Fawn east stair B / switch landing",
+      "directed_sources": [
+        "T-139",
+        "T-144"
+      ],
+      "mechanism": "coordinate teleport egg pair",
+      "original_map": 0,
+      "directionality": "Both directed sources have actual observed arrivals; encoded destination landings lie within fourXY tiles of opposite stair source, with authored lift differences retained.",
+      "boundary_status": "OFF_ORIGINAL_REVIEW_ENVELOPES; FULL_REGION/MAP_OWNERSHIP_UNAPPROVED",
+      "treatment": "If both endpoints remain in one map, preserve native same-map behavior. If approved cuts separate them, native intermap egg(type11) can encode destination map and originalXYZ; review source lift, party handling and surrounding dependencies separately.",
+      "runtime_evidence": "validation/fawn-off-envelope-20261205.json"
+    }
+  ]
+}

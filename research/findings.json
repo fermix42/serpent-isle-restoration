@@ -126,6 +126,13 @@
       "summary": "No separated maps, ocean reconstruction, sailing, usecode rewrite or NPC migration has been implemented. No converted-campaign compatibility or owner acceptance claimed.",
       "work_package": "WP4",
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/5"
+    },
+    {
+      "id": "F019",
+      "status": "confirmed-runtime-and-static",
+      "summary": "Eight previously untested Fawn off-envelope sources observed as four return pairs; native intermap data mechanism available after ownership approval.34 ownership records remain open.",
+      "work_package": "WP2",
+      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
     }
   ]
 }

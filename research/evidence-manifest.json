@@ -181,6 +181,36 @@
       "bytes": 2115,
       "sha256": "34fcc453e1948ce167be196907e338cbd08bce0281adbfe1cfc4a551a513a49c",
       "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "runs/si-restoration-wp2-fawn-20261205-a/source-probes.json",
+      "bytes": 2088189,
+      "sha256": "2ae548760aaa00549acd0cc341f6833bdd84a7aaba55971b0bbd521342c825f5",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "runs/si-restoration-wp2-fawn-20261205-b/source-probes.json",
+      "bytes": 407995,
+      "sha256": "7b6f9b1683ac4f86e5ffa43b631b24e2a677bda1990042ac49a9068ead4629b1",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "fawn-initial-cases.json",
+      "bytes": 2286,
+      "sha256": "d5fc4562a773741fd9a80f1dcb0e7425876f8b7c54a8ac4ead733e9eaf8c5089",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "fawn-remaining-approaches.json",
+      "bytes": 837,
+      "sha256": "37d7687338469b0a0a20b1c727ee5d5933b006e7241779c601f2733536b86f20",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "publication-wp2-protection.json",
+      "bytes": 87,
+      "sha256": "033de60a657d38a8acbc5e8028fc6aa48b8cf2be4b8a8b08c0a26f6311a819da",
+      "availability": "LOCAL_ONLY"
     }
   ],
   "original_input_hashes": {
