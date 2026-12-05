@@ -307,3 +307,14 @@ stored dais/throne scene,77E NPC35 placement beside Erstam's laboratory. No broa
 review box was adopted as a migration polygon. This is155 provisional assignments,
 not completed final-cut/caller/branch closure;47 computed authored/caller domains
 still need binding. Structural validation passes85 checks.
+
+
+## Computed authored travel domains
+
+Five computed sites now have29 explicit authored destination/base records and
+proposed spatial bindings (12Map0,12Map1,5unresolved):7E0's19-entry selector table,
+625's three arrest destinations,8BF's two full-overwrite arms,8FA's four fallback
+bases and7DF's formation base. Source verification independently reproduces all19
+7E0 local5 immediate XYZ assignments; other domains retain manual-review status.
+Saved-return/offset/caller/query-map behavior is not collapsed into fixed maps.
+All88 structural checks pass. No implementation or original game-resource changes.

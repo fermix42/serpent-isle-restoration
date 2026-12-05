@@ -130,3 +130,27 @@ not205 wholly unexamined destinations: this supplement provides155 provisional
 literal assignments. Three literal and47 computed authored/caller domains still
 lack a numeric binding in that layer. All proposed assignments remain subject to
 final ownership and the full correction-domain requirements.
+
+
+## Reviewed computed authored subdomains
+
+The [reviewed domains](../inventory/computed-authored-destination-domains.json)
+and [proposed bindings](../inventory/computed-authored-bindings-proposal.json)
+cover29 points across five sites. Twelve currently bindMap0, twelveMap1 and five
+remain unresolved. This is per-domain evidence, not five fully closed helpers.
+
+| Site | Reviewed domain | Proposed result / limits |
+| --- | --- | --- |
+|7E0:2EA|19 marker-selector table assignments|Four Map0, ten Map1, five unresolved. Selector0 bypasses the move; other nonzero selectors use the authored fallback. Preserve marker selection/order and query map domain.|
+|625:3D4|Three classifier-selected arrest destinations|All proposedMap0. Preserve classifier conditions and prison/party handling; no map assignment from the arresting actor.|
+|8BF:4B5|Two fully overwritten authored arms|Both proposedMap1; the earlier Avatar capture supplies the branch test rather than the destination map.|
+|8FA:164|Four fallback XY bases, effectiveZ0|All proposedMap0. The separate saved-return arm still uses a parallel persisted capture map.|
+|7DF:45A|Formation base3000,714,1|Base proposedMap0; actor/item offset and retained-Z footprints still require closure. Preserve quality212 early abort.|
+
+7E0 unresolved selector destinations are1431,959,1;227,840,1;2037,1384,1;
+2344,311,1;1575,501,1. Do not substitute review-box ownership. The source
+[verification report](../validation/authored-7e0-table-20261205.json) reproduces all
+19 immediate XYZ assignments to local5, with source hash and exact assignment
+offsets. It does not automatically verify other manually reviewed domains or
+prove runtime branch feasibility. Remaining computed sites keep their existing
+provenance/caller rules until their own full domains are bound.

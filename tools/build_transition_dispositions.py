@@ -26,6 +26,8 @@ def main():
     p.add_argument('--output', type=Path, required=True)
     p.add_argument('--movement-output', type=Path,
                    help='Optional proposed bindings for literal scripted movement destinations')
+    p.add_argument('--computed-output', type=Path,
+                   help='Optional proposed bindings for reviewed authored computed subdomains')
     args = p.parse_args()
     repo = Path(__file__).resolve().parents[1]
     read = lambda name: json.loads((repo/name).read_text())
@@ -216,6 +218,26 @@ def main():
                            'sites': movement_rows}
         args.movement_output.write_text(json.dumps(movement_report, indent=2)+'\n', encoding='utf-8')
         print(json.dumps(movement_report['counts']))
+    if args.computed_output:
+        policy = read('inventory/computed-authored-destination-domains.json')
+        bound_domains = []
+        for domain in policy['domains']:
+            bound = []
+            for destination in domain['destinations']:
+                binding = point(destination['xyz'])
+                bound.append({**destination, 'proposed_binding': binding,
+                              'conditional_aboveground_components': [c for c in binding.get('component_ids', [])
+                                  if c in components and 'migration_eligibility' in components[c]]})
+            bound_domains.append({**domain, 'destinations': bound, 'approval': 'PENDING'})
+        computed_report = {'schema_version': 1,
+                           'scope': 'Proposed bindings of reviewed authored computed subdomains; coverage limits apply per domain',
+                           'transition_matrix_semantic_sha256': hashlib.sha256(json.dumps(report, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+                           'domain_policy_semantic_sha256': hashlib.sha256(json.dumps(policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+                           'counts': {'domains': len(bound_domains), 'points': sum(len(d['destinations']) for d in bound_domains),
+                                      'proposed_maps': dict(Counter(str(p['proposed_binding']['map']) for d in bound_domains for p in d['destinations']))},
+                           'domains': bound_domains}
+        args.computed_output.write_text(json.dumps(computed_report, indent=2)+'\n', encoding='utf-8')
+        print(json.dumps(computed_report['counts']))
     print(json.dumps(counts))
     print(json.dumps([{'id': r['id'], 'source_xyz': r['source_xyz'], 'destination_xyz': r['destination_xyz'], 'source': r['source_binding'], 'destination': r['destination_binding']} for r in rows if r['treatment'] == 'ENDPOINT_BINDING_PENDING']))
 

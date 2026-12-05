@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "scope": "Proposed bindings of reviewed authored computed subdomains; coverage limits apply per domain",
+  "transition_matrix_semantic_sha256": "96c32cd0c967aeb2c9c57f88a5b47c8e8fd8a65a4f090063376e6b4bf407d956",
+  "domain_policy_semantic_sha256": "6205e7ebfd0cc7013531d7ddf5e908fb15ed9f1543b3b1017437a9019b8450fd",
+  "counts": {
+    "domains": 5,
+    "points": 29,
+    "proposed_maps": {
+      "0": 12,
+      "None": 5,
+      "1": 12
+    }
+  },
+  "domains": [
+    {
+      "site": "7E0:2EA",
+      "domain": "FRAME6_MARKER_SELECTED_AUTHORED_TABLE",
+      "coverage": "All19 authored local5 XYZ assignments; local1 zero bypasses move. Marker map/query selection remains separate.",
+      "destinations": [
+        {
+          "label": "selector_1",
+          "xyz": [
+            1679,
+            271,
+            6
+          ],
+          "source_assignment_offset": "065",
+          "proposed_binding": {
+            "map": 0,
+            "basis": "STORED_ROOF_ALLOCATION_CONTEXT",
+            "component_ids": [
+              "C-668-0F8"
+            ],
+            "roof_ids": [
+              "u7ifix12:000940",
+              "u7ifix12:00094C",
+              "u7ifix12:000960",
+              "u7ifix12:000970"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_2",
+          "xyz": [
+            1431,
+            959,
+            1
+          ],
+          "source_assignment_offset": "088",
+          "proposed_binding": {
+            "map": null,
+            "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+            "component_ids": [],
+            "review_context_units": [
+              "U27"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_3",
+          "xyz": [
+            1227,
+            907,
+            1
+          ],
+          "source_assignment_offset": "0AB",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-4B1-371"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_4",
+          "xyz": [
+            2128,
+            664,
+            3
+          ],
+          "source_assignment_offset": "0CE",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-7F4-234"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_5",
+          "xyz": [
+            1784,
+            648,
+            1
+          ],
+          "source_assignment_offset": "0FB",
+          "proposed_binding": {
+            "map": 0,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-6FE-261"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_6",
+          "xyz": [
+            2743,
+            1143,
+            1
+          ],
+          "source_assignment_offset": "11E",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-451"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_7",
+          "xyz": [
+            227,
+            840,
+            1
+          ],
+          "source_assignment_offset": "141",
+          "proposed_binding": {
+            "map": null,
+            "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+            "component_ids": [],
+            "review_context_units": [
+              "U33"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_8",
+          "xyz": [
+            1079,
+            1559,
+            1
+          ],
+          "source_assignment_offset": "164",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-42E-604"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_9",
+          "xyz": [
+            1712,
+            1176,
+            1
+          ],
+          "source_assignment_offset": "187",
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_10",
+          "xyz": [
+            399,
+            1551,
+            1
+          ],
+          "source_assignment_offset": "1AA",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-18F-604"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_11",
+          "xyz": [
+            2902,
+            1636,
+            1
+          ],
+          "source_assignment_offset": "1CD",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-B57-657"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_12",
+          "xyz": [
+            2037,
+            1384,
+            1
+          ],
+          "source_assignment_offset": "1F0",
+          "proposed_binding": {
+            "map": null,
+            "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+            "component_ids": [],
+            "review_context_units": [
+              "U43"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_13",
+          "xyz": [
+            2456,
+            2087,
+            1
+          ],
+          "source_assignment_offset": "213",
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_14",
+          "xyz": [
+            2344,
+            311,
+            1
+          ],
+          "source_assignment_offset": "236",
+          "proposed_binding": {
+            "map": null,
+            "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+            "component_ids": [],
+            "review_context_units": [
+              "U28"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_15",
+          "xyz": [
+            1575,
+            501,
+            1
+          ],
+          "source_assignment_offset": "259",
+          "proposed_binding": {
+            "map": null,
+            "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+            "component_ids": [],
+            "review_context_units": [
+              "U29"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_16",
+          "xyz": [
+            719,
+            2609,
+            1
+          ],
+          "source_assignment_offset": "27C",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-2C4-A24"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_17",
+          "xyz": [
+            2639,
+            955,
+            1
+          ],
+          "source_assignment_offset": "29F",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-A44-3B4"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "selector_18",
+          "xyz": [
+            1586,
+            841,
+            1
+          ],
+          "source_assignment_offset": "2C2",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-5E9-2A2"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "other_nonzero_selector_fallback",
+          "xyz": [
+            2808,
+            504,
+            1
+          ],
+          "source_assignment_offset": "2DE",
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AE2-1E1"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "625:3D4",
+      "domain": "CLASSIFIER_SELECTED_ARREST_TABLE",
+      "coverage": "Three authored arrest destinations reviewed in computed-origin-overrides; classifier branch guards retained.",
+      "destinations": [
+        {
+          "label": "arrest_1",
+          "xyz": [
+            1063,
+            2520,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "arrest_2",
+          "xyz": [
+            992,
+            1568,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-3D4-61C"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "arrest_3",
+          "xyz": [
+            2353,
+            1850,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "8BF:4B5",
+      "domain": "TWO_FULLY_OVERWRITTEN_AUTHORED_ARMS",
+      "coverage": "Both arms overwrite captured XYZ; capture supplies branch test rather than destination map.",
+      "destinations": [
+        {
+          "label": "arm_1",
+          "xyz": [
+            1023,
+            1194,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-3F4-4A2"
+            ]
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "arm_2",
+          "xyz": [
+            1023,
+            1186,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-3F4-4A2"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "8FA:164",
+      "domain": "AUTHORED_FALLBACK_SUBDOMAIN_ONLY",
+      "coverage": "Four fallback XY bases with Z0. Packed saved-return arm must carry separately persisted captured map and is not assigned from these locations.",
+      "destinations": [
+        {
+          "label": "fallback_1",
+          "xyz": [
+            1032,
+            1998,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "fallback_2",
+          "xyz": [
+            875,
+            2747,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "fallback_3",
+          "xyz": [
+            2052,
+            1856,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "fallback_4",
+          "xyz": [
+            1020,
+            940,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "7DF:45A",
+      "domain": "AUTHORED_FORMATION_BASE_ONLY",
+      "coverage": "Base XY3000,714 with actor/item offsets and retained actor Z. Base binding alone does not prove every offset/lift footprint; preserve quality212 early abort.",
+      "destinations": [
+        {
+          "label": "formation_base",
+          "xyz": [
+            3000,
+            714,
+            1
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    }
+  ]
+}
