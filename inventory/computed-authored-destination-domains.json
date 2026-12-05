@@ -1226,6 +1226,444 @@
           ]
         }
       ]
+    },
+    {
+      "site": "7DF:4A6",
+      "domain": "BRANCH_REVIEWED_DISPATCHER_ASSIGNMENTS",
+      "coverage": "Quality207 guarded branch uses the authored local0 assignment02E9. Preserve its flags/NPC168 condition and subsequent delayed scene work.",
+      "destinations": [
+        {
+          "label": "assignment_2E9",
+          "xyz": [
+            2359,
+            1842,
+            1
+          ],
+          "source_assignment_offset": "2E9"
+        }
+      ]
+    },
+    {
+      "site": "7DF:50A",
+      "domain": "BRANCH_REVIEWED_DISPATCHER_ASSIGNMENTS",
+      "coverage": "Twelve authored local0 assignments in the post-reset general dispatcher. Excludes early item relocation, quality9/14/15 assignments that jump to a later return path, and quality212 formation assignment followed by early abort. Retain flags, frame tests, false/no-move and conditional quality207 alternate path.",
+      "destinations": [
+        {
+          "label": "assignment_21B",
+          "xyz": [
+            2422,
+            1383,
+            0
+          ],
+          "source_assignment_offset": "21B"
+        },
+        {
+          "label": "assignment_236",
+          "xyz": [
+            2270,
+            1487,
+            0
+          ],
+          "source_assignment_offset": "236"
+        },
+        {
+          "label": "assignment_26D",
+          "xyz": [
+            2190,
+            1407,
+            0
+          ],
+          "source_assignment_offset": "26D"
+        },
+        {
+          "label": "assignment_298",
+          "xyz": [
+            2342,
+            1380,
+            1
+          ],
+          "source_assignment_offset": "298"
+        },
+        {
+          "label": "assignment_2B3",
+          "xyz": [
+            2440,
+            1527,
+            1
+          ],
+          "source_assignment_offset": "2B3"
+        },
+        {
+          "label": "assignment_2CE",
+          "xyz": [
+            2584,
+            1542,
+            0
+          ],
+          "source_assignment_offset": "2CE"
+        },
+        {
+          "label": "assignment_2E9",
+          "xyz": [
+            2359,
+            1842,
+            1
+          ],
+          "source_assignment_offset": "2E9"
+        },
+        {
+          "label": "assignment_304",
+          "xyz": [
+            2155,
+            1534,
+            1
+          ],
+          "source_assignment_offset": "304"
+        },
+        {
+          "label": "assignment_32C",
+          "xyz": [
+            2607,
+            1688,
+            0
+          ],
+          "source_assignment_offset": "32C"
+        },
+        {
+          "label": "assignment_347",
+          "xyz": [
+            2614,
+            1607,
+            0
+          ],
+          "source_assignment_offset": "347"
+        },
+        {
+          "label": "assignment_362",
+          "xyz": [
+            2600,
+            1735,
+            1
+          ],
+          "source_assignment_offset": "362"
+        },
+        {
+          "label": "assignment_477",
+          "xyz": [
+            2581,
+            1367,
+            0
+          ],
+          "source_assignment_offset": "477"
+        }
+      ]
+    },
+    {
+      "site": "6B3:240",
+      "domain": "INCLUSIVE_RANDOM_OFFSET_SQUARE",
+      "coverage": "Independent native die_roll(-2,2) X/Y offsets around1460,1618,0. Native intrinsic swaps reversed bounds and includes both endpoints. Preserve independent draws, caller actor, loop ordering and effects.",
+      "destinations": [
+        {
+          "label": "offset_-2_-2",
+          "xyz": [
+            1458,
+            1616,
+            0
+          ],
+          "offset_xy": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "label": "offset_-2_-1",
+          "xyz": [
+            1458,
+            1617,
+            0
+          ],
+          "offset_xy": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "label": "offset_-2_0",
+          "xyz": [
+            1458,
+            1618,
+            0
+          ],
+          "offset_xy": [
+            -2,
+            0
+          ]
+        },
+        {
+          "label": "offset_-2_1",
+          "xyz": [
+            1458,
+            1619,
+            0
+          ],
+          "offset_xy": [
+            -2,
+            1
+          ]
+        },
+        {
+          "label": "offset_-2_2",
+          "xyz": [
+            1458,
+            1620,
+            0
+          ],
+          "offset_xy": [
+            -2,
+            2
+          ]
+        },
+        {
+          "label": "offset_-1_-2",
+          "xyz": [
+            1459,
+            1616,
+            0
+          ],
+          "offset_xy": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "label": "offset_-1_-1",
+          "xyz": [
+            1459,
+            1617,
+            0
+          ],
+          "offset_xy": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "label": "offset_-1_0",
+          "xyz": [
+            1459,
+            1618,
+            0
+          ],
+          "offset_xy": [
+            -1,
+            0
+          ]
+        },
+        {
+          "label": "offset_-1_1",
+          "xyz": [
+            1459,
+            1619,
+            0
+          ],
+          "offset_xy": [
+            -1,
+            1
+          ]
+        },
+        {
+          "label": "offset_-1_2",
+          "xyz": [
+            1459,
+            1620,
+            0
+          ],
+          "offset_xy": [
+            -1,
+            2
+          ]
+        },
+        {
+          "label": "offset_0_-2",
+          "xyz": [
+            1460,
+            1616,
+            0
+          ],
+          "offset_xy": [
+            0,
+            -2
+          ]
+        },
+        {
+          "label": "offset_0_-1",
+          "xyz": [
+            1460,
+            1617,
+            0
+          ],
+          "offset_xy": [
+            0,
+            -1
+          ]
+        },
+        {
+          "label": "offset_0_0",
+          "xyz": [
+            1460,
+            1618,
+            0
+          ],
+          "offset_xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "label": "offset_0_1",
+          "xyz": [
+            1460,
+            1619,
+            0
+          ],
+          "offset_xy": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "offset_0_2",
+          "xyz": [
+            1460,
+            1620,
+            0
+          ],
+          "offset_xy": [
+            0,
+            2
+          ]
+        },
+        {
+          "label": "offset_1_-2",
+          "xyz": [
+            1461,
+            1616,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -2
+          ]
+        },
+        {
+          "label": "offset_1_-1",
+          "xyz": [
+            1461,
+            1617,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -1
+          ]
+        },
+        {
+          "label": "offset_1_0",
+          "xyz": [
+            1461,
+            1618,
+            0
+          ],
+          "offset_xy": [
+            1,
+            0
+          ]
+        },
+        {
+          "label": "offset_1_1",
+          "xyz": [
+            1461,
+            1619,
+            0
+          ],
+          "offset_xy": [
+            1,
+            1
+          ]
+        },
+        {
+          "label": "offset_1_2",
+          "xyz": [
+            1461,
+            1620,
+            0
+          ],
+          "offset_xy": [
+            1,
+            2
+          ]
+        },
+        {
+          "label": "offset_2_-2",
+          "xyz": [
+            1462,
+            1616,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -2
+          ]
+        },
+        {
+          "label": "offset_2_-1",
+          "xyz": [
+            1462,
+            1617,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -1
+          ]
+        },
+        {
+          "label": "offset_2_0",
+          "xyz": [
+            1462,
+            1618,
+            0
+          ],
+          "offset_xy": [
+            2,
+            0
+          ]
+        },
+        {
+          "label": "offset_2_1",
+          "xyz": [
+            1462,
+            1619,
+            0
+          ],
+          "offset_xy": [
+            2,
+            1
+          ]
+        },
+        {
+          "label": "offset_2_2",
+          "xyz": [
+            1462,
+            1620,
+            0
+          ],
+          "offset_xy": [
+            2,
+            2
+          ]
+        }
+      ]
     }
   ]
 }

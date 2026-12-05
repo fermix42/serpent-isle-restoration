@@ -60,9 +60,11 @@ def main():
                '9B5:057':2,'9B5:08A':3,'9B5:127':6,'9B5:14A':7,
                '109:14F':2,'207:159':6,'60A:09D':0,'60C:20B':16,'6D7:0FF':4,
                '6D9:153':3,'6DC:309':0,'6DB:1A9':3,'887:11B':5,'92A:171':1,
-               '437:18A':10,'6B3:309':16,'7B3:19D':5,'7DF:02E':0,'8CC:16B':6}
+               '437:18A':10,'6B3:309':16,'7B3:19D':5,'7DF:02E':0,'8CC:16B':6,
+               '7DF:4A6':0,'7DF:50A':0}
     for site,local in singles.items():
-        actual = arrays_for(int(site.split(':')[0],16),local,{0x24} if site=='7DF:02E' else None)
+        offsets = {'7DF:02E':{0x24},'7DF:4A6':{0x2E9},'7DF:50A':{0x21B,0x236,0x26D,0x298,0x2B3,0x2CE,0x2E9,0x304,0x32C,0x347,0x362,0x477}}
+        actual = arrays_for(int(site.split(':')[0],16),local,offsets.get(site))
         wanted = [d['xyz'] for d in domains[site]['destinations']]
         verified.append({'site':site,'pass':actual==wanted,'assignments':len(actual)})
     for site,base,xlocal,ylocal in [('400:729',2,19,20),('4CF:3BE',12,13,14),('60C:1A0',3,4,5)]:
@@ -86,14 +88,29 @@ def main():
         (0x144,0x21,11),(0x147,0x1F,2),(0x16D,0x21,11),
         (0x170,0x1F,2),(0x174,0x12,11)]) and all(
             descriptors[trial[off][0]][0]==name for off,name in [(0x14A,'mul'),(0x14B,'add'),(0x173,'add')])
-    result = {'schema_version':1,'scope':'7E0 local5 table plus26 additional immediate-array domains; not branch/index feasibility or final map binding',
+    jitter = {off:(op,data) for off,op,data in functions[0x6B3]}
+    jitter_pass = all(jitter[off][0]==op and struct.unpack('<H',jitter[off][1])[0]==(value & 65535)
+                      for off,op,value in [(0x20F,0x1F,2),(0x212,0x1F,-2),(0x219,0x12,13),
+                                          (0x21C,0x1F,2),(0x21F,0x1F,-2),(0x226,0x12,14),
+                                          (0x229,0x1F,0),(0x22C,0x1F,1618),(0x22F,0x21,14),
+                                          (0x233,0x1F,1460),(0x236,0x21,13),(0x23A,0x1E,3)])
+    jitter_pass = jitter_pass and all(jitter[off][0]==0x38 and struct.unpack_from('<H',jitter[off][1])[0]==0x17
+                                         and jitter[off][1][2]==2 for off in (0x215,0x222))
+    jitter_pass = jitter_pass and all(descriptors[jitter[off][0]][0]=='add' for off in (0x232,0x239))
+    jitter_points = [[1460+dx,1618+dy,0] for dx in range(-2,3) for dy in range(-2,3)]
+    jitter_pass = jitter_pass and jitter_points==[d['xyz'] for d in domains['6B3:240']['destinations']]
+    result = {'schema_version':1,'scope':'7E0 local5 table plus28 additional immediate-array domains and one bounded random formula; not branch/index feasibility or final map binding',
               'source_sha256':hashlib.sha256(payload).hexdigest(),
               'domain_policy_semantic_sha256':hashlib.sha256(json.dumps(policy,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
               'expected_assignments':len(expected),'observed_assignments':len(found),
               'additional_immediate_domains':verified,
               'trial_counter_derivation':{'site':'437:155','initial_counter':0,'counter_step':2,
                                           'y_counter_multiplier':2,'y_step_per_iteration':4,'source_pattern_pass':trial_pass},
-              'pass':found==expected and len(found)==19 and all(r['pass'] for r in verified) and trial_pass,
+              'random_formula_derivation':{'site':'6B3:240','offset_range_inclusive':[-2,2],
+                                           'points':len(jitter_points),'source_pattern_pass':jitter_pass,
+                                           'native_range_contract':'Source-reviewed die_roll swaps reversed bounds and uses inclusive high-low+1',
+                                           'native_intrinsics_sha256':hashlib.sha256((args.engine_source/'usecode/intrinsics.cc').read_bytes()).hexdigest()},
+              'pass':found==expected and len(found)==19 and all(r['pass'] for r in verified) and trial_pass and jitter_pass,
               'other_domains':'625/8BF/8FA/7DF remain manual source reviews; immediate arrays do not prove branch or index feasibility'}
     args.output.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result))

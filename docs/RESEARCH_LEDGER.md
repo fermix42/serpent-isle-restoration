@@ -403,3 +403,15 @@ is preserved; override text and source-verifier derivation are updated. Native
 party helper can return Avatar+8followers;7DC's eight slots and60C's extra appended
 Avatar therefore retain concrete size/index-domain gates. No party truncation or
 invented extra landing is proposed.99 structural checks pass; no implementation.
+
+
+## Dispatcher branch domains and bounded random placement
+
+7DF quality207/general party moves now have distinct assignment domains. Early
+item relocation, quality9/14/15 later-return paths and quality212 early-abort
+formation are excluded from the general native party-move set.6B3's independent
+inclusive random offsets enumerate25 points and have source operand/call/formula
+verification. Computed totals:34domains/154records (76Map0,72Map1,6unresolved).
+Including four84E consumers,38of47 computed authored/caller sites have expanded
+records; four linear formulas and five caller-supplied sites remain.101 structural
+checks pass. Branch/caller, structural and runtime gates remain; no implementation.

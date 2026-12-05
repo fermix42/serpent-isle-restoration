@@ -277,3 +277,27 @@ index need explicit scene-domain review. Do not redraw, clamp, drop an actor or
 invent an extra landing under the guise of map qualification.400/4CF helper-built
 lists also need their own size/identity review. These source-confirmed limits are
 separate from the correct enumeration of the authored slots.
+
+
+## Dispatcher branch domains and bounded random placement
+
+7DF:4A6 uses the quality207 guarded assignment02E9 only.7DF:50A's reviewed set
+contains twelve authored assignments after the01B2 false reset. It excludes early
+item relocation, the quality9/14/15 assignments that jump to a later return path,
+and quality212 formation followed by early abort. These distinctions are based on
+original control flow; verifying immediate arrays alone does not prove them.
+Retain all existing frame/flag/NPC tests, false/no-move behavior, conditional207
+alternate path and delayed work. Do not apply the earliest or last local0 capture
+to every dispatcher move. The source verifier checks each selected original array.
+
+6B3:240 uses two independent die_roll(-2,2) results around1460,1618,0. Native
+die_roll swaps reversed bounds and includes both endpoints, giving the25-point
+square enumerated in the policy. The verifier checks original bound arguments,
+separate calls, locals, base coordinates, additions and resulting point set.
+Preserve original random draws, actor selection, loop order and effects.
+
+Current coverage:34 computed domains/154 records (76Map0,72Map1,6unresolved).
+Including four84E consumers,38 of47 authored/caller computed sites have expanded
+records. Nine still need expansion: four remaining linear formulas and five
+caller-supplied movement sites. Assignment/domain coverage still does not certify
+complete runtime travel paths or final structural ownership.
