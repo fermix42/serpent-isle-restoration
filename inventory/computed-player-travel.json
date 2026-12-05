@@ -110,7 +110,7 @@
       "offset": "0FF",
       "target": "party",
       "static_class": "FIXED_DESTINATION_STORED_IN_LOCAL",
-      "runtime_status": "OBSERVED: representative quality2 outbound source1292,1579; quality3 return source2599,34 final arrival1288,1590. Other quality2 placements not individually traversed.",
+      "runtime_status": "OBSERVED: all three initial quality2 outbound placements1283/1287/1292,1579 arrive2598,26,0; quality3 return final1288,1590,0 observed previously. Quality1 creature branch static only.",
       "static_resolution": {
         "label": "Forest detour outbound",
         "destination_semantics": "Quality2 moves party2598,26,0. Quality1 local4 assignments create hostile creatures; they are not the destination consumed at0FF.",

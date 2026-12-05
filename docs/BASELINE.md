@@ -63,7 +63,7 @@ had flawed exception accounting; it is retained as FAIL. The corrected fresh
 
 ## Current gates
 
-WP1 baseline content exists; remote verification completes formalization.
+WP1 formalization is complete at corrected baseline93950ba; remote report and all ten issue URLs were verified.
 WP2/WP3 continue research. WP4–WP8 implementation has not started. Public DWD
 issue/push is pending exact-disclosure approval; private tracking is unaffected.
 

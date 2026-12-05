@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-05",
+  "work_package": "WP2",
+  "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3",
+  "scope": "Original-map source verification after synthetic teleport setup, not converted-world or campaign certification.",
+  "engine_candidate_commit": "bb74cbd4fb691b22a7e354737d425f8930b40429",
+  "engine_executable_sha256": "0c520ab089a26b1a0035ce4dd81074316c1e7a79af0ad3f54c019431fcd36e6d",
+  "binary_provenance": "Retained ordinary build predates candidate commit; base80175c4 plus tested working changes. No clean tagged-release claim.",
+  "assertions": 2,
+  "failures": 0,
+  "result": "PASS",
+  "normal_shutdown": true,
+  "cases": [
+    {
+      "id": "6D7-quality2-middle",
+      "function": "6D7",
+      "quality": 2,
+      "source": [
+        1287,
+        1579,
+        0
+      ],
+      "expected": [
+        2598,
+        26,
+        0
+      ],
+      "actual": [
+        2598,
+        26,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "status": "OBSERVED_NATIVE_ARRIVAL"
+    },
+    {
+      "id": "6D7-quality2-west",
+      "function": "6D7",
+      "quality": 2,
+      "source": [
+        1283,
+        1579,
+        0
+      ],
+      "expected": [
+        2598,
+        26,
+        0
+      ],
+      "actual": [
+        2598,
+        26,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "status": "OBSERVED_NATIVE_ARRIVAL"
+    }
+  ],
+  "preservation": {
+    "entries": 2148,
+    "changed": 0,
+    "added_paths": 0
+  },
+  "conclusion": "All three initial quality2 forest outbound placements now individually observed, plus the previously checked quality3 return. Quality1 hostile-creature behavior remains statically characterized."
+}

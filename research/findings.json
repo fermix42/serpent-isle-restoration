@@ -95,7 +95,7 @@
     {
       "id": "F014",
       "status": "confirmed-runtime",
-      "summary": "Both forest detour directions and all9 initial crypt-maze placements observed; qualities6..10 and extra forest source eggs remain untested.",
+      "summary": "All three initial quality2 forest outbound sources and quality3 return observed; all9 initial crypt-maze sources observed. Maze qualities6..10 and forest quality1 hostile-creature behavior remain unplayed.",
       "work_package": "WP2",
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3"
     },

@@ -15,7 +15,7 @@
 - **F011 — confirmed-static:** 993/994 area classifiers useXY only;56 direct callers require map-policy review, not automatic global rewriting. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
 - **F012 — confirmed-static:** Initial NPC loading forces map0; global unique NPC identities and581 XY/time/activity schedules need coherent migration ownership. Complete raw actor/schedule records remain local. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
 - **F013 — confirmed-static:** Silver Seed saved-return engine state contains map; original arrays/helpers may lose it. Lift/maze/iron-maiden and other travel branches remain separately tracked. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
-- **F014 — confirmed-runtime:** Both forest detour directions and all9 initial crypt-maze placements observed; qualities6..10 and extra forest source eggs remain untested. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
+- **F014 — confirmed-runtime:** All three initial forest outbound sources, the return and all9 initial crypt-maze placements observed; maze qualities6..10 remain untested. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
 - **F015 — confirmed-model-limit:** 1391 larger components are not1391 proven rooms;7894 tiny fragments are retained locally.197 full-component ownership decisions remain unresolved. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
 - **F016 — confirmed-tooling:** Native isolated CLI teleport setup implemented; Release/x64 SI suite18 assertions passed, startup guard checked. No second engine build/executable. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
 - **F017 — confirmed-preservation:** 2148 protected entries and protected directory membership unchanged at last checkpoint. [WP6](https://github.com/fermix42/serpent-isle-restoration/issues/7)
@@ -38,9 +38,11 @@ Their totals, relevant dependency findings and evidence hashes remain reviewable
 
 ## Remaining research
 
-Continue bounded source checks where observation changes classification. Next small
-check: the two remaining quality2 forest-detour source placements; representative
-outbound behavior is already established. Do not repeat all other accepted checks.
+Continue bounded source checks where observation changes classification. Completed next check: the two remaining quality2 forest-detour source placements now individually pass. Do not repeat all other accepted checks.
 Crypt qualities6..10 need a real reachable script state if runtime evidence is
 necessary; never force egg qualities to manufacture coverage. Full special-state,
 companion and future-map tests belong to later validation gates.
+
+## Resumed WP2 under formal tracking
+
+Two remaining forest quality2 placements passed in a fresh disposable run,2 assertions and normal shutdown. All2148 protected entries and directory membership remain unchanged. Raw evidence remains local; [curated result](../validation/forest-additional-20261205.json) is committed. No game implementation changes.

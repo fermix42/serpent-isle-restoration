@@ -47,7 +47,7 @@ uploaded. [Publication boundaries](docs/PROVENANCE.md) apply even while private.
 
 ## Work packages
 
-- [WP1 — Research consolidation and project baseline](https://github.com/fermix42/serpent-isle-restoration/issues/2): baseline content ready; remote verification pending
+- [WP1 — Research consolidation and project baseline](https://github.com/fermix42/serpent-isle-restoration/issues/2): baseline complete; remote references verified
 - [WP2 — World geography and transition inventory](https://github.com/fermix42/serpent-isle-restoration/issues/3): research partial
 - [WP3 — Spatial dependency audit](https://github.com/fermix42/serpent-isle-restoration/issues/4): research partial
 - [WP4 — Reproducible map separation tooling](https://github.com/fermix42/serpent-isle-restoration/issues/5): implementation not started
@@ -59,3 +59,5 @@ uploaded. [Publication boundaries](docs/PROVENANCE.md) apply even while private.
 No full campaign fidelity or release readiness is claimed. The owner performs
 final gameplay acceptance. This independent fan project is not an official Exult
 Team or Ultima release; see [NOTICE](NOTICE.md).
+
+Latest WP2 progress: both remaining forest sources passed native arrival checks; all initial forest outbound/return placements are now individually observed. See [curated validation](validation/forest-additional-20261205.json).

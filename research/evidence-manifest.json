@@ -163,6 +163,24 @@
       "bytes": 1393,
       "sha256": "a42992e352aad1f5d90c2cbdd1e4e35d69e776f2d9def1b3f309fc446e083796",
       "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "runs/si-restoration-wp2-forest-20261205-a/source-probes.json",
+      "bytes": 422884,
+      "sha256": "d258008247f00b76a1f0d5a32558e564ff36f3666bea7d4e057c186831b3ac71",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "formalization-wp2-protection.json",
+      "bytes": 97,
+      "sha256": "7e6418845f05be3095d69d4998e2df0a8076fe74e3769b8d9b7f91301aaf472a",
+      "availability": "LOCAL_ONLY"
+    },
+    {
+      "name": "formalization-remote-verification.json",
+      "bytes": 2115,
+      "sha256": "34fcc453e1948ce167be196907e338cbd08bce0281adbfe1cfc4a551a513a49c",
+      "availability": "LOCAL_ONLY"
     }
   ],
   "original_input_hashes": {

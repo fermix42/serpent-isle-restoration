@@ -700,7 +700,7 @@
       ],
       "direct_callers": [],
       "initial_trigger_site_count": 5,
-      "runtime_status": "NOT_TESTED_EXCEPT_EXPLICIT_RUNTIME_EVIDENCE"
+      "runtime_status": "All initial outbound/return travel-source placements individually observed; quality1 creatures static."
     },
     {
       "function": "6D9",

@@ -2213,7 +2213,8 @@
       "source_map": 0,
       "mechanism": "scripted_move_object",
       "directionality": "Directed move site; party/NPC/local target semantics retained. Return behavior is a distinct site.",
-      "review_treatment": "Conditional map qualification after source/destination ownership; not every motion requires a rewrite."
+      "review_treatment": "Conditional map qualification after source/destination ownership; not every motion requires a rewrite.",
+      "runtime_evidence": "All initial quality2 sources and quality3 return observed. See validation/forest-additional-20261205.json and original-reference baseline."
     },
     {
       "function": "6D7",
@@ -2231,7 +2232,8 @@
       "source_map": 0,
       "mechanism": "scripted_move_object",
       "directionality": "Directed move site; party/NPC/local target semantics retained. Return behavior is a distinct site.",
-      "review_treatment": "Conditional map qualification after source/destination ownership; not every motion requires a rewrite."
+      "review_treatment": "Conditional map qualification after source/destination ownership; not every motion requires a rewrite.",
+      "runtime_evidence": "All initial quality2 sources and quality3 return observed. See validation/forest-additional-20261205.json and original-reference baseline."
     },
     {
       "function": "6D9",
