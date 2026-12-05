@@ -30,6 +30,8 @@ def main():
                    help='Optional proposed bindings for reviewed authored computed subdomains')
     p.add_argument('--npc-table-output', type=Path,
                    help='Optional proposed bindings for authored NPC placement helper84E')
+    p.add_argument('--actor-map-output', type=Path,
+                   help='Optional map-only initial actor/schedule dependency inventory')
     args = p.parse_args()
     repo = Path(__file__).resolve().parents[1]
     read = lambda name: json.loads((repo/name).read_text())
@@ -47,7 +49,8 @@ def main():
     regions = read('inventory/regions.json')['regions']
     endpoint_reviews = read('inventory/transition-endpoint-reviews.json')
     endpoint_overrides = {(b['transition'], b['endpoint']): area for area in endpoint_reviews['areas'] for b in area['bindings']}
-    chambers = json.loads(args.inventory.read_text())['chambers']
+    original_inventory = json.loads(args.inventory.read_text())
+    chambers = original_inventory['chambers']
     floor = array('H', [0])*(N*N)
     for i, chamber in enumerate(chambers, 1):
         for y, x0, x1 in chamber['floor_spans']:
@@ -261,6 +264,48 @@ def main():
                              'proposed_maps': dict(Counter(str(d['proposed_binding']['map']) for d in destinations))},
                   'destinations': destinations}
         args.npc_table_output.write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
+        print(json.dumps(result['counts']))
+    if args.actor_map_output:
+        actors = {n['id']: n for n in original_inventory['npcs']}
+        actor_rows = [{'npc': n['id'], 'unused': n['unused'],
+                       'proposed_binding': point([n[k] for k in ('x', 'y', 'z')])}
+                      for n in actors.values()]
+        schedule_rows = []
+        for index, row in enumerate(original_inventory['schedules']):
+            schedule_rows.append({'original_row_index': index, 'npc': row['id'],
+                                  'unused_actor': actors[row['id']]['unused'],
+                                  'proposed_binding': point([row['x'], row['y'], 0])})
+        for row in actor_rows+schedule_rows:
+            row['conditional_aboveground_components'] = [c for c in row['proposed_binding'].get('component_ids', [])
+                if c in components and 'migration_eligibility' in components[c]]
+        domains = []
+        for actor in actor_rows:
+            duties = [r for r in schedule_rows if r['npc'] == actor['npc']]
+            maps = {r['proposed_binding']['map'] for r in duties}
+            if len(maps-{None}) > 1 or any(m is not None and actor['proposed_binding']['map'] is not None
+                                         and m != actor['proposed_binding']['map'] for m in maps):
+                domains.append({'npc': actor['npc'], 'unused_actor': actor['unused'],
+                                'initial_map': actor['proposed_binding']['map'],
+                                'schedule_map_domain': sorted(m for m in maps if m is not None),
+                                'unresolved_schedule_rows': sum(r['proposed_binding']['map'] is None for r in duties),
+                                'status': 'AUTHORED_MAP_DOMAIN_CANDIDATE; ACTIVITY_PARTY_FLAGS_AND_SCRIPT_OVERRIDES_REQUIRE_REVIEW'})
+        result = {'schema_version': 1, 'approval': 'PENDING',
+                  'scope': 'Map-only dependency assignments; original full NPC/schedule coordinates, duties and resources are not redistributed',
+                  'limits': ['An authored schedule destination is not proof the duty executes or actor travels there',
+                             'Unused actors remain unused; no record activates them',
+                             'Party, waiting, dead and story/script overrides require separate native semantics',
+                             'Point bindings are proposed evidence, not final actor-footprint or 3D structural closure'],
+                  'inventory_sha256': hashlib.sha256(args.inventory.read_bytes()).hexdigest(),
+                  'transition_matrix_semantic_sha256': hashlib.sha256(json.dumps(report, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+                  'counts': {'actors': len(actor_rows), 'active_actors': sum(not r['unused'] for r in actor_rows),
+                             'initial_maps': dict(Counter(str(r['proposed_binding']['map']) for r in actor_rows)),
+                             'active_initial_maps': dict(Counter(str(r['proposed_binding']['map']) for r in actor_rows if not r['unused'])),
+                             'schedule_rows': len(schedule_rows), 'active_schedule_rows': sum(not r['unused_actor'] for r in schedule_rows),
+                             'schedule_maps': dict(Counter(str(r['proposed_binding']['map']) for r in schedule_rows)),
+                             'active_schedule_maps': dict(Counter(str(r['proposed_binding']['map']) for r in schedule_rows if not r['unused_actor'])),
+                             'mixed_initial_schedule_domains': len(domains)},
+                  'actors': actor_rows, 'schedules': schedule_rows, 'mixed_map_domain_candidates': domains}
+        args.actor_map_output.write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
         print(json.dumps(result['counts']))
     print(json.dumps(counts))
     print(json.dumps([{'id': r['id'], 'source_xyz': r['source_xyz'], 'destination_xyz': r['destination_xyz'], 'source': r['source_binding'], 'destination': r['destination_binding']} for r in rows if r['treatment'] == 'ENDPOINT_BINDING_PENDING']))

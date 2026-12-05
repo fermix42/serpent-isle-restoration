@@ -331,3 +331,16 @@ the interior outlier. A parallel keyed map lookup must preserve legacy helper
 returns and use the same random selection through movement and downstream work.
 All91 structural checks pass; these are proposed bindings and source findings,
 not actor/schedule runtime certification or implementation changes.
+
+
+## Initial actor and schedule map census
+
+The map-only inventory now covers356 initial actors and581 original schedule
+records without publishing the complete original actor/schedule resources. Active
+initial anchors:180Map0,78Map1,9unresolved; active-actor schedule rows:412Map0,
+83Map1,28unresolved. Seven active and seven unused actors have mixed authored map
+domains; unused actors remain inactive. The [actor/schedule design](NPC_SCHEDULE_MAP_DESIGN.md)
+records native current-Wait versus target-duty semantics, map-aware equality/busy
+comparisons, initial-map timing, runtime schedule metadata, pending destination
+persistence and focused validation requirements. These remain proposals, not
+schedule-route PASS claims.94 structural checks pass; no game implementation changed.

@@ -185,3 +185,9 @@ map-boundary behavior could need additional engine work; enabling nonparty hatch
 alone would not establish cross-map pursuit/pathfinding. No new engine issue or
 implementation is justified until the required behavior and affected cuts are
 specific. Existing stair tests remain valid and are not reopened by this finding.
+
+
+The [actor/schedule map design](NPC_SCHEDULE_MAP_DESIGN.md) adds the full map-only
+initial/schedule census, seven active mixed-domain candidates and source-confirmed
+current-Wait, equality/busy and inactive-map execution requirements. It specifies
+proposed metadata/persistence contracts without implementing them.
