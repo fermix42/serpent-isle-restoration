@@ -344,3 +344,21 @@ records native current-Wait versus target-duty semantics, map-aware equality/bus
 comparisons, initial-map timing, runtime schedule metadata, pending destination
 persistence and focused validation requirements. These remain proposals, not
 schedule-route PASS claims.94 structural checks pass; no game implementation changed.
+
+
+## Exact actor/schedule surface-anchor follow-up
+
+38 exact contextual anchor reviews eliminate numeric gaps for all356 initial actor
+records without defining new structural polygons. Current initial assignments:
+218Map0/138Map1 (active189/78). Schedule rows:488Map0/91Map1/2unresolved
+(active439/83/1). The unresolved rows belong to Shamino and unused Kessler.
+Three original automaton duty anchors are open ocean; retain original Map0 values
+with applicability/arrival unverified, rather than inventing land destinations.
+Gwani143/144/146 add three exposed-snowfield versus cave domains, giving ten active
+and seven unused mixed-domain candidates. Unused actors remain unused.
+
+The same anchor review resolves77E:130 on proposedMap0, leaving two literal travel
+points unresolved (156provisional bindings). All322 teleport rows and their counts
+are unchanged; dependent policy hashes were refreshed after verifying row equality.
+95 structural checks pass. Final ownership/eligibility, caller/control and runtime
+semantics remain open; no game implementation or normal resource/config/save edits.

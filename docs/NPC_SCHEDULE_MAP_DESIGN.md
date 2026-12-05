@@ -8,10 +8,10 @@ coordinates, duties and resource distributions remain local.
 
 | Population | Map0 | Map1 | Unresolved |
 | --- | ---: | ---: | ---: |
-|All356 initial records|204|138|14|
-|267 active initial records|180|78|9|
-|All581 schedule records|460|91|30|
-|523 schedule records belonging to active actors|412|83|28|
+|All356 initial records|218|138|0|
+|267 active initial records|189|78|0|
+|All581 schedule records|488|91|2|
+|523 schedule records belonging to active actors|439|83|1|
 
 These are point assignments, not actor-footprint certificates, final structural
 cuts or proof any particular duty executes. Retain unused actor status. A dormant
@@ -20,9 +20,9 @@ their explicit gates; being assigned a number here does not approve migration.
 
 ## Mixed authored domains
 
-Fourteen actors have differing proposed initial/schedule maps or duties on both
-maps. Seven are active: Iolo3, Hawk40, Harnna67, Gobl18/118, Mwaerno145, Ivor158
-and Sabrina217. Seven are unused:237,239,243,247,248,254,255. Their complete
+Seventeen actors have differing proposed initial/schedule maps or duties on both
+maps. Ten are active: Iolo3, Hawk40, Harnna67, Gobl18/118, Baiyanda143, Bwundiai144,
+Mwaerno145, Myauri146, Ivor158 and Sabrina217. Seven are unused:237,239,243,247,248,254,255. Their complete
 map-only domain records remain in the inventory; unused entries stay inactive.
 
 Do not infer a real crossing from these counts. Source/script review must establish
@@ -58,8 +58,8 @@ For original schedule entries, propose a restoration-owned map sidecar keyed by
 the validated schedule input digest, NPC ID and original row index. It contains
 map assignments only; the original schedule resource remains the input. Reject
 an incompatible digest/index table rather than applying guessed ownership.
-Unused actors remain unused. Resolve the outstanding30 row assignments and14
-initial anchors before treating this proposal as an executable manifest.
+Unused actors remain unused. Resolve the two outstanding row assignments and final structural/eligibility
+gates on all initial assignments before treating this as an executable manifest.
 
 Runtime schedule replacement must update its map metadata together with duties.
 Original callers retain the existing current-map behavior unless the restoration
@@ -82,7 +82,23 @@ map execution; script replacement/reversion; current Wait/targeted combat; party
 dead and story-controlled actors; and save/load during a pending cross-map duty.
 Verify actual actor map/arrival and subsequent duty execution, not dispatch alone.
 
-Resolve the seven active mixed-domain candidates and outstanding anchors with
+Resolve the ten active mixed-domain candidates and outstanding anchors with
 static caller/state analysis and focused disposable native checks where needed.
 The map-only census and source review do not certify those behaviors. No actor,
 schedule, save format, original resource or engine implementation was changed.
+
+
+## Exact surface-anchor follow-up
+
+The [38 reviewed point anchors](../inventory/spatial-anchor-reviews.json) supply
+context for actual-site laboratory/shore, gatehouse, tower approach, exposed coast
+and snowfield duties. They are exact points, not new structural polygons. Initial
+actor bindings now have no numeric gaps; this does not settle final 3D ownership.
+Gwani143/144/146 now join the mixed-domain candidates because their proposed cave
+initial locations differ from exposed snowfield duties. No duty execution is inferred.
+
+Three original automaton duties are in open ocean in native atlas8C. Retain their
+original coordinates on Map0; applicability, control flags and actual arrival are
+not certified. Do not repair authored points as part of map assignment. Remaining
+unresolved rows are Shamino2's Wait anchor and unused Kessler237's duty. Their
+activity/unused status is preserved while spatial meaning remains unresolved.

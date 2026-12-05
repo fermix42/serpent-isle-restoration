@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "scope": "All literal movement destinations; proposed spatial evidence only, not branch/caller/quest or final 3D closure",
-  "transition_matrix_semantic_sha256": "96c32cd0c967aeb2c9c57f88a5b47c8e8fd8a65a4f090063376e6b4bf407d956",
+  "transition_matrix_semantic_sha256": "8bbc89f500e9e1d3896cc12eb7e3d64ade9a15cfc4dda6fdf1a826b50a58208b",
   "counts": {
     "literal_sites": 158,
     "proposed_maps": {
-      "0": 94,
+      "0": 95,
       "1": 61,
-      "None": 3
+      "None": 2
     },
     "conditional_sites": 0
   },
@@ -3119,12 +3119,11 @@
         0
       ],
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "effective_destination_xyz": [
         2067,
@@ -3134,7 +3133,7 @@
       "exact_endpoint_evidence": [],
       "conditional_aboveground_components": [],
       "approval": "PENDING",
-      "status": "STRUCTURAL_OR_CALLER_REVIEW_REQUIRED"
+      "status": "PROPOSED_LITERAL_BINDING"
     },
     {
       "id": "7D5:01D",

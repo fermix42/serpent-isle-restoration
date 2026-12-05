@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "scope": "Exact contextual point reviews; never promote their enclosing review boxes to ownership polygons",
+  "areas": [
+    {
+      "id": "ERSTAM_SURFACE_LAB",
+      "proposed_map": 0,
+      "basis": "Native roofless atlas44 shows the actual island laboratory, grass and shore around these anchors; retain actual surface architecture and duties on Map0.",
+      "native_atlas_section": "44",
+      "points_xyz": [
+        [
+          2051,
+          1316,
+          0
+        ],
+        [
+          2054,
+          1330,
+          0
+        ],
+        [
+          2057,
+          1318,
+          0
+        ],
+        [
+          2066,
+          1324,
+          0
+        ],
+        [
+          2067,
+          1338,
+          0
+        ],
+        [
+          2068,
+          1323,
+          0
+        ],
+        [
+          2070,
+          1330,
+          0
+        ],
+        [
+          2073,
+          1350,
+          0
+        ],
+        [
+          2081,
+          1358,
+          0
+        ],
+        [
+          2088,
+          1337,
+          0
+        ],
+        [
+          2088,
+          1340,
+          0
+        ]
+      ],
+      "reviewed_actor_ids": [
+        35,
+        36
+      ],
+      "reviewed_schedule_row_indices": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; not a structural polygon, actor-footprint test, new duty or activation rule"
+    },
+    {
+      "id": "KNIGHT_TEST_SURFACE_GATEHOUSE",
+      "proposed_map": 0,
+      "basis": "Native roofless atlas63 shows the wooden surface gatehouse beside the paved approach outside the mountain/test complex. These anchors belong to that actual-site building.",
+      "native_atlas_section": "63",
+      "points_xyz": [
+        [
+          808,
+          2264,
+          0
+        ],
+        [
+          808,
+          2266,
+          0
+        ],
+        [
+          825,
+          2261,
+          0
+        ]
+      ],
+      "reviewed_actor_ids": [
+        75
+      ],
+      "reviewed_schedule_row_indices": [
+        252,
+        253
+      ],
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; not a structural polygon, actor-footprint test, new duty or activation rule"
+    },
+    {
+      "id": "SURFACE_TOWER_EAST_APPROACH",
+      "proposed_map": 0,
+      "basis": "Native roofless atlas63 shows these anchors on the grass/paved eastern approach beside the retained actual-site tower, outside the stored test interior. Do not use the enclosing review envelope as a cut.",
+      "native_atlas_section": "63",
+      "points_xyz": [
+        [
+          982,
+          2088,
+          0
+        ],
+        [
+          993,
+          2066,
+          0
+        ],
+        [
+          994,
+          2083,
+          0
+        ],
+        [
+          994,
+          2085,
+          0
+        ],
+        [
+          994,
+          2089,
+          0
+        ],
+        [
+          999,
+          2084,
+          0
+        ],
+        [
+          1002,
+          2073,
+          0
+        ],
+        [
+          1003,
+          2091,
+          0
+        ],
+        [
+          1005,
+          2074,
+          0
+        ],
+        [
+          1016,
+          2073,
+          0
+        ],
+        [
+          1016,
+          2076,
+          0
+        ],
+        [
+          1016,
+          2077,
+          0
+        ],
+        [
+          1016,
+          2079,
+          0
+        ],
+        [
+          1016,
+          2082,
+          0
+        ],
+        [
+          1016,
+          2085,
+          0
+        ],
+        [
+          1020,
+          2095,
+          0
+        ]
+      ],
+      "reviewed_actor_ids": [
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "reviewed_schedule_row_indices": [
+        335,
+        336,
+        338,
+        339,
+        340,
+        342,
+        343,
+        344,
+        345,
+        346,
+        348
+      ],
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; not a structural polygon, actor-footprint test, new duty or activation rule"
+    },
+    {
+      "id": "EASTERN_COAST_STAGING",
+      "proposed_map": 0,
+      "basis": "Native roofless atlas44 places this shared initial anchor on the exposed coastal grass/palm strip outside the cavern artwork. This assigns initial point context only; unused actors remain unused and story placements remain separate.",
+      "native_atlas_section": "44",
+      "points_xyz": [
+        [
+          2202,
+          1354,
+          0
+        ]
+      ],
+      "reviewed_actor_ids": [
+        287,
+        288,
+        289,
+        290,
+        291,
+        292
+      ],
+      "reviewed_schedule_row_indices": [],
+      "approval": "PENDING",
+      "scope": "Exact reviewed anchors only; not a structural polygon, actor-footprint test, new duty or activation rule"
+    },
+    {
+      "id": "GWANI_EXPOSED_SNOWFIELD_DUTIES",
+      "proposed_map": 0,
+      "basis": "Native roofless atlas27/28 places these exact schedule anchors on the exposed snowfield outside the cavern mouth, rather than in stored cave rooms. Elevation/nearby cave review context does not move exposed terrain.",
+      "native_atlas_section": "27/28",
+      "points_xyz": [
+        [
+          1080,
+          910,
+          0
+        ],
+        [
+          936,
+          909,
+          0
+        ],
+        [
+          935,
+          901,
+          0
+        ]
+      ],
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": [
+        368,
+        372,
+        384
+      ],
+      "approval": "PENDING",
+      "scope": "Exact duty anchors only; no cave entrance polygon or runtime schedule-route proof"
+    },
+    {
+      "id": "ORIGINAL_AUTOMATON_WATER_DUTIES",
+      "proposed_map": 0,
+      "basis": "Native roofless atlas8C shows open ocean at these original schedule points. Preserve original Map0 resource values rather than moving an unlocated duty to Map1 or repairing authored positions.",
+      "native_atlas_section": "8C",
+      "points_xyz": [
+        [
+          2155,
+          2824,
+          0
+        ],
+        [
+          2150,
+          2840,
+          0
+        ],
+        [
+          2139,
+          2839,
+          0
+        ]
+      ],
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": [
+        451,
+        452,
+        453
+      ],
+      "approval": "PENDING",
+      "scope": "Original unsafe/ocean destinations retained; not walkability, actor survival, activity execution or successful arrival evidence",
+      "risk": "Native script/control-state applicability remains to review. Do not fabricate a valid land destination."
+    },
+    {
+      "id": "ELLEN_SURFACE_EAST_APPROACH",
+      "proposed_map": 0,
+      "basis": "Native roofless atlas63 places this exact duty anchor on the exposed eastern grass strip outside the test mountain. Preserve unused actor status.",
+      "native_atlas_section": "63",
+      "points_xyz": [
+        [
+          1017,
+          2212,
+          0
+        ]
+      ],
+      "reviewed_actor_ids": [],
+      "reviewed_schedule_row_indices": [
+        533
+      ],
+      "approval": "PENDING",
+      "scope": "Exact unused duty anchor; no activation or boundary polygon"
+    }
+  ]
+}

@@ -48,6 +48,14 @@ def main():
     overrides = {r['id']: r for r in off_policy['transitions']}
     regions = read('inventory/regions.json')['regions']
     endpoint_reviews = read('inventory/transition-endpoint-reviews.json')
+    anchor_policy = read('inventory/spatial-anchor-reviews.json')
+    anchor_reviews = {}
+    for area in anchor_policy['areas']:
+        for xyz in area['points_xyz']:
+            key = tuple(xyz)
+            if key in anchor_reviews and anchor_reviews[key]['proposed_map'] != area['proposed_map']:
+                raise ValueError('Conflicting exact anchor reviews')
+            anchor_reviews[key] = area
     endpoint_overrides = {(b['transition'], b['endpoint']): area for area in endpoint_reviews['areas'] for b in area['bindings']}
     original_inventory = json.loads(args.inventory.read_text())
     chambers = original_inventory['chambers']
@@ -74,6 +82,11 @@ def main():
 
     def point(xyz):
         x, y, z = xyz
+        if tuple(xyz) in anchor_reviews:
+            review = anchor_reviews[tuple(xyz)]
+            return {'map': review['proposed_map'], 'basis': 'EXACT_REVIEWED_SURFACE_ANCHOR',
+                    'component_ids': [], 'area': review['id'],
+                    'source_reference': 'inventory/spatial-anchor-reviews.json'}
         for area in endpoint_reviews['areas']:
             if 'retention_volume_xyz_inclusive' in area:
                 a, b, c, d, e, f = area['retention_volume_xyz_inclusive']
@@ -168,6 +181,7 @@ def main():
     report = {'schema_version': 1, 'status': 'PROPOSED_ALL322_MATRIX; NOT_APPROVED_OR_IMPLEMENTED',
               'input_sha256': {k: hashlib.sha256(v.read_bytes()).hexdigest() for k, v in [('inventory', args.inventory), ('records', args.records), ('root_contacts', args.root_contacts), ('upper_layers', args.upper_layers)]},
               'endpoint_policy_semantic_sha256': hashlib.sha256(json.dumps(endpoint_reviews, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+              'anchor_policy_semantic_sha256': hashlib.sha256(json.dumps(anchor_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'component_policy_semantic_sha256': hashlib.sha256(json.dumps(component_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'off_envelope_policy_semantic_sha256': hashlib.sha256(json.dumps(off_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'crosswalk_policy_semantic_sha256': hashlib.sha256(json.dumps(crosswalk, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),

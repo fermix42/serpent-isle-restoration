@@ -108,8 +108,8 @@ WP5/WP6 requirements, not PASS claims from this source audit.
 
 The supplemental [literal binding matrix](../inventory/literal-movement-bindings-proposal.json)
 covers all158 original literal sites using the same point resolver and current
-policy inputs as the322-transition matrix.94 have proposed Map0 bindings and61
-Map1 bindings; three remain unresolved. Preserve all original arrays: eight supply
+policy inputs as the322-transition matrix.95 have proposed Map0 bindings and61
+Map1 bindings; two remain unresolved. Preserve all original arrays: eight supply
 only XY, for which native move_object uses effective Z0. The matrix records this
 normalization separately rather than modifying the original destination fact.
 
@@ -123,11 +123,10 @@ branch feasibility, caller identity, final structural selectors or runtime arriv
 | --- | --- | --- |
 |68C:048|2176,1664,0|Flag4-guarded temporary Avatar relocation preceding nearby-object work. Establish staging semantics/map rather than treating the U20 envelope as ownership.|
 |725:1DB|2364,70,1|Northern detached allocation. Native atlas09 places the point in the stored stone dais/throne scene; determine its exact scene/layer ownership and relation to retained aboveground policy.|
-|77E:130|2067,1338,0|NPC35 relocation near Erstam's actual island laboratory. Resolve exact shore/building boundary; nearby reviewed surface stairs alone do not define this point's polygon.|
 
 The established205 authored/caller-binding count describes the earlier rule matrix,
-not205 wholly unexamined destinations: this supplement provides155 provisional
-literal assignments. Three literal and47 computed authored/caller domains still
+not205 wholly unexamined destinations: this supplement provides156 provisional
+literal assignments. Two literal and47 computed authored/caller domains still
 lack a numeric binding in that layer. All proposed assignments remain subject to
 final ownership and the full correction-domain requirements.
 
@@ -184,3 +183,9 @@ redraw the random scene, or turn unsupported-NPC0 into a valid placement. Apply 
 selected map through downstream schedules, path/callbacks and scene work as their
 specific contracts require. This table binds destination domains; it does not close
 all actor initialization/schedule behavior or approve final structural ownership.
+
+
+Exact native-atlas surface-anchor review now binds77E:130 at2067,1338,0 to proposed
+Map0 beside Erstam's laboratory. This point review does not define a shore/building
+polygon. The literal inventory now has156 provisional numeric bindings and two
+remaining unresolved sites; historical checkpoint counts in the ledger are retained.

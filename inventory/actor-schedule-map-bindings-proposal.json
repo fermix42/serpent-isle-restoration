@@ -9,33 +9,31 @@
     "Point bindings are proposed evidence, not final actor-footprint or 3D structural closure"
   ],
   "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
-  "transition_matrix_semantic_sha256": "96c32cd0c967aeb2c9c57f88a5b47c8e8fd8a65a4f090063376e6b4bf407d956",
+  "transition_matrix_semantic_sha256": "8bbc89f500e9e1d3896cc12eb7e3d64ade9a15cfc4dda6fdf1a826b50a58208b",
   "counts": {
     "actors": 356,
     "active_actors": 267,
     "initial_maps": {
-      "0": 204,
-      "None": 14,
+      "0": 218,
       "1": 138
     },
     "active_initial_maps": {
-      "0": 180,
-      "None": 9,
+      "0": 189,
       "1": 78
     },
     "schedule_rows": 581,
     "active_schedule_rows": 523,
     "schedule_maps": {
-      "0": 460,
-      "None": 30,
+      "0": 488,
+      "None": 2,
       "1": 91
     },
     "active_schedule_maps": {
-      "0": 412,
-      "None": 28,
+      "0": 439,
+      "None": 1,
       "1": 83
     },
-    "mixed_initial_schedule_domains": 14
+    "mixed_initial_schedule_domains": 17
   },
   "actors": [
     {
@@ -392,12 +390,11 @@
       "npc": 35,
       "unused": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -405,12 +402,11 @@
       "npc": 36,
       "unused": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -798,12 +794,11 @@
       "npc": 75,
       "unused": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "KNIGHT_TEST_SURFACE_GATEHOUSE",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -1286,12 +1281,11 @@
       "npc": 119,
       "unused": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -1299,12 +1293,11 @@
       "npc": 120,
       "unused": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -1312,12 +1305,11 @@
       "npc": 121,
       "unused": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -1325,12 +1317,11 @@
       "npc": 122,
       "unused": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -1338,12 +1329,11 @@
       "npc": 123,
       "unused": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -3113,12 +3103,11 @@
       "npc": 287,
       "unused": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U20"
-        ]
+        "area": "EASTERN_COAST_STAGING",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -3126,12 +3115,11 @@
       "npc": 288,
       "unused": true,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U20"
-        ]
+        "area": "EASTERN_COAST_STAGING",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -3139,12 +3127,11 @@
       "npc": 289,
       "unused": true,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U20"
-        ]
+        "area": "EASTERN_COAST_STAGING",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -3152,12 +3139,11 @@
       "npc": 290,
       "unused": true,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U20"
-        ]
+        "area": "EASTERN_COAST_STAGING",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -3165,12 +3151,11 @@
       "npc": 291,
       "unused": true,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U20"
-        ]
+        "area": "EASTERN_COAST_STAGING",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -3178,12 +3163,11 @@
       "npc": 292,
       "unused": true,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U20"
-        ]
+        "area": "EASTERN_COAST_STAGING",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -5016,12 +5000,11 @@
       "npc": 35,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -5030,12 +5013,11 @@
       "npc": 35,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -5044,12 +5026,11 @@
       "npc": 35,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -5058,12 +5039,11 @@
       "npc": 35,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -5072,12 +5052,11 @@
       "npc": 35,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -5086,12 +5065,11 @@
       "npc": 36,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -5100,12 +5078,11 @@
       "npc": 36,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -5114,12 +5091,11 @@
       "npc": 36,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U43"
-        ]
+        "area": "ERSTAM_SURFACE_LAB",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -6795,12 +6771,11 @@
       "npc": 75,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "KNIGHT_TEST_SURFACE_GATEHOUSE",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -6809,12 +6784,11 @@
       "npc": 75,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "KNIGHT_TEST_SURFACE_GATEHOUSE",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7775,12 +7749,11 @@
       "npc": 119,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7789,12 +7762,11 @@
       "npc": 119,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7814,12 +7786,11 @@
       "npc": 120,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7828,12 +7799,11 @@
       "npc": 120,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7842,12 +7812,11 @@
       "npc": 120,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7867,12 +7836,11 @@
       "npc": 121,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7881,12 +7849,11 @@
       "npc": 121,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7895,12 +7862,11 @@
       "npc": 122,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7909,12 +7875,11 @@
       "npc": 122,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7923,12 +7888,11 @@
       "npc": 123,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -7948,12 +7912,11 @@
       "npc": 123,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "SURFACE_TOWER_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -8189,12 +8152,11 @@
       "npc": 143,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U42"
-        ]
+        "area": "GWANI_EXPOSED_SNOWFIELD_DUTIES",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -8242,12 +8204,11 @@
       "npc": 144,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U42"
-        ]
+        "area": "GWANI_EXPOSED_SNOWFIELD_DUTIES",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -8393,12 +8354,11 @@
       "npc": 146,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U42"
-        ]
+        "area": "GWANI_EXPOSED_SNOWFIELD_DUTIES",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -9203,12 +9163,11 @@
       "npc": 185,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U37"
-        ]
+        "area": "ORIGINAL_AUTOMATON_WATER_DUTIES",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -9217,12 +9176,11 @@
       "npc": 185,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U37"
-        ]
+        "area": "ORIGINAL_AUTOMATON_WATER_DUTIES",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -9231,12 +9189,11 @@
       "npc": 185,
       "unused_actor": false,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U37"
-        ]
+        "area": "ORIGINAL_AUTOMATON_WATER_DUTIES",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -10144,12 +10101,11 @@
       "npc": 236,
       "unused_actor": true,
       "proposed_binding": {
-        "map": null,
-        "basis": "EXACT_NON_ROOFED_OR_MIXED_ALLOCATION_BINDING_REQUIRED",
+        "map": 0,
+        "basis": "EXACT_REVIEWED_SURFACE_ANCHOR",
         "component_ids": [],
-        "review_context_units": [
-          "U04"
-        ]
+        "area": "ELLEN_SURFACE_EAST_APPROACH",
+        "source_reference": "inventory/spatial-anchor-reviews.json"
       },
       "conditional_aboveground_components": []
     },
@@ -10742,7 +10698,39 @@
       "status": "AUTHORED_MAP_DOMAIN_CANDIDATE; ACTIVITY_PARTY_FLAGS_AND_SCRIPT_OVERRIDES_REQUIRE_REVIEW"
     },
     {
+      "npc": 143,
+      "unused_actor": false,
+      "initial_map": 1,
+      "schedule_map_domain": [
+        0,
+        1
+      ],
+      "unresolved_schedule_rows": 0,
+      "status": "AUTHORED_MAP_DOMAIN_CANDIDATE; ACTIVITY_PARTY_FLAGS_AND_SCRIPT_OVERRIDES_REQUIRE_REVIEW"
+    },
+    {
+      "npc": 144,
+      "unused_actor": false,
+      "initial_map": 1,
+      "schedule_map_domain": [
+        0
+      ],
+      "unresolved_schedule_rows": 0,
+      "status": "AUTHORED_MAP_DOMAIN_CANDIDATE; ACTIVITY_PARTY_FLAGS_AND_SCRIPT_OVERRIDES_REQUIRE_REVIEW"
+    },
+    {
       "npc": 145,
+      "unused_actor": false,
+      "initial_map": 1,
+      "schedule_map_domain": [
+        0,
+        1
+      ],
+      "unresolved_schedule_rows": 0,
+      "status": "AUTHORED_MAP_DOMAIN_CANDIDATE; ACTIVITY_PARTY_FLAGS_AND_SCRIPT_OVERRIDES_REQUIRE_REVIEW"
+    },
+    {
+      "npc": 146,
       "unused_actor": false,
       "initial_map": 1,
       "schedule_map_domain": [
