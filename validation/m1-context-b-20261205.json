@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "scope": "Further structured context inspection, not native portal traversal",
+  "run": "si-m1-context-20261205-b",
+  "assertions": 14,
+  "failures": 0,
+  "result": "PASS",
+  "termination": "normal",
+  "coverage": "Loaded local chunks only; queries capped at200 objects, totals above200 mean partial enumeration.",
+  "records": [
+    {
+      "label": "T-013 landing",
+      "setup_xyz": [
+        1442,
+        1829,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 272,
+      "objects_returned": 200
+    },
+    {
+      "label": "T-016 landing",
+      "setup_xyz": [
+        1514,
+        2088,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 32,
+      "objects_returned": 32
+    },
+    {
+      "label": "T-176 source",
+      "setup_xyz": [
+        1511,
+        2012,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 68,
+      "objects_returned": 68
+    },
+    {
+      "label": "T-196 landing",
+      "setup_xyz": [
+        1654,
+        2087,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 17,
+      "objects_returned": 17
+    },
+    {
+      "label": "T-197 source",
+      "setup_xyz": [
+        1560,
+        2265,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 115,
+      "objects_returned": 115
+    },
+    {
+      "label": "T-218 landing",
+      "setup_xyz": [
+        1671,
+        2225,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 116,
+      "objects_returned": 116
+    },
+    {
+      "label": "T-146 surface",
+      "setup_xyz": [
+        1675,
+        1676,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 76,
+      "objects_returned": 76
+    },
+    {
+      "label": "T-147 cave",
+      "setup_xyz": [
+        1666,
+        1746,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 218,
+      "objects_returned": 200
+    },
+    {
+      "label": "T-178 source",
+      "setup_xyz": [
+        2146,
+        1810,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 260,
+      "objects_returned": 200
+    },
+    {
+      "label": "T-183 cellar",
+      "setup_xyz": [
+        2344,
+        2018,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 185,
+      "objects_returned": 185
+    },
+    {
+      "label": "T-189 pod",
+      "setup_xyz": [
+        391,
+        2082,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 54,
+      "objects_returned": 54
+    },
+    {
+      "label": "T-192 pod",
+      "setup_xyz": [
+        392,
+        2162,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 65,
+      "objects_returned": 65
+    },
+    {
+      "label": "T-013 north",
+      "setup_xyz": [
+        2514,
+        167,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 123,
+      "objects_returned": 123
+    },
+    {
+      "label": "T-091 water landing",
+      "setup_xyz": [
+        126,
+        404,
+        0
+      ],
+      "map": 0,
+      "input_owner": "gameplay",
+      "object_total": 1,
+      "objects_returned": 1
+    }
+  ]
+}

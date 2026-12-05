@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "scope": "Structured object-context observations after authorized teleport setup; not walked transition tests or converted-world certification",
+  "run": "si-m1-context-20261205-a",
+  "assertions": 8,
+  "failures": 0,
+  "result": "PASS",
+  "termination": "normal",
+  "protection": {
+    "entries": 2148,
+    "changed": 0,
+    "added_paths": 0,
+    "unchanged": true
+  },
+  "observations": [
+    {
+      "area": "T-207 source",
+      "finding": "Cavern and mountain objects with stair pieces; no ship interpretation is supported by the local observation.",
+      "candidate_treatment": "secondary-map cave endpoint"
+    },
+    {
+      "area": "T-215 destination",
+      "finding": "Surface hut/ruin with thatch roof, trees and surf; stair object present.",
+      "candidate_treatment": "retain physical surface house on Map0"
+    },
+    {
+      "area": "T-113/T-177",
+      "finding": "Shore/platform and wooded tiled house contexts, respectively; no barge was identified in the local query.",
+      "candidate_treatment": "surface endpoints provisionally Map0; absence of a barge in loaded local objects is not a global absence proof"
+    },
+    {
+      "area": "T-001 source",
+      "finding": "Walled northern special complex containing multiple automaton, Gwani and pikeman actor objects.",
+      "candidate_treatment": "offstage actor allocation; retain unique identities, propose Map1"
+    },
+    {
+      "area": "T-011 northern marker complex",
+      "finding": "Fences/crenellations, elevated floors, magic telescope and stairs.",
+      "candidate_treatment": "distinct observatory/tower allocation, not ordinary underground cave; propose Map1 as displaced special"
+    },
+    {
+      "area": "C-25E-4F4 vicinity",
+      "finding": "Cavern/mountain structures and cave doors; original Western Forest/Goblin coordinate context does not justify treating it as an ordinary surface building.",
+      "candidate_treatment": "cave network, propose Map1; exact cuts not yet specified"
+    },
+    {
+      "area": "C-42E-604 vicinity",
+      "finding": "Cavern/mountain structures, four serpent-gate objects and stairs.",
+      "candidate_treatment": "Fawn serpent-gate cavern, propose Map1; retain Fawn semantic region"
+    }
+  ]
+}

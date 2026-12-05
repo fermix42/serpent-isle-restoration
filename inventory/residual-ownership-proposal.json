@@ -1,0 +1,1790 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_OWNERSHIP; NOT_APPROVED; NOT_CONVERSION_BOUNDARIES",
+  "scope": "All197 original residual candidates retained; a proposed map is a design recommendation, not proof of playability, physical connectivity, canonical room identity or owner acceptance.",
+  "model_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
+  "review_context_policy": "For containing review-associated components only: U27 surface temple, on-site U31 temple bodies and geographic Sunrise Isle components of U34 are provisionally Map0; other referenced interior/displaced candidates provisionally Map1. This is context for proposals, not final whole-unit ownership or an approved boundary.",
+  "context_map_rules": {
+    "default_for_review_associated_candidates": 1,
+    "overrides": [
+      {
+        "only_review_unit": "U27",
+        "proposed_map": 0
+      },
+      {
+        "only_review_unit": "U31",
+        "bounds_wholly_inside": [
+          1760,
+          592,
+          1839,
+          687
+        ],
+        "proposed_map": 0
+      },
+      {
+        "only_review_unit": "U34",
+        "maximum_x_exclusive": 2048,
+        "proposed_map": 0
+      }
+    ],
+    "residual_component_overrides": "Use explicit component proposed_map values before review context rules."
+  },
+  "groups": [
+    {
+      "id": "SURFACE_TOWN",
+      "proposed_map": 0,
+      "basis": "Retain ordinary Fawn/Moonshade building interiors and the school on their physical overworld sites; original classifier context alone was not used to move them."
+    },
+    {
+      "id": "AUTHORED_INTERIOR",
+      "proposed_map": 1,
+      "basis": "Propose secondary-map ownership for positive-evidence cave, displaced interior or quest allocation; exact structural closure and lift ownership remain separate boundary work."
+    },
+    {
+      "id": "OFFSTAGE_NORTH",
+      "proposed_map": 1,
+      "basis": "Retain the northern offstage complex as one secondary-map special allocation, including its unreferenced internal geometry; T-001 context contains stored actors, not a natural island settlement."
+    },
+    {
+      "id": "OFFSTAGE_ROW",
+      "proposed_map": 1,
+      "basis": "Offstage NPC holding row: six original literal NPC relocations; retain unique actor identities and script semantics."
+    },
+    {
+      "id": "FAWN_HALL",
+      "proposed_map": 0,
+      "basis": "Unfurnished Fawn hall belongs with its door-connected surface inn rooms, not with the displaced upper floor."
+    },
+    {
+      "id": "EAST_FURNACE_ANNEX",
+      "proposed_map": 1,
+      "basis": "Keep the detached eastern furnace-side allocation and its cave/lava fragments together; T-214 links the main Furnace to this remote wing."
+    },
+    {
+      "id": "POD_FRAGMENTS",
+      "proposed_map": 1,
+      "basis": "Keep floor strips in the repeated detached-room pod with C-184-821, whose two authored entry/return pairs reach the surface and cave contexts."
+    },
+    {
+      "id": "NORTH_TOWER_FRAGMENTS",
+      "proposed_map": 1,
+      "basis": "Keep the repeated stone-floor strips and small floor pockets with the northern observatory/marker tower allocation, including its elevated lift11 route."
+    },
+    {
+      "id": "SAME_ALLOCATION_FRAGMENT",
+      "proposed_map": null,
+      "basis": "Unreferenced geometry wholly inside larger component envelopes with one proposed map follows that allocation. This is a scope recommendation, not proof of floor connectivity or a new portal."
+    },
+    {
+      "id": "INERT_GEOMETRY_RETAIN",
+      "proposed_map": 0,
+      "basis": "Preserve unreferenced void/mud-bank pattern geometry on Map0 for M1; do not invent rooms/portals or discard original content. WP7 must reassess any ocean/coast interaction before terrain replacement."
+    },
+    {
+      "id": "EDGE_STRIPS",
+      "proposed_map": 1,
+      "basis": "Explicit structural floor strips/caps retained with their authored cave, cellar or Furnace allocation; no new entrance is inferred from a strip."
+    },
+    {
+      "id": "MORTEGRO_ANNEX",
+      "proposed_map": 0,
+      "basis": "Retain the small same-floor surface-house annex beside the two Mortegro rooms; descriptive ownership remains contextual, not a claimed NPC property title."
+    },
+    {
+      "id": "CLOSED_CAVE_CELL",
+      "proposed_map": 1,
+      "basis": "Preserve the isolated cave-floor cell on the secondary map without adding an entrance or claiming it was originally reachable."
+    }
+  ],
+  "counts": {
+    "records": 197,
+    "proposed": 197,
+    "requiring_further_disposition": 0,
+    "maps": {
+      "1": 146,
+      "0": 51
+    }
+  },
+  "components": [
+    {
+      "id": "C-090-080",
+      "proposed_map": 1,
+      "group": "OFFSTAGE_NORTH",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0A0-091",
+      "proposed_map": 1,
+      "group": "OFFSTAGE_NORTH",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0B0-091",
+      "proposed_map": 1,
+      "group": "OFFSTAGE_NORTH",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-9D1-0A1",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-974-0A4",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0B0",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0B4",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0B8",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0BC",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0C0",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0C4",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0C8",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0CC",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0D0",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-931-0D1",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-94B-0D1",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0D4",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-931-0D5",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0D8",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0DC",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0E0",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0E4",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-0E8",
+      "proposed_map": 1,
+      "group": "NORTH_TOWER_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-4E1-26E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-4C4-264"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-420-272",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-414-28E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-420-272"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B90-2A0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-511-30E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-4C4-264"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-829-312",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-83B-326",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-829-312"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-835-32B",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-829-312"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-04C-370",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-049-372",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-51B-374",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-A44-3B4",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-059-3C2",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-A24-3C4",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-594-404",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-5F1-40E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-594-404"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-5B1-43E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-594-404"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-1FE-494",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-4D8-4A0",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-464-464"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-4F4-4A1",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-471-4AE",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-464-464"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-4B1-4AE",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-464-464"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-34F-4D2",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-23E-4D4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-1FE-494"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-25E-4F4",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-33E-502",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-21E-520",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-1FE-494"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-33F-572",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-231-5A6",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-1FE-494"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-374-5AE",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-33F-572"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-331-5B6",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-33F-572"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-231-5C6",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-1FE-494"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-540-600",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-42E-604",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B7F-604",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-464-60B",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-2C1-611",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-46C-612",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3D4-614",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3E1-614",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3EE-614",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-461-615",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3D4-61C",
+      "proposed_map": 0,
+      "group": "FAWN_HALL",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3EE-61C",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3D7-625",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3E1-625",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B44-625",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3A6-634",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B30-640",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3A4-641",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B2E-642",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-3B0-644",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BA0-650",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BC0-650",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-650",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B25-653",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B37-653",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B44-654",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B2B-657",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B43-657",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B57-657",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B6C-65C",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B24-666",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B23-66B",
+      "proposed_map": 1,
+      "group": "EAST_FURNACE_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BA0-670",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BC0-670",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-670",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BA0-690",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BC0-690",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-690",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BA0-6B0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BC0-6B0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-6B0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-982-6C1",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-990-6C1",
+      "proposed_map": 0,
+      "group": "MORTEGRO_ANNEX",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BA0-6D0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BC0-6D0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-6D0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-971-6E1",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-02F-6E4",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BA0-6F0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BC0-6F0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-6F0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-993-701",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-9A6-701",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-710",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-9B0-721",
+      "proposed_map": 0,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-993-701"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-730",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-750",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-770",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-130-780",
+      "proposed_map": 1,
+      "group": "EDGE_STRIPS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-5E0-780",
+      "proposed_map": 1,
+      "group": "OFFSTAGE_ROW",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-12C-782",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-790",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-132-794",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-7B0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-B44-7C4",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-130-7D0",
+      "proposed_map": 1,
+      "group": "EDGE_STRIPS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BA0-7D0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BC0-7D0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-7D0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-12C-7D2",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-920-7E0",
+      "proposed_map": 1,
+      "group": "EDGE_STRIPS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-922-7E1",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-61C-7E2",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-133-7E4",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-922-7EA",
+      "proposed_map": 1,
+      "group": "EDGE_STRIPS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-5F3-7F0",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-61C-7E2"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BA0-7F0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BC0-7F0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-BE0-7F0",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-5A5-7F1",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-61C-7E2"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-5DB-7F1",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-61C-7E2"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-5E5-7F1",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-61C-7E2"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-951-801",
+      "proposed_map": 0,
+      "group": "SURFACE_TOWN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-58D-809",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0D1-80E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-93F-810",
+      "proposed_map": 0,
+      "group": "INERT_GEOMETRY_RETAIN",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-081-81E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-184-821",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0D1-82E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-180-831",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-18D-835",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-18D-83B",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0C1-83E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-180-841",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-8C4-842",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-18D-845",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-18D-84B",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-180-851",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-18D-855",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-18D-85B",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-031-85E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-071-85E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-180-861",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-808-864",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-18D-865",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-18D-86B",
+      "proposed_map": 1,
+      "group": "POD_FRAGMENTS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0CC-88C",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-041-88E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0B1-88E",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-5E0-890",
+      "proposed_map": 1,
+      "group": "CLOSED_CAVE_CELL",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-70E-892",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-62C-893",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-658-894",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-62C-893"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-678-894",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-62C-893"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-848-894",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-888-894",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-821-8A1",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-981-8A1",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-898-8A4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-8A8-8A4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-8B8-8A4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0C1-8AE",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-8F4-8AE",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-642-8B0",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-62C-893"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-632-8B2",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0D1-8BE",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-904-8BE",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-8A1-8C1",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-828-8C4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-838-8C4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-918-8C4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-928-8C4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-0C4-8D4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-06D-714"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-8E8-8D4",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-855-852"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-735-8E1",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-70E-892"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-745-8E1",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-70E-892"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-714-8EE",
+      "proposed_map": 1,
+      "group": "EDGE_STRIPS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-256-956",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-5C1-966",
+      "proposed_map": 1,
+      "group": "EDGE_STRIPS",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-27F-9A4",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-2C4-A24",
+      "proposed_map": 1,
+      "group": "AUTHORED_INTERIOR",
+      "context_component_ids": [],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    },
+    {
+      "id": "C-7FE-AB0",
+      "proposed_map": 1,
+      "group": "SAME_ALLOCATION_FRAGMENT",
+      "context_component_ids": [
+        "C-794-A70"
+      ],
+      "boundary_status": "NOT_YET_SPECIFIED",
+      "approval": "PENDING"
+    }
+  ]
+}

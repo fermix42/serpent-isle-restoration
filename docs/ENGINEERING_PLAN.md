@@ -46,6 +46,7 @@ Completed research:
 - 43 selected stairs/returns and adjacent coordinate eggT-021 have observed arrivals; two marker eggs observed as no-ops in original baseline.
 - Cache quality98 door and six Tower cells crossed with real keys; Kosric chamber identified and northern access traced both directions.
 - Both forest-detour routes and all9 initially placed crypt-maze triggers observed.
+- All197 residuals now have [proposed scope ownership](RESIDUAL_OWNERSHIP_PROPOSAL.md),146 Map1/51 Map0, and all34 off-envelope rows have [proposed directed treatments](OFF_ENVELOPE_DISPOSITIONS.md). Exact selectors/lifts and owner approval remain pending. Three additional native arrivals observed; two elevated approaches failed and remain unverified.
 
 Deliverables:
 

@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "M1 source, residual-feature and spatial-integration design checkpoint; exact ownership and per-site dispositions remain active.",
+  "snapshot": "All197 residual candidates and34 off-envelope rows have explicit proposed scope/treatments; exact selectors, lift cuts and full spatial disposition remain in progress.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -208,6 +208,24 @@
       "native_saved_position_calls": 3,
       "camera_changes": 15,
       "status": "DISCOVERY_NOT_COMPLETED_DISPOSITION"
-    }
+    },
+    "residual_proposals": {
+      "path": "inventory/residual-ownership-proposal.json",
+      "records": 197,
+      "proposed_map0": 51,
+      "proposed_map1": 146,
+      "without_recommendation": 0,
+      "approved": 0,
+      "exact_boundary_pending": 197
+    },
+    "off_envelope_proposals": {
+      "path": "inventory/off-envelope-dispositions-proposal.json",
+      "records": 34,
+      "without_treatment": 0,
+      "native_intermap_candidates": 19,
+      "approved": 0,
+      "final_region_selectors_pending": 34
+    },
+    "latest_validation": "validation/m1-ownership-20261205.json"
   }
 }

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "scope": "Original native source activation after authorized teleport setup; no claim of natural quest access or destination safety",
+  "run": "si-m1-original-arrivals-20261205-a",
+  "result": "FAIL",
+  "assertions": 5,
+  "failures": 2,
+  "termination": "normal",
+  "records": [
+    {
+      "id": "T-013",
+      "setup_xyz": [
+        2516,
+        173,
+        5
+      ],
+      "source_xyz": [
+        2514,
+        173,
+        5
+      ],
+      "expected_xyz": [
+        1442,
+        1829,
+        0
+      ],
+      "path_found": 1,
+      "native_arrival_matches": true,
+      "actual": {
+        "x": 1442,
+        "y": 1829,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-016",
+      "setup_xyz": [
+        2425,
+        235,
+        5
+      ],
+      "source_xyz": [
+        2423,
+        235,
+        5
+      ],
+      "expected_xyz": [
+        1514,
+        2088,
+        0
+      ],
+      "path_found": 1,
+      "native_arrival_matches": true,
+      "actual": {
+        "x": 1514,
+        "y": 2088,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-091",
+      "setup_xyz": [
+        1494,
+        1035,
+        0
+      ],
+      "source_xyz": [
+        1492,
+        1035,
+        0
+      ],
+      "expected_xyz": [
+        126,
+        404,
+        0
+      ],
+      "path_found": 1,
+      "native_arrival_matches": true,
+      "actual": {
+        "x": 126,
+        "y": 404,
+        "z": 0,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-176",
+      "setup_xyz": [
+        1513,
+        2012,
+        5
+      ],
+      "source_xyz": [
+        1511,
+        2012,
+        5
+      ],
+      "expected_xyz": [
+        1480,
+        2394,
+        0
+      ],
+      "path_found": 0,
+      "native_arrival_matches": false,
+      "actual": {
+        "x": 1513,
+        "y": 2012,
+        "z": 5,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    },
+    {
+      "id": "T-196",
+      "setup_xyz": [
+        1597,
+        2054,
+        5
+      ],
+      "source_xyz": [
+        1595,
+        2054,
+        5
+      ],
+      "expected_xyz": [
+        1654,
+        2087,
+        0
+      ],
+      "path_found": 0,
+      "native_arrival_matches": false,
+      "actual": {
+        "x": 1597,
+        "y": 2054,
+        "z": 5,
+        "map": 0,
+        "input_owner": "gameplay"
+      }
+    }
+  ],
+  "interpretation": "Three native arrivals observed, including original water and mountain-covered void destinations. Two tested elevated approaches had no native path; retain failures and keep natural source access unverified."
+}

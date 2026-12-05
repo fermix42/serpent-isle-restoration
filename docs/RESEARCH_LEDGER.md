@@ -110,3 +110,33 @@ and owner review remain open. Source analysis found working native saved-map
 persistence and a distinct path-array contract; see
 [engine contracts](M1_ENGINE_CONTRACTS.md). No replacement movement or native
 saved-position enhancement is proposed.
+
+## Residual ownership recommendations
+
+All197 residual candidates now have an explicit proposed map assignment, grouped
+into thirteen evidence/scope classes:146 recommend Map1 and51 Map0. See the
+[proposal](RESIDUAL_OWNERSHIP_PROPOSAL.md) and its machine-readable ledger.
+This changes the number without a recommendation from197 to0; **approved**
+ownership remains pending, and exact boundaries/lifts are not yet specified.
+The proposal preserves every baseline record and explicitly avoids turning
+containing envelopes into migration polygons or connectivity claims.
+
+Eight targeted context setups passed in a disposable run; these establish
+structured scene observations, not walked teleport certification. They distinguish
+the northern stored-actor complex, telescope tower, Fawn serpent-gate cavern,
+Goblin-area cavern and surface/cave coastal contexts. All2148 protected entries,
+file hashes/timestamps and directory membership remain unchanged.
+
+## Off-envelope directed treatments
+
+All34 off-envelope rows now have explicit proposed map treatments; see the
+[disposition proposal](OFF_ENVELOPE_DISPOSITIONS.md). Nineteen are proposed native
+intermap conversions, ten ordinary coordinate links remain same-map, four local
+marker paths retain native lookup and the unmatched marker remains a no-op.
+No final region selector or source-lift ownership is approved by this proposal.
+
+Three new native arrivals were observed (T-013/T-016/T-091). Two elevated source
+approaches failed (T-176/T-196) and remain unverified; the five-case run is FAIL.
+Original water/void arrivals are recorded without inferred repair or claims of
+natural access. Four lift5 sources and a lower-storey pair are specifically
+flagged for the final layer/cut specification.

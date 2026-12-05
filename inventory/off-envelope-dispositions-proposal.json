@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_DISPOSITIONS; NOT_BOUNDARY_APPROVAL_OR_CONVERTED_WORLD_CERTIFICATION",
+  "scope": "All34 original off-envelope rows retained; original criteria/distance/probability/flags/XYZ are preserved. This proposal classifies map treatment, not natural reachability or quest acceptance.",
+  "counts": {
+    "records": 34,
+    "without_proposed_treatment": 0,
+    "treatments": {
+      "CONVERT_TO_NATIVE_INTERMAP_TYPE11": 19,
+      "KEEP_NATIVE_SAME_MAP_MARKER": 4,
+      "KEEP_NATIVE_TYPE7_ON_MAP1": 8,
+      "KEEP_NATIVE_TYPE7_ON_MAP0": 2,
+      "PRESERVE_ORIGINAL_UNMATCHED_MARKER_NOOP": 1
+    }
+  },
+  "transitions": [
+    {
+      "id": "T-001",
+      "source_name": "Northern stored-actor complex",
+      "destination_name": "Monk Isle resurrection room",
+      "source_xyz": [
+        185,
+        39,
+        1
+      ],
+      "destination_hex_xy": "967,495",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-011",
+      "source_name": "Northern observatory/tower",
+      "destination_name": "Northern marker tower",
+      "source_xyz": [
+        2376,
+        173,
+        0
+      ],
+      "destination_hex_xy": null,
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-012",
+      "source_name": "Northern tower walkway",
+      "destination_name": "Northern tower marker",
+      "source_xyz": [
+        2459,
+        167,
+        5
+      ],
+      "destination_hex_xy": null,
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-013",
+      "source_name": "Northern ruined/cavern annex",
+      "destination_name": "Surface alchemical ruin",
+      "source_xyz": [
+        2514,
+        173,
+        5
+      ],
+      "destination_hex_xy": "5A2,725",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [
+        "SOURCE_LIFT5_REQUIRES_EXPLICIT_OBJECT_AND_VOLUME_OWNERSHIP; do not infer map from low-floor mask alone"
+      ],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-014",
+      "source_name": "Northern tower winch room",
+      "destination_name": "Northern tower marker",
+      "source_xyz": [
+        2353,
+        210,
+        0
+      ],
+      "destination_hex_xy": null,
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-015",
+      "source_name": "Northern elevated tower room",
+      "destination_name": "Northern tower marker",
+      "source_xyz": [
+        2380,
+        221,
+        11
+      ],
+      "destination_hex_xy": null,
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-016",
+      "source_name": "Northern tower walkway",
+      "destination_name": "Mountain-covered void destination",
+      "source_xyz": [
+        2423,
+        235,
+        5
+      ],
+      "destination_hex_xy": "5EA,828",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [
+        "ORIGINAL_DESTINATION_SAFETY_NOT_CERTIFIED; preserve encoded XYZ, do not repair or infer intended replacement",
+        "SOURCE_LIFT5_REQUIRES_EXPLICIT_OBJECT_AND_VOLUME_OWNERSHIP; do not infer map from low-floor mask alone"
+      ],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-081",
+      "source_name": "Cave transfer alcove",
+      "destination_name": "Western detached passage",
+      "source_xyz": [
+        2103,
+        808,
+        0
+      ],
+      "destination_hex_xy": "126,788",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-091",
+      "source_name": "Covered floor/cavern annex",
+      "destination_name": "Original open-water destination",
+      "source_xyz": [
+        1492,
+        1035,
+        0
+      ],
+      "destination_hex_xy": "07E,194",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [
+        "ORIGINAL_DESTINATION_SAFETY_NOT_CERTIFIED; preserve encoded XYZ, do not repair or infer intended replacement"
+      ],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-113",
+      "source_name": "Shore platform",
+      "destination_name": "Wooded tiled house",
+      "source_xyz": [
+        1949,
+        1470,
+        1
+      ],
+      "destination_hex_xy": "786,7A5",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 0,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP0",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-136",
+      "source_name": "Fawn ground-floor room stair",
+      "destination_name": "Displaced Fawn upper room",
+      "source_xyz": [
+        1013,
+        1578,
+        4
+      ],
+      "destination_hex_xy": "3D8,708",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 1,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-137",
+      "source_name": "Fawn surface hatch room",
+      "destination_name": "Displaced Fawn room",
+      "source_xyz": [
+        939,
+        1605,
+        1
+      ],
+      "destination_hex_xy": "3B4,6F2",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 1,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-138",
+      "source_name": "Fawn surface room",
+      "destination_name": "Fawn cave cellar",
+      "source_xyz": [
+        1015,
+        1640,
+        0
+      ],
+      "destination_hex_xy": "467,60B",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 1,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-139",
+      "source_name": "Fawn surface room",
+      "destination_name": "Fawn cave cellar",
+      "source_xyz": [
+        1015,
+        1666,
+        0
+      ],
+      "destination_hex_xy": "467,622",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 1,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-141",
+      "source_name": "Displaced Fawn room",
+      "destination_name": "Fawn surface hatch room",
+      "source_xyz": [
+        945,
+        1778,
+        0
+      ],
+      "destination_hex_xy": "3AA,645",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-142",
+      "source_name": "Fawn cave-cellar stair",
+      "destination_name": "Fawn surface room",
+      "source_xyz": [
+        1127,
+        1543,
+        4
+      ],
+      "destination_hex_xy": "3F7,665",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-144",
+      "source_name": "Fawn cave-cellar stair",
+      "destination_name": "Fawn surface room",
+      "source_xyz": [
+        1127,
+        1574,
+        4
+      ],
+      "destination_hex_xy": "3F7,685",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-146",
+      "source_name": "Surface fenced stair",
+      "destination_name": "Detached room pod",
+      "source_xyz": [
+        1675,
+        1676,
+        0
+      ],
+      "destination_hex_xy": "187,822",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 1,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-147",
+      "source_name": "Lower-storey room under raised floor",
+      "destination_name": "Detached room pod",
+      "source_xyz": [
+        1666,
+        1746,
+        0
+      ],
+      "destination_hex_xy": "188,872",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [
+        "LOWER_STOREY_SCOPE_AND_LIFT_CUT_REVIEW; raised physical floor above source requires explicit layer policy"
+      ],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-166",
+      "source_name": "Western detached passage stair",
+      "destination_name": "Cave transfer alcove",
+      "source_xyz": [
+        294,
+        1924,
+        4
+      ],
+      "destination_hex_xy": "837,324",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-173",
+      "source_name": "Displaced Fawn upper room",
+      "destination_name": "Fawn ground-floor room",
+      "source_xyz": [
+        984,
+        1798,
+        0
+      ],
+      "destination_hex_xy": "3F5,626",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-175",
+      "source_name": "Surface alchemical ruin",
+      "destination_name": "Northern ruined/cavern annex",
+      "source_xyz": [
+        1442,
+        1826,
+        0
+      ],
+      "destination_hex_xy": "9D2,0A7",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 1,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-176",
+      "source_name": "Mountain/wall elevated source",
+      "destination_name": "Furnace cavern",
+      "source_xyz": [
+        1511,
+        2012,
+        5
+      ],
+      "destination_hex_xy": "5C8,95A",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [
+        "ELEVATED_SOURCE_APPROACH_NOT_VERIFIED; tested approach had no native path; not proof of global inaccessibility",
+        "SOURCE_LIFT5_REQUIRES_EXPLICIT_OBJECT_AND_VOLUME_OWNERSHIP; do not infer map from low-floor mask alone"
+      ],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-177",
+      "source_name": "Wooded tiled house",
+      "destination_name": "Shore platform",
+      "source_xyz": [
+        1949,
+        1945,
+        2
+      ],
+      "destination_hex_xy": "799,5C0",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 0,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP0",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-178",
+      "source_name": "Moonshade surface house",
+      "destination_name": "Mountain-covered Moonshade cellar",
+      "source_xyz": [
+        2146,
+        1810,
+        0
+      ],
+      "destination_hex_xy": "928,7E2",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 1,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-183",
+      "source_name": "Mountain-covered Moonshade cellar",
+      "destination_name": "Moonshade surface house",
+      "source_xyz": [
+        2346,
+        2018,
+        1
+      ],
+      "destination_hex_xy": "867,712",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-188",
+      "source_name": "Detached no-match marker source",
+      "destination_name": "No initial matching destination",
+      "source_xyz": [
+        344,
+        2081,
+        1
+      ],
+      "destination_hex_xy": null,
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": null,
+      "treatment": "PRESERVE_ORIGINAL_UNMATCHED_MARKER_NOOP",
+      "native_runtime_status": "OBSERVED_NO_DESTINATION_NO_TRANSFER",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-189",
+      "source_name": "Detached room pod",
+      "destination_name": "Surface fenced stair",
+      "source_xyz": [
+        389,
+        2082,
+        1
+      ],
+      "destination_hex_xy": "688,68C",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-192",
+      "source_name": "Detached room pod",
+      "destination_name": "Lower-storey room under raised floor",
+      "source_xyz": [
+        394,
+        2162,
+        1
+      ],
+      "destination_hex_xy": "685,6D2",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [
+        "LOWER_STOREY_SCOPE_AND_LIFT_CUT_REVIEW; raised physical floor above source requires explicit layer policy"
+      ],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-196",
+      "source_name": "Elevated void/mountain source",
+      "destination_name": "Mountain-covered void destination",
+      "source_xyz": [
+        1595,
+        2054,
+        5
+      ],
+      "destination_hex_xy": "676,827",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 1,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [
+        "ORIGINAL_DESTINATION_SAFETY_NOT_CERTIFIED; preserve encoded XYZ, do not repair or infer intended replacement",
+        "ELEVATED_SOURCE_APPROACH_NOT_VERIFIED; tested approach had no native path; not proof of global inaccessibility",
+        "SOURCE_LIFT5_REQUIRES_EXPLICIT_OBJECT_AND_VOLUME_OWNERSHIP; do not infer map from low-floor mask alone"
+      ],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-197",
+      "source_name": "Cavern platform room",
+      "destination_name": "Monitor surface building",
+      "source_xyz": [
+        1560,
+        2265,
+        1
+      ],
+      "destination_hex_xy": "377,A5B",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-207",
+      "source_name": "Cavern stair",
+      "destination_name": "Surface hut/ruin",
+      "source_xyz": [
+        2458,
+        2210,
+        1
+      ],
+      "destination_hex_xy": "9D5,972",
+      "destination_z": 0,
+      "proposed_source_map": 1,
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-215",
+      "source_name": "Surface hut/ruin",
+      "destination_name": "Cavern stair",
+      "source_xyz": [
+        2514,
+        2418,
+        0
+      ],
+      "destination_hex_xy": "998,8A2",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 1,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    },
+    {
+      "id": "T-218",
+      "source_name": "Monitor surface building",
+      "destination_name": "Cavern garden/platform room",
+      "source_xyz": [
+        878,
+        2648,
+        2
+      ],
+      "destination_hex_xy": "687,8B1",
+      "destination_z": 0,
+      "proposed_source_map": 0,
+      "proposed_destination_map": 1,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "flags": [],
+      "approval": "PENDING",
+      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+    }
+  ]
+}

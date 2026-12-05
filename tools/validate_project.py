@@ -49,6 +49,22 @@ def main():
   candidate_ids={c['id'] for c in candidates}
   check('residual features cover197 unique candidates',len(residual)==197 and len({r['id'] for r in residual})==197 and all(r['id'] in candidate_ids for r in residual))
   check('residual terrain counts reconcile',all(sum(r['terrain_shape_counts'].values())==r['floor_tiles'] for r in residual))
+ proposal_path=ROOT/'inventory/residual-ownership-proposal.json'
+ if proposal_path.exists():
+  proposal=read('inventory/residual-ownership-proposal.json');rows=proposal['components']
+  groups={g['id'] for g in proposal['groups']}
+  check('all197 residual ownership recommendations reconcile',len(rows)==197 and {r['id'] for r in rows}=={r['id'] for r in residual} and all(r['proposed_map'] in (0,1) and r['group'] in groups for r in rows))
+  check('ownership proposals retain approval and boundary gates',all(r['approval']=='PENDING' and r['boundary_status']=='NOT_YET_SPECIFIED' for r in rows))
+  features={r['id']:r for r in residual}
+  inert=[features[r['id']] for r in rows if r['group']=='INERT_GEOMETRY_RETAIN']
+  check('retained inert geometry has no indexed authored travel or actors',len(inert)==34 and all(not r['portal_sources'] and not r['portal_arrivals'] and not r['trigger_functions'] and not r['initial_actor_count'] and not r['schedule_record_count'] and not r['script_destination_count'] for r in inert))
+  check('ownership proposal context components exist',all(p in candidate_ids for r in rows for p in r['context_component_ids']))
+ off_path=ROOT/'inventory/off-envelope-dispositions-proposal.json'
+ if off_path.exists():
+  off=read('inventory/off-envelope-dispositions-proposal.json')['transitions'];byid={t['id']:t for t in transitions}
+  check('all34 off-envelope transition proposals reconcile',len(off)==34 and len({t['id'] for t in off})==34 and {t['id'] for t in off}=={t['id'] for t in transitions if not t['review_units']})
+  check('off-envelope proposals preserve original directed coordinates',all(t['source_xyz']==byid[t['id']]['source_xyz'] and t['destination_hex_xy']==byid[t['id']]['destination'] and t['destination_z']==byid[t['id']]['destination_z'] for t in off))
+  check('intermap proposals correspond to different endpoint maps',all((t['treatment']=='CONVERT_TO_NATIVE_INTERMAP_TYPE11')==(t['proposed_source_map']!=t['proposed_destination_map']) for t in off if t['proposed_destination_map'] is not None))
  intrinsic_path=ROOT/'inventory/spatial-intrinsic-sites.json'
  if intrinsic_path.exists():
   intrinsic=read('inventory/spatial-intrinsic-sites.json')
