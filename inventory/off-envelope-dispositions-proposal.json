@@ -49,7 +49,9 @@
       "proposed_destination_map": 1,
       "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
       "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "flags": [],
+      "flags": [
+        "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
+      ],
       "approval": "PENDING",
       "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
       "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
@@ -69,7 +71,9 @@
       "proposed_destination_map": 1,
       "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
       "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "flags": [],
+      "flags": [
+        "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
+      ],
       "approval": "PENDING",
       "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
       "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
@@ -111,7 +115,9 @@
       "proposed_destination_map": 1,
       "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
       "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "flags": [],
+      "flags": [
+        "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
+      ],
       "approval": "PENDING",
       "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
       "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
@@ -131,7 +137,9 @@
       "proposed_destination_map": 1,
       "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
       "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
-      "flags": [],
+      "flags": [
+        "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
+      ],
       "approval": "PENDING",
       "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
       "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
@@ -236,7 +244,9 @@
       "proposed_destination_map": 1,
       "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
       "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
-      "flags": [],
+      "flags": [
+        "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
+      ],
       "approval": "PENDING",
       "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
       "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
@@ -438,7 +448,9 @@
       "proposed_destination_map": 1,
       "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
       "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
-      "flags": [],
+      "flags": [
+        "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
+      ],
       "approval": "PENDING",
       "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
       "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
@@ -712,5 +724,6 @@
       "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
       "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
     }
-  ]
+  ],
+  "eligibility_policy": "Aboveground structures at their actual sites stay Map0; detached upper-floor/tower proposals require footprint-conflict evidence. Numerical proposals are not conversion instructions."
 }

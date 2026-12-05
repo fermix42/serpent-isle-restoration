@@ -68,7 +68,7 @@
     {
       "id": "NORTH_TOWER_FRAGMENTS",
       "proposed_map": 1,
-      "basis": "Keep the repeated stone-floor strips and small floor pockets with the northern observatory/marker tower allocation, including its elevated lift11 route."
+      "basis": "Elevated tower/observatory context, not a cave. Existing Map1 recommendation is conditional on demonstrating a detached-footprint conflict; elevation alone is insufficient. Keep connected markers on the same chosen map."
     },
     {
       "id": "SAME_ALLOCATION_FRAGMENT",
@@ -103,7 +103,8 @@
     "maps": {
       "1": 146,
       "0": 51
-    }
+    },
+    "known_aboveground_recommendations_requiring_eligibility_review": 20
   },
   "components": [
     {
@@ -136,7 +137,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-974-0A4",
@@ -144,7 +146,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0B0",
@@ -152,7 +155,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0B4",
@@ -160,7 +164,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0B8",
@@ -168,7 +173,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0BC",
@@ -176,7 +182,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0C0",
@@ -184,7 +191,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0C4",
@@ -192,7 +200,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0C8",
@@ -200,7 +209,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0CC",
@@ -208,7 +218,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0D0",
@@ -216,7 +227,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-931-0D1",
@@ -224,7 +236,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-94B-0D1",
@@ -232,7 +245,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0D4",
@@ -240,7 +254,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-931-0D5",
@@ -248,7 +263,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0D8",
@@ -256,7 +272,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0DC",
@@ -264,7 +281,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0E0",
@@ -272,7 +290,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0E4",
@@ -280,7 +299,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-971-0E8",
@@ -288,7 +308,8 @@
       "group": "NORTH_TOWER_FRAGMENTS",
       "context_component_ids": [],
       "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "approval": "PENDING",
+      "migration_eligibility": "CONDITIONAL; DETACHED_FOOTPRINT_CONFLICT_REVIEW_REQUIRED"
     },
     {
       "id": "C-4E1-26E",
@@ -1786,5 +1807,11 @@
       "boundary_status": "NOT_YET_SPECIFIED",
       "approval": "PENDING"
     }
-  ]
+  ],
+  "migration_eligibility_policy": {
+    "aboveground_at_actual_site": "RETAIN_MAP0",
+    "elevation_alone_justifies_migration": false,
+    "detached_aboveground": "REQUIRE_DEMONSTRATED_OVERWORLD_OCEAN_FOOTPRINT_CONFLICT_OR_SEPARATION_REQUIREMENT",
+    "scope_note": "Existing aboveground numerical Map1 proposals are conditional recommendations, not approved instructions."
+  }
 }

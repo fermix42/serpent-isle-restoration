@@ -140,3 +140,18 @@ approaches failed (T-176/T-196) and remain unverified; the five-case run is FAIL
 Original water/void arrivals are recorded without inferred repair or claims of
 natural access. Four lift5 sources and a lower-storey pair are specifically
 flagged for the final layer/cut specification.
+
+## Aboveground scope refinement
+
+The owner questioned moving towers and upper stories that do not interfere with
+terrain/ocean restoration. The working criterion now explicitly retains
+aboveground structures at their actual sites on Map0. Elevation, multiple stories
+and indoor status alone are insufficient reasons for migration. Detached stored
+representations require demonstrated overworld/ocean footprint conflict or a
+separate necessary separation requirement, rather than automatic Map1 allocation.
+
+The previous blanket special-allocation recommendation is superseded. Twenty
+northern tower-fragment recommendations and six tower/upper-room transition rows
+now carry explicit eligibility-review gates. Numerical proposals and history are
+retained; no footprint conflict, final map choice or boundary approval is claimed.
+This refines scope before conversion and does not restart accepted observations.

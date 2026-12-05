@@ -21,6 +21,10 @@ do not fabricate progress or force flags. No desktop automation for routine test
 
 No map conversion until inventory cuts/map ownership and identity/save policy are
 reviewed. Keep engine work in DWD Exult. Do not create a second engine build.
+Keep aboveground structures at their actual geographic sites on Map0 by default.
+Elevation, multiple stories or indoor status alone do not justify Map1 ownership.
+For a detached aboveground representation, establish an overworld/ocean footprint
+conflict before proposing migration; do not assume every displaced room must move.
 No unrelated changes, release tags, release/default-branch merges or final
 acceptance without the applicable existing owner authorization. The owner approved
 public visibility and publication of engine candidate

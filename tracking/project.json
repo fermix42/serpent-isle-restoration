@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "All197 residual candidates and34 off-envelope rows have explicit proposed scope/treatments; exact selectors, lift cuts and full spatial disposition remain in progress.",
+  "snapshot": "Aboveground scope refined: actual-site towers/upper stories remain Map0; detached aboveground proposals require footprint-conflict evidence. M1 boundary/dependency closure continues.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -226,6 +226,20 @@
       "approved": 0,
       "final_region_selectors_pending": 34
     },
-    "latest_validation": "validation/m1-ownership-20261205.json"
+    "latest_validation": "validation/m1-ownership-20261205.json",
+    "aboveground_policy": {
+      "actual_geographic_sites": "RETAIN_MAP0",
+      "elevation_alone_justifies_migration": false,
+      "detached_allocations": "REQUIRE_FOOTPRINT_CONFLICT_OR_SEPARATION_EVIDENCE",
+      "known_residual_recommendations_requiring_review": 20,
+      "affected_off_envelope_rows": [
+        "T-011",
+        "T-012",
+        "T-014",
+        "T-015",
+        "T-136",
+        "T-173"
+      ]
+    }
   }
 }

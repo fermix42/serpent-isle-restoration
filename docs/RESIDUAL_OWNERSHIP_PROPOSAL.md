@@ -5,6 +5,8 @@ every original residual component an explicit recommended map:146 on Map1 and51
 on Map0. No component has been removed from the inventory. These are proposed
 scope assignments, **not approved cuts or converter-ready floor/object selectors**.
 All boundary records remain explicitly NOT_YET_SPECIFIED. M1 is still in progress.
+Twenty known aboveground tower-fragment recommendations additionally require
+detached-footprint eligibility review; their Map1 values are conditional.
 
 This replaces the undifferentiated197-item ownership question with thirteen
 evidence/scope groups. It does not reduce the owner-approval count to zero or
@@ -13,7 +15,7 @@ claim that197 model components are197 playable rooms.
 |Group|Count|Proposed map|Reason|
 |---|---:|---:|---|
 |Northern offstage complex|3|1|Preserve the walled special allocation and associated internal geometry; actor storage and original offstage moves distinguish it from a natural settlement.|
-|Northern tower fragments|20|1|Stone-floor strips/pockets belong to the telescope/marker-tower allocation; this is an elevated special environment, not a cave classification.|
+|Northern tower fragments|20|1, conditional|Elevated telescope/marker-tower context; establish a detached-footprint conflict before migration. Elevation alone is insufficient.|
 |Authored interior candidates|41|1|Positive cave/travel/content evidence; contextual identity retained where canonical names are unknown.|
 |Unreferenced void-pattern geometry|34|0|Preserve existing geometry without inventing rooms, access or disposal; these records are not proved playable. Ocean/coast interactions need WP7 review.|
 |Eastern Furnace annex|11|1|Keep the detached cave/lava wing and its small caps together; T-214 links the Furnace to this allocation.|
@@ -53,11 +55,21 @@ ocean restoration; M1 does not silently certify that area for sailing.
 
 ## Consequential policy to include in the final owner package
 
-Recommend one secondary map for genuine underground networks **and displaced
-special allocations**, while retaining their original semantic town/quest region.
-That includes remote upper floors and tower/observatory staging even where they
-are above ground. Keep ordinary physical surface buildings and actual island
-geography on Map0. This distinguishes physical type from chosen map ownership.
+Recommend one secondary map for genuine underground networks and necessary
+offsite allocations, while retaining their original semantic town/quest region.
+**Towers, upper stories and other aboveground structures at their actual
+geographic sites stay on Map0.** Their elevation and indoor status are not reasons
+to migrate them.
+
+A detached upper floor or tower representation stored at unrelated original
+coordinates is a different case: it needs migration only if that stored footprint
+conflicts with the intended overworld/ocean space or a separately demonstrated
+separation requirement. Do not assume every detached room must move. The earlier
+blanket recommendation for aboveground displaced specials is superseded by this
+criterion, following the owner's question. The20 northern tower-fragment Map1
+recommendations and affected upper-room transition proposals are explicitly
+conditional on that footprint review. Their existing numerical proposals are
+retained for traceability, not approved as migration instructions.
 
 The exact boundary/lift specification, full322-transition disposition and complete
 spatial dependency matrix are still required before the consolidated review.

@@ -7,13 +7,17 @@ retained on Map0, four native same-map marker links and one original unmatched
 marker no-op. No row is dropped or repaired. These are scope recommendations;
 exact source/destination region selectors and lift cuts remain required.
 
-The northern telescope/marker tower is a displaced elevated special allocation,
-not a cave. Its four local marker paths can retain ordinary native quality lookup
-when the sources and matching markers move together to Map1. A separate marker
-transport implementation is not required for these proposed same-map links.
+The northern telescope/marker tower is an elevated special allocation, not a cave.
+Elevation alone does not justify moving it. Its Map1 recommendation is conditional
+on establishing a conflict between its detached stored footprint and the intended
+overworld/ocean space; an actual-site aboveground structure should remain Map0.
+Its four local marker paths can retain ordinary native quality lookup on whichever
+map owns the whole connected marker allocation. A separate marker transport
+implementation is not required for these proposed same-map links.
 
-Fawn surface rooms remain Map0; their remote upper floor and cave rooms are
-proposed Map1. The Fawn serpent-gate cavern is also proposed Map1 while retaining
+Fawn surface rooms remain Map0; their cave rooms are proposed Map1. The detached
+upper-floor proposal requires the same footprint-conflict review, rather than
+moving merely because it represents an upstairs room. The Fawn serpent-gate cavern is also proposed Map1 while retaining
 its Fawn semantic classification. Named contexts are descriptive rather than
 asserted original room/property titles.
 

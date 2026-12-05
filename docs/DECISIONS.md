@@ -13,6 +13,7 @@
 |ADR009|Confirmed local classification|Kosric memorial belongs to northern observed route, not an open cache branch|Local southern barrier proven; whole crypt network outline remains open|
 |ADR010|Superseded2026-12-05|Earlier public issue hold preserved as history|Owner explicitly authorized public project, candidate and cross-references after audit; see ADR011|
 |ADR011|Standing owner policy|Public open-source engineering and routine cross-references authorized without repeated approval|Keep original assets/complete proprietary extracts/usecode/private fixtures/credentials/personal information local; release and acceptance gates remain|
+|ADR012|Scope refinement from owner discussion|Retain aboveground towers, upper stories and other structures at their actual geographic sites on Map0. Elevation or indoor status alone is not a reason to migrate.|A detached representation stored elsewhere needs a demonstrated conflict with the intended overworld/ocean footprint before aboveground status justifies a Map1 proposal. Existing elevated-allocation proposals remain conditional; no boundary approval is implied.|
 
 Potential data/usecode work: explicit destination map, branch-aware local/remote
 searches and markers, NPC/schedule ownership, quest staging and return pairs.
