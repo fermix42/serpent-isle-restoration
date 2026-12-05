@@ -60,3 +60,5 @@ final gameplay acceptance. This independent fan project is not an official Exult
 Team or Ultima release; see [NOTICE](NOTICE.md).
 
 Latest WP2 progress: both remaining forest sources passed native arrival checks; all initial forest outbound/return placements are now individually observed. See [curated validation](validation/forest-additional-20261205.json).
+
+Public engine dependency: [DWD issue](https://github.com/fermix42/dwd-exult/issues/1) and [published development branch](https://github.com/fermix42/dwd-exult/tree/codex/si-restoration-cli). Publication tracker[#10](https://github.com/fermix42/serpent-isle-restoration/issues/10) is complete; no release or campaign acceptance is implied.

@@ -51,9 +51,10 @@
   "engine_issue": {
     "number": 10,
     "url": "https://github.com/fermix42/serpent-isle-restoration/issues/10",
-    "visibility": "public after audited visibility change",
-    "public_issue": null,
-    "public_push": "authorized; publication in progress"
+    "visibility": "public",
+    "public_issue": "https://github.com/fermix42/dwd-exult/issues/1",
+    "public_push": "published and verified",
+    "state": "closed"
   },
   "snapshot": "After corrected baseline remote verification and resumed WP2 forest-source checks.",
   "work_packages": {
@@ -124,8 +125,10 @@
     "base_commit": "80175c4b3917b0bcbc7ab3602d9bb254aecacbb0",
     "branch": "codex/si-restoration-cli",
     "candidate_commit": "bb74cbd4fb691b22a7e354737d425f8930b40429",
-    "remote_push": "AUTHORIZED_AFTER_FOCUSED_AUDIT",
-    "tracker": "https://github.com/fermix42/serpent-isle-restoration/issues/10"
+    "remote_push": "PUBLISHED_VERIFIED",
+    "tracker": "https://github.com/fermix42/serpent-isle-restoration/issues/10",
+    "branch_head": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "public_issue": "https://github.com/fermix42/dwd-exult/issues/1"
   },
   "baseline_commit": "93950ba2168a808b4213c4a972203cebdc9b13da",
   "initial_root_commit": "af6907b",
@@ -152,5 +155,27 @@
       "personal information"
     ],
     "authorization_date": "2026-12-05"
+  },
+  "repository_visibility": "public",
+  "publication_verified": {
+    "repository_id": 1484906958,
+    "anonymous_access": {
+      "repository": {
+        "http_status": 200,
+        "url": "https://github.com/fermix42/serpent-isle-restoration",
+        "private": false
+      },
+      "master_issue": {
+        "http_status": 200,
+        "url": "https://github.com/fermix42/serpent-isle-restoration/issues/1",
+        "private": null
+      },
+      "engine_commit": {
+        "http_status": 200,
+        "url": "https://github.com/fermix42/dwd-exult/commit/bb74cbd4fb691b22a7e354737d425f8930b40429",
+        "private": null
+      }
+    },
+    "engine_candidate_is_ancestor": true
   }
 }
