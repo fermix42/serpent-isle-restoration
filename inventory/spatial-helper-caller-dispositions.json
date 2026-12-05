@@ -2,19 +2,30 @@
   "schema_version": 1,
   "scope": "All direct9AC calls; diagnostics are never silently converted to numeric bindings",
   "caller_index_semantic_sha256": "756e656d432833cd8477d6c3817f4414a40669a7d29e7e11577ab8e9630c0987",
+  "local_block_reviews_semantic_sha256": "9f810841202e8f9ec8c9b485ce9fb37b53e496a30aee8ee5d41a393205fc253f",
+  "value_reviews_semantic_sha256": "33ef4ed340bea4f0ffdedae252bdc76373dac897907cd0d7a3f20df0b325bfe3",
   "counts": {
-    "DIAGNOSTIC_REVIEW_REQUIRED": 25,
-    "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE": 7,
-    "EXACT_NONNEGATIVE_AUTHORED_XY": 71,
-    "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED": 10
+    "EXACT_NONNEGATIVE_AUTHORED_XY": 80,
+    "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE": 23,
+    "FINITE_RANDOM_AUTHORED_DOMAIN": 1,
+    "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES": 9
   },
   "calls": [
     {
       "caller": "0E4:6CA",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
-      "destination_xyz": null,
+      "classification": "EXACT_NONNEGATIVE_AUTHORED_XY",
+      "destination_xyz": [
+        1287,
+        2239,
+        0
+      ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 0E4"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -23,14 +34,22 @@
       "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "1C3:1542",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -43,6 +62,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -55,222 +77,459 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "41F:11E",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "41F:1DC",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "41F:2C3",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "41F:958",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "42D:144",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42D"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "440:19C",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 440"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "443:073",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 443"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "445:176",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 445"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "448:529",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "448:66A",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "44B:331",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44B"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "450:0D3",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
-      "destination_xyz": null,
+      "classification": "EXACT_NONNEGATIVE_AUTHORED_XY",
+      "destination_xyz": [
+        784,
+        2662,
+        0
+      ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "450:0E2",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
-      "destination_xyz": null,
+      "classification": "EXACT_NONNEGATIVE_AUTHORED_XY",
+      "destination_xyz": [
+        783,
+        2660,
+        0
+      ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "450:0F1",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
-      "destination_xyz": null,
+      "classification": "EXACT_NONNEGATIVE_AUTHORED_XY",
+      "destination_xyz": [
+        784,
+        2666,
+        0
+      ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "450:100",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
-      "destination_xyz": null,
+      "classification": "EXACT_NONNEGATIVE_AUTHORED_XY",
+      "destination_xyz": [
+        783,
+        2664,
+        0
+      ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "49F:04C",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 49F"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "49F:181",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 49F"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "4A8:21C",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4A8"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "4B3:514",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
-      "destination_xyz": null,
+      "classification": "EXACT_NONNEGATIVE_AUTHORED_XY",
+      "destination_xyz": [
+        28,
+        1644,
+        0
+      ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "4B3:523",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
-      "destination_xyz": null,
+      "classification": "EXACT_NONNEGATIVE_AUTHORED_XY",
+      "destination_xyz": [
+        24,
+        1644,
+        0
+      ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "4D4:101",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
-      "destination_xyz": null,
+      "classification": "EXACT_NONNEGATIVE_AUTHORED_XY",
+      "destination_xyz": [
+        1028,
+        1720,
+        0
+      ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D4"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "4D4:203",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
-      "destination_xyz": null,
+      "classification": "EXACT_NONNEGATIVE_AUTHORED_XY",
+      "destination_xyz": [
+        2429,
+        1129,
+        0
+      ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D4"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "62F:069",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "FINITE_RANDOM_AUTHORED_DOMAIN",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "62F:069",
+        "kind": "FINITE_RANDOM_AUTHORED_DOMAIN",
+        "base_xy": [
+          2594,
+          2743
+        ],
+        "x_offset_inclusive": [
+          1,
+          10
+        ],
+        "y_offsets_inclusive": [
+          [
+            -10,
+            -1
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "effective_z": 0,
+        "basis": "Independent die_roll(1,10) magnitudes; a separate die_roll(1,2) negates Y magnitude in one arm. X remains positive. User-function arguments are schedule,Y,X,actor.",
+        "map_contract": "Bind each evaluated authoredXYZ by spatial ownership; preserve all three original random draws and actor/schedule effects.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_FORMULA_REVIEW; native inclusive die_roll contract already verified"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "633:07C",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "633:07C",
+        "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+        "capture_site": "633:063",
+        "base_identity": "NPC1",
+        "offset_xy": [
+          0,
+          0
+        ],
+        "effective_z": 0,
+        "basis": "NPC1 captured after party removal; local0 supplies both XY arguments.",
+        "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "633:0D2",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "633:0D2",
+        "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+        "capture_site": "633:0B9",
+        "base_identity": "NPC2",
+        "offset_xy": [
+          0,
+          0
+        ],
+        "effective_z": 0,
+        "basis": "NPC2 captured after party removal; local0 supplies both XY arguments.",
+        "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "633:124",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "633:124",
+        "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+        "capture_site": "633:10B",
+        "base_identity": "NPC3",
+        "offset_xy": [
+          0,
+          0
+        ],
+        "effective_z": 0,
+        "basis": "NPC3 captured after party removal; local0 supplies both XY arguments.",
+        "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "66F:0F1",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "66F:0F1",
+        "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+        "capture_site": "66F:0D8",
+        "base_identity": "Avatar",
+        "offset_xy": [
+          0,
+          0
+        ],
+        "effective_z": 0,
+        "basis": "Successful resurrection arm captures Avatar into local7, then uses its XY for the selected resurrected actor.",
+        "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -279,14 +538,33 @@
       "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "6FD:221",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "6FD:221",
+        "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+        "capture_site": "6FD:197",
+        "base_identity": "itemref",
+        "offset_xy": [
+          -4,
+          0
+        ],
+        "effective_z": 0,
+        "basis": "Dominating itemref capture at0197 overwrites earlier NPC/item captures. Same base supplies preceding NPC84 relocation and helperXY; preserve negative-X fallback if subtraction produces it.",
+        "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -295,6 +573,9 @@
       "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -307,6 +588,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -319,6 +603,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -331,6 +618,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -343,30 +633,81 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "766:0BB",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "766:0BB",
+        "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+        "capture_site": "766:098",
+        "base_identity": "selected actor local5",
+        "offset_xy": [
+          0,
+          0
+        ],
+        "effective_z": 0,
+        "basis": "Capture selected actor after removal from party and ID change; local7 supplies helperXY.",
+        "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "76B:050",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "76B:050",
+        "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+        "capture_site": "76B:02D",
+        "base_identity": "itemref",
+        "offset_xy": [
+          0,
+          0
+        ],
+        "effective_z": 0,
+        "basis": "Itemref capture supplies preceding NPC207 fullXYZ move and helperXY; helper effectiveZ remains0.",
+        "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "7AB:0E9",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "7AB:0E9",
+        "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+        "capture_site": "7AB:09E",
+        "base_identity": "itemref",
+        "offset_xy": [
+          0,
+          0
+        ],
+        "effective_z": 0,
+        "basis": "Itemref capture supplies preceding NPC213 fullXYZ move and helperXY; use captured base map before later operations.",
+        "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -379,6 +720,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -391,6 +735,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -403,6 +750,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -415,6 +765,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -427,6 +780,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -439,6 +795,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -451,6 +810,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -463,6 +825,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -475,6 +840,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -487,6 +855,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -499,6 +870,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -511,6 +885,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -523,6 +900,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -535,6 +915,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -547,6 +930,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -559,6 +945,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -571,6 +960,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -583,6 +975,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -595,6 +990,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -607,6 +1005,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -619,6 +1020,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -631,6 +1035,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -643,6 +1050,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -655,6 +1065,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -667,6 +1080,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -679,6 +1095,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -691,6 +1110,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -703,6 +1125,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -715,6 +1140,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -727,6 +1155,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -739,6 +1170,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -751,6 +1185,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -763,6 +1200,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -775,6 +1215,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -787,6 +1230,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -799,6 +1245,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -811,6 +1260,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -823,6 +1275,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -835,6 +1290,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -847,6 +1305,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -859,6 +1320,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -871,6 +1335,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -883,6 +1350,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -895,6 +1365,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -907,6 +1380,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -919,6 +1395,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -931,6 +1410,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -943,6 +1425,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -955,6 +1440,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -967,6 +1455,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -979,6 +1470,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -991,6 +1485,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1003,6 +1500,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1015,6 +1515,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1027,6 +1530,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1039,6 +1545,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1047,6 +1556,9 @@
       "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1059,22 +1571,46 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "809:155",
       "movement_site": "9AC:0A3",
-      "classification": "DIAGNOSTIC_REVIEW_REQUIRED",
+      "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 809"
+      ],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
       "caller": "8C4:047",
       "movement_site": "9AC:0A3",
-      "classification": "CALLER_VALUE_DOMAIN_REVIEW_REQUIRED",
+      "classification": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": {
+        "caller": "8C4:047",
+        "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+        "capture_site": "8C4:024",
+        "base_identity": "itemref",
+        "offset_xy": [
+          0,
+          0
+        ],
+        "effective_z": 0,
+        "basis": "Initial itemref capture supplies helperXY. Later queried-object capture at0093 occurs after this call and does not supply its map.",
+        "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+        "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+      },
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1083,6 +1619,9 @@
       "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1095,6 +1634,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1107,6 +1649,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1119,6 +1664,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1131,6 +1679,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1139,6 +1690,9 @@
       "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1151,6 +1705,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1163,6 +1720,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1175,6 +1735,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1187,6 +1750,9 @@
         0
       ],
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     },
     {
@@ -1195,6 +1761,9 @@
       "classification": "NEGATIVE_X_CAPTURE_OR_MONK_FALLBACK; NO_IMMEDIATE_MOVE",
       "destination_xyz": null,
       "argument_order": "local0=schedule; local1=Y; local2=X; local3=actor",
+      "local_argument_review": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "function_analysis_diagnostics_retained": [],
+      "value_domain_review": null,
       "status": "PROPOSED_DOMAIN; NOT_FULL_SCHEDULE_OR_PATH_CLOSURE"
     }
   ]

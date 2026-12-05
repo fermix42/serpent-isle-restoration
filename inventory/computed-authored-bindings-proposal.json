@@ -2,14 +2,14 @@
   "schema_version": 1,
   "scope": "Proposed bindings of reviewed authored computed subdomains; coverage limits apply per domain",
   "transition_matrix_semantic_sha256": "8bbc89f500e9e1d3896cc12eb7e3d64ade9a15cfc4dda6fdf1a826b50a58208b",
-  "domain_policy_semantic_sha256": "324bcc586dbb8c76cf82c0d982444de5bdf8f9841d7ac381f9ab5ff72d8781ec",
+  "domain_policy_semantic_sha256": "e9145ab3c1550e7f6d9e2c5cadb0cd337c8b5130e460cc596e2fdc443f6e6f2b",
   "counts": {
     "domains": 41,
-    "points": 259,
+    "points": 468,
     "proposed_maps": {
-      "0": 169,
+      "0": 172,
       "None": 8,
-      "1": 82
+      "1": 288
     }
   },
   "domains": [
@@ -3610,8 +3610,24 @@
     {
       "site": "9AC:0A3",
       "domain": "DIRECT_CALLER_NONNEGATIVE_XY_SUBDOMAIN",
-      "coverage": "Only71 diagnostic-free direct callers with single-literal nonnegative X and single-literal Y. Other113-call domains are recorded separately:7 negative-X no-immediate-move,10 caller-value reviews,25 diagnostic reviews. Never infer maps for those unresolved domains from this subset.",
+      "coverage": "All113 direct callers have source argument-domain records:80 locally proved nonnegative XY blocks;23 negative-X capture/fallback/no-immediate-move blocks;9 captured-base reviews;1 finite authored random domain. Numeric records here enumerate80 literal points plus200 random points. All enclosing function diagnostics remain recorded; caller/quest/schedule/path and final spatial closure remain separate.",
       "destinations": [
+        {
+          "label": "caller_0E4:6CA",
+          "caller": "0E4:6CA",
+          "xyz": [
+            1287,
+            2239,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
         {
           "label": "caller_1DF:13E",
           "caller": "1DF:13E",
@@ -3634,6 +3650,146 @@
           "xyz": [
             1033,
             2639,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_450:0D3",
+          "caller": "450:0D3",
+          "xyz": [
+            784,
+            2662,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-27F-9A4"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_450:0E2",
+          "caller": "450:0E2",
+          "xyz": [
+            783,
+            2660,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-27F-9A4"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_450:0F1",
+          "caller": "450:0F1",
+          "xyz": [
+            784,
+            2666,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-27F-9A4"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_450:100",
+          "caller": "450:100",
+          "xyz": [
+            783,
+            2664,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-27F-9A4"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_4B3:514",
+          "caller": "4B3:514",
+          "xyz": [
+            28,
+            1644,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-014-664"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_4B3:523",
+          "caller": "4B3:523",
+          "xyz": [
+            24,
+            1644,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-014-664"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_4D4:101",
+          "caller": "4D4:101",
+          "xyz": [
+            1028,
+            1720,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_4D4:203",
+          "caller": "4D4:203",
+          "xyz": [
+            2429,
+            1129,
             0
           ],
           "proposed_binding": {
@@ -4765,6 +4921,4406 @@
             "basis": "EXACT_AUTHORED_FLOOR",
             "component_ids": [
               "C-3D4-614"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            1,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_1",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            1,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_2",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            1,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_3",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            1,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_4",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            1,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_5",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            1,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_6",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            1,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_7",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            1,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_8",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            1,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_9",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            1,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_1_10",
+          "caller": "62F:069",
+          "xyz": [
+            2595,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            1,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            2,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_1",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            2,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_2",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            2,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_3",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            2,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_4",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            2,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_5",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            2,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_6",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            2,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_7",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            2,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_8",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            2,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_9",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            2,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_2_10",
+          "caller": "62F:069",
+          "xyz": [
+            2596,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            2,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            3,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_1",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            3,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_2",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            3,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_3",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            3,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_4",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            3,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_5",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            3,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_6",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            3,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_7",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            3,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_8",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            3,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_9",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            3,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_3_10",
+          "caller": "62F:069",
+          "xyz": [
+            2597,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            3,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            4,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_1",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            4,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_2",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            4,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_3",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            4,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_4",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            4,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_5",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            4,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_6",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            4,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_7",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            4,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_8",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            4,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_9",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            4,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_4_10",
+          "caller": "62F:069",
+          "xyz": [
+            2598,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            4,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            5,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_1",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            5,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_2",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            5,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_3",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            5,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_4",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            5,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_5",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            5,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_6",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            5,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_7",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            5,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_8",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            5,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_9",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            5,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_5_10",
+          "caller": "62F:069",
+          "xyz": [
+            2599,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            5,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            6,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_1",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            6,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_2",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            6,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_3",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            6,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_4",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            6,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_5",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            6,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_6",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            6,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_7",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            6,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_8",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            6,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_9",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            6,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_6_10",
+          "caller": "62F:069",
+          "xyz": [
+            2600,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            6,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            7,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_1",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            7,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_2",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            7,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_3",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            7,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_4",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            7,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_5",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            7,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_6",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            7,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_7",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            7,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_8",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            7,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_9",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            7,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_7_10",
+          "caller": "62F:069",
+          "xyz": [
+            2601,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            7,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            8,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_1",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            8,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_2",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            8,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_3",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            8,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_4",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            8,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_5",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            8,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_6",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            8,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_7",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            8,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_8",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            8,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_9",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            8,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_8_10",
+          "caller": "62F:069",
+          "xyz": [
+            2602,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            8,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            9,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_1",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            9,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_2",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            9,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_3",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            9,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_4",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            9,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_5",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            9,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_6",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            9,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_7",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            9,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_8",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            9,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_9",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            9,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_9_10",
+          "caller": "62F:069",
+          "xyz": [
+            2603,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            9,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-10",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2733,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-9",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2734,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-8",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2735,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-7",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2736,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-6",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2737,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-5",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2738,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-4",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2739,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-3",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2740,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-2",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2741,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_-1",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2742,
+            0
+          ],
+          "offset_xy": [
+            10,
+            -1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_1",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2744,
+            0
+          ],
+          "offset_xy": [
+            10,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_2",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2745,
+            0
+          ],
+          "offset_xy": [
+            10,
+            2
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_3",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2746,
+            0
+          ],
+          "offset_xy": [
+            10,
+            3
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_4",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2747,
+            0
+          ],
+          "offset_xy": [
+            10,
+            4
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_5",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2748,
+            0
+          ],
+          "offset_xy": [
+            10,
+            5
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_6",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2749,
+            0
+          ],
+          "offset_xy": [
+            10,
+            6
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_7",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2750,
+            0
+          ],
+          "offset_xy": [
+            10,
+            7
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_8",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2751,
+            0
+          ],
+          "offset_xy": [
+            10,
+            8
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_9",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2752,
+            0
+          ],
+          "offset_xy": [
+            10,
+            9
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
+            ]
+          },
+          "exact_endpoint_reviews": [],
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "caller_62F:069_offset_10_10",
+          "caller": "62F:069",
+          "xyz": [
+            2604,
+            2753,
+            0
+          ],
+          "offset_xy": [
+            10,
+            10
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-AB4-A80"
             ]
           },
           "exact_endpoint_reviews": [],

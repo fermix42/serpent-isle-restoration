@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "scope": "Remaining ten direct9AC argument domains; source findings, not runtime or full caller/quest certification",
+  "reviews": [
+    {
+      "caller": "633:07C",
+      "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+      "capture_site": "633:063",
+      "base_identity": "NPC1",
+      "offset_xy": [
+        0,
+        0
+      ],
+      "effective_z": 0,
+      "basis": "NPC1 captured after party removal; local0 supplies both XY arguments.",
+      "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+    },
+    {
+      "caller": "633:0D2",
+      "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+      "capture_site": "633:0B9",
+      "base_identity": "NPC2",
+      "offset_xy": [
+        0,
+        0
+      ],
+      "effective_z": 0,
+      "basis": "NPC2 captured after party removal; local0 supplies both XY arguments.",
+      "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+    },
+    {
+      "caller": "633:124",
+      "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+      "capture_site": "633:10B",
+      "base_identity": "NPC3",
+      "offset_xy": [
+        0,
+        0
+      ],
+      "effective_z": 0,
+      "basis": "NPC3 captured after party removal; local0 supplies both XY arguments.",
+      "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+    },
+    {
+      "caller": "66F:0F1",
+      "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+      "capture_site": "66F:0D8",
+      "base_identity": "Avatar",
+      "offset_xy": [
+        0,
+        0
+      ],
+      "effective_z": 0,
+      "basis": "Successful resurrection arm captures Avatar into local7, then uses its XY for the selected resurrected actor.",
+      "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+    },
+    {
+      "caller": "6FD:221",
+      "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+      "capture_site": "6FD:197",
+      "base_identity": "itemref",
+      "offset_xy": [
+        -4,
+        0
+      ],
+      "effective_z": 0,
+      "basis": "Dominating itemref capture at0197 overwrites earlier NPC/item captures. Same base supplies preceding NPC84 relocation and helperXY; preserve negative-X fallback if subtraction produces it.",
+      "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+    },
+    {
+      "caller": "766:0BB",
+      "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+      "capture_site": "766:098",
+      "base_identity": "selected actor local5",
+      "offset_xy": [
+        0,
+        0
+      ],
+      "effective_z": 0,
+      "basis": "Capture selected actor after removal from party and ID change; local7 supplies helperXY.",
+      "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+    },
+    {
+      "caller": "76B:050",
+      "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+      "capture_site": "76B:02D",
+      "base_identity": "itemref",
+      "offset_xy": [
+        0,
+        0
+      ],
+      "effective_z": 0,
+      "basis": "Itemref capture supplies preceding NPC207 fullXYZ move and helperXY; helper effectiveZ remains0.",
+      "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+    },
+    {
+      "caller": "7AB:0E9",
+      "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+      "capture_site": "7AB:09E",
+      "base_identity": "itemref",
+      "offset_xy": [
+        0,
+        0
+      ],
+      "effective_z": 0,
+      "basis": "Itemref capture supplies preceding NPC213 fullXYZ move and helperXY; use captured base map before later operations.",
+      "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+    },
+    {
+      "caller": "8C4:047",
+      "kind": "CAPTURED_BASE_XY_WITH_NATIVE_BRANCHES",
+      "capture_site": "8C4:024",
+      "base_identity": "itemref",
+      "offset_xy": [
+        0,
+        0
+      ],
+      "effective_z": 0,
+      "basis": "Initial itemref capture supplies helperXY. Later queried-object capture at0093 occurs after this call and does not supply its map.",
+      "map_contract": "Carry captured outermost destination-base map into positive-X movement and schedules; preserve original negative-X capture/fallback branch when applicable.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_DOMINANCE_REVIEW; function diagnostics and full control/path semantics are not globally cleared"
+    },
+    {
+      "caller": "62F:069",
+      "kind": "FINITE_RANDOM_AUTHORED_DOMAIN",
+      "base_xy": [
+        2594,
+        2743
+      ],
+      "x_offset_inclusive": [
+        1,
+        10
+      ],
+      "y_offsets_inclusive": [
+        [
+          -10,
+          -1
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "effective_z": 0,
+      "basis": "Independent die_roll(1,10) magnitudes; a separate die_roll(1,2) negates Y magnitude in one arm. X remains positive. User-function arguments are schedule,Y,X,actor.",
+      "map_contract": "Bind each evaluated authoredXYZ by spatial ownership; preserve all three original random draws and actor/schedule effects.",
+      "evidence": "MANUAL_ORIGINAL_SOURCE_FORMULA_REVIEW; native inclusive die_roll contract already verified"
+    }
+  ]
+}

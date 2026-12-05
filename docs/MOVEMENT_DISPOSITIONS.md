@@ -337,3 +337,19 @@ value/diagnostic review, seven negative-X calls retain schedule/capture review,
 and dynamic8F2 entry is not exhaustively disproved. Numeric computed proposals now
 cover41sites/259records (169Map0,82Map1,8unresolved). Preserve original unsafe or
 zero-coordinate staging semantics; no proposed number establishes native arrival.
+
+
+## Direct helper argument-domain closure
+
+All113 direct9AC caller argument domains now have records:80 locally proved
+nonnegativeXY blocks,23 locally proved negative-X blocks,9 captured-base reviews
+and1 finite random domain (200 points). The103 local push-block proofs reject
+interior jump targets; all25 enclosing diagnostic-bearing calls retain their
+whole-function diagnostics. Source argument proof does not clear quest/control,
+schedule or full-path requirements. See [helper domains](SPATIAL_HELPER_DOMAINS.md).
+
+The numeric computed proposals now contain41sites/468records
+(172Map0,288Map1,8unresolved). Captured and negative-X domains remain dynamic
+contracts rather than invented coordinates. All47 computed authored/caller sites
+retain their existing domain/entry records; actor/schedule and final structural
+closure are still separate. Historical checkpoint counts above are retained.

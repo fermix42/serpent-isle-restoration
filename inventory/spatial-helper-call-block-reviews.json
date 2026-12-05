@@ -1,0 +1,1379 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "caller_index_semantic_sha256": "756e656d432833cd8477d6c3817f4414a40669a7d29e7e11577ab8e9630c0987",
+  "scope": "Independent local9AC argument prefix proof; not function control/quest/schedule or native arrival closure",
+  "relative_jump_opcodes_checked": 8,
+  "counts": {
+    "VERIFIED_LOCAL_ARGUMENT_PREFIX": 103,
+    "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK": 10
+  },
+  "calls": [
+    {
+      "caller": "0E4:6CA",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        3,
+        2239,
+        1287
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 0E4"
+      ]
+    },
+    {
+      "caller": "0E6:E5B",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        10,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "1C3:1542",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        23,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ]
+    },
+    {
+      "caller": "1DF:13E",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        46,
+        160
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "235:719",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        26,
+        2639,
+        1033
+      ],
+      "actor_argument_kind": "push",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "41F:11E",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        0,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ]
+    },
+    {
+      "caller": "41F:1DC",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        0,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ]
+    },
+    {
+      "caller": "41F:2C3",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        0,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ]
+    },
+    {
+      "caller": "41F:958",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "push",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ]
+    },
+    {
+      "caller": "42D:144",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42D"
+      ]
+    },
+    {
+      "caller": "440:19C",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        -1,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 440"
+      ]
+    },
+    {
+      "caller": "443:073",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        3,
+        -1,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 443"
+      ]
+    },
+    {
+      "caller": "445:176",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        3,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 445"
+      ]
+    },
+    {
+      "caller": "448:529",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        16,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "push",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+      ]
+    },
+    {
+      "caller": "448:66A",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        0,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+      ]
+    },
+    {
+      "caller": "44B:331",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        11,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44B"
+      ]
+    },
+    {
+      "caller": "450:0D3",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        29,
+        2662,
+        784
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ]
+    },
+    {
+      "caller": "450:0E2",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        29,
+        2660,
+        783
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ]
+    },
+    {
+      "caller": "450:0F1",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        29,
+        2666,
+        784
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ]
+    },
+    {
+      "caller": "450:100",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        29,
+        2664,
+        783
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 450"
+      ]
+    },
+    {
+      "caller": "49F:04C",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        3,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 49F"
+      ]
+    },
+    {
+      "caller": "49F:181",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 49F"
+      ]
+    },
+    {
+      "caller": "4A8:21C",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4A8"
+      ]
+    },
+    {
+      "caller": "4B3:514",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        4,
+        1644,
+        28
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ]
+    },
+    {
+      "caller": "4B3:523",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        4,
+        1644,
+        24
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ]
+    },
+    {
+      "caller": "4D4:101",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        1720,
+        1028
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D4"
+      ]
+    },
+    {
+      "caller": "4D4:203",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        1129,
+        2429
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D4"
+      ]
+    },
+    {
+      "caller": "62F:069",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "633:07C",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "633:0D2",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "633:124",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "66F:0F1",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "6C4:1E3",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        0,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "push",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "6FD:221",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "700:02B",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        3,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "73B:872",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        54,
+        101
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "73B:910",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        54,
+        104
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "73B:9AE",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        54,
+        98
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "759:152",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        0,
+        0
+      ],
+      "actor_argument_kind": "push",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "766:0BB",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "76B:050",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7AB:0E9",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:05B",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2729,
+        870
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:06A",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2644,
+        950
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:079",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2748,
+        803
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:088",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2583,
+        948
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:097",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2569,
+        979
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:0A6",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2643,
+        952
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:0B5",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2595,
+        1028
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:0C4",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2599,
+        1042
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:0D3",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2603,
+        1045
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:0E2",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2679,
+        1075
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:0F1",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2690,
+        1026
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:100",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2631,
+        1031
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:10F",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2503,
+        1063
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:11E",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2506,
+        1090
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:12D",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2629,
+        1014
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:1A7",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2069,
+        2403
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:1B6",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1813,
+        2242
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:1C5",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2073,
+        2424
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:1D4",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2021,
+        2487
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:1E3",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1986,
+        2411
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:1F2",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1958,
+        2443
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:201",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1954,
+        2457
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:210",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1939,
+        2392
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:21F",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1924,
+        2376
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:22E",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1860,
+        2418
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:23D",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1859,
+        2423
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:24C",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1876,
+        2452
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:25B",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1862,
+        2306
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:26A",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1846,
+        2230
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:279",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1797,
+        2242
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:288",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1973,
+        2387
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:3CB",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1878,
+        998
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:3DA",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1774,
+        1033
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:3E9",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1847,
+        1033
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:3F8",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1805,
+        968
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:407",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1826,
+        1095
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:416",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1816,
+        1045
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:425",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1752,
+        1010
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:434",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1941,
+        1030
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:443",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1782,
+        1120
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:452",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1687,
+        949
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:461",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1646,
+        1031
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:470",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1737,
+        1127
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:47F",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1920,
+        1031
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:48E",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1942,
+        1015
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:548",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        1465,
+        1561
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:5C8",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2232,
+        1313
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:5D7",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2233,
+        1256
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:5E6",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2195,
+        1303
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:5F5",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        2214,
+        1272
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:657",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        875,
+        1078
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:666",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        840,
+        1088
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:675",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        852,
+        1145
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:684",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        923,
+        1028
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7D8:693",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        851,
+        1080
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7E2:1DB",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        3,
+        2248,
+        823
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7EE:01E",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        3,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "7F8:104",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        1635,
+        1012
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "809:155",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "push\\titemref",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 809"
+      ]
+    },
+    {
+      "caller": "8C4:047",
+      "status": "NOT_VERIFIED_BY_LOCAL_PUSH_BLOCK",
+      "schedule_y_x": null,
+      "actor_argument_kind": null,
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "8EC:02F",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        15,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "901:3C5",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        7,
+        527,
+        1550
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "901:3E2",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        26,
+        1797,
+        2236
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "901:3FF",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        16,
+        2041,
+        2462
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "901:41C",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        1945,
+        2040
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "926:078",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        4,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "push",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "93A:D00",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        7,
+        1558,
+        988
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "93A:DBA",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        7,
+        1559,
+        988
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "93A:10EC",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        7,
+        1559,
+        988
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "93A:1113",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        7,
+        1558,
+        988
+      ],
+      "actor_argument_kind": "pushi",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    },
+    {
+      "caller": "9B4:176",
+      "status": "VERIFIED_LOCAL_ARGUMENT_PREFIX",
+      "schedule_y_x": [
+        12,
+        0,
+        -1
+      ],
+      "actor_argument_kind": "push",
+      "interior_jump_targets": [],
+      "function_analysis_diagnostics_retained": []
+    }
+  ]
+}

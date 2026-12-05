@@ -155,6 +155,18 @@ def main():
          'source_assignment_pass':scalar_call_points==[d['xyz'] for d in domains['85D:057']['destinations']]},
         {'site':'9B6:0B6','points':6,
          'source_assignment_pass':arrays_for(0x207,2)+arrays_for(0x9B5,1)==[d['xyz'] for d in domains['9B6:0B6']['destinations']]}]
+    random_caller_pass = matches(0x62F,[(0x8,0x1F,10),(0xB,0x1F,1),(0x12,0x12,0),
+                                       (0x15,0x1F,10),(0x18,0x1F,1),(0x1F,0x12,1),
+                                       (0x22,0x1F,2),(0x25,0x1F,1),(0x2C,0x1F,1),
+                                       (0x33,0x1F,0),(0x36,0x21,1),(0x3A,0x12,1),
+                                       (0x3D,0x1F,2743),(0x40,0x1F,2594),(0x43,0x1E,2),
+                                       (0x46,0x12,2),(0x5A,0x21,1),(0x64,0x21,0)],
+                                      [(0x2F,'cmpeq'),(0x39,'sub'),(0x5D,'add'),(0x67,'add')])
+    indexed_random = {off:(op,data) for off,op,data in functions[0x62F]}
+    random_caller_pass &= all(indexed_random[off][0]==0x38 and struct.unpack_from('<H',indexed_random[off][1])[0]==0x17
+                              and indexed_random[off][1][2]==2 for off in (0xE,0x1B,0x28))
+    random_points = [[2594+dx,2743+dy,0] for dx in range(1,11) for dy in list(range(-10,0))+list(range(1,11))]
+    random_caller_pass &= random_points==[d['xyz'] for d in domains['9AC:0A3']['destinations'] if d['caller']=='62F:069']
     result = {'schema_version':1,'scope':'7E0 local5 table plus28 additional immediate-array domains and bounded random/linear formulas; not branch/index feasibility or final map binding',
               'source_sha256':hashlib.sha256(payload).hexdigest(),
               'domain_policy_semantic_sha256':hashlib.sha256(json.dumps(policy,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
@@ -170,10 +182,11 @@ def main():
               '759_late_jump_targets_into_move_stage':late_targets,
               'relative_jump_opcodes_checked':len(relative_ops),
               'spatial_helper_caller_source_checks':helper_checks,
+              'random_caller_derivation':{'caller':'62F:069','points':len(random_points),'source_pattern_pass':random_caller_pass},
               'linear_bound_review':'Original98D roster minus988 exclusions; native party count plus Avatar; explicit caller filters and759 forward jump reviewed separately from operand checks',
               'pass':found==expected and len(found)==19 and all(r['pass'] for r in verified) and trial_pass and jitter_pass
                      and all(r['source_pattern_pass'] and r['enumeration_pass'] for r in linear_results)
-                     and all(r['source_assignment_pass'] for r in helper_checks),
+                     and all(r['source_assignment_pass'] for r in helper_checks) and random_caller_pass,
               'other_domains':'625/8BF/8FA/7DF remain manual source reviews; immediate arrays do not prove branch or index feasibility'}
     args.output.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result))

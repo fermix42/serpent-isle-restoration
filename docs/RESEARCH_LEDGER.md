@@ -448,3 +448,20 @@ entry is not claimed impossible. The sole literal9AC candidate is coordinate2476
 All47 computed authored/caller sites now have expanded or bounded-entry records,
 not full dependency closure. Numeric domain proposals total41sites/259records
 (169Map0,82Map1,8unresolved).107 structural checks pass. No implementation.
+
+
+## Direct spatial helper argument-domain closure
+
+Independent local push-block checks resolve103 direct9AC argument prefixes and
+reject interior jump targets. This includes all25 calls whose whole-function
+provenance analysis has diagnostics; those diagnostics remain explicitly recorded.
+The remaining ten argument domains are nine source-reviewed live captures and one
+asymmetric200-point random formula, whose original operands/calls/sign/base/additions
+reproduce. All113 direct caller origins now have records:80 fixed,23negative-X,
+9captured and1random. This is argument-domain closure, not full caller/quest/path
+certification. Captures retain destination-base map timing and nativeZ0/negative-X
+branches; no fabricated coordinates replace dynamic values.
+
+Numeric computed proposals total41sites/468records (172Map0,288Map1,8unresolved).
+110 structural checks pass. Final structural, schedule/control, dynamic-entry and
+native validation requirements remain open; no implementation or player-resource edits.
