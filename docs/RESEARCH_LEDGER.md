@@ -236,3 +236,30 @@ Copyrighted raster/IREG payloads remain local; only provenance, procedure and
 aggregate results are public. All2148 protected entries and membership remain
 unchanged. These renders inform aboveground/offsite scope and exact boundaries;
 they do not replace3D collision/actor checks or prove migration eligibility.
+
+
+## Complete proposed teleport endpoint matrix and native coverage crosswalk
+
+The [322-row proposed transition matrix](TRANSITION_DISPOSITIONS.md) now assigns
+numeric endpoint maps to every coordinate source/destination:83 intermap
+candidates,226 internal Map1 links and three Map0 links. Eight native same-map
+marker links and two original unmatched-marker no-ops retain separate semantics.
+All34 earlier off-envelope proposals/flags remain represented. Nineteen exact
+endpoint reviews distinguish actual surface buildings/ruins/coastal platforms
+from detached stored allocations. These are proposed endpoint assignments, not
+approved structural cuts or additional native arrival observations.
+
+The [native coverage crosswalk](NATIVE_COVERAGE_CROSSWALK.md) retains historical
+component identities and all1027 authored cells missing from native roof coverage;
+it does not delete their allocation.28 newly covered cells have explicit proposed
+context (five Map1,23 Map0); two XY world-edge groups remain internally Map1.
+Roof metadata, authored allocation and native3D collision remain distinct.
+
+Structural validation now passes77 checks. Source inspection confirms shared
+exact-lift activation for ordinary/intermap avatar/party proximity eggs. A new
+quality-consumer gate remains open because type11 changes script-visible quality.
+The [partial consumer review](../inventory/teleport-quality-consumer-reviews.json)
+records0A0's frame6 guard and0D1's removal-only query without claiming all45 literal
+shape-discovery functions, indirect/wildcard consumers or relocation dependencies
+closed.205 authored/caller movement bindings and full structural selectors remain
+outstanding. No map/game implementation or normal save/config changes occurred.

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "PARTIAL_STATIC_REVIEW; DEPENDENCY_GATE_OPEN",
+  "scope": "Original shape275 discovery is a candidate index, not proof of query arguments or exhaustive consumer coverage. No proprietary bytecode or dialogue is distributed.",
+  "candidate_index": {
+    "functions": 45,
+    "method": "Literal shape275 plus nearby intrinsic discovery; indirect/wildcard queries remain separate audit requirements."
+  },
+  "reviews": [
+    {
+      "function": "0A0",
+      "query_offset": "0152",
+      "quality_read_offset": "0168",
+      "frame_read_offset": "016F",
+      "conclusion": "FRAME6_GUARDED_DOWNSTREAM_CONSUMER",
+      "evidence": "Query results enter local6; the quality truth test is conjoined with local6 frame==6 before the downstream call. Converted source eggs retain frame5. Query still reads quality before frame comparison, but its effect is guarded.",
+      "limits": "This closes only the reviewed downstream quality-dependent branch, not every caller, dynamic frame mutation or global egg query."
+    },
+    {
+      "function": "0D1",
+      "query_offset": "00A0",
+      "conclusion": "REMOVAL_QUERY_NOT_QUALITY_CONSUMER",
+      "evidence": "Literal shape275, radius15, mask176 query results enter local3; loop local6 is passed directly to remove_item at00B6. No quality read or write occurs on this result path.",
+      "limits": "Map-sensitive query/removal behavior remains a dependency; this is not evidence that relocation preserves the query domain."
+    }
+  ],
+  "engine_activation_review": {
+    "source": "objs/egg.cc Egg_object::is_active party_near/avatar_near branch",
+    "finding": "Both teleport and intermap use exact lift plus activation-area membership; avatar and party qualification is shared.",
+    "scope": "Source semantics only, not a converted-world runtime test."
+  }
+}

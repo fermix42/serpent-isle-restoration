@@ -1,0 +1,97 @@
+# Proposed disposition of all322 teleport records
+
+The [complete proposed matrix](../inventory/transition-dispositions-proposal.json)
+now gives a numeric source-map treatment for every original record and a numeric
+destination-map treatment for every coordinate destination. No row is discarded
+or assigned from a review rectangle. These are proposed map dispositions, not
+approved complete structural volumes or converted-world runtime results.
+
+|Treatment|Directed records|
+|---|---:|
+|Native type11 intermap conversion candidates|83|
+|Retain native coordinate type7 within Map1|226|
+|Retain native coordinate type7 within Map0|3|
+|Retain native same-map marker lookup|8|
+|Preserve original unmatched-marker no-op|2|
+
+Exact source record IDs preserve original XYZ, shape/frame, criteria, activation
+distance, probability and initial flags as technical observations. Coordinate
+destinations retain original XYZ and directionality. No return is inferred merely
+because a source has a counterpart nearby. The original questionable T-016 void
+and T-091 water arrivals are not repaired. Existing runtime statuses remain intact;
+this matrix does not claim322 original tests or any converted-world PASS.
+
+## Nineteen endpoint reviews
+
+The [source-context review](../inventory/transition-endpoint-reviews.json) resolves
+the19 endpoints that floor/root/roof evidence alone did not bind. Actual Goblin
+Village tower, main Tolerance temple, snowy Ethicality ruin, Erstam laboratory and
+Moonshade charnel-building endpoints remain Map0. Their detached underground or
+trial counterparts remain proposed Map1.
+
+Native atlas inspection also distinguishes two surface cases from adjacent cave
+storage: the exposed snowy turret beside the Claw candidates and the grassy
+coastal return platform beside Furnace remain Map0. The turret retention volume
+752..767 by864..879, lifts0..15, follows its exact16x16 roof/perimeter geometry,
+not the broad U40 envelope. No current Map1 candidate root occurs inside it.
+Canonical Claw identity is unconfirmed; migration would require positive footprint
+or separation evidence rather than elevation alone.
+
+The detached Furnace exchange, two Goblin Passage raised stairs and Pothos statue
+corridor receive Map1 endpoint recommendations from their original allocation
+context. They require structural inclusion in the final region recipe; an endpoint
+assignment alone does not supply a room's walls or terrain. Nineteen exact point
+reviews therefore close numeric transition classification without pretending to
+close every non-roofed allocation boundary.
+
+## Markers and native exceptions
+
+The eight working initial marker paths have one initial matching marker each.
+Four Sunrise sources/markers share Map0; four northern-tower sources/markers share
+the currently proposed Map1. Retain native runtime lookup, quality/frame/range and
+selection order. Initial positions are evidence, not fixed replacement targets.
+The tower eligibility gate can change its whole allocation's owner; source and
+marker must be rebuilt together. No initial cross-map marker wrapper is needed.
+Later dynamic marker domains remain part of the original script dependency audit.
+
+T-022/T-188 preserve their original unmatched lookup/no-transfer behavior in the
+observed baseline. Do not reinterpret ignored coordinate payload as a destination
+or create a marker to make the path succeed.
+
+All seven reviewed Silver Seed stair auto-reset workarounds remain type7 on Map1:
+T-312/313/314/315/316/321/322. Their existing type7-specific native workaround
+continues to apply at the retained coordinates, without another engine feature.
+All34 earlier off-envelope recommendations and their safety/design flags are
+retained in this matrix, including conditional aboveground/lift reviews.
+
+## Type11 and dependency gate
+
+Native type11 already handles coordinate intermap travel and eligible-party
+semantics. Convert only when approved endpoint maps differ. Change the native
+kind and destination-map low byte, retaining destination superchunk/local XYZ,
+source shape/frame and activation fields. Existing coordinate landing-area audit
+found zero overlaps with original teleports; new continuous-cut portals have their
+own arrival/loop validation requirements.
+
+The low byte of native type11 data1 is a map number, whereas ordinary type7 uses
+quality255 for coordinate mode. `Teleport_egg` initializes script-visible quality
+for type7 but not type11, and its quality setter writes that low byte. Thus native
+conversion does not preserve a script-visible quality255 property automatically.
+Audit quality-sensitive queries/mutations of these83 sources before calling the
+dependency matrix complete. Preserve original gameplay consumers with a narrowly
+scoped correction if one is demonstrated; do not add redundant teleport machinery
+or globally reinterpret quality/array contracts. No engine enhancement is filed
+merely from this potential consumer set.
+
+Final region/root inclusion, quality-sensitive consumers, remaining authored/caller
+movement bindings, NPC/schedule/save behavior and consolidated owner acceptance
+remain required. WP4 conversion and ocean/sailing work have not started.
+
+
+The [partial consumer review](../inventory/teleport-quality-consumer-reviews.json)
+records source evidence separately from discovery:0A0's downstream effect requires
+frame6, whereas converted sources retain frame5;0D1's candidate query removes
+results without a quality test. The latter still needs a map-domain review.
+These two findings do not close indirect/wildcard quality consumers or the full
+45-function literal-shape candidate set. Native avatar/party-near activation is
+shared by type7/type11 (exact lift and area), verified directly in `objs/egg.cc`.
