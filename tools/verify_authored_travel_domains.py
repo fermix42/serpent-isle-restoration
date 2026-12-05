@@ -1,6 +1,6 @@
-"""Verify the curated 7E0 table against original immediate array assignments.
+"""Verify curated authored tables against original immediate array assignments.
 
-Other authored domains remain explicit manual source reviews. No original
+Non-immediate authored domains remain explicit manual source reviews. No original
 instructions, resource payloads or dialogue are emitted.
 """
 import argparse
@@ -24,8 +24,9 @@ def main():
     descriptors = {int(c,16):(None if n=='nullptr' else n[1:-1],int(s))
                    for n,s,c in re.findall(pattern,text)}
     payload = args.usecode.read_bytes()
+    functions = {fid:ops for fid,_,_,_,ops in read_functions(payload,descriptors)}
     found = []
-    for fid,_,_,_,ops in read_functions(payload,descriptors):
+    for fid,ops in functions.items():
         if fid != 0x7E0:
             continue
         for i,(offset,opcode,data) in enumerate(ops):
@@ -39,12 +40,39 @@ def main():
     policy = json.loads((root/'inventory/computed-authored-destination-domains.json').read_text())
     domain = next(d for d in policy['domains'] if d['site']=='7E0:2EA')
     expected = [{k:r[k] for k in ('xyz','source_assignment_offset')} for r in domain['destinations']]
-    result = {'schema_version':1,'scope':'7E0 immediate XYZ assignments to local5 only; not branch feasibility or final map binding',
+    domains = {d['site']:d for d in policy['domains']}
+    def arrays_for(fid, local):
+        arrays = []
+        ops = functions[fid]
+        for i,(_,op,data) in enumerate(ops):
+            if op != 0x1E or i+1 >= len(ops):
+                continue
+            count = struct.unpack('<H',data)[0]
+            following = ops[i+1]
+            if count <= 0 or i < count or following[1] != 0x12 or struct.unpack('<H',following[2])[0] != local:
+                continue
+            previous = ops[i-count:i]
+            if all(op == 0x1F for _,op,_ in previous):
+                arrays.append(list(reversed([struct.unpack('<h',arg)[0] for _,_,arg in previous])))
+        return arrays
+    verified = []
+    singles = {'732:015':0,'8CD:01D':0,'8CE:01F':0,
+               '9B5:057':2,'9B5:08A':3,'9B5:127':6,'9B5:14A':7}
+    for site,local in singles.items():
+        actual = arrays_for(int(site.split(':')[0],16),local)
+        wanted = [d['xyz'] for d in domains[site]['destinations']]
+        verified.append({'site':site,'pass':actual==wanted,'assignments':len(actual)})
+    xs,ys = arrays_for(0x7DC,5),arrays_for(0x7DC,6)
+    staging = [[x,y,0] for x,y in zip(xs[0],ys[0])] if len(xs)==len(ys)==1 else []
+    verified.append({'site':'7DC:10A','pass':len(staging)==8 and staging==[d['xyz'] for d in domains['7DC:10A']['destinations']],
+                     'assignments':len(staging)})
+    result = {'schema_version':1,'scope':'7E0 local5 table plus eight additional immediate-array domains; not branch/index feasibility or final map binding',
               'source_sha256':hashlib.sha256(payload).hexdigest(),
               'domain_policy_semantic_sha256':hashlib.sha256(json.dumps(policy,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
               'expected_assignments':len(expected),'observed_assignments':len(found),
-              'pass':found==expected and len(found)==19,
-              'other_domains':'MANUAL_SOURCE_REVIEW; NOT_VERIFIED_BY_THIS_TOOL'}
+              'additional_immediate_domains':verified,
+              'pass':found==expected and len(found)==19 and all(r['pass'] for r in verified),
+              'other_domains':'625/8BF/8FA/7DF remain manual source reviews; immediate arrays do not prove branch or index feasibility'}
     args.output.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result))
     return 0 if result['pass'] else 1

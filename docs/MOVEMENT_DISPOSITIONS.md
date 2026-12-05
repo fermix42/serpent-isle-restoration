@@ -189,3 +189,33 @@ Exact native-atlas surface-anchor review now binds77E:130 at2067,1338,0 to propo
 Map0 beside Erstam's laboratory. This point review does not define a shore/building
 polygon. The literal inventory now has156 provisional numeric bindings and two
 remaining unresolved sites; historical checkpoint counts in the ledger are retained.
+
+
+## Additional immediate authored computed domains
+
+The reviewed computed inventory now contains13 domains and44 authored points:
+20 proposedMap0,19Map1 and five unresolved. Eight newly reviewed sites add15
+points, verified against the original immediate assignments by the expanded
+[source verifier](../tools/verify_authored_travel_domains.py). The report retains
+its original7E0 filename while explicitly identifying the additional coverage.
+
+| Sites | Source domain | Proposed maps / remaining behavior |
+| --- | --- | --- |
+|732:015|Fixed local0:293,951,0|Map1; preserve party travel and effects.|
+|8CD:01D|Event3 local0:2298,1375,1|Map1; later event2 live-position work is a different branch and cannot supply this earlier destination.|
+|8CE:01F|Fixed local0:2584,1359,1|Map1; preserve NPC217 schedule/scene sequencing.|
+|9B5:057/08A|Fixed locals2/3:2353,400,0 and2347,382,0|BothMap1; the same arrays install Wait schedules before NPC128/127 moves. Map metadata must cover both operations.|
+|9B5:127/14A|Fixed locals6/7:2476,110,0 and2463,115,0|BothMap1; retain original guards, NPC262/263 identities and surrounding scene creation.|
+|7DC:10A|Eight parallel authored X/Y staging slots, Z0|AllMap0. Preserve per-party index order, removal, per-slot script direction and delayed scene work.|
+
+7DC's eight slots are enumerated, not replaced with their bounding rectangle or
+one shared point. The source index starts1 and increments for each party actor.
+Behavior beyond the authored eight-element domain is not certified or repaired;
+retain native array/index semantics and establish the supported party-size
+contract before calling the whole scene closed.
+
+The13 explicit domains plus four84E consumers provide domain records for17 of the
+47 computed authored/caller sites originally needing bindings. Thirty still lack
+such expanded records; several covered domains intentionally retain offset,
+saved-return, unresolved-point or downstream caller/schedule requirements. These
+coverage counts are not17 fully closed travel paths.

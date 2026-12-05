@@ -2,14 +2,14 @@
   "schema_version": 1,
   "scope": "Proposed bindings of reviewed authored computed subdomains; coverage limits apply per domain",
   "transition_matrix_semantic_sha256": "8bbc89f500e9e1d3896cc12eb7e3d64ade9a15cfc4dda6fdf1a826b50a58208b",
-  "domain_policy_semantic_sha256": "6205e7ebfd0cc7013531d7ddf5e908fb15ed9f1543b3b1017437a9019b8450fd",
+  "domain_policy_semantic_sha256": "80b9f5eb20c3b337d38e8ff358c4d335dfda6a66ce43e22bb8569d2c42581b2c",
   "counts": {
-    "domains": 5,
-    "points": 29,
+    "domains": 13,
+    "points": 44,
     "proposed_maps": {
-      "0": 12,
+      "0": 20,
       "None": 5,
-      "1": 12
+      "1": 19
     }
   },
   "domains": [
@@ -518,6 +518,294 @@
             3000,
             714,
             1
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "732:015",
+      "domain": "SINGLE_AUTHORED_LOCAL_ARRAY",
+      "coverage": "Local0 is assigned293,951,0 at0000..000C before the party move; no live capture supplies its destination.",
+      "destinations": [
+        {
+          "label": "authored_destination",
+          "xyz": [
+            293,
+            951,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-104-399"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "8CD:01D",
+      "domain": "SINGLE_AUTHORED_LOCAL_ARRAY",
+      "coverage": "Event3 assigns local0 at0008..0014 and moves NPC163. Later event2 item-position work does not feed this earlier move.",
+      "destinations": [
+        {
+          "label": "authored_destination",
+          "xyz": [
+            2298,
+            1375,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-8FC-552"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "8CE:01F",
+      "domain": "SINGLE_AUTHORED_LOCAL_ARRAY",
+      "coverage": "Local0 assigned at000A..0016, followed by NPC217 move and delayed scene work.",
+      "destinations": [
+        {
+          "label": "authored_destination",
+          "xyz": [
+            2584,
+            1359,
+            1
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-A12-54B"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "9B5:057",
+      "domain": "SINGLE_AUTHORED_LOCAL_ARRAY",
+      "coverage": "Local2 assigned at0028..0034. Same destination supplies a Wait schedule before NPC128 relocation; keep schedule metadata and destination map together.",
+      "destinations": [
+        {
+          "label": "authored_destination",
+          "xyz": [
+            2353,
+            400,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-901-171"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "9B5:08A",
+      "domain": "SINGLE_AUTHORED_LOCAL_ARRAY",
+      "coverage": "Local3 assigned at005B..0067. Same destination supplies a Wait schedule before NPC127 relocation; keep schedule metadata and destination map together.",
+      "destinations": [
+        {
+          "label": "authored_destination",
+          "xyz": [
+            2347,
+            382,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-901-171"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "9B5:127",
+      "domain": "SINGLE_AUTHORED_LOCAL_ARRAY",
+      "coverage": "Local6 assigned at0108..0114 and moves NPC262. Original branch guards remain; northern aboveground eligibility gates apply if encountered.",
+      "destinations": [
+        {
+          "label": "authored_destination",
+          "xyz": [
+            2476,
+            110,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-990-060"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "9B5:14A",
+      "domain": "SINGLE_AUTHORED_LOCAL_ARRAY",
+      "coverage": "Local7 assigned at012B..0137 and moves NPC263. Original branch guards remain; northern aboveground eligibility gates apply if encountered.",
+      "destinations": [
+        {
+          "label": "authored_destination",
+          "xyz": [
+            2463,
+            115,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-990-060"
+            ]
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "7DC:10A",
+      "domain": "INDEXED_AUTHORED_PARTY_STAGING",
+      "coverage": "Parallel eight-element X/Y arrays assigned at007A..00B3, selected by local9 starting1 and incremented per party actor; Z0. These eight authored slots do not certify party sizes/out-of-range reads. Preserve party removal, per-slot scene direction and delayed work.",
+      "destinations": [
+        {
+          "label": "party_slot_1",
+          "xyz": [
+            2319,
+            1818,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "party_slot_2",
+          "xyz": [
+            2322,
+            1812,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "party_slot_3",
+          "xyz": [
+            2328,
+            1812,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "party_slot_4",
+          "xyz": [
+            2325,
+            1818,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "party_slot_5",
+          "xyz": [
+            2325,
+            1812,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "party_slot_6",
+          "xyz": [
+            2328,
+            1818,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "party_slot_7",
+          "xyz": [
+            2331,
+            1812,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "party_slot_8",
+          "xyz": [
+            2331,
+            1818,
+            0
           ],
           "proposed_binding": {
             "map": 0,

@@ -1,10 +1,52 @@
 {
   "schema_version": 1,
-  "scope": "7E0 immediate XYZ assignments to local5 only; not branch feasibility or final map binding",
+  "scope": "7E0 local5 table plus eight additional immediate-array domains; not branch/index feasibility or final map binding",
   "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
-  "domain_policy_semantic_sha256": "6205e7ebfd0cc7013531d7ddf5e908fb15ed9f1543b3b1017437a9019b8450fd",
+  "domain_policy_semantic_sha256": "80b9f5eb20c3b337d38e8ff358c4d335dfda6a66ce43e22bb8569d2c42581b2c",
   "expected_assignments": 19,
   "observed_assignments": 19,
+  "additional_immediate_domains": [
+    {
+      "site": "732:015",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "8CD:01D",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "8CE:01F",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "9B5:057",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "9B5:08A",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "9B5:127",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "9B5:14A",
+      "pass": true,
+      "assignments": 1
+    },
+    {
+      "site": "7DC:10A",
+      "pass": true,
+      "assignments": 8
+    }
+  ],
   "pass": true,
-  "other_domains": "MANUAL_SOURCE_REVIEW; NOT_VERIFIED_BY_THIS_TOOL"
+  "other_domains": "625/8BF/8FA/7DF remain manual source reviews; immediate arrays do not prove branch or index feasibility"
 }

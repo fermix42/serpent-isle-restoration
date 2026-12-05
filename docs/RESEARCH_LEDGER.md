@@ -362,3 +362,16 @@ points unresolved (156provisional bindings). All322 teleport rows and their coun
 are unchanged; dependent policy hashes were refreshed after verifying row equality.
 95 structural checks pass. Final ownership/eligibility, caller/control and runtime
 semantics remain open; no game implementation or normal resource/config/save edits.
+
+
+## Additional computed authored arrays
+
+Eight additional computed sites now have explicit authored domains:732,8CD,8CE,
+four9B5 moves and7DC's eight paired party-staging slots. The expanded source
+verifier reproduces all15 added points from original immediate assignments.
+The computed inventory totals13domains/44points (20Map0,19Map1,5unresolved).
+9B5's shared Wait-schedule/movement arrays require the same selected map through
+both operations;7DC retains per-slot ordering and an explicit party/index-domain
+gate. Together with four84E consumers,17 of the original47 computed authored/caller
+sites now have expanded domain records, not completed full-path certification.
+96 structural checks pass. No engine/game implementation or normal save/config edits.
