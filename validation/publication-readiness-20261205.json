@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-05",
+  "decision": "READY after focused review; no restricted committed payload or surface content identified",
+  "policy": "Public original engineering and technical findings; restricted resources/private evidence/credentials/personal information remain local",
+  "history_and_surfaces": {
+    "commits": [
+      "a1c584d21825b2377d766233aa26090819cfd31a\tVerify remaining forest detour source placements",
+      "93950ba2168a808b4213c4a972203cebdc9b13da\tCorrect baseline structural validation report",
+      "af6907bb7b7879e26a331cbdbdda7830f470eb5f\tEstablish restoration research and engineering baseline"
+    ],
+    "unique_blobs": 40,
+    "branches": [
+      "codex/restoration-baseline"
+    ],
+    "tags": 0,
+    "issues": 10,
+    "comments": 3,
+    "pulls": 0,
+    "releases": 0,
+    "workflows": 0,
+    "workflow_runs": 0,
+    "artifacts": 0,
+    "deployments": 0,
+    "wiki_enabled": false,
+    "discussions": 0,
+    "projects": "ProjectsV2 not readable with existing token (no read:project scope); no Projects board was created during repository setup. No project-board changes are authorized or being published."
+  },
+  "engine": {
+    "candidate": "bb74cbd4fb691b22a7e354737d425f8930b40429",
+    "public_parent_verified": true,
+    "newly_pushed_history": [
+      "bb74cbd4fb691b22a7e354737d425f8930b40429"
+    ],
+    "changed_paths": [
+      "cli_driver.cc",
+      "cli_world.cc",
+      "docs/cli_teleport_validation.md",
+      "docs/test_cli.md",
+      "docs/test_cli_protocol.md",
+      "tools/test_cli/driver.py",
+      "tools/test_cli/teleport_checks.py"
+    ]
+  },
+  "automated_flags": [],
+  "manual_review": {
+    "curated_json_field_selection": "Reviewed; coordinates, IDs, semantic summaries and hashes only; no raw resources or complete NPC/schedule/terrain/usecode extracts.",
+    "docs_code_history": "Reviewed all reachable file versions and seven candidate paths; GPL/license notices retained; initial empty report fixed transparently in history.",
+    "issues_comments": "Reviewed ten issues and three comments; technical progress only. Earlier confidentiality instructions superseded, not deleted.",
+    "associated_engine_history": "Only approved candidate is new relative to verified public parent80175c4. Existing accepted upstream history is not re-published as new candidate content."
+  },
+  "limitations": [
+    "Existing token lacks read:project for external ProjectsV2 boards; none was created by this project setup and no board publication/change is included."
+  ],
+  "gates_remaining": [
+    "No release/tag/default-branch merge or campaign acceptance implied",
+    "No game implementation changes authorized by this publication operation"
+  ]
+}

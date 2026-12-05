@@ -6,32 +6,32 @@
     "0": {
       "number": 1,
       "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/1",
-      "title": "M0 — Research baseline"
+      "title": "M0 \u2014 Research baseline"
     },
     "1": {
       "number": 2,
       "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/2",
-      "title": "M1 — Classified geography and spatial design"
+      "title": "M1 \u2014 Classified geography and spatial design"
     },
     "2": {
       "number": 3,
       "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/3",
-      "title": "M2 — Reproducible separated-world candidate"
+      "title": "M2 \u2014 Reproducible separated-world candidate"
     },
     "3": {
       "number": 4,
       "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/4",
-      "title": "M3 — Original campaign fidelity"
+      "title": "M3 \u2014 Original campaign fidelity"
     },
     "4": {
       "number": 5,
       "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/5",
-      "title": "M4 — Ocean and coastline restoration"
+      "title": "M4 \u2014 Ocean and coastline restoration"
     },
     "5": {
       "number": 6,
       "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/6",
-      "title": "M5 — Sailing acceptance"
+      "title": "M5 \u2014 Sailing acceptance"
     }
   },
   "issues": {
@@ -51,9 +51,9 @@
   "engine_issue": {
     "number": 10,
     "url": "https://github.com/fermix42/serpent-isle-restoration/issues/10",
-    "visibility": "private",
+    "visibility": "public after audited visibility change",
     "public_issue": null,
-    "public_push": "pending explicit disclosure approval"
+    "public_push": "authorized; publication in progress"
   },
   "snapshot": "After corrected baseline remote verification and resumed WP2 forest-source checks.",
   "work_packages": {
@@ -124,7 +124,7 @@
     "base_commit": "80175c4b3917b0bcbc7ab3602d9bb254aecacbb0",
     "branch": "codex/si-restoration-cli",
     "candidate_commit": "bb74cbd4fb691b22a7e354737d425f8930b40429",
-    "remote_push": "BLOCKED_PENDING_PUBLIC_DISCLOSURE_APPROVAL",
+    "remote_push": "AUTHORIZED_AFTER_FOCUSED_AUDIT",
     "tracker": "https://github.com/fermix42/serpent-isle-restoration/issues/10"
   },
   "baseline_commit": "93950ba2168a808b4213c4a972203cebdc9b13da",
@@ -137,5 +137,20 @@
     "work_package": "WP2",
     "result": "Two additional forest sources PASS; all initial travel placements covered",
     "evidence": "validation/forest-additional-20261205.json"
+  },
+  "publication_policy": {
+    "project": "public open-source community project",
+    "routine_public_engineering": "authorized without repeated approval",
+    "cross_references": "authorized with DWD Exult",
+    "restricted_local": [
+      "original copyrighted assets",
+      "complete extracted proprietary resources",
+      "original usecode distributions",
+      "private saves",
+      "raw research fixtures",
+      "credentials",
+      "personal information"
+    ],
+    "authorization_date": "2026-12-05"
   }
 }

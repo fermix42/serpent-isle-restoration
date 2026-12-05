@@ -64,12 +64,11 @@ had flawed exception accounting; it is retained as FAIL. The corrected fresh
 ## Current gates
 
 WP1 formalization is complete at corrected baseline93950ba; remote report and all ten issue URLs were verified.
-WP2/WP3 continue research. WP4–WP8 implementation has not started. Public DWD
-issue/push is pending exact-disclosure approval; private tracking is unaffected.
+WP2/WP3 continue research. WP4–WP8 implementation has not started. The initial public-disclosure hold was superseded by owner authorization on2026-12-05 after focused publication audit. Routine engineering publication and cross-references are authorized.
 
 ## Engine candidate provenance
 
-Local candidate `bb74cbd4fb691b22a7e354737d425f8930b40429` records the tested working changes and validation documentation. The retained executable was built before this commit, against base80175c4 plus those working changes; its embedded revision is the older base. This is not a clean tagged release build or release certification. Public issue/push remains pending exact-disclosure approval.
+Local candidate `bb74cbd4fb691b22a7e354737d425f8930b40429` records the tested working changes and validation documentation. The retained executable was built before this commit, against base80175c4 plus those working changes; its embedded revision is the older base. This is not a clean tagged release build or release certification. The initial disclosure hold is superseded by owner authorization on2026-12-05; publication follows focused review.
 
 ## Baseline report correction
 

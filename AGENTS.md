@@ -5,7 +5,14 @@ The master issue and tracking/project.json identify work packages and current ga
 Preserve immutable original assets, installed mods, personal saves/configs and all
 existing experiments. Keep proprietary resources, complete extracted records,
 disassembly, private fixtures/logs and credentials out of Git, even while private.
-Publish curated facts, original tools and reproducible procedures only.
+Serpent Isle Restoration is a public open-source community project. Public
+content includes original source/tooling, technical findings, geographic
+inventories, architectural decisions, engineering docs, test summaries, issues,
+commits and progress reports. DWD Exult cross-references are explicitly authorized.
+Routine public engineering consistent with this policy requires no repeated
+owner approval. Keep copyrighted original assets, complete extracted proprietary
+resources, original usecode distributions, private saves/raw research fixtures,
+credentials and personal information private/local.
 
 Use the ordinary DWD Exult executable and integrated disposable CLI. Teleportation
 is authorized entrance setup; a teleport command is not a traversal PASS. Verify
@@ -14,12 +21,14 @@ do not fabricate progress or force flags. No desktop automation for routine test
 
 No map conversion until inventory cuts/map ownership and identity/save policy are
 reviewed. Keep engine work in DWD Exult. Do not create a second engine build.
-No unrelated changes, public visibility changes, public disclosure, release tags,
-default-branch merges, releases or owner acceptance without explicit authorization.
-The public DWD issue/push is currently blocked by automatic approval review;
-keep that candidate local until the owner approves the exact disclosure.
+No unrelated changes, release tags, release/default-branch merges or final
+acceptance without the applicable existing owner authorization. The owner approved
+public visibility and publication of engine candidate
+bb74cbd4fb691b22a7e354737d425f8930b40429 after focused content/history review on
+2026-12-05; the earlier disclosure hold is superseded. Routine engineering
+publication is distinct from release publication and gameplay acceptance.
 
 For meaningful completed work: update inventory/docs, validate, scoped issue-linked
-commit, push authorized private development branch, update issue and master status.
+commit, push the development branch, update issue and master status.
 Keep research, implementation, automated/practical validation and owner acceptance
 separate. Do not close a package solely because code exists.

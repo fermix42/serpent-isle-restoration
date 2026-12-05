@@ -19,7 +19,21 @@ Original project code is GPL-2.0-or-later; see LICENSE. Exult remains credited i
 DWD Exult with its original history/notices untouched. No upstream or game asset
 rights are granted by this repository. Keep derived engine changes in DWD Exult.
 
-The repository is private. No change to visibility, public release, final tags,
-public default-branch merge or restricted-data publication is implied. Automatic
-approval review rejected the proposed public engine issue/body; the exact engine
-commit and body must receive owner disclosure approval before public issue/push.
+## Permanent publication policy — owner authorization2026-12-05
+
+Serpent Isle Restoration is a public open-source community project. Original
+source code, tooling, technical findings, geographic inventories, architectural
+decisions, engineering documentation, test summaries, issues, commits and progress
+reports are public. Cross-references with DWD Exult are explicitly authorized.
+Routine public engineering within this policy requires no repeated owner approval.
+
+Copyrighted original game assets, complete extracted proprietary resources,
+original usecode distributions, private saves, raw research fixtures, credentials
+and personal information remain private/local. Review actual payloads rather than
+assuming a technical finding or project cross-reference is confidential.
+
+The owner approved changing the existing repository to public after a focused
+readiness audit, and approved engine candidatebb74cbd4fb691b22a7e354737d425f8930b40429
+and the prepared DWD issue. Preserve repository, issue numbering and research
+history. The earlier exact-disclosure hold is historical and superseded. Existing
+release/tag/default-branch merge and final gameplay acceptance gates still apply.

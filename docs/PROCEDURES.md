@@ -31,4 +31,4 @@ dependencies; run full gameplay only when it answers a concrete remaining questi
 Update affected inventory/docs; run applicable checks; commit a meaningful scope
 referencing its issue; push only the authorized development branch; update work
 package and master if readiness changes. Preserve exact commit/evidence links.
-Keep public engine disclosure gated separately from private research progress.
+Publish routine engineering progress and DWD cross-references under the standing policy. Keep restricted evidence local; release and owner-acceptance gates remain separate.

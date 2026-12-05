@@ -11,7 +11,8 @@
 |ADR007|Accepted scope sequence|Original campaign fidelity before sailing|Ocean and shipping do not excuse regressions or sequence breaks|
 |ADR008|Open design|Keep observed marker no-ops unless deliberately repaired|Do not infer an active destination from ignored coordinate payload|
 |ADR009|Confirmed local classification|Kosric memorial belongs to northern observed route, not an open cache branch|Local southern barrier proven; whole crypt network outline remains open|
-|ADR010|Publication gate|Public DWD issue/push rejected by automatic approval review|Prepare exact local commit/body; owner approval required for public disclosure|
+|ADR010|Superseded2026-12-05|Earlier public issue hold preserved as history|Owner explicitly authorized public project, candidate and cross-references after audit; see ADR011|
+|ADR011|Standing owner policy|Public open-source engineering and routine cross-references authorized without repeated approval|Keep original assets/complete proprietary extracts/usecode/private fixtures/credentials/personal information local; release and acceptance gates remain|
 
 Potential data/usecode work: explicit destination map, branch-aware local/remote
 searches and markers, NPC/schedule ownership, quest staging and return pairs.

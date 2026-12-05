@@ -9,12 +9,11 @@ usecode/NPC migration, ocean restoration or sailing implementation exists yet.**
 The existing engine-only CLI enhancement is recorded separately.
 
 - [Master tracker](https://github.com/fermix42/serpent-isle-restoration/issues/1) — current activities, dependencies and readiness.
-- Development branch: `codex/restoration-baseline` in this private repository.
+- Development branch: `codex/restoration-baseline` in this public community repository.
 - [Engineering plan](docs/ENGINEERING_PLAN.md), [baseline](docs/BASELINE.md),
   [decisions](docs/DECISIONS.md), [research ledger](docs/RESEARCH_LEDGER.md),
   [validation plan](docs/VALIDATION.md), [progress snapshot](tracking/project.json).
-- [Engine dependency tracker](https://github.com/fermix42/serpent-isle-restoration/issues/10) (private): local DWD
-  candidate; public issue/push requires exact-disclosure approval.
+- [Engine dependency tracker](https://github.com/fermix42/serpent-isle-restoration/issues/10) records the audited DWD engine enhancement and its public issue/branch.
 
 ## Current research
 
@@ -43,7 +42,7 @@ No game files are needed for structural validation. Native investigation require
 owner-supplied original assets, the existing DWD unified CLI and fresh disposable
 checkpoints; see [procedures](docs/PROCEDURES.md). Raw evidence is retained locally,
 indexed by hashes in [the manifest](research/evidence-manifest.json), and is not
-uploaded. [Publication boundaries](docs/PROVENANCE.md) apply even while private.
+uploaded. [Publication boundaries](docs/PROVENANCE.md) separate public engineering from restricted local evidence.
 
 ## Work packages
 
