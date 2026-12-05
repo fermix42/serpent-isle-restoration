@@ -57,7 +57,9 @@ def main():
         return arrays
     verified = []
     singles = {'732:015':0,'8CD:01D':0,'8CE:01F':0,
-               '9B5:057':2,'9B5:08A':3,'9B5:127':6,'9B5:14A':7}
+               '9B5:057':2,'9B5:08A':3,'9B5:127':6,'9B5:14A':7,
+               '109:14F':2,'207:159':6,'60A:09D':0,'60C:20B':16,'6D7:0FF':4,
+               '6D9:153':3,'6DC:309':0,'6DB:1A9':3,'887:11B':5,'92A:171':1}
     for site,local in singles.items():
         actual = arrays_for(int(site.split(':')[0],16),local)
         wanted = [d['xyz'] for d in domains[site]['destinations']]
@@ -66,7 +68,7 @@ def main():
     staging = [[x,y,0] for x,y in zip(xs[0],ys[0])] if len(xs)==len(ys)==1 else []
     verified.append({'site':'7DC:10A','pass':len(staging)==8 and staging==[d['xyz'] for d in domains['7DC:10A']['destinations']],
                      'assignments':len(staging)})
-    result = {'schema_version':1,'scope':'7E0 local5 table plus eight additional immediate-array domains; not branch/index feasibility or final map binding',
+    result = {'schema_version':1,'scope':'7E0 local5 table plus eighteen additional immediate-array domains; not branch/index feasibility or final map binding',
               'source_sha256':hashlib.sha256(payload).hexdigest(),
               'domain_policy_semantic_sha256':hashlib.sha256(json.dumps(policy,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
               'expected_assignments':len(expected),'observed_assignments':len(found),

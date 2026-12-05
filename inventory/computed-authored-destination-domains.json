@@ -464,6 +464,400 @@
           ]
         }
       ]
+    },
+    {
+      "site": "109:14F",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "Fixed authored local2 assigned0050/0053; preserve NPC215 move and surrounding branch effects.",
+      "destinations": [
+        {
+          "label": "assignment_050",
+          "xyz": [
+            2397,
+            1143,
+            0
+          ],
+          "source_assignment_offset": "050"
+        }
+      ]
+    },
+    {
+      "site": "207:159",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "Fixed authored local6 assigned014D/0150; preserve NPC37 polymorph, move and surrounding scene work.",
+      "destinations": [
+        {
+          "label": "assignment_14D",
+          "xyz": [
+            893,
+            2394,
+            0
+          ],
+          "source_assignment_offset": "14D"
+        }
+      ]
+    },
+    {
+      "site": "60A:09D",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "Local0 is initialized before event branches; event11 uses it for party relocation. Do not use later party/object positions to select destination map.",
+      "destinations": [
+        {
+          "label": "assignment_009",
+          "xyz": [
+            1703,
+            3013,
+            0
+          ],
+          "source_assignment_offset": "009"
+        }
+      ]
+    },
+    {
+      "site": "60C:20B",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "Loop assigns fixed local16 at01FF/0202 before moving each selected object. Query identity/map and mutation effects remain separate.",
+      "destinations": [
+        {
+          "label": "assignment_1FF",
+          "xyz": [
+            2727,
+            2799,
+            0
+          ],
+          "source_assignment_offset": "1FF"
+        }
+      ]
+    },
+    {
+      "site": "6D7:0FF",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "Fixed local4 assigned00F3/00F6; preserve selected branch and party travel effects.",
+      "destinations": [
+        {
+          "label": "assignment_0F3",
+          "xyz": [
+            2598,
+            26,
+            0
+          ],
+          "source_assignment_offset": "0F3"
+        }
+      ]
+    },
+    {
+      "site": "6D9:153",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "Only quality3 arm assigns97,1604,0 at013D/0140 before this move. Quality4 live-capture move018D is separate.",
+      "destinations": [
+        {
+          "label": "assignment_13D",
+          "xyz": [
+            97,
+            1604,
+            0
+          ],
+          "source_assignment_offset": "13D"
+        }
+      ]
+    },
+    {
+      "site": "6DC:309",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "Immediate local0 overwrite at02FD/0300 dominates this move. Other live-position assignments in the function do not feed this branch destination.",
+      "destinations": [
+        {
+          "label": "assignment_2FD",
+          "xyz": [
+            2295,
+            611,
+            1
+          ],
+          "source_assignment_offset": "2FD"
+        }
+      ]
+    },
+    {
+      "site": "6DB:1A9",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "All ten immediate local3 XYZ assignments in original order. Preserve selector/quality mutation and unmatched/default behavior; assignment discovery alone does not prove branch feasibility.",
+      "destinations": [
+        {
+          "label": "assignment_095",
+          "xyz": [
+            39,
+            993,
+            0
+          ],
+          "source_assignment_offset": "095"
+        },
+        {
+          "label": "assignment_0AE",
+          "xyz": [
+            55,
+            945,
+            0
+          ],
+          "source_assignment_offset": "0AE"
+        },
+        {
+          "label": "assignment_0C7",
+          "xyz": [
+            55,
+            798,
+            0
+          ],
+          "source_assignment_offset": "0C7"
+        },
+        {
+          "label": "assignment_0E0",
+          "xyz": [
+            103,
+            734,
+            0
+          ],
+          "source_assignment_offset": "0E0"
+        },
+        {
+          "label": "assignment_0F9",
+          "xyz": [
+            168,
+            733,
+            0
+          ],
+          "source_assignment_offset": "0F9"
+        },
+        {
+          "label": "assignment_11E",
+          "xyz": [
+            935,
+            198,
+            0
+          ],
+          "source_assignment_offset": "11E"
+        },
+        {
+          "label": "assignment_137",
+          "xyz": [
+            966,
+            278,
+            0
+          ],
+          "source_assignment_offset": "137"
+        },
+        {
+          "label": "assignment_15C",
+          "xyz": [
+            935,
+            198,
+            0
+          ],
+          "source_assignment_offset": "15C"
+        },
+        {
+          "label": "assignment_175",
+          "xyz": [
+            838,
+            246,
+            0
+          ],
+          "source_assignment_offset": "175"
+        },
+        {
+          "label": "assignment_18E",
+          "xyz": [
+            863,
+            294,
+            0
+          ],
+          "source_assignment_offset": "18E"
+        }
+      ]
+    },
+    {
+      "site": "887:11B",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "All five immediate local5 XYZ assignments, including repeated same-coordinate branches. Preserve object/frame/classifier selection and default initialization.",
+      "destinations": [
+        {
+          "label": "assignment_064",
+          "xyz": [
+            2335,
+            2977,
+            0
+          ],
+          "source_assignment_offset": "064"
+        },
+        {
+          "label": "assignment_0B2",
+          "xyz": [
+            2349,
+            2929,
+            0
+          ],
+          "source_assignment_offset": "0B2"
+        },
+        {
+          "label": "assignment_0C4",
+          "xyz": [
+            2381,
+            3009,
+            0
+          ],
+          "source_assignment_offset": "0C4"
+        },
+        {
+          "label": "assignment_0E5",
+          "xyz": [
+            2335,
+            2977,
+            0
+          ],
+          "source_assignment_offset": "0E5"
+        },
+        {
+          "label": "assignment_102",
+          "xyz": [
+            2335,
+            2977,
+            0
+          ],
+          "source_assignment_offset": "102"
+        }
+      ]
+    },
+    {
+      "site": "92A:171",
+      "domain": "REVIEWED_IMMEDIATE_AUTHORED_LOCAL_ASSIGNMENTS",
+      "coverage": "All fourteen immediate local1 XYZ assignments. Preserve quality dispatch, unmatched/default local value and original party/effect sequencing.",
+      "destinations": [
+        {
+          "label": "assignment_013",
+          "xyz": [
+            123,
+            1723,
+            0
+          ],
+          "source_assignment_offset": "013"
+        },
+        {
+          "label": "assignment_02C",
+          "xyz": [
+            135,
+            1723,
+            0
+          ],
+          "source_assignment_offset": "02C"
+        },
+        {
+          "label": "assignment_045",
+          "xyz": [
+            147,
+            1723,
+            0
+          ],
+          "source_assignment_offset": "045"
+        },
+        {
+          "label": "assignment_05E",
+          "xyz": [
+            123,
+            1748,
+            0
+          ],
+          "source_assignment_offset": "05E"
+        },
+        {
+          "label": "assignment_077",
+          "xyz": [
+            135,
+            1748,
+            0
+          ],
+          "source_assignment_offset": "077"
+        },
+        {
+          "label": "assignment_090",
+          "xyz": [
+            147,
+            1748,
+            0
+          ],
+          "source_assignment_offset": "090"
+        },
+        {
+          "label": "assignment_0A9",
+          "xyz": [
+            149,
+            1735,
+            0
+          ],
+          "source_assignment_offset": "0A9"
+        },
+        {
+          "label": "assignment_0C2",
+          "xyz": [
+            1298,
+            2208,
+            6
+          ],
+          "source_assignment_offset": "0C2"
+        },
+        {
+          "label": "assignment_0DB",
+          "xyz": [
+            1281,
+            2194,
+            6
+          ],
+          "source_assignment_offset": "0DB"
+        },
+        {
+          "label": "assignment_0F4",
+          "xyz": [
+            1284,
+            2210,
+            6
+          ],
+          "source_assignment_offset": "0F4"
+        },
+        {
+          "label": "assignment_10D",
+          "xyz": [
+            1268,
+            2231,
+            6
+          ],
+          "source_assignment_offset": "10D"
+        },
+        {
+          "label": "assignment_126",
+          "xyz": [
+            1266,
+            2247,
+            6
+          ],
+          "source_assignment_offset": "126"
+        },
+        {
+          "label": "assignment_13F",
+          "xyz": [
+            1282,
+            2247,
+            6
+          ],
+          "source_assignment_offset": "13F"
+        },
+        {
+          "label": "assignment_158",
+          "xyz": [
+            1298,
+            2247,
+            6
+          ],
+          "source_assignment_offset": "158"
+        }
+      ]
     }
   ]
 }

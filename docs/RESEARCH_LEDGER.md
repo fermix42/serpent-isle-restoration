@@ -375,3 +375,15 @@ both operations;7DC retains per-slot ordering and an explicit party/index-domain
 gate. Together with four84E consumers,17 of the original47 computed authored/caller
 sites now have expanded domain records, not completed full-path certification.
 96 structural checks pass. No engine/game implementation or normal save/config edits.
+
+
+## Further computed local-array assignments
+
+Ten additional computed sites now have36 source-reproduced immediate assignment
+records. Computed coverage totals23domains/80records (29Map0,45Map1,6unresolved).
+6D7's northern2598,26,0 point is explicitly unresolved.6D9 quality3 and6DC's immediate
+local overwrite are distinguished from nonfeeding live captures elsewhere in the
+same functions. Repeated branch assignments remain separate. Together with four
+84E consumers,27 of47 computed authored/caller sites have expanded domains;20 still
+need expansion, and covered sites retain full-path/caller/structural gates.
+97 structural checks pass. No engine/game implementation or normal save/config edits.

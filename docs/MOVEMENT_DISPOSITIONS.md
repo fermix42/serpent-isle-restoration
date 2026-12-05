@@ -219,3 +219,29 @@ The13 explicit domains plus four84E consumers provide domain records for17 of th
 such expanded records; several covered domains intentionally retain offset,
 saved-return, unresolved-point or downstream caller/schedule requirements. These
 coverage counts are not17 fully closed travel paths.
+
+
+## Further fixed-local and selector assignments
+
+Ten more sites have expanded domains:109:14F,207:159,60A:09D,60C:20B,6D7:0FF,
+6D9:153,6DC:309,6DB:1A9,887:11B and92A:171. The source verifier reproduces all36
+additional immediate XYZ assignments. Repeated coordinates retain distinct source
+assignment offsets; they are not deduplicated into a supposed shared branch.
+
+109/207 move to proposedMap0.60A/60C/6D9/6DC move to proposedMap1.6D7's northern
+point2598,26,0 remains unresolved.6DB's ten assignments and887's five all currently
+bindMap1;92A has sevenMap1 and sevenMap0 assignments. Source assignment discovery
+does not establish branch feasibility or repair unmatched selector/default state.
+
+6D9:153 specifically uses the quality3 authored97,1604,0 arm; quality4's live-position
+move is a separate site.6DC:309 has an immediate local0 overwrite directly before
+movement, despite other live-position work elsewhere in that function.60C:20B
+assigns a fixed point in its object loop; the query result's map/identity and other
+mutations remain separate dependencies. Keep these distinctions in WP5 rather than
+qualifying every move from the most recent position capture in the function.
+
+Current totals:23 explicit computed domains,80 assignment/base records
+(29Map0/45Map1/6unresolved). Together with four84E consumers,27 of the original47
+computed authored/caller sites have expanded records. Twenty still need expansion.
+This is coverage accounting, not27 closed travel paths; all earlier offset,
+caller, selector, saved-return and final structural gates remain applicable.
