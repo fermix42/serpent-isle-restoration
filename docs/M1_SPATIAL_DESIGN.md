@@ -5,6 +5,11 @@ rules and validation requirements; it does not discharge all263 movement sites,
 approve cuts, or authorize WP4 conversion. Final per-site ownership assignments
 must reference the exact region specification rather than review boxes.
 
+The [Monitor sector proposals](MONITOR_SECTOR_BOUNDARIES.md) now instantiate two
+entrance planes and lower-layer root recipes, with original native collar checks.
+They are concrete examples for the remaining sectors; roof/terrain closure and
+the full322-transition/205-binding reconciliation are still required.
+
 ## Spatial references
 
 Keep three different concepts explicit:

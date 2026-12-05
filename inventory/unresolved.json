@@ -52,7 +52,8 @@
     },
     {
       "id": "D05",
-      "issue": "Cache western corridor exceeds prior U03 envelope. Use observed trace; neither full model component nor visible north urn annex is a certified boundary."
+      "issue": "Cache western corridor now uses exact component seeds and a proposed low-layer root closure with a four-row east entrance plane; native collar traversal observed. Roof/native metadata/terrain closure and owner behavior contract remain pending.",
+      "source": "docs/MONITOR_SECTOR_BOUNDARIES.md"
     },
     {
       "id": "D06",

@@ -1,5 +1,5 @@
 """Validate curated research contracts without requiring original game assets."""
-import ast,json,pathlib,re,sys
+import ast,hashlib,json,pathlib,re,sys
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def read(name):return json.loads((ROOT/name).read_text(encoding='utf-8'))
@@ -54,7 +54,7 @@ def main():
   proposal=read('inventory/residual-ownership-proposal.json');rows=proposal['components']
   groups={g['id'] for g in proposal['groups']}
   check('all197 residual ownership recommendations reconcile',len(rows)==197 and {r['id'] for r in rows}=={r['id'] for r in residual} and all(r['proposed_map'] in (0,1) and r['group'] in groups for r in rows))
-  check('ownership proposals retain approval and boundary gates',all(r['approval']=='PENDING' and r['boundary_status']=='NOT_YET_SPECIFIED' for r in rows))
+  check('ownership proposals retain approval and boundary gates',all(r['approval']=='PENDING' and r['boundary_status'] in {'NOT_YET_SPECIFIED','LOW_LAYER_SECTOR_RECIPE_SPECIFIED; ROOF_TERRAIN_NATIVE_CLOSURE_PENDING'} for r in rows))
   features={r['id']:r for r in residual}
   inert=[features[r['id']] for r in rows if r['group']=='INERT_GEOMETRY_RETAIN']
   check('retained inert geometry has no indexed authored travel or actors',len(inert)==34 and all(not r['portal_sources'] and not r['portal_arrivals'] and not r['trigger_functions'] and not r['initial_actor_count'] and not r['schedule_record_count'] and not r['script_destination_count'] for r in inert))
@@ -83,6 +83,23 @@ def main():
   check('movement rules and captured-position references exist',all(r['rule'] in rules and all(p in position_ids for p in r.get('capture_sites',[])) for r in rows))
   check('computed provenance matches audited original source hash',origins['source_sha256']==intrinsic['source_sha256'])
   check('movement dispositions reproduce from curated analysis and reviews',movement==build())
+ if (ROOT/'inventory/entrance-cut-proposals.json').exists():
+  cuts=read('inventory/entrance-cut-proposals.json');sectors=read('inventory/monitor-sector-closure-proposal.json')
+  rows=cuts['entrances'];reports=sectors['sectors']
+  check('every proposed entrance has one low-layer closure audit',{r['id'] for r in rows}=={r['entrance'] for r in reports} and len(rows)==len(reports))
+  semantic=hashlib.sha256(json.dumps(cuts,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+  check('closure audit matches current semantic cut definitions',semantic==sectors['cut_definitions_semantic_sha256'])
+  check('cut entry and exit planes are separated and reciprocal',all(r['entry']['source_x']!=r['exit']['source_x'] and r['entry']['source_map']==r['exit']['destination_map'] and r['entry']['destination_map']==r['exit']['source_map'] and r['entry']['y_inclusive']==r['exit']['y_inclusive'] for r in rows))
+  check('low-layer selection remains proposed and root hashes recorded',all(len(r['root_id_set_sha256'])==64 and r['low_root_candidates']>0 and r['closed_floor_cells']>=r['base_floor_cells'] and 'PENDING' in r['status'] for r in reports))
+  evidence=read('validation/cut-collars-20261205.json')
+  check('collar arrival counts and preservation reconcile',evidence['assertions']==sum(len(r['targets']) for r in evidence['observed_native_arrivals']) and evidence['failures']==0 and all(r['pass'] for r in evidence['observed_native_arrivals']) and evidence['protection']['unchanged'])
+  barriers=read('inventory/barrier-adjacency.json');b=barriers['barriers'];bc=barriers['counts']
+  check('typed barrier identities and counts reconcile',len(b)==len({r['root_id'] for r in b})==bc['candidates']==1065 and sum(bc['roles'].values())==len(b) and sum(r['raw_tfa_door_flag'] for r in b)==bc['flagged']==820)
+  schedule=read('validation/schedule-encoding-20261205.json');sc=schedule['counts']
+  check('all original schedule rows reconcile without reactivating unused actors',sc['rows_for_active_npcs']+sc['rows_for_unused_npcs']==sc['schedule_rows']==581 and sc['mismatching_npc_lists']==len(schedule['mismatching_npc_ids'])==0)
+  fixes=read('inventory/native-map-fixups.json')
+  check('native load and hatch fixup manifest preserves reviewed coverage',fixes['count']==len(fixes['fixups'])==13 and fixes['hatch_rule_count']==len(fixes['hatch_rules'])==8 and all(len(r['initial_egg_ids'])==1 for r in fixes['hatch_rules']))
+  check('sector barrier and native fixup records share one input fixture',sectors['source_sha256']['records']==barriers['record_fixture_sha256']==fixes['original_fixture_sha256'])
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]

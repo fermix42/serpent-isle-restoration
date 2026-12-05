@@ -1,0 +1,107 @@
+{
+  "scope": "Complete encoding/index reconciliation; no native campaign or schedule-route PASS",
+  "source_sha256": "e09a7bd9cf401d079ea273b31f8e4048946b818e3eae2c4966f0b093e5e07a8e",
+  "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
+  "counts": {
+    "schedule_rows": 581,
+    "actors_with_rows": 255,
+    "rows_for_active_npcs": 523,
+    "rows_for_unused_npcs": 58,
+    "activity_counts": {
+      "0": 28,
+      "1": 13,
+      "2": 10,
+      "3": 11,
+      "4": 4,
+      "5": 40,
+      "6": 1,
+      "7": 47,
+      "8": 2,
+      "9": 6,
+      "10": 10,
+      "11": 35,
+      "12": 38,
+      "13": 3,
+      "14": 106,
+      "15": 64,
+      "16": 42,
+      "18": 2,
+      "19": 4,
+      "20": 4,
+      "21": 11,
+      "22": 2,
+      "23": 15,
+      "25": 1,
+      "26": 39,
+      "27": 12,
+      "28": 3,
+      "29": 16,
+      "30": 12
+    },
+    "mismatching_npc_lists": 0
+  },
+  "mismatching_npc_ids": [],
+  "selected_dependency": {
+    "npc": 67,
+    "name": "Harnna",
+    "initial_xyz": [
+      875,
+      2734,
+      0
+    ],
+    "unused": false,
+    "rows": [
+      {
+        "npc": 67,
+        "hour": 9,
+        "activity": 6,
+        "xyz": [
+          886,
+          2733,
+          0
+        ],
+        "source_index": 221,
+        "source_byte_offset": 1400
+      },
+      {
+        "npc": 67,
+        "hour": 18,
+        "activity": 5,
+        "xyz": [
+          848,
+          2693,
+          0
+        ],
+        "source_index": 222,
+        "source_byte_offset": 1404
+      },
+      {
+        "npc": 67,
+        "hour": 21,
+        "activity": 14,
+        "xyz": [
+          859,
+          2697,
+          0
+        ],
+        "source_index": 223,
+        "source_byte_offset": 1408
+      },
+      {
+        "npc": 67,
+        "hour": 6,
+        "activity": 7,
+        "xyz": [
+          647,
+          2563,
+          0
+        ],
+        "source_index": 224,
+        "source_byte_offset": 1412
+      }
+    ],
+    "cave_row_component": "C-27F-9A4",
+    "cave_row_native_activity_name": "tend_shop",
+    "correction": "Earlier memorial-prayer description was unsupported; original activity7 is tend_shop. Preserve authored data and separately audit runtime script schedule replacement."
+  }
+}

@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "All263 movement sites have correction-domain rules, including105 computed domains;58 map rules/bindings specified,205 authored/caller bindings pending. Exact cuts/aboveground eligibility and broader dependency closure continue.",
+  "snapshot": "Two proposed Monitor entrance planes have32 original native collar arrivals and low-layer recipes for1126 roots/17 descendants; roof/terrain closure remains pending. All263 movement domains are specified;205 geographic/caller bindings and full partition/transition closure remain.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -141,8 +141,8 @@
       "WP2",
       "WP3"
     ],
-    "result": "Eight Fawn directed source arrivals observed across two disposable runs; four return groups; ownership still unresolved.",
-    "evidence": "validation/fawn-off-envelope-20261205.json"
+    "result": "Two concrete entrance-plane proposals;32 original collar arrivals; typed1065 barrier candidates;581 schedule rows reconciled; no game implementation.",
+    "evidence": "docs/MONITOR_SECTOR_BOUNDARIES.md"
   },
   "publication_policy": {
     "project": "public open-source community project",
@@ -216,7 +216,8 @@
       "proposed_map1": 146,
       "without_recommendation": 0,
       "approved": 0,
-      "exact_boundary_pending": 197
+      "exact_boundary_pending": 197,
+      "lower_layer_sector_recipes": 2
     },
     "off_envelope_proposals": {
       "path": "inventory/off-envelope-dispositions-proposal.json",
@@ -226,7 +227,7 @@
       "approved": 0,
       "final_region_selectors_pending": 34
     },
-    "latest_validation": "validation/m1-movement-domains-20261205.json",
+    "latest_validation": "validation/cut-collars-20261205.json",
     "aboveground_policy": {
       "actual_geographic_sites": "RETAIN_MAP0",
       "elevation_alone_justifies_migration": false,
@@ -269,6 +270,38 @@
       ],
       "publication": "METADATA_ONLY; COPYRIGHTED_RASTERS_AND_IREG_LOCAL",
       "game_implementation": "UNCHANGED"
+    },
+    "monitor_sector_recipes": {
+      "cuts": "inventory/entrance-cut-proposals.json",
+      "closure": "inventory/monitor-sector-closure-proposal.json",
+      "sectors": 2,
+      "closed_low_floor_cells": 7655,
+      "low_root_candidates": 1126,
+      "contained_descendants": 17,
+      "tiny_fragments": 22,
+      "complete_roof_terrain_boundaries": 0,
+      "accepted_boundaries": 0,
+      "native_collar_assertions": 32,
+      "native_collar_failures": 0
+    },
+    "barrier_adjacency": {
+      "path": "inventory/barrier-adjacency.json",
+      "candidates": 1065,
+      "flagged_doors": 820,
+      "native_traversability_certification": false
+    },
+    "schedule_encoding": {
+      "path": "validation/schedule-encoding-20261205.json",
+      "rows": 581,
+      "mismatching_npc_lists": 0,
+      "active_npc_rows": 523,
+      "unused_npc_rows": 58
+    },
+    "native_fixups": {
+      "path": "inventory/native-map-fixups.json",
+      "load_corrections": 13,
+      "hatch_coordinate_rules": 8,
+      "implementation": "NOT_STARTED"
     }
   },
   "research_artifacts": {

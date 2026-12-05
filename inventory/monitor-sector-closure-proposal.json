@@ -1,0 +1,93 @@
+{
+  "scope": "Proposed structural XY/root closure, not implementation or native geometry certification",
+  "cut_definitions_semantic_sha256": "74156003aa2b72eca2514c2929912c0926994d387016803dd4b29e85d5ff65d3",
+  "source_sha256": {
+    "records": "4506a9349c0f63c91db5c0b5ef0cbafff59d6da4ca115997ed40acc7a7998ba7",
+    "inventory": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
+    "cuts": "4d262af3486466f307340baf49aaf10d943a84378f84dc3983668df33c747962"
+  },
+  "sectors": [
+    {
+      "entrance": "CUT-U03-CACHE-EAST",
+      "base_component_seeds": [
+        "C-2D6-A56",
+        "C-31F-A74"
+      ],
+      "inherited_fragment_seeds": [
+        "C-2D4-A56",
+        "C-314-A76",
+        "C-2FB-A84"
+      ],
+      "base_floor_cells": 1628,
+      "closed_floor_cells": 1633,
+      "closure_passes": 2,
+      "low_root_candidates": 228,
+      "contained_descendants": 17,
+      "candidate_kinds": {
+        "IFIX": 3,
+        "IREG": 16,
+        "TERRAIN_RLE": 209
+      },
+      "shared_larger_component_contacts": [],
+      "crossing_upper_lift_plane": [],
+      "root_id_set_sha256": "75f8d23b426f3674f5e6a2980c0ca61da26da7259cf2a68c9b6c892c3df6dd16",
+      "status": "DETERMINISTIC_LOW_LAYER_PROPOSAL; NATIVE_METADATA_ROOF_AND_TERRAIN_CLOSURE_PENDING"
+    },
+    {
+      "entrance": "CUT-U02-MEMORIAL-EAST",
+      "base_component_seeds": [
+        "C-27F-9A4",
+        "C-2C4-A24",
+        "C-312-A45"
+      ],
+      "inherited_fragment_seeds": [
+        "C-274-9A6",
+        "C-262-9AF",
+        "C-272-9DF",
+        "C-28B-9F4",
+        "C-29B-9F4",
+        "C-264-9F6",
+        "C-2A4-A06",
+        "C-28B-A14",
+        "C-274-A16",
+        "C-2C3-A22",
+        "C-2C7-A22",
+        "C-2CB-A22",
+        "C-2C2-A23",
+        "C-2C2-A27",
+        "C-2C2-A2B",
+        "C-30B-A44",
+        "C-316-A44",
+        "C-2FB-A54",
+        "C-2E4-A55"
+      ],
+      "base_floor_cells": 5984,
+      "closed_floor_cells": 6022,
+      "closure_passes": 2,
+      "low_root_candidates": 898,
+      "contained_descendants": 0,
+      "candidate_kinds": {
+        "IFIX": 48,
+        "IREG": 80,
+        "TERRAIN_RLE": 770
+      },
+      "shared_larger_component_contacts": [
+        {
+          "root_id": "u7ireg6e:00021A",
+          "other_component_ids": [
+            "C-256-956"
+          ]
+        },
+        {
+          "root_id": "u7ireg6e:000221",
+          "other_component_ids": [
+            "C-256-956"
+          ]
+        }
+      ],
+      "crossing_upper_lift_plane": [],
+      "root_id_set_sha256": "96b37df73f52c719745084da5dfb90d89aa9bc6d1e5e90bc416e87c8988b7e00",
+      "status": "DETERMINISTIC_LOW_LAYER_PROPOSAL; NATIVE_METADATA_ROOF_AND_TERRAIN_CLOSURE_PENDING"
+    }
+  ]
+}

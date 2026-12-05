@@ -57,10 +57,21 @@ four-byte and Exult eight-byte formats lack a destination-map field. Native
 current map. Do not reinterpret a byte already used by the existing format.
 Same-map schedules need no format change; cross-map schedules need explicit map
 metadata and persistent pending destinations, or a demonstrated equivalent
-usecode schedule. Candidate examples include Harnna's memorial prayer versus
-Monitor duties and mixed village/cave Gwani routines; whether each crosses maps
+usecode schedule. Candidate examples include Harnna's authored06:00 crypt-coordinate
+entry versus Monitor duties and mixed village/cave Gwani routines; whether each crosses maps
 depends on the exact proposed cuts. No engine issue is justified merely by the
 aggregate581 schedule count.
+
+The [encoding reconciliation](../validation/schedule-encoding-20261205.json)
+independently reproduces all581 rows for255 NPC lists with zero mismatches,
+including523 rows for active and58 for unused actors. Harnna's activity7 is
+`tend_shop`, not prayer; the earlier description inferred intent incorrectly.
+Her authored647,2563,0 entry lies in C-27F-9A4. Preserve this surprising original
+value; audit schedule overrides/reversion separately rather than repairing it.
+The other three entries and her initial position are in surface Monitor. A
+proposal moving the crypt to Map1 therefore needs a cross-map schedule disposition,
+subject to original runtime schedule/control conditions; counts alone do not
+prove she actually visits every authored entry in every quest state.
 
 ## Spatial values and searches
 

@@ -4,9 +4,10 @@
     "gamemgr/sigame.cc": "a801545b82b0e1b152f038bd091f3240a9be0b773dd20ab1520dc1ddee94c043",
     "objs/mappatch.cc": "82fdbd6ecf92d3468bde64ca222d5785607155995f0d3864ea8aca5ab03e8dc6",
     "gamemap.cc": "c648eb2d6bbe5bf1afb162c1734bf5c02f3b2eb12d04614c32b6579758609904",
-    "objs/chunks.cc": "e20c26644b9ba81050f7af789d102d30657c0befde8eb10e3f1d546b00cf76f8"
+    "objs/chunks.cc": "e20c26644b9ba81050f7af789d102d30657c0befde8eb10e3f1d546b00cf76f8",
+    "objs/egg.cc": "ba9564b7afdc9b77d6094a63002e212f20052207dd56805c025d2c1df411884e"
   },
-  "original_fixture_sha256": "b37280ee474d4e1af25fe5d6c83d227475f125e9e237fc44ae7e495a82e89c3b",
+  "original_fixture_sha256": "4506a9349c0f63c91db5c0b5ef0cbafff59d6da4ca115997ed40acc7a7998ba7",
   "count": 13,
   "fixups": [
     {
@@ -389,6 +390,153 @@
       "current_registration": "IREG_LOAD_FIXUP_ANY_MAP",
       "destination_map_binding": "FOLLOW_APPROVED_ROOT_OWNER",
       "implementation": "NOT_STARTED"
+    }
+  ],
+  "hatch_rule_count": 8,
+  "hatch_rules": [
+    {
+      "source_xyz": [
+        1287,
+        2568,
+        0
+      ],
+      "effect": "CLEAR_HATCHED_SERPENT_STAFF",
+      "initial_egg_ids": [
+        "u7ireg7d:000007"
+      ],
+      "initial_egg_types": [
+        5
+      ],
+      "requires_native_type7": false,
+      "map_filter": "NONE_IN_NATIVE_RULE",
+      "treatment": "Preserve original instance and repeated-hatch semantics on its approved map; no coordinate repair.",
+      "validation": "Repeated hatch and save/load on approved map; unrelated eggs at identicalXYZ on another map must not inherit restoration fixup intent."
+    },
+    {
+      "source_xyz": [
+        2844,
+        2934,
+        2
+      ],
+      "effect": "FORCE_AUTO_RESET_SILVER_SEED_STAIR",
+      "initial_egg_ids": [
+        "u7ireg8f:00088E"
+      ],
+      "initial_egg_types": [
+        7
+      ],
+      "requires_native_type7": true,
+      "map_filter": "NONE_IN_NATIVE_RULE",
+      "treatment": "Retain same-map type7 when endpoints share Map1. If any is converted to11, explicitly preserve effective auto_reset because the native type7-only workaround no longer applies.",
+      "validation": "Repeated hatch and save/load on approved map; unrelated eggs at identicalXYZ on another map must not inherit restoration fixup intent."
+    },
+    {
+      "source_xyz": [
+        2843,
+        2934,
+        1
+      ],
+      "effect": "FORCE_AUTO_RESET_SILVER_SEED_STAIR",
+      "initial_egg_ids": [
+        "u7ireg8f:0008A2"
+      ],
+      "initial_egg_types": [
+        7
+      ],
+      "requires_native_type7": true,
+      "map_filter": "NONE_IN_NATIVE_RULE",
+      "treatment": "Retain same-map type7 when endpoints share Map1. If any is converted to11, explicitly preserve effective auto_reset because the native type7-only workaround no longer applies.",
+      "validation": "Repeated hatch and save/load on approved map; unrelated eggs at identicalXYZ on another map must not inherit restoration fixup intent."
+    },
+    {
+      "source_xyz": [
+        3015,
+        2840,
+        0
+      ],
+      "effect": "FORCE_AUTO_RESET_SILVER_SEED_STAIR",
+      "initial_egg_ids": [
+        "u7ireg8f:000120"
+      ],
+      "initial_egg_types": [
+        7
+      ],
+      "requires_native_type7": true,
+      "map_filter": "NONE_IN_NATIVE_RULE",
+      "treatment": "Retain same-map type7 when endpoints share Map1. If any is converted to11, explicitly preserve effective auto_reset because the native type7-only workaround no longer applies.",
+      "validation": "Repeated hatch and save/load on approved map; unrelated eggs at identicalXYZ on another map must not inherit restoration fixup intent."
+    },
+    {
+      "source_xyz": [
+        2950,
+        2887,
+        0
+      ],
+      "effect": "FORCE_AUTO_RESET_SILVER_SEED_STAIR",
+      "initial_egg_ids": [
+        "u7ireg8f:000362"
+      ],
+      "initial_egg_types": [
+        7
+      ],
+      "requires_native_type7": true,
+      "map_filter": "NONE_IN_NATIVE_RULE",
+      "treatment": "Retain same-map type7 when endpoints share Map1. If any is converted to11, explicitly preserve effective auto_reset because the native type7-only workaround no longer applies.",
+      "validation": "Repeated hatch and save/load on approved map; unrelated eggs at identicalXYZ on another map must not inherit restoration fixup intent."
+    },
+    {
+      "source_xyz": [
+        2859,
+        3048,
+        2
+      ],
+      "effect": "FORCE_AUTO_RESET_SILVER_SEED_STAIR",
+      "initial_egg_ids": [
+        "u7ireg8f:000CC2"
+      ],
+      "initial_egg_types": [
+        7
+      ],
+      "requires_native_type7": true,
+      "map_filter": "NONE_IN_NATIVE_RULE",
+      "treatment": "Retain same-map type7 when endpoints share Map1. If any is converted to11, explicitly preserve effective auto_reset because the native type7-only workaround no longer applies.",
+      "validation": "Repeated hatch and save/load on approved map; unrelated eggs at identicalXYZ on another map must not inherit restoration fixup intent."
+    },
+    {
+      "source_xyz": [
+        2884,
+        3047,
+        2
+      ],
+      "effect": "FORCE_AUTO_RESET_SILVER_SEED_STAIR",
+      "initial_egg_ids": [
+        "u7ireg8f:000D02"
+      ],
+      "initial_egg_types": [
+        7
+      ],
+      "requires_native_type7": true,
+      "map_filter": "NONE_IN_NATIVE_RULE",
+      "treatment": "Retain same-map type7 when endpoints share Map1. If any is converted to11, explicitly preserve effective auto_reset because the native type7-only workaround no longer applies.",
+      "validation": "Repeated hatch and save/load on approved map; unrelated eggs at identicalXYZ on another map must not inherit restoration fixup intent."
+    },
+    {
+      "source_xyz": [
+        2983,
+        2887,
+        0
+      ],
+      "effect": "FORCE_AUTO_RESET_SILVER_SEED_STAIR",
+      "initial_egg_ids": [
+        "u7ireg8f:000385"
+      ],
+      "initial_egg_types": [
+        7
+      ],
+      "requires_native_type7": true,
+      "map_filter": "NONE_IN_NATIVE_RULE",
+      "treatment": "Retain same-map type7 when endpoints share Map1. If any is converted to11, explicitly preserve effective auto_reset because the native type7-only workaround no longer applies.",
+      "validation": "Repeated hatch and save/load on approved map; unrelated eggs at identicalXYZ on another map must not inherit restoration fixup intent."
     }
   ]
 }

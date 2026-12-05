@@ -104,7 +104,8 @@
       "1": 146,
       "0": 51
     },
-    "known_aboveground_recommendations_requiring_eligibility_review": 20
+    "known_aboveground_recommendations_requiring_eligibility_review": 20,
+    "with_low_layer_sector_recipe": 2
   },
   "components": [
     {
@@ -1786,16 +1787,20 @@
       "proposed_map": 1,
       "group": "AUTHORED_INTERIOR",
       "context_component_ids": [],
-      "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "boundary_status": "LOW_LAYER_SECTOR_RECIPE_SPECIFIED; ROOF_TERRAIN_NATIVE_CLOSURE_PENDING",
+      "approval": "PENDING",
+      "sector_recipe": "inventory/monitor-sector-closure-proposal.json",
+      "entrance_cut": "CUT-U02-MEMORIAL-EAST"
     },
     {
       "id": "C-2C4-A24",
       "proposed_map": 1,
       "group": "AUTHORED_INTERIOR",
       "context_component_ids": [],
-      "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "boundary_status": "LOW_LAYER_SECTOR_RECIPE_SPECIFIED; ROOF_TERRAIN_NATIVE_CLOSURE_PENDING",
+      "approval": "PENDING",
+      "sector_recipe": "inventory/monitor-sector-closure-proposal.json",
+      "entrance_cut": "CUT-U02-MEMORIAL-EAST"
     },
     {
       "id": "C-7FE-AB0",

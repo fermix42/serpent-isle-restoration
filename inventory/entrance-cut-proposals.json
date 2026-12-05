@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_GEOMETRIC_CUTS; OWNER_APPROVAL_PENDING; NOT_IMPLEMENTED",
+  "coordinate_system": "decimal original XYZ; proposed Map0 overworld and Map1 underground",
+  "stencil_recipe": "inventory-v2-xy-recovered-v1",
+  "stencil_sha256": "9e0abc030a746762d5df05fc17a78cb450e06632e51e971c5d72a495bd910eb1",
+  "common_contract": {
+    "source_lift": 0,
+    "proposed_egg_type": 11,
+    "criteria": "avatar_near (2)",
+    "activation_distance": 0,
+    "probability": 100,
+    "repeatable": true,
+    "once": false,
+    "new_eggs": "One single-tile egg per enumerated source tile; no broad-radius approximation",
+    "party": "Existing native eligible-party semantics, subject to consolidated continuous-cut behavior decision",
+    "reciprocity": "Entry and exit occupy different XY tiles, preventing immediate reciprocal activation at landing",
+    "source_originals": "No original teleport, door, curtain, script or destination XYZ is rewritten by this proposal",
+    "root_boundary": "Floor seeds are exact research selectors; final structural root/lift closure is still required",
+    "outside_map1": "Only approved original terrain/context collars retained; prevent walking into unowned Map1 exterior",
+    "validation": [
+      "Both directions at each source tile",
+      "Adjacent approach rows and diagonals",
+      "No reciprocal arrival loop",
+      "Large party and exclusions",
+      "Original mutable gate identity/state",
+      "NPC schedules/pursuit/path callbacks under approved policy",
+      "Save/load on both sides"
+    ],
+    "auto_reset": true,
+    "initially_hatched": false,
+    "nocturnal": false,
+    "shape": 275,
+    "frame": 5,
+    "itype_hex": "802B",
+    "destination_encoding": "data1=(destination_superchunk<<8)|destination_map; data2=local_x|(local_y<<8); data3=destination_z"
+  },
+  "entrances": [
+    {
+      "id": "CUT-U03-CACHE-EAST",
+      "region_name": "Monitor cache and western corridor",
+      "proposed_map": 1,
+      "floor_component_seeds": [
+        "C-2D6-A56",
+        "C-31F-A74"
+      ],
+      "floor_cells": 1628,
+      "proposed_low_layer": [
+        0,
+        4
+      ],
+      "internal_gate_root": "u7ireg7b:000FF4",
+      "internal_gate_key_quality": 98,
+      "internal_gate_treatment": "One original keyed door on Map1; no portal at the door",
+      "entry": {
+        "source_map": 0,
+        "destination_map": 1,
+        "source_x": 799,
+        "y_inclusive": [
+          2680,
+          2683
+        ],
+        "destination_xy": "same as source",
+        "z": 0
+      },
+      "exit": {
+        "source_map": 1,
+        "destination_map": 0,
+        "source_x": 800,
+        "y_inclusive": [
+          2680,
+          2683
+        ],
+        "destination_xy": "same as source",
+        "z": 0
+      },
+      "context_collars": {
+        "map0_retains_original_entry_ground_x": 799,
+        "map1_retains_original_exit_ground_x": 800,
+        "y_inclusive": [
+          2680,
+          2683
+        ]
+      },
+      "evidence": "Four model seam edges; original quality98 door crossing already observed. Fresh run si-m1-cut-collars-20261205-b verifies each proposed exterior/entry tile in both directions.",
+      "remaining": [
+        "Exact root and roof closure",
+        "Continuous-cut owner behavior decision"
+      ],
+      "native_clearance_evidence": "validation/cut-collars-20261205.json",
+      "original_collar_status": "OBSERVED_NATIVE_TILE_BY_TILE_BIDIRECTIONAL_ARRIVAL"
+    },
+    {
+      "id": "CUT-U02-MEMORIAL-EAST",
+      "region_name": "Kosric memorial passage, crypt network and serpent-gate chamber",
+      "proposed_map": 1,
+      "floor_component_seeds": [
+        "C-27F-9A4",
+        "C-2C4-A24",
+        "C-312-A45"
+      ],
+      "floor_cells": 5984,
+      "proposed_low_layer": [
+        0,
+        4
+      ],
+      "internal_gate_roots": [
+        "u7ireg7a:00013C",
+        "u7ireg7a:000143",
+        "u7ireg7b:0008B9"
+      ],
+      "curtain_root": "u7ireg7b:0008C1",
+      "curtain_handler": "2A6",
+      "curtain_treatment": "One mutable curtain on Map1 at800,2633,0; original frame toggle preserved, no independent Map0 copy",
+      "historical_model_seam": {
+        "inside_x": 799,
+        "outside_x": 800,
+        "y_inclusive": [
+          2630,
+          2633
+        ]
+      },
+      "entry": {
+        "source_map": 0,
+        "destination_map": 1,
+        "source_x": 801,
+        "y_inclusive": [
+          2630,
+          2633
+        ],
+        "destination_xy": "same as source",
+        "z": 0
+      },
+      "exit": {
+        "source_map": 1,
+        "destination_map": 0,
+        "source_x": 802,
+        "y_inclusive": [
+          2630,
+          2633
+        ],
+        "destination_xy": "same as source",
+        "z": 0
+      },
+      "context_collars": {
+        "map0_retains_original_entry_ground_x": 801,
+        "map1_retains_original_exterior_x_inclusive": [
+          800,
+          802
+        ],
+        "y_inclusive": [
+          2630,
+          2633
+        ]
+      },
+      "reason_for_outward_cut": "Original mutable curtain spans x800,y2630..2633. Keep the whole curtain on one side; do not bisect its state or return through a duplicate.",
+      "script_roots": [
+        "u7ireg7b:0008AC",
+        "u7ireg7a:00017B"
+      ],
+      "script_roles": [
+        "6F5 entrance usecode egg",
+        "Native type9 path/marker egg, data1=28; preserve identity and original fields"
+      ],
+      "schedule_dependency": "NPC67 Harnna: original06:00 activity7 at647,2563,0 lies in crypt component; other authored duties/initial position are surface Monitor. Map-qualified schedule handling required if this partition is accepted.",
+      "evidence": "Four model seam edges and previously observed Kosric route. Curtain handler2A6 toggles paired frames on double-click. Fresh run si-m1-cut-collars-20261205-b verifies every tile from802 through799 and back in each proposed row.",
+      "remaining": [
+        "Exact root and roof closure",
+        "NPC schedule source-domain/override disposition",
+        "Continuous-cut owner behavior decision"
+      ],
+      "native_clearance_evidence": "validation/cut-collars-20261205.json",
+      "original_collar_status": "OBSERVED_NATIVE_TILE_BY_TILE_BIDIRECTIONAL_ARRIVAL"
+    }
+  ]
+}

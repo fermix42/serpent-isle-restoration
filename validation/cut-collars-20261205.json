@@ -1,0 +1,245 @@
+{
+  "scope": "Original-world collar clearance only; no new intermap eggs or converted world tested",
+  "run": "si-m1-cut-collars-20261205-b",
+  "engine_commit": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+  "assertions": 32,
+  "failures": 0,
+  "result": "PASS",
+  "exit_code": 0,
+  "observed_native_arrivals": [
+    {
+      "case": "CACHE-2680",
+      "targets": [
+        [
+          799,
+          2680,
+          0
+        ],
+        [
+          800,
+          2680,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "CACHE-2681",
+      "targets": [
+        [
+          799,
+          2681,
+          0
+        ],
+        [
+          800,
+          2681,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "CACHE-2682",
+      "targets": [
+        [
+          799,
+          2682,
+          0
+        ],
+        [
+          800,
+          2682,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "CACHE-2683",
+      "targets": [
+        [
+          799,
+          2683,
+          0
+        ],
+        [
+          800,
+          2683,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "MEMORIAL-2630",
+      "targets": [
+        [
+          801,
+          2630,
+          0
+        ],
+        [
+          800,
+          2630,
+          0
+        ],
+        [
+          799,
+          2630,
+          0
+        ],
+        [
+          800,
+          2630,
+          0
+        ],
+        [
+          801,
+          2630,
+          0
+        ],
+        [
+          802,
+          2630,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "MEMORIAL-2631",
+      "targets": [
+        [
+          801,
+          2631,
+          0
+        ],
+        [
+          800,
+          2631,
+          0
+        ],
+        [
+          799,
+          2631,
+          0
+        ],
+        [
+          800,
+          2631,
+          0
+        ],
+        [
+          801,
+          2631,
+          0
+        ],
+        [
+          802,
+          2631,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "MEMORIAL-2632",
+      "targets": [
+        [
+          801,
+          2632,
+          0
+        ],
+        [
+          800,
+          2632,
+          0
+        ],
+        [
+          799,
+          2632,
+          0
+        ],
+        [
+          800,
+          2632,
+          0
+        ],
+        [
+          801,
+          2632,
+          0
+        ],
+        [
+          802,
+          2632,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "MEMORIAL-2633",
+      "targets": [
+        [
+          801,
+          2633,
+          0
+        ],
+        [
+          800,
+          2633,
+          0
+        ],
+        [
+          799,
+          2633,
+          0
+        ],
+        [
+          800,
+          2633,
+          0
+        ],
+        [
+          801,
+          2633,
+          0
+        ],
+        [
+          802,
+          2633,
+          0
+        ]
+      ],
+      "pass": true
+    }
+  ],
+  "earlier_run": {
+    "run": "si-m1-cut-collars-20261205-a",
+    "result": "FAIL",
+    "assertions": 16,
+    "failures": 12,
+    "defect": "Probe checked asynchronous movement before arrival; results retained and superseded for clearance by run b. Not evidence of blocked geometry."
+  },
+  "private_evidence_sha256": {
+    "cut-collar-observations.json": "13051c13dbf84fff595924ad2cc62bfa27488e61eb1518dba94f20d68db34b6a",
+    "cut-collar-observations-b.json": "803c0e12bc0e60b54b553265cb69c1d1cdef06560a7ef076de353f428695ce54",
+    "probe_cut_collars.py": "10f0e9a9b159e8f652ded934516283c8c171d5396596ae618dd580fb4822cec9",
+    "probe_cut_collars_b.py": "ffebec079bf1136cd2eaed3fad0367c2088b5b997b430fa4b008d263b66f743e"
+  },
+  "protection": {
+    "entries": 2148,
+    "changed": 0,
+    "added_paths": 0,
+    "unchanged": true
+  },
+  "not_tested": [
+    "Generated intermap eggs",
+    "Converted root/roof closure",
+    "Alternative party states",
+    "NPC/callback transit across maps",
+    "Campaign/save fidelity"
+  ]
+}

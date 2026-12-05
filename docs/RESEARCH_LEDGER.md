@@ -12,6 +12,31 @@ It also documents the old model's difference from native roof geometry and the
 1064 broad door candidates versus820 raw-TFA flagged doors. Neither is silently
 promoted to an approved cut or complete traversable-barrier census.
 
+## Monitor boundary recipes and schedule reconciliation
+
+[Two concrete cut proposals](MONITOR_SECTOR_BOUNDARIES.md) now have32 original
+native collar arrivals, exact lower-layer seed/root recipes and22 inherited tiny
+fragments. Cache228 roots/17 descendants and crypt898 roots have no raw-TFA
+height crossing above lift4. Roof/native metadata/terrain closure remains pending;
+two of197 residual proposals now link to lower-layer recipes, with no complete
+boundary accepted. The cache door remains an internal keyed door. The memorial
+plane sits outside its one mutable curtain rather than duplicating curtain state.
+
+The typed barrier census covers1065 root candidates:820 flagged doors,93 sliding
+gates,65 frames,52 broken doors,9 portcullises,6 shields and20 terrain cave doors.
+Its exact stencil contacts are architectural evidence, not3D path certificates.
+All581 original schedule rows independently match native decoding/indexing.
+Harnna's06:00 crypt-coordinate entry is activity7/tend_shop; the previous prayer
+description was unsupported and is corrected transparently. Existing schedules
+and quest state are preserved. Native fixup research additionally binds eight
+hatch-time coordinate workarounds, separate from the13 load-time corrections.
+
+The first collar probe read movement too early and remains FAIL. Its corrected
+fresh run waits for actual arrivals and passes32/32; no failed source test was
+reclassified. All2148 protected entries and directory membership are unchanged.
+
+## Retained findings
+
 - **F001 — confirmed-static:** Duplicate-map architecture is viable working strategy, not yet an approved conversion specification. [WP3](https://github.com/fermix42/serpent-isle-restoration/issues/4)
 - **F002 — confirmed-static:** 322 teleport eggs:312 coordinate and10 marker sources; source/destination map ownership is still conditional. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)
 - **F003 — confirmed-runtime:** 43 selected stairs/returns plus adjacent coordinate eggT-021 have observed original-map arrivals. [WP2](https://github.com/fermix42/serpent-isle-restoration/issues/3)

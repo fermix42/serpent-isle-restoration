@@ -60,7 +60,7 @@ This finding preserves the old register as evidence rather than deleting it.
 
 ## Native load-time corrections
 
-The [thirteen-row native-fixup manifest](../inventory/native-map-fixups.json)
+The thirteen-row load-time section of the [native-fixup manifest](../inventory/native-map-fixups.json)
 adds a dependency outside the original usecode census. Twelve map patches are
 registered by `gamemgr/sigame.cc` on the initially active map's collection.
 `get_superchunk_objects` applies that map's collection after loading scenery,
@@ -89,6 +89,16 @@ SI behavior when the restoration partition is inactive. Do not merely duplicate
 the patch collection onto every map. Preapplying removals to original data is
 not assumed equivalent to the native repeated-loading contract. This is a source
 dependency specification, not implemented engine support or a separated-map PASS.
+
+The same manifest now separately records eight hatch-time coordinate rules from
+`objs/egg.cc`: the Serpent Staff repeated-hatch workaround and seven Silver Seed
+auto-reset stair workarounds. All eight original egg identities reconcile. The
+stair workaround tests native type7; converting an affected stair to type11 would
+lose that automatic flag correction. Prefer retaining type7 for same-map stairs;
+if a real intermap exception emerges, preserve effective auto_reset explicitly.
+There is no need for a new teleport implementation. These are additional hatch
+rules, not extra load-time patches or a claim that all native SI behavior has now
+been exhaustively audited.
 
 ## Local reproduction commands
 
