@@ -153,7 +153,7 @@ def main():
  if (ROOT/'inventory/computed-authored-bindings-proposal.json').exists():
   cp=read('inventory/computed-authored-destination-domains.json');cb=read('inventory/computed-authored-bindings-proposal.json');domains={r['site']:r for r in cp['domains']};bound=cb['domains'];flat=[p for r in bound for p in r['destinations']]
   check('computed authored binding inputs match reviewed domain and transition policies',cp['source_sha256']==intrinsic['source_sha256'] and cb['domain_policy_semantic_sha256']==hashlib.sha256(json.dumps(cp,sort_keys=True,separators=(',',':')).encode()).hexdigest() and cb['transition_matrix_semantic_sha256']==hashlib.sha256(json.dumps(matrix,sort_keys=True,separators=(',',':')).encode()).hexdigest())
-  check('all154 computed authored points preserve reviewed source facts',len(bound)==len(domains)==34 and len(flat)==154 and all([{k:v for k,v in p.items() if k not in ('proposed_binding','conditional_aboveground_components')} for p in r['destinations']]==domains[r['site']]['destinations'] and r['coverage']==domains[r['site']]['coverage'] and r['approval']=='PENDING' for r in bound) and sum(p['proposed_binding']['map'] is None for p in flat)==6)
+  check('all180 computed authored points preserve reviewed source facts',len(bound)==len(domains)==38 and len(flat)==180 and all([{k:v for k,v in p.items() if k not in ('proposed_binding','conditional_aboveground_components')} for p in r['destinations']]==domains[r['site']]['destinations'] and r['coverage']==domains[r['site']]['coverage'] and r['approval']=='PENDING' for r in bound) and sum(p['proposed_binding']['map'] is None for p in flat)==6)
   table=read('validation/authored-7e0-table-20261205.json')
   check('7E0 table assignments independently match original source',table['pass'] and table['expected_assignments']==table['observed_assignments']==19 and table['source_sha256']==cp['source_sha256'] and table['domain_policy_semantic_sha256']==cb['domain_policy_semantic_sha256'])
  if (ROOT/'inventory/npc-placement-table.json').exists():
@@ -185,6 +185,9 @@ def main():
   check('dispatcher domains retain specific assignment exclusions',len(dispatch['7DF:4A6']['destinations'])==1 and dispatch['7DF:4A6']['destinations'][0]['source_assignment_offset']=='2E9' and {r['source_assignment_offset'] for r in dispatch['7DF:50A']['destinations']}=={'21B','236','26D','298','2B3','2CE','2E9','304','32C','347','362','477'})
   jitter=table['random_formula_derivation']
   check('bounded random authored square derives from original source operands',jitter['site']=='6B3:240' and jitter['source_pattern_pass'] and jitter['points']==25 and jitter['offset_range_inclusive']==[-2,2])
+ if (ROOT/'inventory/computed-authored-bindings-proposal.json').exists():
+  linear=table['linear_formula_derivations']
+  check('remaining linear formula domains preserve source operands and conservative bounds',len(linear)==4 and {r['site'] for r in linear}=={'1C7:BF9','437:155','7F0:057','759:0DC'} and sum(r['points'] for r in linear)==26 and all(r['source_pattern_pass'] and r['enumeration_pass'] for r in linear) and not table['759_late_jump_targets_into_move_stage'])
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]

@@ -99,7 +99,50 @@ def main():
     jitter_pass = jitter_pass and all(descriptors[jitter[off][0]][0]=='add' for off in (0x232,0x239))
     jitter_points = [[1460+dx,1618+dy,0] for dx in range(-2,3) for dy in range(-2,3)]
     jitter_pass = jitter_pass and jitter_points==[d['xyz'] for d in domains['6B3:240']['destinations']]
-    result = {'schema_version':1,'scope':'7E0 local5 table plus28 additional immediate-array domains and one bounded random formula; not branch/index feasibility or final map binding',
+    def matches(fid, words, mnemonics):
+        indexed = {off:(op,data) for off,op,data in functions[fid]}
+        return all(indexed[off][0]==op and struct.unpack('<H',indexed[off][1])[0]==(value & 65535)
+                   for off,op,value in words) and all(descriptors[indexed[off][0]][0]==name for off,name in mnemonics)
+    roster = arrays_for(0x98D,0)
+    roster_ok = len(roster)==1 and len(roster[0])==len(set(roster[0]))==11 and {-28,-26,-168}<=set(roster[0])
+    party_limit = int(re.search(r'#define\s+EXULT_PARTY_MAX\s+(\d+)',(args.engine_source/'party.h').read_text()).group(1))
+    linear_patterns = {
+        '1C7:BF9':roster_ok and matches(0x1C7,[(0xBC0,0x1F,0),(0xBC3,0x12,24),(0xBE6,0x1F,0),
+                                            (0xBE9,0x1F,1866),(0xBEC,0x21,24),(0xBF0,0x1F,2360),
+                                            (0xBF3,0x1E,3),(0xC1D,0x21,24),(0xC20,0x1F,2),(0xC24,0x12,24)],
+                                           [(0xBEF,'add'),(0xC23,'add')]),
+        '437:155':trial_pass and party_limit==8,
+        '7F0:057':party_limit==8 and matches(0x7F0,[(0xE,0x1F,2357),(0x11,0x12,1),(0x4B,0x1F,1506),
+                                                   (0x4E,0x21,1),(0x51,0x1E,2),(0x62,0x21,1),
+                                                   (0x65,0x1F,2),(0x69,0x12,1)],[(0x68,'add')]),
+        '759:0DC':matches(0x759,[(0x77,0x1F,0),(0x7A,0x12,4),(0xC9,0x1F,0),(0xCC,0x1F,1933),
+                                (0xCF,0x1F,1520),(0xD2,0x21,4),(0xD6,0x1E,3),(0xE0,0x21,4),
+                                (0xE3,0x1F,2),(0xE7,0x12,4)],[(0xD5,'add'),(0xE6,'add'),(0xEA,'jmp'),(0x1B4,'abrt')])}
+    jump = next(data for off,_,data in functions[0x759] if off==0xEA)
+    linear_patterns['759:0DC'] &= 0xEA+1+len(jump)+struct.unpack('<h',jump)[0]==0x155
+    late_targets = []
+    jump_kinds = {'op_relative_jump','op_unconditional_jump','op_argnum_reljump','op_immed_and_relative_jump','op_sloop'}
+    # descriptors here contain only mnemonic/operand length; select the source
+    # jump opcodes from the same authoritative descriptor table.
+    full_pattern = r'opcode_desc\{\s*(?:nullptr|"[^"]*")\s*,\s*\d+,\s*(\w+),[^\n]*?\}\s*,?\s*//\s*([0-9a-fA-F]{2})\b'
+    relative_ops = {int(code,16) for kind,code in re.findall(full_pattern,text) if kind in jump_kinds}
+    if not relative_ops or next(op for off,op,_ in functions[0x759] if off==0xEA) not in relative_ops:
+        raise ValueError('Missing authoritative relative-jump descriptors')
+    for off,op,data in functions[0x759]:
+        if off > 0xE7 and op in relative_ops:
+            target = off+1+len(data)+struct.unpack_from('<h',data,len(data)-2)[0]
+            if 0x7B <= target <= 0xDC:
+                late_targets.append(format(target,'03X'))
+    linear_patterns['759:0DC'] &= not late_targets
+    point_sets = {'1C7:BF9':[[2360,1866+2*i,0] for i in range(8)],
+                  '437:155':[[937,1777+4*i,6] for i in range(9)],
+                  '7F0:057':[[2357+2*i,1506,0] for i in range(8)],
+                  '759:0DC':[[1520,1933,0]]}
+    linear_results = [{'site':site,'points':len(points),
+                       'source_pattern_pass':linear_patterns[site],
+                       'enumeration_pass':points==[d['xyz'] for d in domains[site]['destinations']]}
+                      for site,points in point_sets.items()]
+    result = {'schema_version':1,'scope':'7E0 local5 table plus28 additional immediate-array domains and bounded random/linear formulas; not branch/index feasibility or final map binding',
               'source_sha256':hashlib.sha256(payload).hexdigest(),
               'domain_policy_semantic_sha256':hashlib.sha256(json.dumps(policy,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
               'expected_assignments':len(expected),'observed_assignments':len(found),
@@ -110,7 +153,12 @@ def main():
                                            'points':len(jitter_points),'source_pattern_pass':jitter_pass,
                                            'native_range_contract':'Source-reviewed die_roll swaps reversed bounds and uses inclusive high-low+1',
                                            'native_intrinsics_sha256':hashlib.sha256((args.engine_source/'usecode/intrinsics.cc').read_bytes()).hexdigest()},
-              'pass':found==expected and len(found)==19 and all(r['pass'] for r in verified) and trial_pass and jitter_pass,
+              'linear_formula_derivations':linear_results,
+              '759_late_jump_targets_into_move_stage':late_targets,
+              'relative_jump_opcodes_checked':len(relative_ops),
+              'linear_bound_review':'Original98D roster minus988 exclusions; native party count plus Avatar; explicit caller filters and759 forward jump reviewed separately from operand checks',
+              'pass':found==expected and len(found)==19 and all(r['pass'] for r in verified) and trial_pass and jitter_pass
+                     and all(r['source_pattern_pass'] and r['enumeration_pass'] for r in linear_results),
               'other_domains':'625/8BF/8FA/7DF remain manual source reviews; immediate arrays do not prove branch or index feasibility'}
     args.output.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result))

@@ -415,3 +415,19 @@ verification. Computed totals:34domains/154records (76Map0,72Map1,6unresolved).
 Including four84E consumers,38of47 computed authored/caller sites have expanded
 records; four linear formulas and five caller-supplied sites remain.101 structural
 checks pass. Branch/caller, structural and runtime gates remain; no implementation.
+
+
+## Final linear staging domains
+
+Four remaining apparent linear sites now have26 explicit records with original
+operand/counter verification and separately reviewed bounds.1C7 uses its authored
+roster minus three exclusions;437 retains corrected four-tile trial spacing;
+7F0 stages at most eight non-Avatar followers.759 collapses to1520,1933,0 because
+its offset resets before its single move, increments afterward and does not loop
+back; delayed re-entry gets a fresh invocation. A source jump-target scan confirms
+no later branch enters the post-reset move stage.
+
+Computed inventory now38domains/180records (101Map0,73Map1,6unresolved). Including
+four84E consumers,42of47 computed authored/caller sites have expanded domains;
+five caller-supplied sites remain.102 structural checks pass. Covered-domain
+branch/caller, final ownership and native validation gates remain; no implementation.

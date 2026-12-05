@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "scope": "7E0 local5 table plus28 additional immediate-array domains and one bounded random formula; not branch/index feasibility or final map binding",
+  "scope": "7E0 local5 table plus28 additional immediate-array domains and bounded random/linear formulas; not branch/index feasibility or final map binding",
   "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
-  "domain_policy_semantic_sha256": "917718fba6ea965e7ea1c3dcff646bbdf90cf4b6d95489ce1b2c49ff7775cb5f",
+  "domain_policy_semantic_sha256": "50913913063811d5ab30b51a63da528019fddaa10829a73bfc24405c8e29a7c6",
   "expected_assignments": 19,
   "observed_assignments": 19,
   "additional_immediate_domains": [
@@ -166,6 +166,35 @@
     "native_range_contract": "Source-reviewed die_roll swaps reversed bounds and uses inclusive high-low+1",
     "native_intrinsics_sha256": "973ab34908fb3897a2b72f91cf548b9d5b363d493fddcbbadc52ee218ba803fe"
   },
+  "linear_formula_derivations": [
+    {
+      "site": "1C7:BF9",
+      "points": 8,
+      "source_pattern_pass": true,
+      "enumeration_pass": true
+    },
+    {
+      "site": "437:155",
+      "points": 9,
+      "source_pattern_pass": true,
+      "enumeration_pass": true
+    },
+    {
+      "site": "7F0:057",
+      "points": 8,
+      "source_pattern_pass": true,
+      "enumeration_pass": true
+    },
+    {
+      "site": "759:0DC",
+      "points": 1,
+      "source_pattern_pass": true,
+      "enumeration_pass": true
+    }
+  ],
+  "759_late_jump_targets_into_move_stage": [],
+  "relative_jump_opcodes_checked": 8,
+  "linear_bound_review": "Original98D roster minus988 exclusions; native party count plus Avatar; explicit caller filters and759 forward jump reviewed separately from operand checks",
   "pass": true,
   "other_domains": "625/8BF/8FA/7DF remain manual source reviews; immediate arrays do not prove branch or index feasibility"
 }

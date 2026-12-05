@@ -1664,6 +1664,290 @@
           ]
         }
       ]
+    },
+    {
+      "site": "1C7:BF9",
+      "domain": "BOUNDED_LINEAR_AUTHORED_STAGING",
+      "coverage": "98D returns11 unique authored NPC refs;988 removes NPC28,26,168 before iteration, leaving at most8. Counter24 starts0 and increments2 only for the nearby/moved subset. Preserve filtering/order/NPC-nearby map semantics.",
+      "formula": {
+        "base_xyz": [
+          2360,
+          1866,
+          0
+        ],
+        "step_xyz": [
+          0,
+          2,
+          0
+        ],
+        "zero_based_ordinal_inclusive": [
+          0,
+          7
+        ]
+      },
+      "destinations": [
+        {
+          "label": "ordinal_0",
+          "xyz": [
+            2360,
+            1866,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_1",
+          "xyz": [
+            2360,
+            1868,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_2",
+          "xyz": [
+            2360,
+            1870,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_3",
+          "xyz": [
+            2360,
+            1872,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_4",
+          "xyz": [
+            2360,
+            1874,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_5",
+          "xyz": [
+            2360,
+            1876,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_6",
+          "xyz": [
+            2360,
+            1878,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_7",
+          "xyz": [
+            2360,
+            1880,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "site": "437:155",
+      "domain": "BOUNDED_LINEAR_AUTHORED_STAGING",
+      "coverage": "Conservative native Avatar+8followers upper bound gives at most9 loop entries, possibly fewer after selected-prisoner removal. Counter11 increments2 and is multiplied2. Keep removal, current party state, schedules and per-actor scene work.",
+      "formula": {
+        "base_xyz": [
+          937,
+          1777,
+          6
+        ],
+        "step_xyz": [
+          0,
+          4,
+          0
+        ],
+        "zero_based_ordinal_inclusive": [
+          0,
+          8
+        ]
+      },
+      "destinations": [
+        {
+          "label": "ordinal_0",
+          "xyz": [
+            937,
+            1777,
+            6
+          ]
+        },
+        {
+          "label": "ordinal_1",
+          "xyz": [
+            937,
+            1781,
+            6
+          ]
+        },
+        {
+          "label": "ordinal_2",
+          "xyz": [
+            937,
+            1785,
+            6
+          ]
+        },
+        {
+          "label": "ordinal_3",
+          "xyz": [
+            937,
+            1789,
+            6
+          ]
+        },
+        {
+          "label": "ordinal_4",
+          "xyz": [
+            937,
+            1793,
+            6
+          ]
+        },
+        {
+          "label": "ordinal_5",
+          "xyz": [
+            937,
+            1797,
+            6
+          ]
+        },
+        {
+          "label": "ordinal_6",
+          "xyz": [
+            937,
+            1801,
+            6
+          ]
+        },
+        {
+          "label": "ordinal_7",
+          "xyz": [
+            937,
+            1805,
+            6
+          ]
+        },
+        {
+          "label": "ordinal_8",
+          "xyz": [
+            937,
+            1809,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "site": "7F0:057",
+      "domain": "BOUNDED_LINEAR_AUTHORED_STAGING",
+      "coverage": "Native party list contains Avatar plus at most8followers. Avatar is excluded from the movement body; X starts2357 and increments2 for moved non-Avatar actors. Original XY movement and schedule arrays imply Z0; preserve schedule updates and run_schedule.",
+      "formula": {
+        "base_xyz": [
+          2357,
+          1506,
+          0
+        ],
+        "step_xyz": [
+          2,
+          0,
+          0
+        ],
+        "zero_based_ordinal_inclusive": [
+          0,
+          7
+        ]
+      },
+      "destinations": [
+        {
+          "label": "ordinal_0",
+          "xyz": [
+            2357,
+            1506,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_1",
+          "xyz": [
+            2359,
+            1506,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_2",
+          "xyz": [
+            2361,
+            1506,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_3",
+          "xyz": [
+            2363,
+            1506,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_4",
+          "xyz": [
+            2365,
+            1506,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_5",
+          "xyz": [
+            2367,
+            1506,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_6",
+          "xyz": [
+            2369,
+            1506,
+            0
+          ]
+        },
+        {
+          "label": "ordinal_7",
+          "xyz": [
+            2371,
+            1506,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "site": "759:0DC",
+      "domain": "COUNTER_RESETS_BEFORE_SINGLE_MOVE",
+      "coverage": "Counter4 initializes0 at0077/007A; selected NPC move00DC occurs before increment00E7.00EA jumps forward to0155, followed by scheduling a new invocation and abort, not back to the move. Preserve actor-number<-255 filter and fresh-invocation semantics. This is one fixed destination, not an accumulating line across invocations.",
+      "destinations": [
+        {
+          "label": "reset_counter_destination",
+          "xyz": [
+            1520,
+            1933,
+            0
+          ]
+        }
+      ]
     }
   ]
 }

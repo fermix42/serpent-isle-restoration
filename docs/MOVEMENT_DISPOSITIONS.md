@@ -301,3 +301,27 @@ Including four84E consumers,38 of47 authored/caller computed sites have expanded
 records. Nine still need expansion: four remaining linear formulas and five
 caller-supplied movement sites. Assignment/domain coverage still does not certify
 complete runtime travel paths or final structural ownership.
+
+
+## Last linear staging formulas
+
+| Site | Exact authored formula/domain | Range evidence |
+| --- | --- | --- |
+|1C7:BF9|2360,1866+2*k,0 for k0..7|Helper98D has11 unique NPC refs; helper988 filters28,26,168. Only nearby/moved survivors increment the counter. Preserve list order and proximity semantics.|
+|437:155|937,1777+4*k,6 for conservative k0..8|Native party list has at most Avatar+8followers; prisoner removal can reduce it. Preserve original counter/party state; nine slots are an upper bound, not nine asserted participants.|
+|7F0:057|2357+2*k,1506,0 for k0..7|Avatar is skipped; at most8followers remain. The same XY arrays supply schedules; effectiveZ0 is native behavior.|
+|759:0DC|1520,1933,0|Counter4 resets0 before the selected actor moves. Increment follows movement;00EA jumps forward, and later scheduling starts a fresh invocation. No late jump enters the move stage after the reset.|
+
+759 therefore does **not** accumulate an ever-growing destination line across
+invocations. Preserve its actor-number<-255 filter, caller/selection behavior,
+random choices and delayed execution. The verifier checks the reset, formula,
+post-move increment, forward jump and absence of later branch targets into the
+post-reset move stage. Bound/eligibility review remains distinct from operand
+checks and from native arrival certification.
+
+All four domains now have26 explicit conservative point records. Current computed
+inventory:38 domains/180 records (101Map0,73Map1,6unresolved). With four84E consumers,
+42of47 authored/caller computed sites have expanded domains. The remaining five
+are caller-supplied sites85D:057,8F2:075/09F,9AC:0A3 and9B6:0B6. Their existing
+correction rules remain valid; direct and scheduled caller map domains still need
+full disposition. Structural and runtime gates on covered domains remain open.

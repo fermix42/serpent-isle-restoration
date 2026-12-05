@@ -2,14 +2,14 @@
   "schema_version": 1,
   "scope": "Proposed bindings of reviewed authored computed subdomains; coverage limits apply per domain",
   "transition_matrix_semantic_sha256": "8bbc89f500e9e1d3896cc12eb7e3d64ade9a15cfc4dda6fdf1a826b50a58208b",
-  "domain_policy_semantic_sha256": "917718fba6ea965e7ea1c3dcff646bbdf90cf4b6d95489ce1b2c49ff7775cb5f",
+  "domain_policy_semantic_sha256": "50913913063811d5ab30b51a63da528019fddaa10829a73bfc24405c8e29a7c6",
   "counts": {
-    "domains": 34,
-    "points": 154,
+    "domains": 38,
+    "points": 180,
     "proposed_maps": {
-      "0": 76,
+      "0": 101,
       "None": 6,
-      "1": 72
+      "1": 73
     }
   },
   "domains": [
@@ -2801,6 +2801,452 @@
             "map": 0,
             "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
             "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "1C7:BF9",
+      "domain": "BOUNDED_LINEAR_AUTHORED_STAGING",
+      "coverage": "98D returns11 unique authored NPC refs;988 removes NPC28,26,168 before iteration, leaving at most8. Counter24 starts0 and increments2 only for the nearby/moved subset. Preserve filtering/order/NPC-nearby map semantics.",
+      "formula": {
+        "base_xyz": [
+          2360,
+          1866,
+          0
+        ],
+        "step_xyz": [
+          0,
+          2,
+          0
+        ],
+        "zero_based_ordinal_inclusive": [
+          0,
+          7
+        ]
+      },
+      "destinations": [
+        {
+          "label": "ordinal_0",
+          "xyz": [
+            2360,
+            1866,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_1",
+          "xyz": [
+            2360,
+            1868,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_2",
+          "xyz": [
+            2360,
+            1870,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_3",
+          "xyz": [
+            2360,
+            1872,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_4",
+          "xyz": [
+            2360,
+            1874,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_5",
+          "xyz": [
+            2360,
+            1876,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_6",
+          "xyz": [
+            2360,
+            1878,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_7",
+          "xyz": [
+            2360,
+            1880,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "437:155",
+      "domain": "BOUNDED_LINEAR_AUTHORED_STAGING",
+      "coverage": "Conservative native Avatar+8followers upper bound gives at most9 loop entries, possibly fewer after selected-prisoner removal. Counter11 increments2 and is multiplied2. Keep removal, current party state, schedules and per-actor scene work.",
+      "formula": {
+        "base_xyz": [
+          937,
+          1777,
+          6
+        ],
+        "step_xyz": [
+          0,
+          4,
+          0
+        ],
+        "zero_based_ordinal_inclusive": [
+          0,
+          8
+        ]
+      },
+      "destinations": [
+        {
+          "label": "ordinal_0",
+          "xyz": [
+            937,
+            1777,
+            6
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_1",
+          "xyz": [
+            937,
+            1781,
+            6
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_2",
+          "xyz": [
+            937,
+            1785,
+            6
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_3",
+          "xyz": [
+            937,
+            1789,
+            6
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_4",
+          "xyz": [
+            937,
+            1793,
+            6
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_5",
+          "xyz": [
+            937,
+            1797,
+            6
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_6",
+          "xyz": [
+            937,
+            1801,
+            6
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_7",
+          "xyz": [
+            937,
+            1805,
+            6
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_8",
+          "xyz": [
+            937,
+            1809,
+            6
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "7F0:057",
+      "domain": "BOUNDED_LINEAR_AUTHORED_STAGING",
+      "coverage": "Native party list contains Avatar plus at most8followers. Avatar is excluded from the movement body; X starts2357 and increments2 for moved non-Avatar actors. Original XY movement and schedule arrays imply Z0; preserve schedule updates and run_schedule.",
+      "formula": {
+        "base_xyz": [
+          2357,
+          1506,
+          0
+        ],
+        "step_xyz": [
+          2,
+          0,
+          0
+        ],
+        "zero_based_ordinal_inclusive": [
+          0,
+          7
+        ]
+      },
+      "destinations": [
+        {
+          "label": "ordinal_0",
+          "xyz": [
+            2357,
+            1506,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_1",
+          "xyz": [
+            2359,
+            1506,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_2",
+          "xyz": [
+            2361,
+            1506,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_3",
+          "xyz": [
+            2363,
+            1506,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_4",
+          "xyz": [
+            2365,
+            1506,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_5",
+          "xyz": [
+            2367,
+            1506,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_6",
+          "xyz": [
+            2369,
+            1506,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        },
+        {
+          "label": "ordinal_7",
+          "xyz": [
+            2371,
+            1506,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          },
+          "conditional_aboveground_components": []
+        }
+      ],
+      "approval": "PENDING"
+    },
+    {
+      "site": "759:0DC",
+      "domain": "COUNTER_RESETS_BEFORE_SINGLE_MOVE",
+      "coverage": "Counter4 initializes0 at0077/007A; selected NPC move00DC occurs before increment00E7.00EA jumps forward to0155, followed by scheduling a new invocation and abort, not back to the move. Preserve actor-number<-255 filter and fresh-invocation semantics. This is one fixed destination, not an accumulating line across invocations.",
+      "destinations": [
+        {
+          "label": "reset_counter_destination",
+          "xyz": [
+            1520,
+            1933,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-5E0-780"
+            ]
           },
           "conditional_aboveground_components": []
         }
