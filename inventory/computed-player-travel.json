@@ -23,7 +23,7 @@
       "static_resolution": {
         "label": "Rug / Ethicality callback",
         "destination_semantics": "Event14 obtains callback itemXYZ, then moves Avatar to(itemX-3,itemY-3,0).",
-        "migration_implication": "Local relative movement if callback item shares map; get_object_position returnsXYZ only, so it does not carry that itemâ€™s map."
+        "migration_implication": "Local relative movement if callback item shares map; get_object_position returnsXYZ only, so it does not carry that item\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s map."
       },
       "id": "1E3:363"
     },
@@ -36,7 +36,7 @@
       "static_resolution": {
         "label": "Iron maiden local exit",
         "destination_semantics": "Callback itemXYZ copied to local13; Y incremented2 before Avatar move.",
-        "migration_implication": "Keep return tied to source itemâ€™s map; coordinate identity alone is insufficient after map duplication."
+        "migration_implication": "Keep return tied to source item\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s map; coordinate identity alone is insufficient after map duplication."
       },
       "id": "32C:1F9"
     },
@@ -74,7 +74,7 @@
       "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
       "static_resolution": {
         "label": "Generic arrest dispatcher",
-        "destination_semantics": "994 area13â†’1063,2520,0; area3â†’992,1568,0; area14â†’2353,1850,0.",
+        "destination_semantics": "994 area13\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u21221063,2520,0; area3\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122992,1568,0; area14\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u21222353,1850,0.",
         "migration_implication": "Map-qualified arrest destinations andXY-only area classification require review; original generic Fawn arrest was observed separately."
       },
       "id": "625:3D4"
@@ -100,7 +100,7 @@
       "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
       "static_resolution": {
         "label": "Gorlab sleep / Dream World random displacement",
-        "destination_semantics": "Roll1â†’175,1387,0;2â†’139,1113,0;3â†’2899,1123,0;4â†’17,1486,0; default initially17,1486,0.",
+        "destination_semantics": "Roll1\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122175,1387,0;2\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u2122139,1113,0;3\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u21222899,1123,0;4\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u212217,1486,0; default initially17,1486,0.",
         "migration_implication": "Finite destinations resolved statically; random branch not forced or exhaustively played."
       },
       "id": "6B3:309"
@@ -204,8 +204,8 @@
       "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
       "static_resolution": {
         "label": "Serpent gate general move",
-        "destination_semantics": "Shares quality dispatch and mutable local0. The212 loop preserves actor offsets through indexedXY writes; party move occurs after that branch.",
-        "migration_implication": "Last-writer/loop semantics need retained exact behavior; do not flatten all destinations to fixed constants or blindly copy the whole source array."
+        "destination_semantics": "Quality-based fixed destination dispatch. The quality212 actor-offset loop ends with abort at7DF:461 and cannot reach the general party movement at50A; its individual moves occur at45A.",
+        "migration_implication": "Qualify fixed destinations for the branches that reach50A. Apply quality212 target-map correction to45A separately; do not add a spurious party transfer after its loop."
       },
       "id": "7DF:50A"
     },
@@ -231,7 +231,7 @@
       "static_resolution": {
         "label": "Callback item return",
         "destination_semantics": "Event14 reads callback itemXYZ then moves Avatar there.",
-        "migration_implication": "XYZ does not identify callback itemâ€™s map; source reference/map must be retained explicitly if crossing maps."
+        "migration_implication": "XYZ does not identify callback item\u00c3\u00a2\u00e2\u201a\u00ac\u00e2\u201e\u00a2s map; source reference/map must be retained explicitly if crossing maps."
       },
       "id": "7F6:16E"
     },
@@ -243,7 +243,7 @@
       "runtime_status": "NOT_TESTED for the route/guarded branch; static characterization is not a PASS.",
       "static_resolution": {
         "label": "Silver Seed lift",
-        "destination_semantics": "Frame0/2/3â†’2335,2977,0; frame1 menu Upâ†’2349,2929,0; Downâ†’2381,3009,0.",
+        "destination_semantics": "Frame0/2/3\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u21222335,2977,0; frame1 menu Up\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u21222349,2929,0; Down\u00c3\u00a2\u00e2\u20ac\u00a0\u00e2\u20ac\u21222381,3009,0.",
         "migration_implication": "Menu/frame and quest state remain native; destination map depends on chosen lift-floor allocation."
       },
       "id": "887:11B"

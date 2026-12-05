@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Aboveground scope refined: actual-site towers/upper stories remain Map0; detached aboveground proposals require footprint-conflict evidence. M1 boundary/dependency closure continues.",
+  "snapshot": "All263 movement sites have correction-domain rules, including105 computed domains;58 map rules/bindings specified,205 authored/caller bindings pending. Exact cuts/aboveground eligibility and broader dependency closure continue.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -226,7 +226,7 @@
       "approved": 0,
       "final_region_selectors_pending": 34
     },
-    "latest_validation": "validation/m1-ownership-20261205.json",
+    "latest_validation": "validation/m1-movement-domains-20261205.json",
     "aboveground_policy": {
       "actual_geographic_sites": "RETAIN_MAP0",
       "elevation_alone_justifies_migration": false,
@@ -240,6 +240,16 @@
         "T-136",
         "T-173"
       ]
+    },
+    "movement_dispositions": {
+      "path": "inventory/movement-dispositions.json",
+      "sites": 263,
+      "computed_domains": 105,
+      "runtime_map_rules_without_geographic_lookup": 56,
+      "fixed_proposed_map0_bindings": 2,
+      "region_or_caller_bindings_pending": 205,
+      "manual_source_overrides": 31,
+      "implementation": "NOT_STARTED"
     }
   }
 }

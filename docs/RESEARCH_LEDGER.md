@@ -155,3 +155,22 @@ northern tower-fragment recommendations and six tower/upper-room transition rows
 now carry explicit eligibility-review gates. Numerical proposals and history are
 retained; no footprint conflict, final map choice or boundary approval is claimed.
 This refines scope before conversion and does not restart accepted observations.
+
+## Complete movement provenance/correction-domain matrix
+
+All263 movement sites now have rule assignments, including105 computed sites.
+The [matrix](MOVEMENT_DISPOSITIONS.md) distinguishes55 live-position moves,
+37 authored coordinate/formula sites, four NPC-table consumers, two formation
+base/offset cases, five caller-spatial-argument sites, one packed-return/fallback
+site and one original barge route. Fifty-six need no geographic lookup for their
+runtime map rule; two have proposed actual-site Map0 bindings.205 authored/caller
+bindings remain to reconcile with final selectors and callers.
+
+Thirty-one manual overrides address conservative-analysis limits and semantic
+exceptions. In particular, source inspection corrected the previous7DF:50A review:
+quality212 aborts after its actor loop and cannot reach50A. Its offsets belong to
+45A. Packed return state8F6/8F7/8FA needs a parallel persisted map; native saved-map
+state already exists separately and needs no replacement. Capture helpers can
+use existing container/map intrinsics; no new position intrinsic is necessary.
+
+This is source/design progress, not a converted-world test or M1 acceptance.

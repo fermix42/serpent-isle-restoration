@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "scope": "Read-only original-source movement provenance/correction classification; not map conversion or runtime certification",
+  "movement_sites": 263,
+  "computed_sites": 105,
+  "manual_source_overrides": 31,
+  "runtime_map_rules_without_geographic_lookup": 56,
+  "fixed_proposed_map0_bindings": 2,
+  "region_or_caller_bindings_pending": 205,
+  "new_runtime_runs": 0,
+  "engine_or_game_implementation_changes": false,
+  "quality212_correction": "Actor loop terminates at7DF:461; no general50A party move",
+  "native_original_run_status": "Earlier5-case FAIL retained; no runtime rerun in this source audit",
+  "m1_acceptance": "NOT_APPROVED",
+  "structural_validation": {
+    "pass": true,
+    "checks": [
+      {
+        "check": "regions count",
+        "pass": true
+      },
+      {
+        "check": "regions IDs unique",
+        "pass": true
+      },
+      {
+        "check": "transitions count",
+        "pass": true
+      },
+      {
+        "check": "transitions IDs unique",
+        "pass": true
+      },
+      {
+        "check": "movements count",
+        "pass": true
+      },
+      {
+        "check": "movements IDs unique",
+        "pass": true
+      },
+      {
+        "check": "candidates count",
+        "pass": true
+      },
+      {
+        "check": "candidates IDs unique",
+        "pass": true
+      },
+      {
+        "check": "computed player sites count",
+        "pass": true
+      },
+      {
+        "check": "computed player sites IDs unique",
+        "pass": true
+      },
+      {
+        "check": "moving function count",
+        "pass": true
+      },
+      {
+        "check": "coordinate/marker partition",
+        "pass": true
+      },
+      {
+        "check": "candidate references exist",
+        "pass": true
+      },
+      {
+        "check": "movement function references exist",
+        "pass": true
+      },
+      {
+        "check": "function sites reconcile",
+        "pass": true
+      },
+      {
+        "check": "computed sites reconcile",
+        "pass": true
+      },
+      {
+        "check": "region transition references exist",
+        "pass": true
+      },
+      {
+        "check": "source XYZ ranges",
+        "pass": true
+      },
+      {
+        "check": "all directed transitions have treatment",
+        "pass": true
+      },
+      {
+        "check": "all movement sites have treatment",
+        "pass": true
+      },
+      {
+        "check": "specific computed semantics",
+        "pass": true
+      },
+      {
+        "check": "transition group IDs unique",
+        "pass": true
+      },
+      {
+        "check": "paired sources are distinct and nonduplicated",
+        "pass": true
+      },
+      {
+        "check": "paired sources exist and were observed",
+        "pass": true
+      },
+      {
+        "check": "reciprocal landing relationship matches authored coordinates",
+        "pass": true
+      },
+      {
+        "check": "arrival audit reproducible from all transition records",
+        "pass": true
+      },
+      {
+        "check": "arrival audit IDs reconcile",
+        "pass": true
+      },
+      {
+        "check": "residual features cover197 unique candidates",
+        "pass": true
+      },
+      {
+        "check": "residual terrain counts reconcile",
+        "pass": true
+      },
+      {
+        "check": "all197 residual ownership recommendations reconcile",
+        "pass": true
+      },
+      {
+        "check": "ownership proposals retain approval and boundary gates",
+        "pass": true
+      },
+      {
+        "check": "retained inert geometry has no indexed authored travel or actors",
+        "pass": true
+      },
+      {
+        "check": "ownership proposal context components exist",
+        "pass": true
+      },
+      {
+        "check": "all34 off-envelope transition proposals reconcile",
+        "pass": true
+      },
+      {
+        "check": "off-envelope proposals preserve original directed coordinates",
+        "pass": true
+      },
+      {
+        "check": "intermap proposals correspond to different endpoint maps",
+        "pass": true
+      },
+      {
+        "check": "intrinsic discovery reconciles original function and movement counts",
+        "pass": true
+      },
+      {
+        "check": "intrinsic site IDs unique and counts consistent",
+        "pass": true
+      },
+      {
+        "check": "all263 movement dispositions preserve identities and literal destinations",
+        "pass": true
+      },
+      {
+        "check": "all105 computed origins reconcile with original site coverage",
+        "pass": true
+      },
+      {
+        "check": "computed diagnostics have explicit original-source review",
+        "pass": true
+      },
+      {
+        "check": "movement rules and captured-position references exist",
+        "pass": true
+      },
+      {
+        "check": "computed provenance matches audited original source hash",
+        "pass": true
+      },
+      {
+        "check": "movement dispositions reproduce from curated analysis and reviews",
+        "pass": true
+      },
+      {
+        "check": "eight linked work packages",
+        "pass": true
+      },
+      {
+        "check": "no original/binary/private payload suffixes",
+        "pass": true
+      },
+      {
+        "check": "no prohibited raw snapshot/disassembly fields",
+        "pass": true
+      },
+      {
+        "check": "local Markdown links resolve",
+        "pass": true
+      }
+    ],
+    "broken_links": [],
+    "files_checked": 60
+  }
+}

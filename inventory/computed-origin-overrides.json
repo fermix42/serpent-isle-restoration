@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "scope": "Manual original-source review overrides conservative provenance analysis; facts, not original instruction streams. Exact map assignment follows final spatial selectors.",
+  "overrides": {
+    "124:231": {
+      "rule": "AUTHORED_BARGE_ROUTE",
+      "basis": "88E selects route state, not a spatial reference. Four existing XY route pairs are constructed by indexed writes; preserve Z0 and original sea-route behavior.",
+      "proposed_destination_map": 0
+    },
+    "124:277": {
+      "rule": "DESTINATION_BASE_WITH_OFFSETS",
+      "basis": "Party formation restoration uses Avatar position captured at124:238 after the party move124:231. Earlier captures provide saved offsets; use the post-move Avatar map, not each actor's pre-voyage map.",
+      "map_anchor": "124:238"
+    },
+    "17D:218": {
+      "rule": "LIVE_POSITION",
+      "basis": "Capture itemref at17D:1EC, add20 to Y, reconstruct XY with Z0; retain the captured item's outermost world map.",
+      "capture_sites": [
+        "17D:1EC"
+      ]
+    },
+    "1C3:D79": {
+      "rule": "LIVE_POSITION",
+      "basis": "Local15 is the position of loop-selected object14 captured at1C3:CD0; retain that selected object's map.",
+      "capture_sites": [
+        "1C3:CD0"
+      ]
+    },
+    "1C3:E0B": {
+      "rule": "LIVE_POSITION",
+      "basis": "Same captured local15 as1C3:D79, applied to a separately selected target; source map comes from capture, not moving target.",
+      "capture_sites": [
+        "1C3:CD0"
+      ]
+    },
+    "363:37F": {
+      "rule": "LIVE_POSITION",
+      "basis": "NPC211 position captured at363:352; X+12,Y-3 before NPC207 move. Capture NPC211's map before relocation.",
+      "capture_sites": [
+        "363:352"
+      ]
+    },
+    "400:7FE": {
+      "rule": "AUTHORED_NPC_TABLE",
+      "basis": "84E returns an authored NPC/scene placement, not the NPC's live position. Qualify the selected table entry's semantic map; preserve invalid-return behavior."
+    },
+    "437:155": {
+      "rule": "AUTHORED_COORDINATES",
+      "basis": "Fawn trial remaining-party staging uses937,1777+2*i,6; selected prisoner removal is distinct. Assign the trial staging region's map, subject to aboveground footprint policy."
+    },
+    "437:18A": {
+      "rule": "AUTHORED_COORDINATES",
+      "basis": "Dominating local10 assignment is932,1783,6. Use trial staging map, subject to aboveground footprint policy."
+    },
+    "44C:0CB": {
+      "rule": "LIVE_POSITION",
+      "basis": "Local4 starts from NPC76 position captured at44C:063, with projection-relative XY adjustments before moving NPC66.",
+      "capture_sites": [
+        "44C:063"
+      ]
+    },
+    "44C:8A7": {
+      "rule": "LIVE_POSITION",
+      "basis": "Final destination local4 is refreshed from NPC76 at44C:893; earlier writes do not supply this site's final map.",
+      "capture_sites": [
+        "44C:893"
+      ]
+    },
+    "4A8:AB6": {
+      "rule": "LIVE_POSITION",
+      "basis": "Guarded movement uses Avatar position captured at4A8:A99 with X+10; earlier unrelated uses of local7 are not destination provenance.",
+      "capture_sites": [
+        "4A8:A99"
+      ]
+    },
+    "4B6:3AF": {
+      "rule": "LIVE_POSITION",
+      "basis": "NPC182 position at4B6:392 with X+2 is the destination for NPC16.",
+      "capture_sites": [
+        "4B6:392"
+      ]
+    },
+    "4B6:538": {
+      "rule": "LIVE_POSITION",
+      "basis": "NPC182 position refreshed at4B6:51B with X+2 is the destination for NPC16.",
+      "capture_sites": [
+        "4B6:51B"
+      ]
+    },
+    "4B6:89B": {
+      "rule": "LIVE_POSITION",
+      "basis": "NPC182 position refreshed at4B6:87E with X+2 is the destination for NPC16.",
+      "capture_sites": [
+        "4B6:87E"
+      ]
+    },
+    "4CF:3BE": {
+      "rule": "AUTHORED_COORDINATES",
+      "basis": "Authored resurrection formation base2407,1148,0 is constructed at4CF:250/253; fixed offset arrays select individual placements. This is not a live captured base."
+    },
+    "4CF:449": {
+      "rule": "AUTHORED_NPC_TABLE",
+      "basis": "84E is called with selected NPC and scene10; use the selected authored placement's map."
+    },
+    "526:4F0": {
+      "rule": "LIVE_POSITION",
+      "basis": "Branch-selected position is captured from Avatar at526:405 or selected object14 at526:459, then Y+2. Carry the map of the branch-selected source.",
+      "capture_sites": [
+        "526:405",
+        "526:459"
+      ]
+    },
+    "625:3D4": {
+      "rule": "AUTHORED_COORDINATES",
+      "basis": "994 chooses one of three literal arrest destinations:1063,2520,0;992,1568,0;2353,1850,0. Qualify each prison region, not the arresting party's current map."
+    },
+    "7AB:07F": {
+      "rule": "AUTHORED_NPC_TABLE",
+      "basis": "84E returns an authored NPC/scene placement; preserve table selection and invalid-return behavior."
+    },
+    "7DE:0D0": {
+      "rule": "AUTHORED_NPC_TABLE",
+      "basis": "84E returns an authored NPC/scene placement; preserve table selection and invalid-return behavior."
+    },
+    "7DF:45A": {
+      "rule": "DESTINATION_BASE_WITH_OFFSETS",
+      "basis": "Quality212 formation starts from authored3000,714,1 and adds actor/item offsets captured at7DF:3AB/3B3; per-actor Z is retained. Destination map belongs to the authored gate target, not either captured source map.",
+      "map_anchor": "authored gate target3000,714"
+    },
+    "85D:057": {
+      "rule": "CALLER_SPATIAL_ARGUMENT",
+      "basis": "Arguments supply X/Y, Z0; moves NPC181 and installs a schedule at that destination. Carry caller-selected destination map into movement and schedule treatment."
+    },
+    "8F2:075": {
+      "rule": "CALLER_SPATIAL_ARGUMENT",
+      "basis": "Argument0 supplies formation baseXYZ; indexed offsets reposition selected actors. Extend the helper with a separate destination-map argument."
+    },
+    "8F2:09F": {
+      "rule": "CALLER_SPATIAL_ARGUMENT",
+      "basis": "Other arm of the same argument0-based formation; retain destination base map and existing offsets."
+    },
+    "8FA:164": {
+      "rule": "PACKED_RETURN_OR_AUTHORED_FALLBACK",
+      "basis": "Fallback XY bases are1032,1998;875,2747;2052,1856;1020,940. A guarded arm instead uses8F7's packed savedXYZ. Writer8F6 captures AvatarXYZ at8F6:03F into object qualities; persist Avatar map alongside that capture and use it only for the saved-return arm."
+    },
+    "9B6:0B6": {
+      "rule": "CALLER_SPATIAL_ARGUMENT",
+      "basis": "Argument0 is a caller-supplied destination for creation/relocation, schedule and scene handling. Carry a separate map through the whole helper, not only this move."
+    },
+    "6D9:18D": {
+      "rule": "LIVE_POSITION",
+      "basis": "Quality4 uses itemref position captured at6D9:01F. The97,1604,0 assignment is guarded by quality3 and cannot feed the quality4 movement in the same invocation; conservative branch merging retained an infeasible source.",
+      "capture_sites": [
+        "6D9:01F"
+      ]
+    },
+    "8BF:4B5": {
+      "rule": "AUTHORED_COORDINATES",
+      "basis": "Both arms overwrite all three elements of captured local28:1023,1194,0 or1023,1186,0. The earlier Avatar capture supplies a branch test, not the destination map."
+    },
+    "9AC:0A3": {
+      "rule": "CALLER_SPATIAL_ARGUMENT",
+      "basis": "Movement executes only when caller X is nonnegative and local4 remains false, using caller X/Y and Z0. Negative-X capture9AC:011 instead preserves position and skips this movement; do not use its map for the caller-coordinate arm. Carry explicit map through caller-supplied schedules as well."
+    },
+    "71D:06A": {
+      "rule": "AUTHORED_COORDINATES",
+      "basis": "Original Sunrise staging points1678,256,0 and1678,285,0 are on the actual geographic island, retained Map0 under the aboveground policy; these are distinct from detached Balance trial rooms.",
+      "proposed_destination_map": 0
+    }
+  }
+}

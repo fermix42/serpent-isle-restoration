@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "rules": [
+    {
+      "id": "LIVE_POSITION",
+      "change_kind": "usecode",
+      "location": "Capture sites and their dependent movement/return operations",
+      "treatment": "Capture XYZ through the existing getter and map from the same outermost world owner, walking get_container before get_map_num. Preserve relative arithmetic and Z rules. Keep map with saved values across callbacks/load. Do not use an unrelated captured offset's map.",
+      "validation": "Reference on each map, contained reference, source removed after capture, relative move, delayed callback and save/load. Preserve existing invalid-reference/-1-map behavior."
+    },
+    {
+      "id": "AUTHORED_COORDINATES",
+      "change_kind": "usecode_if_destination_owner_can_differ",
+      "location": "Literal/formula destination construction or qualified movement adapter at indexed site",
+      "treatment": "Resolve the destination's original semantic region/lift selector to a map. Preserve branch conditions, XYZ/formulas and defaultZ0 for two-coordinate arrays. Leave proven same-owner movement unchanged; never derive a fixed destination map from the moving actor's current map.",
+      "validation": "Every authored branch/formula domain reconciled to final region selectors; both current-map contexts, preserved lifts, target identity and invalid-branch behavior."
+    },
+    {
+      "id": "AUTHORED_NPC_TABLE",
+      "change_kind": "usecode",
+      "location": "84E table-return qualification and all indexed consumers",
+      "treatment": "Associate each valid NPC/scene placement with its authored region map. Keep legacy XYZ return shape and invalid returns; supply map separately to movement consumers. Do not interpret the table as a live NPC position.",
+      "validation": "NPC/scene table coverage, valid and invalid selections, cross-map actor return, schedules and save/load."
+    },
+    {
+      "id": "DESTINATION_BASE_WITH_OFFSETS",
+      "change_kind": "usecode",
+      "location": "124:277 and7DF:45A formation restoration",
+      "treatment": "Choose map from the destination base: post-move Avatar capture124:238 for barge restoration; authored gate target3000,714 for quality212 formation. Earlier live captures supply offsets only. Preserve individual Z and formation order.",
+      "validation": "Party members starting on different maps, exact offsets/Z, post-voyage Avatar anchor for124:277, quality212 actor-loop/abort without a spurious general50A transfer, interrupted transfer and save/load."
+    },
+    {
+      "id": "CALLER_SPATIAL_ARGUMENT",
+      "change_kind": "usecode",
+      "location": "85D/8F2/9AC/9B6 signatures, direct/scripted callers and downstream schedule/scene operations",
+      "treatment": "Carry destination map as a separate parameter from XYZ. Callers distinguish authored locations from live captured positions. Do not infer map from coordinate ranges or silently default to Map0. Preserve legacy arrays consumed by searches/pathing. In9AC, preserve the negative-X keep-position arm and its schedule rules separately from the nonnegative-X movement arm.",
+      "validation": "Each caller domain, delayed invocation, creation/relocation, schedule restoration, camera behavior and argument compatibility."
+    },
+    {
+      "id": "PACKED_RETURN_OR_AUTHORED_FALLBACK",
+      "change_kind": "usecode_persisted_state",
+      "location": "8F6 capture,8F7 decode contract and8FA branch selection/movement",
+      "treatment": "Persist map with Avatar capture in8F6 without repurposing original quality slots. Keep8F7's legacyXYZ contract. In8FA use captured map for saved return, authored region map for each fallback. Do not substitute native save_pos: it is distinct state.",
+      "validation": "All fallback arms and saved arm, capture on either map, save/load between capture/return, quality-slot preservation, party identity and invalid saved-state behavior."
+    },
+    {
+      "id": "AUTHORED_BARGE_ROUTE",
+      "change_kind": "retain_route_then_qualify_if_required",
+      "location": "124:231 route selection and paired formation restoration",
+      "treatment": "Preserve four original XY route pairs and sea-route semantics.88E is a scalar route selector. Actual-site aboveground/sea travel stays Map0 unless a demonstrated offsite staging requirement says otherwise; do not move ships merely to share a dungeon map.",
+      "validation": "All four route states, unchanged defaultZ0, actual native arrival, paired124:277 formation and save/load; free sailing remains outside M1."
+    }
+  ]
+}

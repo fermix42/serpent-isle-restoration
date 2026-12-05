@@ -75,6 +75,13 @@ Keep a pending target's map through save/load and schedule replacement. Preserve
 ordinary waits, script interruptions and party overrides. Audit native schedule
 object searches against receiver-map semantics as well as usecode queries.
 
+New cuts in continuous paths need a separate NPC/interaction contract. Native
+intermap eggs transfer party members; they do not by themselves establish
+nonparty crossings, pursuit, callback continuation or interactions between maps.
+This affects the choice of cuts and belongs in the consolidated owner package,
+with any necessary engine dependency defined only after that choice. Existing
+authored stairs already have their original teleport semantics.
+
 ## Save and compatibility recommendation
 
 Recommend **new restoration games in a distinct mod save namespace** for the first

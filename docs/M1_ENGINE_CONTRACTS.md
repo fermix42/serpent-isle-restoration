@@ -141,3 +141,36 @@ non-actor camera targets similarly call `center_view` and cached activation byXY
 Do not silently switch the Avatar's map to make a scene appear on another map.
 Keep a scene's participants/camera together where that preserves original staging,
 or specify explicit view-map behavior if exact ownership demonstrates the need.
+
+## World-owner map capture and proximity
+
+`get_object_position` obtains the outermost owner's original tile coordinate.
+`get_map_num` directly reads the receiver's chunk and can return-1 for a contained
+item. Existing `get_container` is sufficient to follow ownership before reading
+the map, so a restoration helper can capture matching XYZ/map without a new
+engine intrinsic. Preserve invalid/unplaced-source behavior and-1 map semantics.
+
+`Game_object::distance(const Game_object*)` compares tiles/footprints without a map
+check. The usecode distance intrinsic delegates to it. Restoration proximity or
+direction predicates must therefore establish the intended map domain explicitly;
+objects with equal XYZ on different maps are not necessarily nearby. This does
+not justify globally redefining the legacy numeric distance routine. Native
+schedule/perception callers need their own map-domain review before any engine
+correction is proposed.
+
+## New continuous cuts differ from original stairs
+
+`Teleport_egg::hatch_now` requires the triggering object to have the in_party flag,
+including for native type11 intermap eggs. Existing authored teleport stairs have
+that party-only limitation already. Adding a portal to a formerly continuous
+cavern mouth introduces a new limit: a nonparty NPC cannot simply use that egg to
+follow through. `teleport_party` also clears transferred actors' pending actions.
+Do not describe a new walking cut as behaviorally identical to the original
+continuous path merely because Avatar arrival works.
+
+The final owner package must state the expected NPC crossing, path callback and
+cross-boundary interaction behavior for new cuts. Requirements beyond native
+map-boundary behavior could need additional engine work; enabling nonparty hatch
+alone would not establish cross-map pursuit/pathfinding. No new engine issue or
+implementation is justified until the required behavior and affected cuts are
+specific. Existing stair tests remain valid and are not reopened by this finding.

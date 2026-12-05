@@ -21,7 +21,7 @@
     },
     {
       "id": "D02",
-      "issue": "Choose map ownership for aboveground detached interiors, temples, dream/trial spaces, Silver Seed and barge staging. Underground-only scope is not determined by coordinates.",
+      "issue": "Actual-site aboveground structures remain Map0. Detached aboveground allocations require footprint-conflict/separation evidence;20 tower-fragment proposals and6 transition rows are conditional. Final special/dream/trial/Silver Seed allocations remain to bind.",
       "units": [
         "U21",
         "U22",
@@ -44,21 +44,27 @@
     },
     {
       "id": "D03",
-      "issue": "197 residual floor candidates have descriptive records but no assigned migration owner.137 are low-evidence geometry; do not move them as assumed rooms."
+      "issue": "All197 residual candidates have proposed scope owners (146 Map1,51 Map0), not approved boundaries.20 known aboveground recommendations require eligibility review. Exact geometry/lifts remain pending; no modeled component is silently treated as a certified room."
     },
     {
       "id": "D04",
-      "issue": "34 teleport records outside original review envelopes remain an explicit off-envelope register. They must be assigned to chosen map ownership or explicitly retained on surface; no nearest-room guess is made."
+      "issue": "All34 off-envelope rows have proposed directed treatments, including19 intermap candidates. Final source/destination selectors, elevated-lift exceptions and aboveground eligibility remain pending."
     },
     {
       "id": "D05",
       "issue": "Cache western corridor exceeds prior U03 envelope. Use observed trace; neither full model component nor visible north urn annex is a certified boundary."
+    },
+    {
+      "id": "D06",
+      "issue": "New cuts in continuous paths require an explicit NPC/callback/interaction contract. Native intermap eggs are party-only; they do not establish nonparty pursuit or cross-map interactions. Existing authored stair semantics are already part of the baseline.",
+      "source": "docs/M1_ENGINE_CONTRACTS.md",
+      "status": "CONSOLIDATED_OWNER_BEHAVIOR_DECISION_REQUIRED"
     }
   ],
   "static_dynamic": [
     {
       "id": "S01",
-      "issue": "105 variable/computed movement sites retain operands. All21 explicit Avatar/party sites now have specific destination/formula semantics; dynamic actors, caller branches and future map ownership remain conditional. Forest routes and all9 initial crypt-maze sources observed; not all quest branches played."
+      "issue": "All105 computed movement domains and all263 movement correction rules are specified.56 runtime map rules need no geographic lookup;2 actual-site Map0 bindings are proposed;205 region/caller bindings remain.31 manual source reviews resolve analysis limits, helper returns and branch/anchor exceptions. Quality212 aborts before7DF:50A."
     },
     {
       "id": "S02",
@@ -70,11 +76,11 @@
     },
     {
       "id": "S04",
-      "issue": "Initial NPC load forces map0. NPC identities are unique; copying a map must not clone NPCs.581 schedules carryXY/time/activity without explicit destination-map ownership."
+      "issue": "Initial NPC loading forces Map0 before placement/schedule restoration. Preserve global unique identities.581 mapless schedule records comprise523 associated with active NPCs and58 with unused NPCs; do not activate unused records or assume all schedules cross maps."
     },
     {
       "id": "S05",
-      "issue": "Silver Seed saved return positions include map in engine state. Original script arrays and helper lookups may omit map; review both outbound and return behavior."
+      "issue": "Native saved-position state already persists map. Distinct packed return state8F6/8F7/8FA needs a parallel captured map in usecode persistent state, preserving existing quality slots and fallback branches. No replacement native saved-position feature is required."
     }
   ],
   "runtime_not_tested": [
@@ -84,7 +90,7 @@
     },
     {
       "id": "R02",
-      "issue": "43 selected stair sources plus additional coordinate eggT-021 have observed arrivals. Two marker eggs have observed no-destination/no-transfer behavior. Other276 eggs lack latest-suite runtime certification; prior evidence retained separately."
+      "issue": "Current curated teleport statuses:55 observed native arrivals,2 original no-destination/no-transfer marker hatches,265 without selected native runtime certification. Representative mechanism evidence is retained; exhaustive original quest/transition replay is not an M1 requirement. T-176/T-196 tested elevated approaches failed and remain unverified."
     },
     {
       "id": "R03",
@@ -96,11 +102,13 @@
     },
     {
       "id": "R05",
-      "issue": "Kosric memorial identity and northern approach resolved. Full memorial/crypt network boundary, other seam perimeters and197 residual full-component ownership decisions remain open."
+      "issue": "Kosric identity/northern route are resolved. All197 residuals have scope recommendations, but exact memorial/crypt perimeter, other continuous cuts and approved layer ownership remain open."
     }
   ],
   "residual_components": 197,
   "off_envelope_teleport_records": 34,
   "overlapping_candidate_references": 9,
-  "scope_note": "Residual means full-component migration ownership unresolved; Kosric subregion of C-27F-9A4 is identified without assigning the whole network."
+  "scope_note": "Residual means full-component migration ownership unresolved; Kosric subregion of C-27F-9A4 is identified without assigning the whole network.",
+  "residual_without_proposed_owner": 0,
+  "off_envelope_without_proposed_treatment": 0
 }

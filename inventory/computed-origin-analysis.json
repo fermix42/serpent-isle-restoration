@@ -1,0 +1,1305 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "method": "Intraprocedural control-flow join of stack/local provenance; opaque helper returns and array mutation are not semantically resolved.",
+  "limitations": [
+    "Both conditional branches included without feasibility proof",
+    "Array element mutation retains overwritten provenance conservatively",
+    "External return values opaque",
+    "Any stack/control-flow diagnostic requires manual inspection before relying on that function"
+  ],
+  "counts": {
+    "computed_sites": 105,
+    "functions": 78,
+    "sites_with_position_capture": 48,
+    "sites_with_diagnostics": 16
+  },
+  "sites": [
+    {
+      "id": "109:14F",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "124:231",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "OPAQUE_HELPER_RETURN:88E@124:16B"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "124:277",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:124:1C8",
+        "POSITION_CAPTURE:124:1E4",
+        "POSITION_CAPTURE:124:238"
+      ],
+      "position_capture_sites": [
+        "124:1C8",
+        "124:1E4",
+        "124:238"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "13D:32C",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:13D:2F2"
+      ],
+      "position_capture_sites": [
+        "13D:2F2"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "17D:218",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 17D"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "1C3:D79",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "1C3:E0B",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "1C7:BF9",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT",
+        "DERIVED_VALUE"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "1E3:363",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:1E3:33F"
+      ],
+      "position_capture_sites": [
+        "1E3:33F"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "202:0AF",
+      "destination_origin_atoms": [
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "INTRINSIC_RETURN:202:08C:die_roll",
+        "INTRINSIC_RETURN:202:0A0:die_roll",
+        "POSITION_CAPTURE:202:04B"
+      ],
+      "position_capture_sites": [
+        "202:04B"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "207:159",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "28C:06C",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:28C:032"
+      ],
+      "position_capture_sites": [
+        "28C:032"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "32C:1F9",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:32C:1DC"
+      ],
+      "position_capture_sites": [
+        "32C:1DC"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "346:0E1",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:346:0A5"
+      ],
+      "position_capture_sites": [
+        "346:0A5"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "347:0BD",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:347:0B0"
+      ],
+      "position_capture_sites": [
+        "347:0B0"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "363:37F",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 363"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "370:0C0",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:370:072"
+      ],
+      "position_capture_sites": [
+        "370:072"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "38A:0AC",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:38A:072"
+      ],
+      "position_capture_sites": [
+        "38A:072"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "3E6:02B",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:3E6:019"
+      ],
+      "position_capture_sites": [
+        "3E6:019"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "400:729",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "DERIVED_VALUE"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "400:7FE",
+      "destination_origin_atoms": [
+        "OPAQUE_HELPER_RETURN:84E@400:7F8"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "437:155",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 437"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "437:18A",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 437"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "44C:0CB",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44C"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "44C:8A7",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44C"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "4A3:5D9",
+      "destination_origin_atoms": [
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "POSITION_CAPTURE:4A3:5C3"
+      ],
+      "position_capture_sites": [
+        "4A3:5C3"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "4A8:AB6",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4A8"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "4B6:3AF",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B6"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "4B6:538",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B6"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "4B6:89B",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B6"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "4CF:3BE",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4CF"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "4CF:449",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4CF"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "526:4F0",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 526"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "60A:09D",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "60C:1A0",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "DERIVED_VALUE"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "60C:20B",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "625:3D4",
+      "destination_origin_atoms": [
+        "UNKNOWN"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "68C:147",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:68C:00B"
+      ],
+      "position_capture_sites": [
+        "68C:00B"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6B1:07D",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:6B1:04A"
+      ],
+      "position_capture_sites": [
+        "6B1:04A"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6B3:240",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "INTRINSIC_RETURN:6B3:215:die_roll",
+        "INTRINSIC_RETURN:6B3:222:die_roll"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6B3:309",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6B6:0F4",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "INTRINSIC_RETURN:6B6:0B2:die_roll",
+        "INTRINSIC_RETURN:6B6:0CC:die_roll",
+        "POSITION_CAPTURE:6B6:092"
+      ],
+      "position_capture_sites": [
+        "6B6:092"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6B6:1E0",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "INTRINSIC_RETURN:6B6:0B2:die_roll",
+        "INTRINSIC_RETURN:6B6:0CC:die_roll",
+        "INTRINSIC_RETURN:6B6:18F:die_roll",
+        "INTRINSIC_RETURN:6B6:1A9:die_roll",
+        "POSITION_CAPTURE:6B6:092"
+      ],
+      "position_capture_sites": [
+        "6B6:092"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6D1:115",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:6D1:0D1"
+      ],
+      "position_capture_sites": [
+        "6D1:0D1"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6D7:0FF",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6D9:0E5",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:6D9:01F"
+      ],
+      "position_capture_sites": [
+        "6D9:01F"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6D9:153",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6D9:18D",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT",
+        "POSITION_CAPTURE:6D9:01F"
+      ],
+      "position_capture_sites": [
+        "6D9:01F"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6DB:1A9",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6DC:309",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "6FD:1B7",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:6FD:197"
+      ],
+      "position_capture_sites": [
+        "6FD:197"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "71D:06A",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "732:015",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "73C:057",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "INTRINSIC_RETURN:73C:01D:die_roll",
+        "INTRINSIC_RETURN:73C:02A:die_roll",
+        "POSITION_CAPTURE:73C:010"
+      ],
+      "position_capture_sites": [
+        "73C:010"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "759:0DC",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT",
+        "DERIVED_VALUE"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "759:2F1",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:759:2C8"
+      ],
+      "position_capture_sites": [
+        "759:2C8"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "75A:047",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:75A:020"
+      ],
+      "position_capture_sites": [
+        "75A:020"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "76B:03A",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:76B:02D"
+      ],
+      "position_capture_sites": [
+        "76B:02D"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "77E:04E",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:77E:02A"
+      ],
+      "position_capture_sites": [
+        "77E:02A"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7AB:07F",
+      "destination_origin_atoms": [
+        "OPAQUE_HELPER_RETURN:84E@7AB:073"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7AB:0AB",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:7AB:09E"
+      ],
+      "position_capture_sites": [
+        "7AB:09E"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7B3:19D",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7DC:10A",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "DERIVED_VALUE"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7DE:0D0",
+      "destination_origin_atoms": [
+        "OPAQUE_HELPER_RETURN:84E@7DE:0CA"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7DF:02E",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7DF:45A",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:7DF:3AB",
+        "POSITION_CAPTURE:7DF:3B3"
+      ],
+      "position_capture_sites": [
+        "7DF:3AB",
+        "7DF:3B3"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7DF:4A6",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7DF:50A",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7E0:2EA",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7E2:26B",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:7E2:23F"
+      ],
+      "position_capture_sites": [
+        "7E2:23F"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7F0:057",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT",
+        "DERIVED_VALUE"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "7F6:16E",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:7F6:142"
+      ],
+      "position_capture_sites": [
+        "7F6:142"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "85D:057",
+      "destination_origin_atoms": [
+        "ARGUMENT:0",
+        "ARGUMENT:1",
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "864:138",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:864:054"
+      ],
+      "position_capture_sites": [
+        "864:054"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "86C:0BE",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "INTRINSIC_RETURN:86C:072:die_roll",
+        "INTRINSIC_RETURN:86C:07F:die_roll",
+        "POSITION_CAPTURE:86C:065"
+      ],
+      "position_capture_sites": [
+        "86C:065"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "887:11B",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8BF:4B5",
+      "destination_origin_atoms": [
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "POSITION_CAPTURE:8BF:43B"
+      ],
+      "position_capture_sites": [
+        "8BF:43B"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8C2:205",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:8C2:034"
+      ],
+      "position_capture_sites": [
+        "8C2:034"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8C4:031",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:8C4:024"
+      ],
+      "position_capture_sites": [
+        "8C4:024"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8CC:16B",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8CD:01D",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8CE:01F",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8CF:04D",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:8CF:016"
+      ],
+      "position_capture_sites": [
+        "8CF:016"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8D0:094",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:8D0:061"
+      ],
+      "position_capture_sites": [
+        "8D0:061"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8D2:081",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:8D2:003"
+      ],
+      "position_capture_sites": [
+        "8D2:003"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8DA:30D",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:8DA:2E2"
+      ],
+      "position_capture_sites": [
+        "8DA:2E2"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8E2:325",
+      "destination_origin_atoms": [
+        "POSITION_CAPTURE:8E2:2EA"
+      ],
+      "position_capture_sites": [
+        "8E2:2EA"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8F2:075",
+      "destination_origin_atoms": [
+        "ARGUMENT:0",
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8F2:09F",
+      "destination_origin_atoms": [
+        "ARGUMENT:0",
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8F4:032",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:8F4:015"
+      ],
+      "position_capture_sites": [
+        "8F4:015"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "8FA:164",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT",
+        "OPAQUE_HELPER_RETURN:8F7@8FA:130"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "92A:171",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "93A:5CE",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:93A:5A1"
+      ],
+      "position_capture_sites": [
+        "93A:5A1"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "93A:766",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:93A:749"
+      ],
+      "position_capture_sites": [
+        "93A:749"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "93A:887",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:93A:86A"
+      ],
+      "position_capture_sites": [
+        "93A:86A"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "93A:92E",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:93A:911"
+      ],
+      "position_capture_sites": [
+        "93A:911"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "93A:E85",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:93A:E58"
+      ],
+      "position_capture_sites": [
+        "93A:E58"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "93A:1016",
+      "destination_origin_atoms": [
+        "ARRAY_ELEMENT",
+        "ARRAY_MUTATION",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "POSITION_CAPTURE:93A:FF9"
+      ],
+      "position_capture_sites": [
+        "93A:FF9"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "9A2:03E",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "DERIVED_VALUE",
+        "INTRINSIC_RETURN:9A2:01C:die_roll",
+        "INTRINSIC_RETURN:9A2:02D:die_roll",
+        "POSITION_CAPTURE:9A2:003"
+      ],
+      "position_capture_sites": [
+        "9A2:003"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "9AC:0A3",
+      "destination_origin_atoms": [
+        "ARGUMENT:1",
+        "ARGUMENT:2",
+        "ARRAY",
+        "ARRAY_ELEMENT",
+        "CONSTANT",
+        "POSITION_CAPTURE:9AC:011"
+      ],
+      "position_capture_sites": [
+        "9AC:011"
+      ],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "9B5:057",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "9B5:08A",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "9B5:127",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "9B5:14A",
+      "destination_origin_atoms": [
+        "ARRAY",
+        "CONSTANT"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    },
+    {
+      "id": "9B6:0B6",
+      "destination_origin_atoms": [
+        "ARGUMENT:0"
+      ],
+      "position_capture_sites": [],
+      "analysis_diagnostics": [],
+      "status": "CONSERVATIVE_DISCOVERY; NOT_A_COMPLETED_SEMANTIC_DISPOSITION"
+    }
+  ]
+}

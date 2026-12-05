@@ -71,6 +71,18 @@ def main():
   sites=intrinsic['sites']
   check('intrinsic discovery reconciles original function and movement counts',intrinsic['counts']['functions']==1237 and {s['id'] for s in sites if s['intrinsic']=='move_object'}=={s['id'] for s in moves})
   check('intrinsic site IDs unique and counts consistent',len(sites)==len({s['id'] for s in sites})==intrinsic['counts']['indexed_sites'])
+ movement_path=ROOT/'inventory/movement-dispositions.json'
+ if movement_path.exists():
+  from build_movement_dispositions import build
+  movement=read('inventory/movement-dispositions.json');rows=movement['sites'];old={r['id']:r for r in moves}
+  origins=read('inventory/computed-origin-analysis.json');overrides=read('inventory/computed-origin-overrides.json')['overrides'];rules={r['id'] for r in read('inventory/movement-correction-rules.json')['rules']}
+  check('all263 movement dispositions preserve identities and literal destinations',len(rows)==263 and len({r['id'] for r in rows})==263 and {r['id'] for r in rows}==set(old) and all(r['target']==old[r['id']]['target'] and r['destination_xyz']==old[r['id']]['direct_literal_destination'] for r in rows))
+  check('all105 computed origins reconcile with original site coverage',{r['id'] for r in origins['sites']}=={r['id'] for r in moves if r['direct_literal_destination'] is None} and len(origins['sites'])==105)
+  check('computed diagnostics have explicit original-source review',all(not r['analysis_diagnostics'] or r['id'] in overrides for r in origins['sites']))
+  position_ids={r['id'] for r in sites if r['intrinsic']=='get_object_position'}
+  check('movement rules and captured-position references exist',all(r['rule'] in rules and all(p in position_ids for p in r.get('capture_sites',[])) for r in rows))
+  check('computed provenance matches audited original source hash',origins['source_sha256']==intrinsic['source_sha256'])
+  check('movement dispositions reproduce from curated analysis and reviews',movement==build())
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]
