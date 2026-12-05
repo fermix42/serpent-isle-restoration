@@ -509,3 +509,20 @@ return failure. All ten selected inventory IDs satisfy this native binding rule.
 Gobl18 therefore has no original476 body on this entry path. This closes dispatch
 uncertainty without claiming absence of externally invoked scripts or native duties.
 The reproducible census records native source digests; no engine edits were made.
+
+## Runtime schedule replacement operands
+
+Read original403:341,428:179/297 and490:160 operands with native UC_ARRC and
+set_new_schedules semantics. Three scalar replacements and one three-row replacement
+now have explicit receiver/time/activity/XY pairing requirements in NPC schedule
+design. Hawk's first replacement is paired with its earlier literal move, not a new
+claim of boarding/voyage completion. Branch eligibility and transitive controls remain
+open. Published prior research commit bd8d1ed; remote branch hash verified exactly.
+
+## Reproduced replacement operands and destination maps
+
+The entry audit now decodes four original literal push/array prefixes and verifies
+set_new_schedules identity/arity before emitting six paired duties. Reused the
+transition point resolver: three scalar replacements propose Map0 and Bwundiai's
+three replacement duties propose Map1 from authored floors, contrasting its original
+Map0 duty. Added provenance/coverage checks; final spatial/control gates remain open.

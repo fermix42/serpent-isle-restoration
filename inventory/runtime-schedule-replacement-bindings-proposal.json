@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "approval": "PENDING",
+  "scope": "Selected runtime replacement point maps; not final volumes or control-flow/native certification",
+  "entry_census_semantic_sha256": "b79c6772311066e1c443be5b056449bc09ba64af551a2f8bb8cc6c0eb9ed0552",
+  "transition_matrix_semantic_sha256": "99dca733826b8bfbf24861c1fc7486d1dc5ab22d8ee3db5284a1950221228346",
+  "replacements": [
+    {
+      "site": "403:341",
+      "prefix_start": "32F",
+      "receiver_npc": 3,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            2428,
+            1124,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          }
+        }
+      ],
+      "scope": "LITERAL_OPERANDS_ONLY; BRANCH_REACHABILITY_AND_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "site": "428:179",
+      "prefix_start": "167",
+      "receiver_npc": 40,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            1283,
+            2247,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          }
+        }
+      ],
+      "scope": "LITERAL_OPERANDS_ONLY; BRANCH_REACHABILITY_AND_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "site": "428:297",
+      "prefix_start": "285",
+      "receiver_npc": 40,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            1283,
+            2247,
+            0
+          ],
+          "proposed_binding": {
+            "map": 0,
+            "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
+            "component_ids": []
+          }
+        }
+      ],
+      "scope": "LITERAL_OPERANDS_ONLY; BRANCH_REACHABILITY_AND_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "site": "490:160",
+      "prefix_start": "130",
+      "receiver_npc": 144,
+      "duties": [
+        {
+          "slot": 1,
+          "activity": 11,
+          "xyz": [
+            932,
+            872,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-3B0-352"
+            ]
+          }
+        },
+        {
+          "slot": 3,
+          "activity": 16,
+          "xyz": [
+            1073,
+            840,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-430-342"
+            ]
+          }
+        },
+        {
+          "slot": 6,
+          "activity": 14,
+          "xyz": [
+            1063,
+            845,
+            0
+          ],
+          "proposed_binding": {
+            "map": 1,
+            "basis": "EXACT_AUTHORED_FLOOR",
+            "component_ids": [
+              "C-430-342"
+            ]
+          }
+        }
+      ],
+      "scope": "LITERAL_OPERANDS_ONLY; BRANCH_REACHABILITY_AND_ELIGIBILITY_NOT_CERTIFIED"
+    }
+  ]
+}

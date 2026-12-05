@@ -41,6 +41,35 @@ def main():
     selected = set().union(*(CATEGORIES[k] for k in ('schedule','party_identity','world_mutation','pathing','stateful_travel','scheduled_scripts')))
     selected |= {'get_item_flag','set_item_flag','clear_item_flag'}
     rows = []
+    replacements = []
+    for fid,begin,end in ((0x403,0x32F,0x341),(0x428,0x167,0x179),
+                          (0x428,0x285,0x297),(0x490,0x130,0x160)):
+        stack = []
+        ops = functions[fid][1]
+        for off,op,arg in ops:
+            if not begin <= off < end:
+                continue
+            name = desc[op][0]
+            if name == 'pushi':
+                stack.append(struct.unpack_from('<h',arg)[0])
+            elif name == 'arrc':
+                count = struct.unpack_from('<H',arg)[0]
+                if len(stack)<count:
+                    raise ValueError('Invalid literal array prefix')
+                stack.append([stack.pop() for _ in range(count)])
+            else:
+                raise ValueError('Replacement prefix is not a literal push/array block')
+        target = next((op,arg) for off,op,arg in ops if off==end)
+        if target[0]!=0x39 or names[struct.unpack_from('<H',target[1])[0]]!='set_new_schedules' or target[1][2]!=4 or len(stack)!=4:
+            raise ValueError('Replacement intrinsic contract changed')
+        receiver,times,activities,xy = reversed(stack)
+        times = times if isinstance(times,list) else [times]
+        activities = activities if isinstance(activities,list) else [activities]
+        if len(times)!=len(activities) or len(xy)!=2*len(times):
+            raise ValueError('Replacement array pairing mismatch')
+        replacements.append({'site':f'{fid:03X}:{end:03X}','prefix_start':f'{begin:03X}',
+                             'receiver_npc':-receiver,'duties':[{'slot':t,'activity':act,'xyz':xy[i*2:i*2+2]+[0]} for i,(t,act) in enumerate(zip(times,activities))],
+                             'scope':'LITERAL_OPERANDS_ONLY; BRANCH_REACHABILITY_AND_ELIGIBILITY_NOT_CERTIFIED'})
     for candidate in bindings['mixed_map_domain_candidates']:
         if candidate['unused_actor']:
             continue
@@ -67,7 +96,7 @@ def main():
            'native_source_sha256':{p:hashlib.sha256((a.engine_source/p).read_bytes()).hexdigest() for p in native_paths},
            'inventory_sha256':hashlib.sha256(a.inventory.read_bytes()).hexdigest(),
            'bindings_semantic_sha256':hashlib.sha256(json.dumps(bindings,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
-           'actors':rows}
+           'actors':rows,'selected_schedule_replacements':replacements}
     a.output.write_text(json.dumps(out,indent=2)+'\n')
     print(json.dumps({'actors':len(rows),'missing_entries':[r['npc'] for r in rows if not r['entry_present']],
                       'control_calls':sum(len(r['control_calls']) for r in rows)}))

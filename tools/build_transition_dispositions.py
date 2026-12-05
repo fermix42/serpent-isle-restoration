@@ -32,6 +32,8 @@ def main():
                    help='Optional proposed bindings for authored NPC placement helper84E')
     p.add_argument('--actor-map-output', type=Path,
                    help='Optional map-only initial actor/schedule dependency inventory')
+    p.add_argument('--replacement-map-output', type=Path,
+                   help='Optional proposed maps for source-verified selected runtime schedule replacements')
     args = p.parse_args()
     repo = Path(__file__).resolve().parents[1]
     read = lambda name: json.loads((repo/name).read_text())
@@ -187,6 +189,17 @@ def main():
               'crosswalk_policy_semantic_sha256': hashlib.sha256(json.dumps(crosswalk, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'counts': counts, 'transitions': rows}
     args.output.write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
+    if args.replacement_map_output:
+        entry = read('inventory/mixed-actor-entry-dependencies.json')
+        replacements = []
+        for call in entry['selected_schedule_replacements']:
+            replacements.append({**call,'duties':[{**d,'proposed_binding':point(d['xyz'])} for d in call['duties']]})
+        result = {'schema_version':1,'approval':'PENDING',
+                  'scope':'Selected runtime replacement point maps; not final volumes or control-flow/native certification',
+                  'entry_census_semantic_sha256':hashlib.sha256(json.dumps(entry,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
+                  'transition_matrix_semantic_sha256':hashlib.sha256(json.dumps(report,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
+                  'replacements':replacements}
+        args.replacement_map_output.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     if args.movement_output:
         # Reuse exactly the endpoint resolver, including explicit retention volumes.
         # Exact reviewed endpoint positions can contribute context; broad boxes cannot.

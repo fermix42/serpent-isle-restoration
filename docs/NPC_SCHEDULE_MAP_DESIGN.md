@@ -130,3 +130,36 @@ actor behavior through other callers or scheduled scripts.
 This census establishes where review must occur, not receiver identity, branch
 reachability, transitive closure or native execution. No quest flags were forced and
 no automatic NPC transport policy is accepted by this table.
+
+
+## Direct runtime replacement operands
+
+Original push/array operands and native `UC_ARRC` pop order identify four direct
+replacement sites in the mixed-actor entries. `set_new_schedules` consumes the
+receiver, time(s), activity/activities and paired XY array; four-argument original
+calls imply Z0. Times below retain native three-hour slot units. These are
+technical replacement dependencies, not a redistributed original schedule table.
+
+| Site | Receiver and replacement | Required map handling |
+| --- | --- | --- |
+|403:341|Iolo3; slot0, activity26, XY2428,1124|Carry the replacement destination map separately from party membership. The immediately preceding add_to_party does not make the stored replacement coordinates current-party coordinates. Preserve branch guards.|
+|428:179|Hawk40; slot0, activity26, XY1283,2247|Pair the replacement map with the preceding428:163 move to the same XY/Z0 and subsequent428:180 run. Preserve the original prior quality15 branch and item removal.|
+|428:297|Hawk40; slot0, activity26, XY1283,2247|Use the same destination-map binding as the other replacement; preserve the distinct branch and subsequent428:29E run. Do not collapse the branches or infer voyage completion.|
+|490:160|Bwundiai144; slots1,3,6 with activities11,16,14 and paired XY932,872 /1073,840 /1063,845|Map metadata must contain three entries in exactly this pairing/order. Do not derive a single map from the actor's current location or assume these are unchanged schedule.dat rows.|
+
+These assignments establish concrete WP5 replacement call requirements. They do
+not certify whole-function reachability, transport eligibility, final destination
+volumes or the transitive helper closure. Revert/run and temporary schedule types
+remain separate controls. Native implementation must retain the legacy four-argument
+contract for other callers and explicitly opt restoration replacements into map data.
+
+
+The [replacement map proposal](../inventory/runtime-schedule-replacement-bindings-proposal.json)
+now binds all six selected replacement duties with the same point resolver used by
+transitions: Iolo and both Hawk calls propose Map0; Bwundiai's three replacements
+propose Map1 through exact authored-floor evidence. This differs from Bwundiai's
+original schedule-data duty on Map0. Preserve replacement-specific metadata and
+reversion to original-row metadata; neither one fixed NPC map nor a static initial
+schedule sidecar can represent both states. All proposals remain pending final cuts.
+The entry audit reproduces each literal push/array block and receiver pairing;
+control-flow/branch eligibility is expressly outside that operand proof.

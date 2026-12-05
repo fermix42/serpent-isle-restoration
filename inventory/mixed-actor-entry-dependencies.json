@@ -623,5 +623,93 @@
       "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
       "direct_helpers": []
     }
+  ],
+  "selected_schedule_replacements": [
+    {
+      "site": "403:341",
+      "prefix_start": "32F",
+      "receiver_npc": 3,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            2428,
+            1124,
+            0
+          ]
+        }
+      ],
+      "scope": "LITERAL_OPERANDS_ONLY; BRANCH_REACHABILITY_AND_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "site": "428:179",
+      "prefix_start": "167",
+      "receiver_npc": 40,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            1283,
+            2247,
+            0
+          ]
+        }
+      ],
+      "scope": "LITERAL_OPERANDS_ONLY; BRANCH_REACHABILITY_AND_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "site": "428:297",
+      "prefix_start": "285",
+      "receiver_npc": 40,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            1283,
+            2247,
+            0
+          ]
+        }
+      ],
+      "scope": "LITERAL_OPERANDS_ONLY; BRANCH_REACHABILITY_AND_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "site": "490:160",
+      "prefix_start": "130",
+      "receiver_npc": 144,
+      "duties": [
+        {
+          "slot": 1,
+          "activity": 11,
+          "xyz": [
+            932,
+            872,
+            0
+          ]
+        },
+        {
+          "slot": 3,
+          "activity": 16,
+          "xyz": [
+            1073,
+            840,
+            0
+          ]
+        },
+        {
+          "slot": 6,
+          "activity": 14,
+          "xyz": [
+            1063,
+            845,
+            0
+          ]
+        }
+      ],
+      "scope": "LITERAL_OPERANDS_ONLY; BRANCH_REACHABILITY_AND_ELIGIBILITY_NOT_CERTIFIED"
+    }
   ]
 }
