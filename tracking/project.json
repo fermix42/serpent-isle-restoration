@@ -85,7 +85,8 @@
         "WP2",
         "WP3"
       ],
-      "scope": "Two full original terrain maps, unique canonical partition and initial native Map00 ocean replacement; fresh deterministic output/readback"
+      "scope": "Two full original terrain maps, unique canonical partition and initial native Map00 ocean replacement; fresh deterministic output/readback",
+      "implementation_progress": "Terrain/IFIX converter component implemented;3147 templates;291 deterministic resources;42949/29037 IFIX roots. Not installable; IREG/NPC/usecode/save prerequisites remain."
     },
     "WP5": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/6",
@@ -129,7 +130,7 @@
     "candidate_commit": "bb74cbd4fb691b22a7e354737d425f8930b40429",
     "remote_push": "PUBLISHED_VERIFIED",
     "tracker": "https://github.com/fermix42/serpent-isle-restoration/issues/10",
-    "branch_head": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "branch_head": "d9d774f76a870d36b48ec24de854e86c400306d7",
     "public_issue": "https://github.com/fermix42/dwd-exult/issues/1"
   },
   "baseline_commit": "93950ba2168a808b4213c4a972203cebdc9b13da",
@@ -230,7 +231,7 @@
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/5",
       "scope": "Owner-map dungeon metadata during remote IFIX load",
-      "status": "SOURCE_CONFIRMED_SPECIFIED_NOT_IMPLEMENTED_RUNTIME_NOT_TESTED",
+      "status": "OWNER_MAP_RECEIVER_IMPLEMENTED_FOCUSED_NATIVE_CHECKS_PASS; FIXUP_INTEGRATION_PENDING",
       "contract": "inventory/remote-chunk-roof-context-contract.json"
     },
     {
