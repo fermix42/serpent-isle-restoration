@@ -77,3 +77,13 @@ node planner/tests/browser.test.js ../../test-output/si-geographic-planner ../..
 Browser tests use installed Edge headlessly with a fresh disposable profile,
 actual canvas/DOM input, isolated storage and downloads. Supply a new output
 directory each time. Screenshots, exports and browser profiles remain private.
+
+## Interpretation of the received December 5 export
+
+The application default remains unclassified for general planning. For the received
+owner export, subsequent explicit chat direction establishes retention on Map0 for
+unpainted geography. Record that clarification separately; do not rewrite the
+original JSON or infer that all future exports have this override. Use
+`tools/reconcile_owner_geography.py` with its explicit owner-confirmed retention
+option for this inventory join. Paint remains approximate and cannot move authentic
+mainland. See [current reconciliation](../docs/OWNER_GEOGRAPHIC_RECONCILIATION.md).

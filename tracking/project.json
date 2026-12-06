@@ -514,11 +514,12 @@
     "full_M1_acceptance": false
   },
   "owner_directed_geographic_planner": {
-    "status": "READY_FOR_OWNER_SELECTIONS",
+    "status": "OWNER_EXPORT_RECEIVED_RECONCILED_WITH_EXPLICIT_RETENTION_DEFAULT",
     "source": "planner/README.md",
-    "automatic_reclassification": "DEFERRED_PENDING_OWNER_EXPORTED_INTENT",
-    "unselected": "UNCLASSIFIED",
+    "automatic_reclassification": "OWNER_DIRECTED_DOMAIN_RECONCILIATION_ONLY",
+    "unselected": "RETAIN_MAP0_BY_SUBSEQUENT_EXPLICIT_OWNER_DIRECTION",
     "conversion_authorized": false,
-    "M1_accepted": false
+    "M1_accepted": false,
+    "reconciliation": "inventory/owner-geographic-intent-reconciliation.json"
   }
 }

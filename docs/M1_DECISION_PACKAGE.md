@@ -1,5 +1,10 @@
 # M1 owner decisions — O1 approved, remaining scope pending
 
+**Current owner-input update:** The planner export has been received and reconciled.
+Subsequent explicit owner clarification says unpainted geography stays on Map0;
+paint is approximate focus and cannot relocate authentic mainland context.
+See [reconciliation](OWNER_GEOGRAPHIC_RECONCILIATION.md). Earlier numeric proposals remain historical; no conversion or M1 acceptance.
+
 **O1 is approved and applied to the research/design matrices.** The permanent
 geographic-purpose principle is also an owner directive. This is not blanket
 approval of O2–O5, full M1 acceptance, or permission for game implementation.

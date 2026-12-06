@@ -63,3 +63,13 @@ Unselected areas remain unclassified. Reconcile whole components, roots, terrain
 roofs, NPCs, transitions and usecode; flag crossings and conflicting categories.
 Preserve O1 and existing research. Keep native imagery and generated planner bundles
 local. Planner work never authorizes conversion or M1 acceptance.
+
+## Received owner geographic intent clarification
+
+The December5 owner export is approximate. Explicit subsequent owner direction
+supersedes its generic unclassified default for this review: unpainted areas must
+NOT be relocated and stayMap0. Painted migration focus must exclude authentic
+mainland terrain/coast/mountains/buildings. Amber is investigation, not migration.
+Preserve the original export unchanged; record this interpretation separately.
+Whole-component extensions beyond paint require an explicit reconciliation proposal,
+never automatic expansion or a new seam at the brush edge.
