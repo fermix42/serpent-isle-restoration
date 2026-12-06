@@ -127,3 +127,21 @@ Four teleport destinations plus unused schedule536 remain outside: T-016/T-196/
 cases. Fill authorization is still false. Source handlers6B1/6B2/6B8/734 retain
 their original conditions and require the bounded owner-map treatments recorded
 in [the Fawn script review](FAWN_TOWN_SCRIPT_REVIEW.md).
+
+### Remaining terrain-changing landings: bounded context
+
+The [two review selectors](../inventory/remaining-landing-context-proposals.json)
+have [reproduced whole-root footprint summaries](../validation/remaining-landing-context-closure.json).
+Neither selector is consumed by the ownership resolver or authorizes a fill.
+
+| Landing | Exact review context | Evidence and remaining decision |
+| --- | --- | --- |
+| T-192 at1669,1746,0 | XY1648..1695,1728..1775;177roots, no contents or footprint crossings;16 floor roots at lift5; paired T-147 source at1666,1746,0 | Native roofed4E shows a structure in exterior land context. Resolve actual-site retention versus a positive detached-storage/separation requirement for the whole structure. Do not move only its ground equipment or split its original floor at lift5. T-147/T-192 and the detached source pod must be reconciled together. Original arrival remains NOT TESTED. |
+| T-218 at1671,2225,0 | XY1664..1695,2208..2239;49roots, no contents or footprint crossings; statue/platform and palms | Landing lies south of the platform's footprint. Its original terrain cannot be reconstructed by preserving that object alone. Retain the whole local context if the containing allocation is approvedMap1, but first close that allocation's continuity; this box is not a new room perimeter or portal cut. Original arrival remains NOT TESTED. |
+
+The local contexts contain no initial type5 script eggs. T-192 includes one native
+type1 spawn egg and T-147; T-218's context contains no eggs. This does not rule out
+external scripts or generated actors. The previous cavern-garden/lower-storey
+names remain contextual labels, not claims of canonical geography. A native
+roofed atlas shows stored architecture, not proof of intended underground scope.
+Current numeric maps and omission counts remain unchanged pending these choices.

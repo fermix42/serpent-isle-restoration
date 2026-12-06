@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "scope": "Original raw-TFA footprint/whole-root closure; not native collision or conversion PASS",
+  "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+  "policy_semantic_sha256": "2a64143919ea13a3647d20dcd5e94ecfde2031c629da53fddaf9f158d6a5239e",
+  "scenes": [
+    {
+      "id": "T192_RAISED_STRUCTURE_CONTEXT",
+      "root_count": 177,
+      "root_ids_semantic_sha256": "d332024593bb61dd6b15cdda35a8821e569a1cbf73f16117dac1ff39f945efb1",
+      "contained_descendant_count": 0,
+      "descendant_ids_semantic_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_kind_counts": {
+        "u7ifix": 59,
+        "u7ireg": 8,
+        "TERRAI": 110
+      },
+      "stored_lift_counts": {
+        "4": 4,
+        "3": 6,
+        "2": 8,
+        "1": 10,
+        "0": 131,
+        "5": 16,
+        "6": 2
+      },
+      "initial_type5_function_counts": {},
+      "outgoing_footprint_roots": [],
+      "incoming_footprint_roots": [],
+      "egg_dependencies": [
+        {
+          "root_id": "u7ireg4e:000195",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4e:0001B7",
+          "native_type": 7,
+          "stored_lift": 0
+        }
+      ]
+    },
+    {
+      "id": "T218_STATUE_PLATFORM_CLEARING_CONTEXT",
+      "root_count": 49,
+      "root_ids_semantic_sha256": "5bd19671f42c6a082b9b70dafeaf42af12d02fec8352b650e6f8d80464cf7681",
+      "contained_descendant_count": 0,
+      "descendant_ids_semantic_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_kind_counts": {
+        "u7ifix": 3,
+        "u7ireg": 7,
+        "TERRAI": 39
+      },
+      "stored_lift_counts": {
+        "1": 1,
+        "2": 3,
+        "0": 44,
+        "5": 1
+      },
+      "initial_type5_function_counts": {},
+      "outgoing_footprint_roots": [],
+      "incoming_footprint_roots": [],
+      "egg_dependencies": []
+    }
+  ]
+}

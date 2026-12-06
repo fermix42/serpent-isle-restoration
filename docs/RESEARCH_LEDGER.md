@@ -819,3 +819,15 @@ Mask1741408cells/1129points leaves four teleport destinations plus unused536:
 three unchanged-flat void cases and two terrain-changing cases T-192/T-218.
 Fill remains unauthorized; candidate runtime and separate northern-hatch eligibility
 remain open. Updated checks enforce full selector/closure and both stair directions.
+
+## Last two changing-flat landing contexts
+
+Bounded T-192 structure review to1648..1695,1728..1775:177roots/no descendants,
+16 floors at lift5, one type1 spawn egg and paired T-147; zero footprint crossings.
+Native4E shows exterior land context, so the prior below-floor label cannot alone
+justifyMap1. Whole-structure eligibility/lift policy and actual arrival remain open.
+Bounded T-218 clearing review to1664..1695,2208..2239:49roots/no descendants,
+no eggs or footprint crossings. Native66 shows statue/platform/palms; destination
+is south of the platform footprint and needs original surrounding terrain. Local
+closure does not close the containing allocation or authorize a rectangular new
+perimeter. No ownership matrix, original data or runtime observation changed.
