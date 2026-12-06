@@ -1,0 +1,193 @@
+{
+  "scope": "Pinned source capability audit only; unmodified upstream runtime NOT TESTED",
+  "pass": true,
+  "checks": [
+    {
+      "check": "all pinned upstream source blobs match Git object identities",
+      "pass": true
+    },
+    {
+      "check": "native move_object supports separate destination map in coordinate element4",
+      "pass": true
+    },
+    {
+      "check": "native move_object clears actor action and is not a pure schedule annotation",
+      "pass": true
+    },
+    {
+      "check": "native schedule setter supports ordinary4 and optional3D fifth argument, no sixth map",
+      "pass": true
+    },
+    {
+      "check": "native duty records storeXYZ but no destination-map member",
+      "pass": true
+    },
+    {
+      "check": "native schedule transition has no target-map parameter",
+      "pass": true
+    },
+    {
+      "check": "native offscreen schedule transport retains actor owner map",
+      "pass": true
+    },
+    {
+      "check": "original-format actor new-game normalization forces map0",
+      "pass": true
+    },
+    {
+      "check": "conventional patch initgame avoids original-format new-game flag",
+      "pass": true
+    },
+    {
+      "check": "native actor serialization writes actor map number",
+      "pass": true
+    },
+    {
+      "check": "native actor camera scrolls without selecting target map",
+      "pass": true
+    },
+    {
+      "check": "native view_tile does not select destination map",
+      "pass": true
+    },
+    {
+      "check": "upstream dungeon receiver uses active map rather than chunk owner",
+      "pass": true
+    },
+    {
+      "check": "native nearby intrinsic forwards only four arguments",
+      "pass": true
+    },
+    {
+      "check": "native nearby object origin still reaches active-map backend",
+      "pass": true
+    },
+    {
+      "check": "native identity guard permits wildcard and user override",
+      "pass": true
+    },
+    {
+      "check": "upstream has no current restoration supplemental metadata protocol",
+      "pass": true
+    },
+    {
+      "check": "native saved-position helper already records a map",
+      "pass": true
+    },
+    {
+      "check": "preserved candidate resources still match their manifest",
+      "pass": true
+    }
+  ],
+  "upstream_commit": "2326d68dceb10839f2c63f01493736df2953e840",
+  "sources": [
+    {
+      "path": "usecode/intrinsics.cc",
+      "blob_sha": "96e068d5cca43f9d6b8a4875852c047190aa65d8",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/usecode/intrinsics.cc"
+    },
+    {
+      "path": "actors.cc",
+      "blob_sha": "aa3b424285846e1f79b344a243f57a810ed30be0",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/actors.cc"
+    },
+    {
+      "path": "actorio.cc",
+      "blob_sha": "9a3035dbe96a8a99072d5216e9d50683212a8e31",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/actorio.cc"
+    },
+    {
+      "path": "schedule.cc",
+      "blob_sha": "33be5f3f9ab7f12eee6ed93a9e27d425afcfd579",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/schedule.cc"
+    },
+    {
+      "path": "schedule.h",
+      "blob_sha": "6da84a3920a22d9e509e6890ccfb589c25e5b2da",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/schedule.h"
+    },
+    {
+      "path": "objs/chunks.cc",
+      "blob_sha": "a80794aa6d4702cb983aed64beb5dd45b39dd9e4",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/objs/chunks.cc"
+    },
+    {
+      "path": "gamemap.cc",
+      "blob_sha": "189513282d9a059f432c42fdc650c5cbf35c979f",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/gamemap.cc"
+    },
+    {
+      "path": "gamewin.cc",
+      "blob_sha": "e40fbdd71c2d9bff998b4c3d6550c5d5f19b0513",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/gamewin.cc"
+    },
+    {
+      "path": "usecode/ucinternal.cc",
+      "blob_sha": "2a80a4a8a542199414dcfaeafc4af6b662d2687b",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/usecode/ucinternal.cc"
+    },
+    {
+      "path": "gamemgr/modmgr.cc",
+      "blob_sha": "64d1e06742ab8a486053b828ca09abb06ccdcf35",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/gamemgr/modmgr.cc"
+    },
+    {
+      "path": "objs/find_nearby.h",
+      "blob_sha": "576f04780ca8beaa37cfa78f0ea8100b86b818ef",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/objs/find_nearby.h"
+    },
+    {
+      "path": "objs/objs.cc",
+      "blob_sha": "5ddd7aa1e9aabdba8e0f49bc894e2bc38a279f61",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/objs/objs.cc"
+    },
+    {
+      "path": "readnpcs.cc",
+      "blob_sha": "f260587f01acd0cdbdea98fb43b7d54e341cb77f",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/readnpcs.cc"
+    },
+    {
+      "path": "game.cc",
+      "blob_sha": "66adab6551b82461f16ad005ad944d1455c8893e",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/game.cc"
+    },
+    {
+      "path": "configure.ac",
+      "blob_sha": "f1d5d632b0ac7269eb0f9cc78480eacd3ca7c3e0",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/configure.ac"
+    },
+    {
+      "path": "objs/mappatch.cc",
+      "blob_sha": "855e77a85ca9a731e14610de6525c12407468709",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/objs/mappatch.cc"
+    },
+    {
+      "path": "objs/mappatch.h",
+      "blob_sha": "f753ea8a50dbf9b5a2db10726ea36b4ae05fd0b6",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/objs/mappatch.h"
+    },
+    {
+      "path": "gamedat.cc",
+      "blob_sha": "1e7d51079fc4c4d25cd9727d2473f8de8d9c209d",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/gamedat.cc"
+    },
+    {
+      "path": "usecode/siintrinsics.h",
+      "blob_sha": "dbc87c1983595071351aaf2dd326f5fba2a8365b",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/usecode/siintrinsics.h"
+    },
+    {
+      "path": "objs/egg.cc",
+      "blob_sha": "724a57c397f610a6f52220edcbe1d09037e8fe27",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/objs/egg.cc"
+    },
+    {
+      "path": "usecode/ucinternal.h",
+      "blob_sha": "d9baa9194d658bd8409ddc9cd744dae7e4c1b7e8",
+      "url": "https://github.com/exult/exult/blob/2326d68dceb10839f2c63f01493736df2953e840/usecode/ucinternal.h"
+    }
+  ],
+  "candidate_manifest_sha256": "f31e949a7ad8262d24430885f175fbfc75757f1496bd7447c3866d32bf294f5f",
+  "official_runtime_status": "NOT_TESTED",
+  "official_minimum_release_status": "NOT_YET_CERTIFIED"
+}

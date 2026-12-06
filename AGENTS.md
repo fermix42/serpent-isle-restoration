@@ -1,5 +1,28 @@
 # Restoration repository instructions
 
+## Permanent official Exult compatibility objective — owner decision December6
+
+Serpent Isle Restoration must become a standalone mod for official Exult. DWD
+Exult is an optional development/reference host, not a permanent runtime
+requirement. Prefer existing native functionality and ordinary mod data/Usecode;
+retain only demonstrated generic engine corrections suitable for upstream.
+Preserve original timing and behavior. Do not replace a later schedule destination
+with an eager NPC move or silently remove strict save compatibility protection.
+
+Preserve the working DWD candidate while compatibility work proceeds separately.
+Do not revert validated functionality, alter accepted geography or restart M1.
+The current candidate is not certified for stock Exult. A future acceptance gate
+requires an actual published official binary or unmodified upstream build with
+recorded provenance; a DWD/CLI-patched build is not that evidence. Use upstream
+facilities or explicitly authorized native/manual verification when stock Exult
+has no automation adapter. Do not create automation-specific engine variants.
+See docs/OFFICIAL_EXULT_COMPATIBILITY.md and
+inventory/official-exult-compatibility-policy.json for the dependency audit,
+minimum-feature strategy and mandatory unmodified-upstream acceptance gate.
+
+Earlier DWD-specific interfaces below describe the preserved development candidate
+and do not override this official compatibility objective.
+
 Continue existing research; do not restart accepted checks without a concrete gap.
 The master issue and tracking/project.json identify work packages and current gates.
 Preserve immutable original assets, installed mods, personal saves/configs and all

@@ -1,3 +1,9 @@
+> **Permanent owner objective:** deliver a standalone official Exult mod.
+> [Compatibility strategy](OFFICIAL_EXULT_COMPATIBILITY.md) prioritizes native
+> APIs and ordinary mod data before generic upstream engine proposals. Preserve
+> the working DWD candidate; unmodified-upstream runtime acceptance is a separate
+> required gate and remains NOT TESTED. This does not reopen accepted geography.
+
 > **M1 accepted; WP4/WP5 implementation authorized — December 6.** R1/R2/R4
 > approved; O1 and R3 Option A remain binding. Implement demonstrated prerequisites,
 > deterministic two-map generation, initial Map00 ocean and map-aware integration.

@@ -1,3 +1,8 @@
+> **Permanent compatibility objective:** Restoration targets official Exult as a
+> standalone mod. DWD is an optional development/reference host. The preserved
+> working candidate is DWD-validated; stock-engine acceptance is still pending.
+> See the [focused audit and required upstream gate](docs/OFFICIAL_EXULT_COMPATIBILITY.md).
+
 > **Owner-playtest correction:** companion storm/reunion map bindings are fixed.
 > Use the [corrected candidate and diagnosis](docs/COMPANION_REUNION_REGRESSION.md).
 > The initial handoff candidate remains preserved for diagnosis. Original and

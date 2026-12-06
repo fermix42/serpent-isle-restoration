@@ -1,3 +1,16 @@
+# December 6 — permanent official Exult standalone compatibility objective
+
+Owner establishes official Exult compatibility as a permanent project objective.
+Preserve the validated DWD candidate while removing unnecessary fork-specific
+runtime dependencies. Prefer existing native APIs and ordinary mod data/Usecode;
+retain only demonstrated generic corrections suitable for upstream contribution.
+Original timing/gameplay and the approved geography remain binding. An actual
+unmodified official build is a future acceptance gate, not satisfied by DWD-only
+CLI evidence. No official minimum supported release is certified by the source
+audit. [Audit and strategy](OFFICIAL_EXULT_COMPATIBILITY.md),
+[policy](../inventory/official-exult-compatibility-policy.json),
+[tracking issue12](https://github.com/fermix42/serpent-isle-restoration/issues/12).
+
 # December 6 — M1 accepted; implementation authorized
 
 Owner approves R1 detached/special/storage allocations, R2 exact extensions and

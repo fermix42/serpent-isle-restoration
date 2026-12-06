@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "owner_date": "2026-12-06",
+  "objective_id": "OFFICIAL_EXULT_STANDALONE_MOD",
+  "permanent_objective": "Serpent Isle Restoration is a standalone mod for official Exult; DWD Exult is an optional development/reference host, not a permanent runtime prerequisite.",
+  "strategy_document": "docs/OFFICIAL_EXULT_COMPATIBILITY.md",
+  "priority": [
+    "Use existing native Exult functions without changing original semantics",
+    "Use ordinary deterministic mod data and Usecode",
+    "Retain only demonstrated generally useful engine corrections suitable for upstream"
+  ],
+  "preserve": [
+    "Working corrected DWD candidate and owner saves",
+    "Accepted geography and canonical identities",
+    "Original timing, guards, callbacks, party and Wait/removal semantics",
+    "Strict incompatible-save protection"
+  ],
+  "upstream_source_reference": "2326d68dceb10839f2c63f01493736df2953e840",
+  "official_stable_reference": "v1.12.1",
+  "supported_official_minimum_release": null,
+  "official_runtime_validation": "NOT_TESTED",
+  "acceptance_gate": "Successful fidelity validation on a published official binary or exact unmodified upstream build; DWD/CLI-patched results cannot substitute.",
+  "forbidden_shortcuts": [
+    "Advertising the current private intrinsic/metadata ABI as official-compatible",
+    "Moving Avatar or duplicating a scene to emulate a remote camera/query",
+    "Eagerly moving an NPC to a later duty destination at schedule assignment",
+    "Replacing original scheduling delays with invented constants",
+    "Using a played save as initial mod data",
+    "Forcing party/quest flags or treating launch-only success as fidelity PASS"
+  ],
+  "audit_scope": "Source audit and strategy only; no candidate conversion or engine/gameplay changes performed",
+  "tracking_issue": "https://github.com/fermix42/serpent-isle-restoration/issues/12"
+}

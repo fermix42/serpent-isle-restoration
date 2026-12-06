@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Owner-reported companion reunion regression corrected: explicit storm/reunion Map00 duties and original Map00 Wait placeholders restored. Original8/8 and corrected8/8 natural opening/reunion assertions PASS;59 structural checks PASS. Corrected isolated candidate available; no full campaign acceptance.",
+  "snapshot": "Corrected working DWD candidate preserved. Official Exult standalone compatibility is a permanent objective; focused source audit complete, portable implementation and unmodified-upstream runtime qualification pending. Accepted geography unchanged; no WP7/WP8 or release.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -221,7 +221,10 @@
         "54aa3955a"
       ],
       "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
-      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation.",
+      "implementation_host": "preserved DWD development candidate",
+      "official_compatibility_classification": "MOD_NAMESPACE_DATA_PLUS_GENERIC_STRICT_SAVE_ABI",
+      "official_compatibility_strategy": "docs/OFFICIAL_EXULT_COMPATIBILITY.md"
     },
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/3",
@@ -233,7 +236,10 @@
         "fc17d5b56"
       ],
       "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
-      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation.",
+      "implementation_host": "preserved DWD development candidate",
+      "official_compatibility_classification": "ORDINARY_EXULT_NATIVE_INITIAL_DATA",
+      "official_compatibility_strategy": "docs/OFFICIAL_EXULT_COMPATIBILITY.md"
     },
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/4",
@@ -245,7 +251,10 @@
         "9093249e2"
       ],
       "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
-      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation.",
+      "implementation_host": "preserved DWD development candidate",
+      "official_compatibility_classification": "NATIVE_LOCAL_DUTIES_PLUS_CONDITIONAL_GENERIC_MIXED_MAP_STATE",
+      "official_compatibility_strategy": "docs/OFFICIAL_EXULT_COMPATIBILITY.md"
     },
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/5",
@@ -259,7 +268,10 @@
         "29ad51b89"
       ],
       "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
-      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation.",
+      "implementation_host": "preserved DWD development candidate",
+      "official_compatibility_classification": "STATIC_FIXUP_DATA_PLUS_GENERIC_OWNER_MAP_CORRECTIONS",
+      "official_compatibility_strategy": "docs/OFFICIAL_EXULT_COMPATIBILITY.md"
     },
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/6",
@@ -271,7 +283,10 @@
         "767a14cfe"
       ],
       "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
-      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation.",
+      "implementation_host": "preserved DWD development candidate",
+      "official_compatibility_classification": "GENERIC_CROSS_MAP_CAMERA_CORRECTION_UNUSED_VIEW_TILE_NOT_REQUIRED",
+      "official_compatibility_strategy": "docs/OFFICIAL_EXULT_COMPATIBILITY.md"
     }
   ],
   "m1_decision_package": {
@@ -791,5 +806,24 @@
     "report": "docs/COMPANION_REUNION_REGRESSION.md",
     "receipt": "validation/companion-reunion-correction.json",
     "installed_smoke_passed": 3
+  },
+  "official_exult_compatibility": {
+    "objective_id": "OFFICIAL_EXULT_STANDALONE_MOD",
+    "permanent": true,
+    "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/12",
+    "audit": "docs/OFFICIAL_EXULT_COMPATIBILITY.md",
+    "policy": "inventory/official-exult-compatibility-policy.json",
+    "source_receipt": "validation/official-exult-source-audit.json",
+    "status": "SOURCE_AUDIT_COMPLETE_PORT_AND_STOCK_ACCEPTANCE_PENDING",
+    "official_source_commit": "2326d68dceb10839f2c63f01493736df2953e840",
+    "official_stable_reference": "v1.12.1",
+    "supported_official_minimum_release": null,
+    "unmodified_upstream_runtime": "NOT_TESTED",
+    "DWD_role": "optional development/reference host; not permanent runtime prerequisite",
+    "working_candidate_preserved": true,
+    "candidate_gameplay_or_resource_changes_performed": false,
+    "geography_reopened": false,
+    "acceptance_gate": "Actual official binary or unmodified upstream build, exact provenance, original timing/gameplay and save-ABI protection; DWD CLI results do not substitute.",
+    "nearby_extension": "Reduce local-context calls using ordinary Usecode; genuine remote-map API is conditional and not a minimum justified by synthetic tests alone."
   }
 }
