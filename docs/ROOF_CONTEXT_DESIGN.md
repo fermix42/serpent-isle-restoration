@@ -1,0 +1,53 @@
+# Proposed roof/context design constraints
+
+Every original root has one proposed owning map. A retained surface mountain is
+not implicitly copied as a second mutable game object to make a migrated cave
+look correct. Likewise, a stored cave roof does not automatically become retained
+surface geography merely because it is high. Exact ownership and derived context
+remain distinct in the root reconciliation and consolidated O4 review.
+
+## Native properties that must be preserved separately
+
+`Map_chunk::setup_dungeon_levels` derives dungeon coverage from normal and snow
+mountain-top metadata. Normal translucent frame0 pieces cover their whole chunk;
+other pieces use object footprints. Intersecting chunks receive dungeon levels.
+SI assigns dungeon level5 regardless of stored roof lift. Snow pieces also update
+quadrant flags, while light sources are recounted into dungeon/non-dungeon sets.
+These values are not equivalent to solid collision, drawn artwork, clickable
+objects or usecode query identity. A ceiling-only mask cannot stand in for all
+those properties, and a generic copied roof cannot be assumed harmless.
+
+For each shared/context selection, final conversion rules must identify required
+properties: native dungeon/ice/light metadata; physical obstruction by movement
+class and lift; visual cover/occlusion; and object-query/interaction/mutation
+exposure. Keep source identity, state and owner explicit. A metadata-only derived
+representation is admissible only where the remaining properties are separately
+preserved or proven unnecessary. Do not label all26700 contextual roots as such
+without that evidence. The existing795 query review does not prove immutability
+or eliminate dynamic mutation/search domains.
+
+## Owning-map setup is a concrete prerequisite
+
+The [remote-load contract](../inventory/remote-chunk-roof-context-contract.json)
+records a source-confirmed wrong-map receiver: IFIX is read on a target Game_map,
+but setup_dungeon_levels uses the active view's Game_map for intersected writes.
+The chunk already stores its owner map. Proposed minimal correction: use that
+owner while preserving the native coverage/lift/ice/light algorithm. Do not switch
+the Avatar or view as a lookup workaround. No implementation or runtime failure
+reproduction is claimed. Remote query, view and seam target loading must verify
+this prerequisite as part of their common map-loading contract.
+
+This finding does not resolve shared roof ownership or authorize context clones.
+It also does not prove remote collision/cache/fixup loading otherwise correct.
+It isolates one necessary receiver correction rather than expanding the native
+algorithm or changing vanilla same-map behavior.
+
+## Remaining O4 gate
+
+The ten retained snow roofs,18 explicit context cases and26700 contextual-root
+cases still require exact property/state treatment. Do not implement independent
+mutable duplicates, assume IFIX immutable or silently drop physical/query
+behavior. Candidate validation must compare metadata and light sets on both maps,
+actual movement/lift obstruction, visual occlusion, query identity and any affected
+mutation across save/load and cache lifecycle. Current static owner counts do not
+discharge this gate. A final choice belongs to the one consolidated owner package.

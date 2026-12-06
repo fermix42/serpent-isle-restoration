@@ -424,6 +424,12 @@
       "scope": "Opt-in schedule destination map state/persistence; transport separate",
       "status": "SPECIFIED_NOT_IMPLEMENTED",
       "contract": "inventory/actor-schedule-map-interface-proposal.json"
+    },
+    {
+      "url": "https://github.com/fermix42/dwd-exult/issues/5",
+      "scope": "Owner-map dungeon metadata during remote IFIX load",
+      "status": "SOURCE_CONFIRMED_SPECIFIED_NOT_IMPLEMENTED_RUNTIME_NOT_TESTED",
+      "contract": "inventory/remote-chunk-roof-context-contract.json"
     }
   ],
   "m1_decision_package": {

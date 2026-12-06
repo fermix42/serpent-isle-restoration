@@ -145,3 +145,14 @@ external scripts or generated actors. The previous cavern-garden/lower-storey
 names remain contextual labels, not claims of canonical geography. A native
 roofed atlas shows stored architecture, not proof of intended underground scope.
 Current numeric maps and omission counts remain unchanged pending these choices.
+
+### Roof setup prerequisite
+
+The [roof/context design](ROOF_CONTEXT_DESIGN.md) separates dungeon/ice/light
+metadata from collision, visuals and mutable object identity. Source inspection
+found a concrete remote-load receiver defect: IFIX loading on a target map calls
+setup_dungeon_levels, which writes through the active map rather than the chunk's
+owner. The [bounded engine contract](../inventory/remote-chunk-roof-context-contract.json)
+specifies an owner-map correction and same-map/remote regression obligations.
+This prerequisite is not implemented or runtime-verified and does not resolve
+the remaining shared-context state policy.

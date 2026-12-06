@@ -28,7 +28,8 @@
     "Preserve ordinary world-loading fixups routed to their approved owner map; never reset existing deltas or reinstantiate duplicate roots",
     "Remote lookup must not manufacture Avatar-proximity or cached-in hatch events merely to make targets visible",
     "Specify/reuse normal cache lifecycle; do not add a network service, alternate engine or separate simulated world",
-    "If a required unloaded-map operation is unsupported, fail explicitly until its normal engine adapter exists; do not certify an empty result as target absence"
+    "If a required unloaded-map operation is unsupported, fail explicitly until its normal engine adapter exists; do not certify an empty result as target absence",
+    "Prerequisite: dungeon/ice/light metadata must be derived on the chunk owning map. Current setup_dungeon_levels uses the active map for intersected receiver writes; see remote-chunk-roof-context-contract.json and DWD issue5. No active-map switch workaround."
   ],
   "validation": [
     "SameXYZ/shape on both maps yields only requested-map matches; native same-map results/order unchanged",
@@ -44,7 +45,8 @@
     "usecode/ucinternal.cc:find_nearby preserves3/4/5-element origin contracts and Object_reverse_sorter",
     "usecode/ucinternal.cc:find_nearest gets outermost owner and compares squaredXYZ with strict less-than",
     "objs/find_nearby.h:nearby iterator binds gmap=gwin->get_map() regardless of source object map",
-    "tools/compiler/ucsym.cc:intrinsic call emits actual argument count; optional map arguments fit existing bytecode encoding"
+    "tools/compiler/ucsym.cc:intrinsic call emits actual argument count; optional map arguments fit existing bytecode encoding",
+    "gamemap.h ensure_chunk_read -> gamemap.cc IFIX load -> objs/chunks.cc setup_dungeon_levels currently chooses active map, while Map_chunk already stores its owner map"
   ],
   "affected_contract_examples": [
     "inventory/detached-scene-script-contracts.json:72B and shared7B2 scene queries",

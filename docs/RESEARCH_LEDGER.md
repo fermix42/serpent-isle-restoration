@@ -831,3 +831,13 @@ no eggs or footprint crossings. Native66 shows statue/platform/palms; destinatio
 is south of the platform footprint and needs original surrounding terrain. Local
 closure does not close the containing allocation or authorize a rectangular new
 perimeter. No ownership matrix, original data or runtime observation changed.
+
+## Owning-map dungeon setup dependency
+
+Traced remote ensure_chunk_read through IFIX loading to setup_dungeon_levels.
+The source chunk has an owner map, but intersected dungeon-level writes use the
+active view map. Under a differing-map load this is a wrong receiver, with possible
+split dungeon/ice/light context. Proposed minimum correction uses the owning map
+and preserves native SI lift5/coverage rules. No engine code or game data changed;
+runtime behavior remains NOT TESTED. Added roof/context property distinctions so
+metadata-only derivation is not confused with collision/art/query/state duplication.

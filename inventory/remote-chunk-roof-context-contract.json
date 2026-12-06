@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "SOURCE_CONFIRMED_CONDITIONAL_ENGINE_GAP; NOT_IMPLEMENTED_OR_RUNTIME_VERIFIED",
+  "engine_revision": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+  "trigger": "Load IFIX for a Game_map whose identity differs from the active Game_window map, while keeping Avatar/view unchanged as required by the remote-query contract",
+  "source_chain": [
+    "gamemap.h:Game_map::ensure_chunk_read calls this->get_superchunk_objects without switching the active view map",
+    "gamemap.cc:Game_map::get_superchunk_objects reads terrain, IFIX, IREG and applies normal map patches",
+    "gamemap.cc:Game_map::get_ifix_chunk_objects calls olist->setup_dungeon_levels after adding IFIX objects",
+    "objs/chunks.h:Map_chunk stores its owning Game_map* map and exposes get_map()",
+    "objs/chunks.cc:Map_chunk::setup_dungeon_levels selects Game_map* gmap = gwin->get_map(), then writes intersected dungeon levels through gmap->get_chunk"
+  ],
+  "consequence": "Under the stated differing-map trigger, roof coverage is derived from remote chunk objects but written into active-map chunks. Source ice quadrant bits and local light recount can then disagree with dungeon-level placement. Source proof establishes the wrong receiver, not a measured candidate runtime failure.",
+  "proposed_minimum_correction": "Use the chunk's owning map for intersected dungeon-level receivers; retain native coverage, ordering, SI lift5 assignment, ice-quadrant and light-recount behavior. Audit remote loading/fixup/cache callers separately; this finding does not certify the rest of that pipeline.",
+  "compatibility": [
+    "For ordinary active-map loading, owner and active map agree; output must remain identical",
+    "No Avatar/map/view switching workaround, new global map, alternate engine, simulation or network service",
+    "No change to original mountain shape metadata, source resources, object identity or vanilla gameplay rules",
+    "This correction alone neither supplies missing Map1 roofs nor establishes a context-copy/mutation policy"
+  ],
+  "validation": [
+    "Different-map IFIX load with normal translucent frame0 mountain: coverage appears only on owning map, including cross-chunk footprint coverage",
+    "Snow mountain receiver, ice-quadrant bits and dungeon/non-dungeon light sets belong to the same owning map",
+    "Identical XY with distinct roofs on both maps; preload active metadata then remote load and prove active arrays unchanged",
+    "Reverse map direction, repeated load, unload/reload and saved world deltas without duplicate roots or cumulative stale metadata",
+    "Same-map SI and BG results unchanged, including original SI forced dungeon lift5 and full-chunk translucency behavior",
+    "No Avatar/camera/input/time/proximity-event side effects; normal map-specific fixup routing remains separately checked"
+  ],
+  "runtime_status": "NOT_TESTED; no remote candidate map has been generated",
+  "implementation_phase": "WP5 prerequisite for remote query/view/transport target loading; exact-source isolated checks before converted-world acceptance",
+  "engine_issue": "https://github.com/fermix42/dwd-exult/issues/5"
+}
