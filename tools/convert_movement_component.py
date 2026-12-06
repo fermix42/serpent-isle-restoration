@@ -55,6 +55,7 @@ def main():
     p.add_argument('--include-shared-helpers',action='store_true')
     p.add_argument('--include-classifiers',action='store_true')
     p.add_argument('--include-runtime-schedules',action='store_true')
+    p.add_argument('--include-scene-queries',action='store_true')
     a=p.parse_args();output=a.output.resolve();workspace=ROOT.parents[1]
     if not output.is_relative_to(workspace/'test-output') or output.exists():
         raise ValueError('Use a fresh private workspace test-output directory')
@@ -77,7 +78,7 @@ def main():
         if digest(ocean)!=binding['approved_ocean_sha256'] or any(ocean[y*3072+x]!=1 for x,y in binding.get('required_selected_cells',[])) or any(ocean[y*3072+x]!=0 for x,y in binding.get('required_unselected_cells',[])):
             raise ValueError('Implementation point reconciliation does not match accepted stencil')
     patches=defaultdict(dict);allocated=defaultdict(int);capture_maps=defaultdict(set);rows=[];helpers=[]
-    capture_tails={};entry_prefixes={};shared=None;classifier=None;runtime_schedules=None
+    capture_tails={};entry_prefixes={};shared=None;classifier=None;runtime_schedules=None;scene_queries=None
     helper_cache={};next_helper=0xa000
     if any(f.id>=next_helper for f in functions):raise ValueError('Generated function range collides')
     def slot(fid):
@@ -136,6 +137,9 @@ def main():
     if a.include_runtime_schedules:
         from usecode_runtime_schedules import apply
         runtime_schedules=apply(read,ops,ids,patches,slot,ocean)
+    if a.include_scene_queries:
+        from usecode_scene_queries import apply
+        scene_queries=apply(read,ops,ids,patches,capture_maps,entry_prefixes,slot)
     for (fid,off),map_slots in capture_maps.items():
         op,data=ops[fid][off]
         if op!=0x38 or int.from_bytes(data[:2],'little')!=ids['get_object_position'] or data[2]!=1:
@@ -173,7 +177,7 @@ def main():
             'preserved_dormant_sites':sum(r['status'].startswith('PRESERVED_DORMANT') for r in rows),
             'unresolved_sites':[r for r in rows if r['status'].startswith('UNRESOLVED')],
             'paired_capture_sites':len(capture_maps),'strategies':dict(Counter(r.get('strategy','UNRESOLVED') for r in rows)),
-            'native_readback':True,'function_relocation':results,'sites':rows,'shared_helper_closure':shared,'classifier':classifier,'runtime_schedules':runtime_schedules,
+            'native_readback':True,'function_relocation':results,'sites':rows,'shared_helper_closure':shared,'classifier':classifier,'runtime_schedules':runtime_schedules,'scene_queries':scene_queries,
             'remaining':([] if shared else ['Shared helper map interfaces','Packed saved return map'])+['Remaining schedule/camera/classifier/query/creation integration','Original opening and integrated candidate validation']}
     (output/'movement-component.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({k:report[k] for k in ['stage','movement_sites','applied_sites','paired_capture_sites','generated_authored_lookup_functions','native_readback']}))

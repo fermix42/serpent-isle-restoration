@@ -30,7 +30,12 @@ def main():
     check('dormant8F2 and legacy packed decoder8F7 remain identical',all(source[i].encode()==output[i].encode() for i in [0x8f2,0x8f7]))
     def counts(fs):return Counter((int.from_bytes(d[:2],'little'),d[2],op) for f in fs.values() for off,op,d in instructions(f.code,desc) if op in [0x38,0x39])
     before=counts(source);after=counts(output);wanted=before.copy()
-    for name in ['get_container','get_map_num']:wanted[(ids[name],1,0x38)]+=report['paired_capture_sites']
+    scene=report.get('scene_queries') or {}
+    for name in ['get_container','get_map_num']:wanted[(ids[name],1,0x38)]+=report['paired_capture_sites']+scene.get('entry_owner_captures',0)
+    wanted[(ids['get_array_size'],1,0x38)]+=scene.get('placement_size_guards',0)
+    for sid in scene.get('mapped_query_sites',[]):
+        fid,off=(int(v,16) for v in sid.split(':'));op,data=next((op,d) for pos,op,d in instructions(source[fid].code,desc) if pos==off)
+        wanted[(ids['find_nearby'],4,op)]-=1;wanted[(ids['find_nearby'],5,op)]+=1
     schedule_sites=report['shared_helper_closure']['mapped_schedule_sites']+((report.get('runtime_schedules') or {}).get('mapped_schedule_sites',[]))
     for sid in schedule_sites:
         fid,off=(int(v,16) for v in sid.split(':'));op,data=next((op,d) for pos,op,d in instructions(source[fid].code,desc) if pos==off)

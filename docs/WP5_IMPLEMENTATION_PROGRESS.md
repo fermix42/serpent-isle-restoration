@@ -156,3 +156,25 @@ Two fresh outputs match;16 structural checks pass with all eight shared/authored
 schedule arity changes reconciled. Existing native schedule ABI validation is
 retained; original quest branches remain for campaign qualification. See
 `validation/wp5-runtime-duties-execution.json`.
+
+## Reviewed detached-scene queries and creation
+
+`--include-scene-queries` qualifies12 reviewed72B/shared7B2 nearby searches with
+the source scene's outermost owner map. The new native optional map argument
+selects/loads the query map without changing the active view. Original query
+origin arrays, filters, radius and ordering remain native. Shared7B2 captures map
+alongside its original position; it has no hardcoded secondary-map assignment.
+
+Three original `update_last_created` placements receive that destination map.
+72B:5E5 captures the replacement map before the original5EF source removal.
+Scalar/empty/one-element original update arguments retain their native behavior;
+the converter does not invent a landing when a query has no result. Original
+creation operations, randomness, scheduled events, guards and callbacks remain.
+
+Two fresh outputs match and16 structural checks PASS. The native engine API has
+17 focused checks PASS (`29ad51b89`). Six further native checks execute original
+transformed7B2 through scheduled event3 on a remote source: first-arm creation and
+its duplicate-prevention search work in both map directions while Avatar/view
+remain unchanged. Synthetic source/event setup is explicit; these are not original
+quest progression or every-quality-arm qualification. See
+`validation/wp5-scene-queries-execution.json`.

@@ -1,0 +1,119 @@
+{
+  "pass": true,
+  "scope": "Native classifier/policy/sparse-patch structural reconciliation; not campaign qualification",
+  "checks": [
+    {
+      "check": "two fresh complete resources reports and sparse patches identical",
+      "pass": true
+    },
+    {
+      "check": "actual source and output digests match manifest",
+      "pass": true
+    },
+    {
+      "check": "all1237 original functions plus eight new functions read natively",
+      "pass": true
+    },
+    {
+      "check": "original strings and external tables remain byte-identical",
+      "pass": true
+    },
+    {
+      "check": "only declared9AC and993 map arguments added",
+      "pass": true
+    },
+    {
+      "check": "only declared appended locals added",
+      "pass": true
+    },
+    {
+      "check": "all unselected functions unchanged",
+      "pass": true
+    },
+    {
+      "check": "ordinary sparse patch contains exactly changed and new functions",
+      "pass": true
+    },
+    {
+      "check": "accepted native calendar-light and quiz overrides are not shadowed",
+      "pass": true
+    },
+    {
+      "check": "dormant8F2 and legacy packed decoder8F7 remain identical",
+      "pass": true
+    },
+    {
+      "check": "original intrinsic calls retained with declared owner captures and schedule arities",
+      "pass": true
+    },
+    {
+      "check": "every emitted native branch targets a valid instruction boundary",
+      "pass": true
+    },
+    {
+      "check": "all9437184 emitted policy cells exactly match accepted stencil",
+      "pass": true
+    },
+    {
+      "check": "policy is an ordinary bounded native extended function",
+      "pass": true
+    },
+    {
+      "check": "all263 movement sites accounted and classifier callers closed",
+      "pass": true
+    },
+    {
+      "check": "output remains incomplete and uninstalled",
+      "pass": true
+    }
+  ],
+  "validated_policy_cells": 9437184,
+  "selected_policy_cells": 3000606,
+  "policy_native_bytes": 470196,
+  "native_branch_edges": 51253,
+  "original_functions": 1237,
+  "sparse_patch_functions": 172,
+  "full_resource_sha256": "642b854d69eeb196d624bcc11f53b3d005007f42539bb24abffae921dbd958d1",
+  "sparse_patch_sha256": "90f394227176cdd5445f99eedbb0a8fcd38e815b77c76a3ad0059bcfedb645fc",
+  "native_scene_validation": {
+    "scope": "Original7B2 remote scene handler with synthetic native event setup; not campaign",
+    "checks": [
+      {
+        "check": "Original7B2 creates its original shape on remote Map01",
+        "pass": true
+      },
+      {
+        "check": "Remote scene leaves Avatar and view map unchanged",
+        "pass": true
+      },
+      {
+        "check": "Original nearby guard prevents duplicate scene creation",
+        "pass": true
+      },
+      {
+        "check": "Original7B2 creates its original shape on remote Map00",
+        "pass": true
+      },
+      {
+        "check": "Remote scene leaves Avatar and view map unchanged",
+        "pass": true
+      },
+      {
+        "check": "Original nearby guard prevents duplicate scene creation",
+        "pass": true
+      }
+    ],
+    "result": {
+      "assertions": 6,
+      "failures": 0,
+      "result": "PASS",
+      "exit_code": 0,
+      "termination": "normal"
+    }
+  },
+  "native_query_engine": "29ad51b89",
+  "limitations": [
+    "Native shared7B2 first arm on both maps, not every quality arm or original quest progression",
+    "72B source-removal and empty-position guard are structurally reconciled, not original quest campaign qualification"
+  ]
+}
