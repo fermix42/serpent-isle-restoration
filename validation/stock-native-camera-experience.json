@@ -144,8 +144,8 @@
           "flag_changes": [],
           "post_observation_state_comparison": {
             "inventory": true,
-            "equipment": true,
-            "health": true
+            "health": true,
+            "equipment_unchanged": true
           }
         },
         "candidate": {
@@ -162,8 +162,8 @@
           "flag_changes": [],
           "post_observation_state_comparison": {
             "inventory": true,
-            "equipment": true,
-            "health": true
+            "health": true,
+            "equipment_unchanged": true
           }
         }
       },
@@ -260,15 +260,15 @@
           "flag_changes": [],
           "menu_interruption": {
             "owner": "modal",
-            "gumps": [
+            "clock_advance": 0,
+            "menu_gump_types": [
               "class Gamemenu_gump"
-            ],
-            "clock_advance": 0
+            ]
           },
           "post_observation_state_comparison": {
             "inventory": true,
-            "equipment": true,
-            "health": true
+            "health": true,
+            "equipment_unchanged": true
           }
         },
         "candidate": {
@@ -285,15 +285,15 @@
           "flag_changes": [],
           "menu_interruption": {
             "owner": "modal",
-            "gumps": [
+            "clock_advance": 0,
+            "menu_gump_types": [
               "class Gamemenu_gump"
-            ],
-            "clock_advance": 0
+            ]
           },
           "post_observation_state_comparison": {
             "inventory": true,
-            "equipment": true,
-            "health": true
+            "health": true,
+            "equipment_unchanged": true
           }
         }
       },

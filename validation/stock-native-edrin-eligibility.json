@@ -1,0 +1,31 @@
+{
+  "scope": "Original Edrin/Ale camera eligibility probe; not camera equivalence or campaign PASS",
+  "run": "native-edrin-eligibility-a",
+  "variants": {
+    "original": {
+      "camera_seen": false,
+      "dialogue_choices_seen": false,
+      "error": null,
+      "raw_result": {
+        "assertions": 0,
+        "failures": 0,
+        "result": "FAIL",
+        "exit_code": 0,
+        "termination": "normal"
+      }
+    },
+    "candidate": {
+      "camera_seen": false,
+      "dialogue_choices_seen": false,
+      "error": null,
+      "raw_result": {
+        "assertions": 0,
+        "failures": 0,
+        "result": "FAIL",
+        "exit_code": 0,
+        "termination": "normal"
+      }
+    }
+  },
+  "conclusion": "NOT TESTED: neither source nor candidate opening-state fixture offered dialogue choices or entered the Ale camera. No flags were forced to bypass original story eligibility. Raw harness correctly refuses PASS with zero assertions."
+}

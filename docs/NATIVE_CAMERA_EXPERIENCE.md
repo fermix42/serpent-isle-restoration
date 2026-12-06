@@ -70,6 +70,13 @@ far. Generation from official1.12.1 headers produces the same function bodies as
 the tested private prototype. Enable explicitly with `--native-camera-context`;
 the accepted DWD candidate and its ordinary generated Usecode remain unchanged.
 
+An additional original Edrin/Ale eligibility probe did not enter the camera in
+either source or candidate opening-state fixture. Neither offered dialogue
+choices; no quest flags were forced to bypass original story conditions. This
+remains NOT TESTED, with the raw zero-assertion harness result retained as FAIL,
+not a compatibility failure or evidence for an engine extension. See
+`validation/stock-native-edrin-eligibility.json`.
+
 ## Development status
 
 ### Original mirror follow-up and correction

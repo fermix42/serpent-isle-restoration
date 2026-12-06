@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Corrected working DWD candidate preserved. Official Exult standalone compatibility is a permanent objective; focused source audit complete, portable implementation and unmodified-upstream runtime qualification pending. Accepted geography unchanged; no WP7/WP8 or release.",
+  "snapshot": "Preserved corrected DWD candidate unchanged. Separate native Candidate I generated and installed with official1.12.1 runtime; focused CLI-baseline fidelity mechanisms validated. Official executable acceptance, explicit save-protection residual review and story-dependent qualification remain pending. Accepted geography unchanged; no full WP6/WP7/WP8 or release.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -814,16 +814,27 @@
     "audit": "docs/OFFICIAL_EXULT_COMPATIBILITY.md",
     "policy": "inventory/official-exult-compatibility-policy.json",
     "source_receipt": "validation/official-exult-source-audit.json",
-    "status": "SOURCE_AUDIT_COMPLETE_PORT_AND_STOCK_ACCEPTANCE_PENDING",
+    "status": "NATIVE_CANDIDATE_IMPLEMENTED_FOCUSED_CLI_VALIDATION_OFFICIAL_ACCEPTANCE_PENDING",
     "official_source_commit": "2326d68dceb10839f2c63f01493736df2953e840",
     "official_stable_reference": "v1.12.1",
     "supported_official_minimum_release": null,
     "unmodified_upstream_runtime": "NOT_TESTED",
     "DWD_role": "optional development/reference host; not permanent runtime prerequisite",
     "working_candidate_preserved": true,
-    "candidate_gameplay_or_resource_changes_performed": false,
+    "candidate_gameplay_or_resource_changes_performed": true,
     "geography_reopened": false,
     "acceptance_gate": "Actual official binary or unmodified upstream build, exact provenance, original timing/gameplay and save-ABI protection; DWD CLI results do not substitute.",
-    "nearby_extension": "Reduce local-context calls using ordinary Usecode; genuine remote-map API is conditional and not a minimum justified by synthetic tests alone."
+    "nearby_extension": "Native candidate uses ordinary four-argument calls at all12 reviewed sites; bounded72B/7B2 contexts provide no demonstrated need for the extra engine argument. Original Sunrise Isle/Balance puzzle activation remains unqualified.",
+    "changes_scope": "Separate conventional native candidate only; preserved DWD candidate/executable and owner saves unchanged",
+    "native_candidate_receipt": "validation/stock-native-candidate-i.json",
+    "native_build_procedure": "docs/NATIVE_BUILD_AND_PROFILE.md",
+    "official_stable_commit": "cacb4f584901dab59ff288c750d3622d3378435b",
+    "native_runtime_metadata": false,
+    "native_fork_intrinsic_arguments": false,
+    "development_baseline": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "development_host_changes": "CLI-only read-only observations; no Restoration production changes",
+    "native_source_api_receipt": "validation/stock-official-1.12.1-api-contracts.json",
+    "native_deferred_dismissal_receipt": "validation/stock-native-deferred-and-dismissal.json",
+    "strict_save_protection_residual": "Conventional isolation/identity permits native override/manual incompatible save copying; not equivalent to private pre-extraction ABI refusal. Explicit owner review required before acceptance."
   }
 }

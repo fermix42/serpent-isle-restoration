@@ -63,7 +63,9 @@ not permission to require or implement it without demonstrated gameplay need.
 
 ### Why object-origin queries are not a complete replacement
 
-The later bounded72B audit passes six source-contract checks: all ten queries
+The later bounded72B audit concerns the Sunrise Isle / Balance puzzle sequence
+involving the Eye of Order, not Iolo's Fawn trial or the Avatar's Moonshade trial.
+It passes six source-contract checks: all ten queries
 take current itemref directly; all four literal self callbacks target Avatar;
 there are no direct extern callers; the one original Map01 entry uses native
 object-placement criterion. After the outbound move, callback itemref is Avatar
@@ -153,7 +155,7 @@ and Exult-native initial-state loading, native Map00/Map01 save/load and Type11,
 map-aware movement/creation, the actually emitted official intrinsic/opcode
 features and native Usecode state persistence. No DWD binary, metadata protocol,
 installer/audio feature or DWD-only intrinsic argument may be silently required.
-The pinned1.12.1 API audit passes15 source-contract checks, including native
+The pinned1.12.1 API audit now passes21 source-contract checks, including native
 map-aware placement and camera/event primitives. Six selected intrinsic bodies
 match the CLI host after formatting/unused-warning normalization. Known later
 host differences (gump closure, malformed schedule validation and optional

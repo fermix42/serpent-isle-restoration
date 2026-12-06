@@ -44,6 +44,19 @@ def main():
     check('native actor reader distinguishes original-first-load from Exult map field',
           'int map_num = nfile->read1();' in source['actorio.cc']
           and 'if (fix_first)' in source['actorio.cc'] and 'gwin->get_map(map_num)' in source['actorio.cc'])
+    def schedule_clock(text):
+        return text.split('void Game_window::schedule_npcs(',1)[1].split('\n}',1)[0]
+    check('official clock scheduler preserves Wait rather than activating future duty',
+          'npc->get_schedule_type() != Schedule::wait' in schedule_clock(source['gamewin.cc']))
+    check('baseline and official native clock schedule bodies agree',
+          normalized(schedule_clock(source['gamewin.cc']))==normalized(schedule_clock((a.baseline_source/'gamewin.cc').read_text())))
+    for name in ('find_schedule_change','find_schedule_at_time'):
+        def duty_lookup(text):
+            return text.split('Npc_actor::'+name+'(',1)[1].split('\n}',1)[0]
+        check('official '+name+' excludes party and dead actors',
+              'party_id >= 0 || is_dead()' in duty_lookup(source['actors.cc']))
+        check('baseline '+name+' also excludes party and dead actors',
+              'party_id >= 0 || is_dead()' in duty_lookup((a.baseline_source/'actors.cc').read_text()))
     same=[]
     for name in ('get_map_num','get_object_position','set_last_created','update_last_created','run_schedule','find_nearby'):
         identical=normalized(function(intrinsics,name))==normalized(function(baseline,name))
@@ -54,7 +67,8 @@ def main():
             'checks':checks,'normalized_comparisons':same,
             'known_host_differences':['Baseline set_camera additionally closes gumps; tested original scenes already close conversation before camera selection.',
                 'Baseline set_new_schedules adds malformed-input validation; original valid four-argument assignments do not depend on it.',
-                'Baseline create_new_object2 accepts optional frame; generated restoration uses original two-argument form.'],
+                'Baseline create_new_object2 accepts optional frame; generated restoration uses original two-argument form.',
+                'Official1.12.1 duty lookup returns array indices; baseline uses vector element pointers. Both retain explicit party/dead exclusions; full function-body identity is not asserted.'],
             'official_executable_acceptance':'PENDING owner manual gate','pass':all(c['pass'] for c in checks)}
     a.output.write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({'checks':len(checks),'pass':report['pass']}))

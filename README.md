@@ -3,6 +3,14 @@
 > working candidate is DWD-validated; stock-engine acceptance is still pending.
 > See the [focused audit and required upstream gate](docs/OFFICIAL_EXULT_COMPATIBILITY.md).
 
+> **Native compatibility candidate:** a separate conventional mod now generates
+> from original lawful assets and official1.12.1 headers, without private runtime
+> metadata or extra schedule/query arguments. Focused CLI-baseline checks cover
+> opening/reunion, maps/saves, native mechanisms, live visions and dismissal/rejoin.
+> See [native generation and isolated installation](docs/NATIVE_BUILD_AND_PROFILE.md).
+> Official-executable acceptance and explicit save-protection residual review
+> remain pending. The preserved DWD candidate and owner saves are unchanged.
+
 > **Owner-playtest correction:** companion storm/reunion map bindings are fixed.
 > Use the [corrected candidate and diagnosis](docs/COMPANION_REUNION_REGRESSION.md).
 > The initial handoff candidate remains preserved for diagnosis. Original and

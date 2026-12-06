@@ -218,3 +218,33 @@ Candidate I includes this correction plus17 native mirror target placements.
 OnlyUsecode changes; official generation/installation and API source receipts are
 in `validation/stock-native-candidate-i.json` and
 `validation/stock-official-1.12.1-api-contracts.json`.
+
+## Deferred holding and real dismissal/rejoin
+
+Native daily scheduling already excludes Wait actors; native duty lookup also
+excludes party members and dead actors. Do not create a new scheduler based on
+the assumption that assigning a future duty activates it on the next clock tick.
+The stable1.12.1 Wait-clock body matches the CLI baseline after formatting/comment
+normalization; the expanded API receipt now passes21 source-contract checks.
+
+`native-deferred-wait-d` passes six focused assertions. With explicitly synthetic
+registered-actor placement, original9AC parks an eligible potential companion in
+Wait onMap01 and retains the later2428,1124 Map00 fallback without moving early.
+The state survives a real three-hour `advance_time` intrinsic and native save/load.
+An actor outside the original98D eligibility list retains its existing duty list.
+The list is a fixed set of potential companions, not current party membership.
+No party or quest flags are forced. This uses ordinary native time progression,
+not the DWD Native Wait gameplay feature.
+
+`native-companion-dismissal-c` passes13 checks using retained naturally reunited
+Shamino saves. After a synthetic approach transfer, actual original leave/Yes/bye
+dialogue dismisses him locally. Source chooses loiter12 and captured currentXYZ,
+not Wait15 or an immediate inn relocation. Candidate matches onMap01. Native
+save/load preserves dismissal and duties; original join dialogue restores his
+physical party presence onMap01. Original quest-flag changes match in both phases.
+No reunion, party membership or quest state is fabricated for this scenario.
+
+The sanitized receipt retains incorrect fixture assumptions and UI handling
+attempts separately: `validation/stock-native-deferred-and-dismissal.json`.
+These mechanisms do not certify every later story release or resurrection branch.
+Candidate I itself is unchanged by this added coverage.

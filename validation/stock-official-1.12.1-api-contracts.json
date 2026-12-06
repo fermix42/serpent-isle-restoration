@@ -45,6 +45,30 @@
       "pass": true
     },
     {
+      "check": "official clock scheduler preserves Wait rather than activating future duty",
+      "pass": true
+    },
+    {
+      "check": "baseline and official native clock schedule bodies agree",
+      "pass": true
+    },
+    {
+      "check": "official find_schedule_change excludes party and dead actors",
+      "pass": true
+    },
+    {
+      "check": "baseline find_schedule_change also excludes party and dead actors",
+      "pass": true
+    },
+    {
+      "check": "official find_schedule_at_time excludes party and dead actors",
+      "pass": true
+    },
+    {
+      "check": "baseline find_schedule_at_time also excludes party and dead actors",
+      "pass": true
+    },
+    {
       "check": "get_map_num baseline/official behavior body equal excluding formatting/unused warning",
       "pass": true
     },
@@ -98,7 +122,8 @@
   "known_host_differences": [
     "Baseline set_camera additionally closes gumps; tested original scenes already close conversation before camera selection.",
     "Baseline set_new_schedules adds malformed-input validation; original valid four-argument assignments do not depend on it.",
-    "Baseline create_new_object2 accepts optional frame; generated restoration uses original two-argument form."
+    "Baseline create_new_object2 accepts optional frame; generated restoration uses original two-argument form.",
+    "Official1.12.1 duty lookup returns array indices; baseline uses vector element pointers. Both retain explicit party/dead exclusions; full function-body identity is not asserted."
   ],
   "official_executable_acceptance": "PENDING owner manual gate",
   "pass": true

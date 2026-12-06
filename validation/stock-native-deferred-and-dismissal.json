@@ -1,0 +1,338 @@
+{
+  "scope": "Native deferred holding plus original ground-level dismissal/rejoin; not campaign acceptance",
+  "desktop_control_used": false,
+  "production_engine_changes": false,
+  "native_time_test": "Original advance_time intrinsic, not DWD Native Wait",
+  "runs": [
+    {
+      "run": "native-deferred-wait-a",
+      "checks": [
+        {
+          "name": "Original raised nonparty arm parks actor in Wait on Map01",
+          "pass": true
+        },
+        {
+          "name": "Future fallback duty retained without an eager Map00 move",
+          "pass": false
+        },
+        {
+          "name": "Native clock actually advances through a three-hour duty boundary",
+          "pass": true
+        },
+        {
+          "name": "Native Wait prevents automatic activation of later fallback duty",
+          "pass": true
+        },
+        {
+          "name": "Deferred holding state and future duty survive native save/load",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 5,
+        "failures": 1,
+        "result": "FAIL"
+      }
+    },
+    {
+      "run": "native-deferred-wait-b",
+      "checks": [
+        {
+          "name": "Original raised eligible-companion arm parks actor in Wait on Map01",
+          "pass": true
+        },
+        {
+          "name": "Future fallback duty retained without an eager Map00 move",
+          "pass": true
+        },
+        {
+          "name": "Native clock actually advances through a three-hour duty boundary",
+          "pass": true
+        },
+        {
+          "name": "Native Wait prevents automatic activation of later fallback duty",
+          "pass": true
+        },
+        {
+          "name": "Deferred holding state and future duty survive native save/load",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 5,
+        "failures": 0,
+        "result": "PASS"
+      }
+    },
+    {
+      "run": "native-deferred-wait-c",
+      "checks": [
+        {
+          "name": "Original raised eligible-companion arm parks actor in Wait on Map01",
+          "pass": true
+        },
+        {
+          "name": "Future fallback duty retained without an eager Map00 move",
+          "pass": true
+        },
+        {
+          "name": "Native clock actually advances through a three-hour duty boundary",
+          "pass": true
+        },
+        {
+          "name": "Native Wait prevents automatic activation of later fallback duty",
+          "pass": true
+        },
+        {
+          "name": "Deferred holding state and future duty survive native save/load",
+          "pass": true
+        },
+        {
+          "name": "Original unlisted-actor guard retains its existing duty list",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 6,
+        "failures": 0,
+        "result": "PASS"
+      }
+    },
+    {
+      "run": "native-deferred-wait-d",
+      "checks": [
+        {
+          "name": "Original raised eligible-companion arm parks actor in Wait on Map01",
+          "pass": true
+        },
+        {
+          "name": "Future fallback duty retained without an eager Map00 move",
+          "pass": true
+        },
+        {
+          "name": "Native clock actually advances through a three-hour duty boundary",
+          "pass": true
+        },
+        {
+          "name": "Native Wait prevents automatic activation of later fallback duty",
+          "pass": true
+        },
+        {
+          "name": "Deferred holding state and future duty survive native save/load",
+          "pass": true
+        },
+        {
+          "name": "Original unlisted-actor guard retains its existing duty list",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 6,
+        "failures": 0,
+        "result": "PASS"
+      }
+    },
+    {
+      "run": "native-companion-dismissal-a",
+      "scope": "Original Shamino dismissal/rejoin after natural reunion; synthetic map approach only.",
+      "checks": [
+        {
+          "check": "original starts with naturally reunited Shamino",
+          "pass": true
+        },
+        {
+          "check": "original native party transfer physically retains Shamino",
+          "pass": true
+        },
+        {
+          "check": "candidate starts with naturally reunited Shamino",
+          "pass": true
+        },
+        {
+          "check": "candidate native party transfer physically retains Shamino",
+          "pass": true
+        }
+      ],
+      "variants": {
+        "original": {
+          "error": "Unexpected original dialogue choices: [\"Yes\", \"No\"]",
+          "flag_changes": null,
+          "result": {
+            "assertions": 2,
+            "failures": 2,
+            "result": "FAIL"
+          }
+        },
+        "candidate": {
+          "error": "Unexpected original dialogue choices: [\"Yes\", \"No\"]",
+          "flag_changes": null,
+          "result": {
+            "assertions": 2,
+            "failures": 2,
+            "result": "FAIL"
+          }
+        }
+      }
+    },
+    {
+      "run": "native-companion-dismissal-b",
+      "scope": "Original Shamino dismissal/rejoin after natural reunion; synthetic map approach only.",
+      "checks": [
+        {
+          "check": "original starts with naturally reunited Shamino",
+          "pass": true
+        },
+        {
+          "check": "original native party transfer physically retains Shamino",
+          "pass": true
+        },
+        {
+          "check": "original original dialogue dismisses into local Wait without early fallback move",
+          "pass": false
+        },
+        {
+          "check": "candidate starts with naturally reunited Shamino",
+          "pass": true
+        },
+        {
+          "check": "candidate native party transfer physically retains Shamino",
+          "pass": true
+        },
+        {
+          "check": "candidate original dialogue dismisses into local Wait without early fallback move",
+          "pass": false
+        }
+      ],
+      "variants": {
+        "original": {
+          "error": "original dialogue dismisses into local Wait without early fallback move",
+          "flag_changes": null,
+          "result": {
+            "assertions": 3,
+            "failures": 2,
+            "result": "FAIL"
+          }
+        },
+        "candidate": {
+          "error": "original dialogue dismisses into local Wait without early fallback move",
+          "flag_changes": null,
+          "result": {
+            "assertions": 3,
+            "failures": 2,
+            "result": "FAIL"
+          }
+        }
+      }
+    },
+    {
+      "run": "native-companion-dismissal-c",
+      "scope": "Original Shamino dismissal/rejoin after natural reunion; synthetic map approach only.",
+      "checks": [
+        {
+          "check": "original starts with naturally reunited Shamino",
+          "pass": true
+        },
+        {
+          "check": "original native party transfer physically retains Shamino",
+          "pass": true
+        },
+        {
+          "check": "original original dialogue dismisses locally without early relocation",
+          "pass": true
+        },
+        {
+          "check": "original original ground-level dismissal captures its local loiter duty",
+          "pass": true
+        },
+        {
+          "check": "original native save/load preserves dismissed identity/map and local duty",
+          "pass": true
+        },
+        {
+          "check": "original original join dialogue physically restores party on current map",
+          "pass": true
+        },
+        {
+          "check": "candidate starts with naturally reunited Shamino",
+          "pass": true
+        },
+        {
+          "check": "candidate native party transfer physically retains Shamino",
+          "pass": true
+        },
+        {
+          "check": "candidate original dialogue dismisses locally without early relocation",
+          "pass": true
+        },
+        {
+          "check": "candidate original ground-level dismissal captures its local loiter duty",
+          "pass": true
+        },
+        {
+          "check": "candidate native save/load preserves dismissed identity/map and local duty",
+          "pass": true
+        },
+        {
+          "check": "candidate original join dialogue physically restores party on current map",
+          "pass": true
+        },
+        {
+          "check": "Original dismissal/rejoin quest flag changes match",
+          "pass": true
+        }
+      ],
+      "variants": {
+        "original": {
+          "error": null,
+          "flag_changes": {
+            "dismiss": [
+              {
+                "flag": 24,
+                "before": 1,
+                "after": 0
+              }
+            ],
+            "rejoin": []
+          },
+          "result": {
+            "assertions": 6,
+            "failures": 0,
+            "result": "PASS"
+          }
+        },
+        "candidate": {
+          "error": null,
+          "flag_changes": {
+            "dismiss": [
+              {
+                "flag": 24,
+                "before": 1,
+                "after": 0
+              }
+            ],
+            "rejoin": []
+          },
+          "result": {
+            "assertions": 6,
+            "failures": 0,
+            "result": "PASS"
+          }
+        }
+      }
+    }
+  ],
+  "retained_attempt_explanations": {
+    "native-deferred-wait-a": "Incorrect fixture expectation: actor144 is absent from original98D potential-companion list. Original guard preserves its existing duties; subsequent final test asserts this branch separately.",
+    "native-companion-dismissal-a": "Harness did not handle original capitalized Yes/No choices.",
+    "native-companion-dismissal-b": "Incorrect fixture expectation of Wait/fallback: original ground-level leave selects local loiter12 and captured current XYZ. Candidate matched that original behavior."
+  },
+  "bounds": [
+    "Raised holding uses explicitly synthetic native placement of registered actor45; party membership and quest flags are not forced.",
+    "Dismissal/rejoin uses naturally reunited Shamino from retained fresh opening runs. Only approach transfer is synthetic; dialogue, party removal/addition and save/load are original native actions.",
+    "Original story-dependent release/resurrection sequences remain outside these mechanism assertions."
+  ]
+}
