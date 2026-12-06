@@ -132,14 +132,13 @@
     "remote_push": "PUBLISHED_VERIFIED",
     "tracker": "https://github.com/fermix42/serpent-isle-restoration/issues/10",
     "branch_head": "39c009328",
-    "public_issue": "https://github.com/fermix42/dwd-exult/issues/1"
+    "public_issue": "https://github.com/fermix42/dwd-exult/issues/1",
+    "restoration_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
+    "restoration_behavior_commit": "29ad51b89d8dacfb0fcc375d7128fe645752912e"
   },
   "baseline_commit": "93950ba2168a808b4213c4a972203cebdc9b13da",
   "initial_root_commit": "af6907b",
-  "current_work_packages": [
-    "WP4",
-    "WP5"
-  ],
+  "current_work_packages": [],
   "latest_research": {
     "work_packages": [
       "WP2",
@@ -192,8 +191,8 @@
       "1": 99133
     },
     "terrain_policy": "Full original Map01 terrain; initial Map00 ocean WP4",
-    "runtime": "NOT_TESTED",
-    "conversion_authorized": false
+    "runtime": "FOCUSED_NATIVE_CANDIDATE_VALIDATED_NOT_CAMPAIGN_QUALIFIED",
+    "conversion_authorized": true
   },
   "research_artifacts": {
     "world_record_ownership": "docs/WORLD_RECORD_OWNERSHIP.md",
@@ -202,44 +201,77 @@
     "reconstructed_component_ids_bounds_sizes": 9285,
     "exact_cell_set_match": true,
     "native_geometry_equivalence": false,
-    "implementation": "NOT_STARTED"
+    "implementation": "READBACK_RECONCILED_IN_WP4_CANDIDATE",
+    "scope": "Retained research floor metrics; current native conversion and validation are recorded in implementation_execution."
   },
   "m1_research_checkpoint": {
-    "scope": "Current proposed variant; historical model retained under historical_m1_research_checkpoint",
+    "scope": "Accepted simplified M1; historical models retained under historical_* keys",
     "owner_review_package": "docs/M1_OWNER_REVIEW.md",
-    "independent_design_work": "COMPLETE_FOR_PROPOSED_VARIANT",
-    "remaining": "None for M1. Implement authorized WP4/WP5 and validate actual candidate."
+    "independent_design_work": "COMPLETE_FOR_ACCEPTED_VARIANT",
+    "remaining": "Owner integrated-candidate review before separately authorized WP6 campaign qualification; WP4/WP5 implementation handoff complete."
   },
   "engine_design_dependencies": [
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/2",
       "scope": "Restoration opt-in pre-extraction save partition compatibility guard",
-      "status": "SPECIFIED_NOT_IMPLEMENTED",
-      "contract": "inventory/restoration-save-partition-contract.json"
+      "status": "IMPLEMENTED_INTEGRATED_NATIVE_VALIDATED",
+      "contract": "inventory/restoration-save-partition-contract.json",
+      "issue_state": "closed",
+      "implementation_commits": [
+        "54aa3955a"
+      ],
+      "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
     },
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/3",
       "scope": "Opt-in initial actor map before placement",
-      "status": "SPECIFIED_NOT_IMPLEMENTED",
-      "contract": "inventory/actor-schedule-map-interface-proposal.json"
+      "status": "IMPLEMENTED_INTEGRATED_NATIVE_VALIDATED",
+      "contract": "inventory/actor-schedule-map-interface-proposal.json",
+      "issue_state": "closed",
+      "implementation_commits": [
+        "fc17d5b56"
+      ],
+      "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
     },
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/4",
       "scope": "Opt-in schedule destination map state/persistence; transport separate",
-      "status": "SPECIFIED_NOT_IMPLEMENTED",
-      "contract": "inventory/actor-schedule-map-interface-proposal.json"
+      "status": "IMPLEMENTED_INTEGRATED_NATIVE_VALIDATED",
+      "contract": "inventory/actor-schedule-map-interface-proposal.json",
+      "issue_state": "closed",
+      "implementation_commits": [
+        "9093249e2"
+      ],
+      "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
     },
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/5",
       "scope": "Owner-map dungeon metadata during remote IFIX load",
-      "status": "OWNER_MAP_RECEIVER_IMPLEMENTED_FOCUSED_NATIVE_CHECKS_PASS; FIXUP_INTEGRATION_PENDING",
-      "contract": "inventory/remote-chunk-roof-context-contract.json"
+      "status": "IMPLEMENTED_INTEGRATED_NATIVE_VALIDATED",
+      "contract": "inventory/remote-chunk-roof-context-contract.json",
+      "issue_state": "closed",
+      "implementation_commits": [
+        "d9d774f76",
+        "912fbb71b",
+        "29ad51b89"
+      ],
+      "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
     },
     {
       "url": "https://github.com/fermix42/dwd-exult/issues/6",
       "scope": "Native scripted camera selects target owning map without Avatar movement; concrete Moon Eye dependency",
-      "status": "SOURCE_SUPPORTED_DESIGN_NOT_IMPLEMENTED",
-      "contract": "inventory/owner-directed-engine-scope.json"
+      "status": "IMPLEMENTED_INTEGRATED_NATIVE_VALIDATED",
+      "contract": "inventory/owner-directed-engine-scope.json",
+      "issue_state": "closed",
+      "implementation_commits": [
+        "767a14cfe"
+      ],
+      "integrated_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
+      "qualification_limit": "Full campaign/owner acceptance remains WP6, not implied by prerequisite implementation."
     }
   ],
   "m1_decision_package": {
@@ -572,8 +604,8 @@
   },
   "native_two_map_architecture": {
     "path": "inventory/native-two-map-architecture.json",
-    "status": "READY_FOR_OWNER_REVIEW",
-    "implementation_authorized": false
+    "status": "OWNER_ACCEPTED_IMPLEMENTED_CANDIDATE",
+    "implementation_authorized": true
   },
   "historical_cropped_m1_design_progress": {
     "status": "READY_FOR_OWNER_REVIEW_NOT_ACCEPTED",
@@ -730,5 +762,7 @@
     "WP7": "NOT_STARTED",
     "WP8": "NOT_STARTED",
     "release_ready": false
-  }
+  },
+  "handoff_gate": "OWNER_REVIEW_BEFORE_WP6",
+  "owner_review_pending": true
 }
