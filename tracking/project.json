@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "R3 Option A approved: complete turret, snowy setting and associated dungeon Map01; initial native ocean on Map00 in WP4. Canonical selectors and88 native intermap links unchanged. R1/R2/R4 pending; M1 not accepted; implementation unauthorized.",
+  "snapshot": "M1 accepted: R1/R2/R4 approved; O1/R3 binding. WP4/WP5 and demonstrated engine prerequisites authorized. Work proceeds toward isolated integrated candidate handoff; no campaign acceptance, WP7/WP8 or release.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -65,14 +65,14 @@
     },
     "WP2": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3",
-      "status": "REVISED_GEOGRAPHIC_SPECIFICATION_READY_FOR_OWNER_REVIEW",
+      "status": "COMPLETE",
       "dependencies": [
         "WP1"
       ]
     },
     "WP3": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4",
-      "status": "REVISED_MINIMAL_ENGINE_CONTRACTS_READY_FOR_OWNER_REVIEW_NOT_IMPLEMENTED",
+      "status": "COMPLETE_RESEARCH_DESIGN",
       "dependencies": [
         "WP1",
         "WP2"
@@ -80,7 +80,7 @@
     },
     "WP4": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/5",
-      "status": "NOT_STARTED",
+      "status": "IN_PROGRESS",
       "dependencies": [
         "WP2",
         "WP3"
@@ -89,7 +89,7 @@
     },
     "WP5": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/6",
-      "status": "NOT_STARTED",
+      "status": "IN_PROGRESS",
       "dependencies": [
         "WP3",
         "WP4"
@@ -135,8 +135,8 @@
   "baseline_commit": "93950ba2168a808b4213c4a972203cebdc9b13da",
   "initial_root_commit": "af6907b",
   "current_work_packages": [
-    "WP2",
-    "WP3"
+    "WP4",
+    "WP5"
   ],
   "latest_research": {
     "work_packages": [
@@ -206,7 +206,7 @@
     "scope": "Current proposed variant; historical model retained under historical_m1_research_checkpoint",
     "owner_review_package": "docs/M1_OWNER_REVIEW.md",
     "independent_design_work": "COMPLETE_FOR_PROPOSED_VARIANT",
-    "remaining": "R1/R2/R4 owner review only; R3 Option A approved. Candidate scenery/access/opening/campaign fidelity NOT TESTED."
+    "remaining": "None for M1. Implement authorized WP4/WP5 and validate actual candidate."
   },
   "engine_design_dependencies": [
     {
@@ -242,8 +242,8 @@
   ],
   "m1_decision_package": {
     "path": "docs/M1_OWNER_REVIEW.md",
-    "status": "READY_FOR_CONSOLIDATED_OWNER_REVIEW",
-    "owner_request_pending": true,
+    "status": "OWNER_ACCEPTED",
+    "owner_request_pending": false,
     "independent_technical_work_remaining": false
   },
   "m1_deliverable_audit": {
@@ -252,19 +252,19 @@
     "engineering_closure": "OWNER_DIRECTED_DESIGN_COMPLETE_FOR_REVIEW",
     "owner_review_ready": true,
     "independent_gaps": [],
-    "owner_acceptance": "PENDING_EXCEPT_O1_AND_R3",
+    "owner_acceptance": "M1_ACCEPTED_GAMEPLAY_NOT_ACCEPTED",
     "approved_decisions": [
       "O1",
-      "R3"
-    ],
-    "remaining_owner_decisions": [
       "R1",
       "R2",
+      "R3",
       "R4"
     ],
+    "remaining_owner_decisions": [],
     "scope": "Simplified two-map design and retained canonical/ocean selector provenance; no native candidate validation or implementation authorization",
     "architecture": "inventory/native-two-map-architecture.json",
-    "latest_execution_receipt": "validation/r3-option-a-execution.json"
+    "latest_execution_receipt": "validation/m1-approval-execution.json",
+    "implementation_authorized": true
   },
   "approved_monitor_retention": {
     "component_count": 33,
@@ -708,5 +708,6 @@
     "path": "inventory/approved-r3-option-a.json",
     "option": "A",
     "implementation_authorized": false
-  }
+  },
+  "implementation_approval": "inventory/approved-m1-implementation.json"
 }

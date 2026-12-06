@@ -1,3 +1,10 @@
+> **M1 accepted; WP4/WP5 implementation authorized — December 6.** R1/R2/R4
+> approved; O1 and R3 Option A remain binding. Implement demonstrated prerequisites,
+> deterministic two-map generation, initial Map00 ocean and map-aware integration.
+> Stop at isolated integrated-candidate handoff before full WP6 campaign qualification,
+> WP7/WP8 or release. Earlier pending/unauthorized statements below are historical.
+> Authority: [owner approval](../inventory/approved-m1-implementation.json).
+
 > **R3 Option A approved — December 6:** complete turret, snowy setting and
 > associated dungeon belong on Map01; restore native ocean on Map00 in WP4.
 > Existing selectors and88 native Type11 links unchanged; T-061/T-067 stay Type7

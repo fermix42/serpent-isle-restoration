@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "status": "READY_FOR_CONSOLIDATED_OWNER_REVIEW",
+  "status": "OWNER_ACCEPTED_IMPLEMENTATION_AUTHORIZED",
   "owner_review_ready": true,
   "independent_technical_work_remaining_for_proposed_variant": false,
-  "M1_accepted": false,
-  "implementation_authorized": false,
+  "M1_accepted": true,
+  "implementation_authorized": true,
   "owner_package": "docs/M1_OWNER_REVIEW.md",
   "implementation_specification": "docs/OWNER_DIRECTED_IMPLEMENTATION_SPEC.md",
   "architecture_contract": {
     "path": "inventory/native-two-map-architecture.json",
-    "sha256": "30571b3895bead614b193373b28d415dbb41dc776c5449642298257add662f82"
+    "sha256": "aaae1299818ba0b6239cdd39be20fa824c1377a0d28cf70a20202fc4d9e3d1dc"
   },
   "historical_terrain_requirements": "visible-surroundings, cropped terrain fields/dry-run in partition-design and old preservation masks are superseded by architecture_contract; canonical ownership remains current",
   "matrix_files": {
@@ -86,15 +86,18 @@
       "sha256": "6eccac593e6f01b76a4f5d3bcfc750bbda1c75b27810c63ff306c843980e2d9d"
     }
   },
-  "owner_decisions_pending": [
-    "R1",
-    "R2",
-    "R4"
-  ],
+  "owner_decisions_pending": [],
   "approved_M1_decisions": [
     "O1",
-    "R3"
+    "R1",
+    "R2",
+    "R3",
+    "R4"
   ],
+  "implementation_approval": {
+    "path": "inventory/approved-m1-implementation.json",
+    "sha256": "1b23f4108a379b156b8287eb62919a19e589f2155527e39abea7d705b84c629c"
+  },
   "R3_approval": {
     "path": "inventory/approved-r3-option-a.json",
     "sha256": "ea311365bc871152736264d38e5f8eab22c7efbbe44655cdfb09a972d5443f5b"
@@ -113,5 +116,5 @@
   "legacy_model_status": "Historical original research matrices retained for traceability; their83 intermap/root/projection totals are superseded by these owner-directed matrices",
   "future_validation_reference": "inventory/m1-validation-order-manifest.json; retain its20 candidate requirements, supersede old geographic/cut/projection scope with this specification",
   "candidate_runtime_status": "NOT_TESTED; NO_CANDIDATE_GENERATED",
-  "next_action": "R3 Option A approved; owner reviews R1/R2/R4; changed choices require deterministic regeneration and validation before S0 freeze. No conversion without applicable approval."
+  "next_action": "M1 accepted; execute authorized WP4/WP5 and demonstrated prerequisites. Stop at integrated candidate handoff before full WP6 campaigns, WP7/WP8 and release."
 }

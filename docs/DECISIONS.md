@@ -1,3 +1,14 @@
+# December 6 — M1 accepted; implementation authorized
+
+Owner approves R1 detached/special/storage allocations, R2 exact extensions and
+initial ocean stencil/protection, and R4 M1 acceptance/WP4/WP5/prerequisite execution.
+O1 Monitor retention and R3 Option A remain binding. Checkpoint ca7cf1f and181/181
+checks reconciled with local/remote heads; engine baseline dcf7e4f. No new research
+phase. WP2/WP3 research/design acceptance complete; implementation remains separately
+tracked. Stop at integrated isolated candidate handoff before full campaigns,
+detailed coast refinement, sailing or release. See
+[recorded authorization](../inventory/approved-m1-implementation.json).
+
 # December 6 — owner approves R3 Option A
 
 Move the complete turret, original snowy setting and associated dungeon to Map01;

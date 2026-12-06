@@ -22,9 +22,9 @@ def main():
     checks = []
     def check(name, result):
         checks.append({'check': name, 'pass': bool(result)})
-    check('review does not authorize implementation or claim runtime',
-          not d['implementation_authorized'] and d['candidate_runtime'] == 'NOT_TESTED'
-          and not manifest['M1_accepted'] and not manifest['implementation_authorized'])
+    check('authorized implementation does not claim candidate runtime',
+          d['implementation_authorized'] and d['candidate_runtime'] == 'NOT_TESTED'
+          and manifest['M1_accepted'] and manifest['implementation_authorized'])
     check('full original Map01 terrain has no crop',
           d['map01']['terrain_extent'] == [3072, 3072] and d['map01']['terrain_tiles'] == 9437184)
     check('initial ocean is WP4 and detailed coast follows campaign acceptance',
@@ -80,12 +80,16 @@ def main():
           manifest['R3_approval']['path'] == d['R3_approval']
           and manifest['R3_approval']['sha256'] == hashlib.sha256((ROOT / d['R3_approval']).read_bytes()).hexdigest()
           and d['approved_owner_decisions'] == manifest['approved_M1_decisions']
-          == track['m1_deliverable_audit']['approved_decisions'] == ['O1','R3'])
+          == track['m1_deliverable_audit']['approved_decisions'] == ['O1','R1','R2','R3','R4'])
     check('manifest architecture fingerprint', manifest['architecture_contract']['sha256'] == hashlib.sha256((ROOT / manifest['architecture_contract']['path']).read_bytes()).hexdigest())
     check('all retained matrix fingerprints match', all(hashlib.sha256((ROOT / r['path']).read_bytes()).hexdigest() == r['sha256'] for r in manifest['matrix_files'].values()))
     check('project and owner gates synchronized', track['native_two_map_architecture']['path'] == manifest['architecture_contract']['path']
           and d['remaining_owner_decisions'] == manifest['owner_decisions_pending'] == track['m1_deliverable_audit']['remaining_owner_decisions'])
-    check('production packages remain not started', all(track['work_packages'][k]['status'] == 'NOT_STARTED' for k in ['WP4','WP5','WP6','WP7','WP8']))
+    check('later campaign coast and sailing packages remain not started', all(track['work_packages'][k]['status'] == 'NOT_STARTED' for k in ['WP6','WP7','WP8']))
+    auth = read(d['implementation_approval'])
+    check('M1 acceptance has explicit owner authorization and checkpoint', auth['M1_accepted'] and auth['implementation_authorized']
+          and auth['reviewed_checkpoint'] == 'ca7cf1f478dab31592237a0890731fd0e167317c'
+          and auth['approved_decisions'] == d['approved_owner_decisions'])
     result = {'pass': all(c['pass'] for c in checks), 'scope': 'Design/selector/provenance only; no converted resources or native gameplay validation', 'checks': checks,
               'not_tested': ['Candidate terrain/collision/rendering and scenery completeness', 'Natural separated opening', 'Map01 access/sequence breaking', 'Save/load and schedule runtime', 'Full SI and Silver Seed campaigns', 'Sailing', 'Owner acceptance']}
     print(json.dumps(result, indent=2))

@@ -112,3 +112,12 @@ reopen the turret-only Map00 alternative. Existing selectors/88 Type11 links sta
 T-061/T-067 remain same-map Type7 on Map01. Claw-side is a provisional label,
 not confirmed original identity. R1/R2/R4 and M1 acceptance remain pending. This
 approval expressly does not authorize implementation. Record: inventory/approved-r3-option-a.json.
+
+## M1 accepted and WP4/WP5 authorized — December 6
+
+Owner approved R1/R2/R4 after checkpoint ca7cf1f; O1/R3 remain binding. The earlier
+M1-only stop and implementation holds above are superseded. Implement WP4/WP5 and
+demonstrated DWD prerequisites using approved native two-map architecture/selectors.
+Preserve the three preexisting untracked research files. Stop at isolated integrated
+candidate handoff before full WP6 campaigns, WP7/WP8 or release. No campaign or
+owner gameplay acceptance implied. Authority: inventory/approved-m1-implementation.json.

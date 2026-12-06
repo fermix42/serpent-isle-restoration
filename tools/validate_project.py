@@ -289,13 +289,13 @@ def main():
 
  track=data['tracking/project.json']
  current_owner=read('inventory/owner-directed-design-manifest.json') if (ROOT/'inventory/owner-directed-design-manifest.json').exists() else None
- check('owner review readiness does not claim implementation or acceptance',
+ check('owner M1 acceptance and implementation authorization match explicit approved decision',
        (track['m1_deliverable_audit']['owner_review_ready'] is True and current_owner['owner_review_ready'] is True
-        and not current_owner['M1_accepted'] and not current_owner['implementation_authorized']
+        and current_owner['M1_accepted'] and current_owner['implementation_authorized']
         and not track['m1_decision_package']['independent_technical_work_remaining']
-        and track['m1_deliverable_audit']['owner_acceptance']=='PENDING_EXCEPT_O1_AND_R3'
-        and track['m1_deliverable_audit']['approved_decisions']==current_owner['approved_M1_decisions']==['O1','R3']
-        and track['m1_deliverable_audit']['remaining_owner_decisions']==current_owner['owner_decisions_pending']==['R1','R2','R4']) if current_owner else
+        and track['m1_deliverable_audit']['owner_acceptance']=='M1_ACCEPTED_GAMEPLAY_NOT_ACCEPTED'
+        and track['m1_deliverable_audit']['approved_decisions']==current_owner['approved_M1_decisions']==['O1','R1','R2','R3','R4']
+        and track['m1_deliverable_audit']['remaining_owner_decisions']==current_owner['owner_decisions_pending']==[]) if current_owner else
        (track['m1_deliverable_audit']['owner_review_ready'] is False and track['m1_deliverable_audit']['owner_acceptance']=='PENDING_EXCEPT_O1'))
  geo=read('inventory/geographic-migration-eligibility.json')
  from audit_geographic_eligibility import build as build_geo

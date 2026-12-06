@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "status": "M1_OWNER_REVIEW_ONLY",
-  "implementation_authorized": false,
+  "status": "M1_ACCEPTED_IMPLEMENTATION_AUTHORIZED",
+  "implementation_authorized": true,
   "candidate_runtime": "NOT_TESTED",
   "canonical_ownership": {
     "source": "inventory/owner-directed-partition-design.json",
@@ -97,15 +97,16 @@
     "WP7_COAST_REFINEMENT",
     "WP8_MAP00_SAILING"
   ],
-  "remaining_owner_decisions": [
-    "R1",
-    "R2",
-    "R4"
-  ],
+  "remaining_owner_decisions": [],
   "historical_terrain_analysis": "Prior envelope masks, corner exclusions, 4250-template dry run and visible-surroundings totals are retained evidence, superseded as generation requirements. Recompute actual candidate capacity during WP4.",
   "approved_owner_decisions": [
     "O1",
-    "R3"
+    "R1",
+    "R2",
+    "R3",
+    "R4"
   ],
-  "R3_approval": "inventory/approved-r3-option-a.json"
+  "R3_approval": "inventory/approved-r3-option-a.json",
+  "M1_accepted": true,
+  "implementation_approval": "inventory/approved-m1-implementation.json"
 }

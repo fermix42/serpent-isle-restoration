@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "OWNER_APPROVED_IMPLEMENTATION_AUTHORIZED",
+  "owner_date": "2026-12-06",
+  "reviewed_checkpoint": "ca7cf1f478dab31592237a0890731fd0e167317c",
+  "prior_execution": "validation/r3-option-a-execution.json",
+  "prior_checks_passed": 181,
+  "approved_decisions": [
+    "O1",
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "M1_accepted": true,
+  "implementation_authorized": true,
+  "authorized_work": [
+    "Necessary demonstrated engine prerequisites DWD2-6",
+    "WP4 deterministic conversion and isolated candidate installation",
+    "WP5 map-aware gameplay integration",
+    "Focused structural/native subsystem and regression validation",
+    "Routine source/tooling/docs commits and development-branch pushes"
+  ],
+  "binding_scope": "Approved simplified complete-terrain Map01, unique canonical ownership, exact3000606-cell initial Map00 ocean stencil/protection and corner cleanup; preserve Monitor/Fawn/genuine opening coast; complete R3 turret/snow/dungeon Map01. Existing selectors unchanged.",
+  "stopping_point": "Integrated candidate suitable for systematic WP6 campaign qualification; owner handoff before full campaigns. No WP7 detailed coast refinement or WP8 sailing implementation.",
+  "not_accepted": [
+    "Full campaign fidelity",
+    "Release readiness",
+    "Owner gameplay acceptance"
+  ],
+  "checkpoint_reconciliation": {
+    "restoration_local_and_remote": "ca7cf1f478dab31592237a0890731fd0e167317c",
+    "engine_local_and_remote": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "tracked_worktrees_clean": true,
+    "three_preexisting_untracked_research_files_preserved": true
+  }
+}
