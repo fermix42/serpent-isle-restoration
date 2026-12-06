@@ -7,7 +7,7 @@
   "priority": [
     "Use existing native Exult functions without changing original semantics",
     "Use ordinary deterministic mod data and Usecode",
-    "Retain only demonstrated generally useful engine corrections suitable for upstream"
+    "Target zero required engine changes; any production engine change or upstream proposal requires separate owner authorization"
   ],
   "preserve": [
     "Working corrected DWD candidate and owner saves",
@@ -28,6 +28,6 @@
     "Using a played save as initial mod data",
     "Forcing party/quest flags or treating launch-only success as fidelity PASS"
   ],
-  "audit_scope": "Source audit and strategy only; no candidate conversion or engine/gameplay changes performed",
+  "audit_scope": "Stock mod implementation authorized under issue12; preserve prior DWD candidate; no new production engine changes or upstream proposals authorized",
   "tracking_issue": "https://github.com/fermix42/serpent-isle-restoration/issues/12"
 }
