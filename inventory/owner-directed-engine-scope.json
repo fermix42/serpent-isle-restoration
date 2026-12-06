@@ -35,7 +35,7 @@
     {
       "id": "SCHEDULE_DESTINATION_MAP_STATE",
       "disposition": "RETAINED_REDUCED_GENERAL_OPT_IN",
-      "basis": "77 authored dutiesMap1; four nonunused mixed initial/duty domains (Iolo,Hawk,Ded_Automaton,Sabrina). Preserve Wait/party/dead/story controls; a mixed domain is not proof of a required walking route."
+      "basis": "75 authored duties Map1 after restoring Dupre/Shamino original Map00 Wait placeholders; four operative mixed initial/duty domains (Iolo,Hawk,Ded_Automaton,Sabrina). Wait placeholders do not authorize a landing or walking route. Preserve Wait/party/dead/story controls."
     },
     {
       "id": "SAVE_PARTITION_PREFLIGHT_AND_PERSISTENCE",

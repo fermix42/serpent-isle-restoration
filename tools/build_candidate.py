@@ -52,7 +52,7 @@ def main():
     gameplay_report = json.loads((gameplay / 'movement-component.json').read_text())
     if gameplay_report['unresolved_sites'] or gameplay_report['applied_sites'] != 261 or gameplay_report['preserved_dormant_sites'] != 2:
         raise ValueError('Movement closure is incomplete')
-    if len(gameplay_report['scene_queries']['mapped_query_sites']) != 12 or len(gameplay_report['runtime_schedules']['rows']) != 4:
+    if len(gameplay_report['scene_queries']['mapped_query_sites']) != 12 or len(gameplay_report['runtime_schedules']['rows']) != 8:
         raise ValueError('Reviewed query/schedule closure is incomplete')
     patch.mkdir()
     for name, digest in world_report['terrain_ifix']['output_sha256'].items():

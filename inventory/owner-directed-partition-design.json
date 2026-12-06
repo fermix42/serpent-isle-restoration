@@ -448,10 +448,28 @@
     "0": 249
   },
   "schedules": {
-    "1": 77,
-    "0": 504
+    "1": 75,
+    "0": 506
   },
   "mixed_actor_domains": [
+    {
+      "npc": 2,
+      "unused": false,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ],
+      "nonoperative_wait_placeholder": true
+    },
+    {
+      "npc": 1,
+      "unused": false,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ],
+      "nonoperative_wait_placeholder": true
+    },
     {
       "npc": 3,
       "unused": false,
@@ -892,5 +910,27 @@
     "Ocean restoration/sailing"
   ],
   "conversion_authorized": false,
-  "M1_accepted": false
+  "M1_accepted": false,
+  "companion_wait_placeholder_correction": {
+    "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/11",
+    "previous_schedule_map_counts": {
+      "1": 77,
+      "0": 504
+    },
+    "corrected_rows": [
+      0,
+      1
+    ],
+    "npcs": [
+      1,
+      2
+    ],
+    "original_type": 15,
+    "original_xy": [
+      0,
+      0
+    ],
+    "map": 0,
+    "basis": "Original non-operative Wait control placeholders; preserve native Wait/removal semantics. Not geographic landings or permission for transport."
+  }
 }

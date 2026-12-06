@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "status": "PROPOSED_DESIGN_ONLY",
+  "status": "IMPLEMENTED_WITH_COMPANION_WAIT_PLACEHOLDER_CORRECTION",
   "partition_sha256": "a6ae3159da204c194f5f4f8215bfef8787a4304f4ceffbbb4fa81c8aa1ee5195",
   "rows": [
     {
       "row": 0,
       "npc": 1,
-      "map": 1
+      "map": 0
     },
     {
       "row": 1,
       "npc": 2,
-      "map": 1
+      "map": 0
     },
     {
       "row": 2,
@@ -2908,5 +2908,6 @@
       "npc": 255,
       "map": 0
     }
-  ]
+  ],
+  "correction_issue": "https://github.com/fermix42/serpent-isle-restoration/issues/11"
 }

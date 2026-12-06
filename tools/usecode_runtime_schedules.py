@@ -1,4 +1,4 @@
-"""Qualify the four reviewed authored runtime schedule replacements."""
+"""Qualify reviewed authored runtime duties, including companion storm/reunion."""
 from native_usecode import intrinsic, local, pop, push
 
 
@@ -22,6 +22,7 @@ def apply(read, ops, ids, patches, slot, ocean):
                             + b''.join(local(s) for s in reversed(args))
                             + intrinsic(ids['set_new_schedules'], 6, op == 0x38))
         applied.append({'site': row['site'], 'map': destination, 'duties': len(row['duties'])})
-    if len(applied) != 4:
+    if {r['site'] for r in applied} != {'403:341','428:179','428:297','490:160',
+                                      '759:287','759:2A4','401:22E','402:290'}:
         raise ValueError('Reviewed runtime replacement coverage changed')
     return {'mapped_schedule_sites': [r['site'] for r in applied], 'rows': applied}

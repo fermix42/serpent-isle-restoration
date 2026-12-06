@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "PROPOSED_DESIGN_ONLY",
+  "status": "IMPLEMENTED_BINDINGS_WITH_OWNER_REUNION_REGRESSION_CORRECTION",
   "partition_sha256": "a6ae3159da204c194f5f4f8215bfef8787a4304f4ceffbbb4fa81c8aa1ee5195",
   "rows": [
     {
@@ -81,6 +81,70 @@
           "xyz": [
             1063,
             845,
+            0
+          ],
+          "revised_map": 0
+        }
+      ]
+    },
+    {
+      "site": "759:287",
+      "receiver_npc": 2,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 10,
+          "xyz": [
+            607,
+            2611,
+            0
+          ],
+          "revised_map": 0
+        }
+      ]
+    },
+    {
+      "site": "759:2A4",
+      "receiver_npc": 3,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 29,
+          "xyz": [
+            1064,
+            2503,
+            0
+          ],
+          "revised_map": 0
+        }
+      ]
+    },
+    {
+      "site": "401:22E",
+      "receiver_npc": 1,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            2428,
+            1124,
+            0
+          ],
+          "revised_map": 0
+        }
+      ]
+    },
+    {
+      "site": "402:290",
+      "receiver_npc": 2,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            2428,
+            1124,
             0
           ],
           "revised_map": 0
