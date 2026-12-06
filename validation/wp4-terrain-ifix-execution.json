@@ -1,0 +1,85 @@
+{
+  "pass": true,
+  "scope": "Native-format structural readback and repeatability, no engine gameplay/campaign PASS",
+  "checks": [
+    {
+      "check": "two fresh conversion output manifests are identical",
+      "pass": true
+    },
+    {
+      "check": "all291 native resources are byte-identical across runs",
+      "pass": true
+    },
+    {
+      "check": "all emitted resources match their declared SHA256",
+      "pass": true
+    },
+    {
+      "check": "complete original Map01 terrain pointers retained",
+      "pass": true
+    },
+    {
+      "check": "complete original terrain pool prefix retained",
+      "pass": true
+    },
+    {
+      "check": "native terrain template capacity respected",
+      "pass": true
+    },
+    {
+      "check": "all3000606 selected native cells read back as source ocean",
+      "pass": true
+    },
+    {
+      "check": "all6436578 protected/unselected cells retain original values",
+      "pass": true
+    },
+    {
+      "check": "Map0 native independent IFIX readback retains all shapes frames XYZ and multiplicities",
+      "pass": true
+    },
+    {
+      "check": "Map0 IFIX original record count retained",
+      "pass": true
+    },
+    {
+      "check": "Map1 native independent IFIX readback retains all shapes frames XYZ and multiplicities",
+      "pass": true
+    },
+    {
+      "check": "Map1 IFIX original record count retained",
+      "pass": true
+    },
+    {
+      "check": "component stage is not mislabeled as integrated candidate",
+      "pass": true
+    }
+  ],
+  "terrain": {
+    "original_templates": 3072,
+    "derived_templates": 75,
+    "total_templates": 3147,
+    "native_capacity": 65536,
+    "changed_map00_chunks": 11201,
+    "ocean_cells": 3000606,
+    "ocean_reference_xy": [
+      64,
+      2304
+    ],
+    "ocean_native_shape_frame_word": 8200,
+    "complete_map01_pointer_bytes_unchanged": true,
+    "original_template_bytes_unchanged": true,
+    "outputs": {
+      "u7chunks": "0e303988ca0f5ecf5ca6de277611161750a820ae2614e6b6bff2658a0de33c8e",
+      "u7map": "54108f60fe24d8a7859404f1abcac70fb19a44e25a9e542e7ca7fc9be0458a01",
+      "map01/u7map": "c6d4592f841cb71f4a09b80b2379ff28a8d0a3ffc4729f3d5b0a7787cd2c9488"
+    }
+  },
+  "ifix_counts": [
+    42949,
+    29037
+  ],
+  "tested_restoration_commit": "d4d70be039829e11ca3690ce7d91f296b13cfa83",
+  "tested_tree": "7ee152b643ec19f501d97c738e0ac56f79399a9d",
+  "tracked_source_clean": true
+}
