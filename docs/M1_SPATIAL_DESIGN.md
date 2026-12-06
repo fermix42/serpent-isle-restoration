@@ -473,3 +473,22 @@ actual allocation/context resolved; Kessler's unused/void status must not be rep
 into a new reachable room. Eight teleport targets and this inactive anchor remain
 explicit research work, not a certified candidate boundary. Current proposed root
 maps update to135679Map0/157138Map1; all330 source/marker identity checks still agree.
+
+
+## Pothos detached corridor preserved context
+
+The exact proposed POTHOS_DETACHED_CORRIDOR selector is inclusiveXY320..351,
+2080..2175, all stored lifts (chunksx20..21,y130..135). Native roofed atlas61
+shows the full isolated portal/statue corridor, its original water/negative-space
+context and southern arrival area. It excludes the neighboring pod at394,2162.
+The audit selects32 IREG world roots plus7 true contained descendants, no incoming/
+outgoing raw-TFA footprints. Three type5 eggs invoke797; monster/music/teleport eggs
+retain their original fields, identities and ordering. No new route or portal is added.
+
+This whole-room rule preserves T-190 destination343,2166,0 without inventing an
+isolated landing pixel. It is a proposed basement/corridor allocation, not migration
+of Pothos's actual-site Moonshade house or a new native travel PASS. Root proposals
+now135648Map0/157169Map1; descendants1533Map0/1798Map1. All330 transition identity
+checks remain consistent. The1739874-cell analysis union still excludes T-016/136/
+137/173/192/196/218 destinations and unused schedule536. Fill authorization is false;
+Fawn layering/eligibility, lower-storey and original void targets remain separate.

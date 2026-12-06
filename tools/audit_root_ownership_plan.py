@@ -191,6 +191,9 @@ def main():
                 owner = 0;tag = 'UNSELECTED_ORIGINAL_MAP0_RETENTION'
         if c['conditional_component_ids']:
             flags.append('ABOVEGROUND_ELIGIBILITY_PENDING')
+        if owner==1 and rid in reviewed_sources and any('ABOVEGROUND_ALLOCATION_ELIGIBILITY' in flag for flag in reviewed_sources[rid]['inherited_review_flags']):
+            flags.append('ABOVEGROUND_ELIGIBILITY_PENDING')
+        flags = sorted(set(flags))
         for flag in flags:
             gates[flag] += 1
         counts[tag] += 1

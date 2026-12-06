@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Original raw-TFA footprint/whole-root closure; not native collision or conversion PASS",
   "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-  "policy_semantic_sha256": "aecfbdc8b2343cfe45e319de5abd394822cf62fc41a0ca107e748be3af5ad65c",
+  "policy_semantic_sha256": "6867e8a0fd2c57ddc94f2a7f80bdff0875ccb00ef726404306c8d17afc4fd7a4",
   "scenes": [
     {
       "id": "NORTHERN_LAVA_SHRINE",
@@ -215,6 +215,117 @@
           "root_id": "u7ireg0a:0002D2",
           "native_type": 7,
           "stored_lift": 3
+        }
+      ]
+    },
+    {
+      "id": "POTHOS_DETACHED_CORRIDOR",
+      "root_count": 32,
+      "root_ids_semantic_sha256": "da18275a2541ac07b9e73fe5114e79ff74e1fd265734543fca989434790b15e1",
+      "contained_descendant_count": 7,
+      "descendant_ids_semantic_sha256": "5aacf920ba0499cc500194a7a646ef7ec7831ea486579767fd08d1ceb2e51184",
+      "source_kind_counts": {
+        "u7ireg": 32
+      },
+      "stored_lift_counts": {
+        "1": 1,
+        "0": 31
+      },
+      "initial_type5_function_counts": {
+        "797": 3
+      },
+      "outgoing_footprint_roots": [],
+      "incoming_footprint_roots": [],
+      "egg_dependencies": [
+        {
+          "root_id": "u7ireg61:000025",
+          "native_type": 7,
+          "stored_lift": 1
+        },
+        {
+          "root_id": "u7ireg61:000071",
+          "native_type": 2,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:000109",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:000116",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:000171",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:00017E",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:00018B",
+          "native_type": 2,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:000198",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:0001A5",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:0001B2",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:0001BF",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:0001CC",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:0001D9",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:0001E6",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:0001F3",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:000200",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:00020D",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg61:000310",
+          "native_type": 2,
+          "stored_lift": 0
         }
       ]
     }

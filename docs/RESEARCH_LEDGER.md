@@ -715,3 +715,17 @@ exchange selector115roots/0descendants/0 footprint crossings, resolving T-185/T-
 context without claiming native travel PASS. Current mask1736803cells leaves8 teleport
 targets plus unused anchor uncovered; fill_authorized=false. Root proposals now
 135679Map0/157138Map1,330 source/marker identity checks agree. No game output.
+
+## Pothos full-corridor preservation proposal
+
+Native atlas61 and raw footprint audit establish32x96-tile corridor/context selector,
+32 IREG roots and7 true descendants,zero crossing footprints,three797 eggs. T-190
+now covered by complete room context rather than a landing pixel. Root proposals
+135648Map0/157169Map1; descendants1533/1798. Analysis mask1739874cells leaves7
+teleport targets plus unused536 uncovered; no fill authorization or game output.
+
+The single eligibility review package now explicitly includes the Fawn T-136/T-173
+upper-room pair alongside the northern components. Root gates also propagate explicit
+aboveground eligibility flags on migrated reviewed-source roots, not only component
+flags. This preserves the owner's actual-site retention policy while Fawn geometry
+remains unresolved; no Map1 proposal is treated as acceptance.

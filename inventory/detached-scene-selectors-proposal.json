@@ -56,6 +56,24 @@
         "Original source footprint closure is not native walkability, transition or quest certification",
         "Converted-candidate exchange geometry,objects,eggs and both original directed travel paths preserve behavior"
       ]
+    },
+    {
+      "id": "POTHOS_DETACHED_CORRIDOR",
+      "proposed_map": 1,
+      "anchor_xy_inclusive": [
+        320,
+        2080,
+        351,
+        2175
+      ],
+      "lift_policy": "All original stored lifts; whole roots and true contained descendants, never clip at lift5",
+      "terrain_policy": "Two by six original chunks at chunk coordinates x20..21,y130..135; retain original corridor floors,water,statue context and separating negative space",
+      "basis": "Native roofed atlas61 shows an isolated narrow portal/statue corridor; reviewed T-190 arrival343,2166,0 belongs to its southern statue end. Distinct from the neighboring detached pod at394,2162.",
+      "gates": [
+        "Owner acceptance of complete detached basement/corridor relocation",
+        "Static footprint closure is not native collision or travel certification",
+        "Preserve source/return direction,water/statue geometry,eggs,original ordering and quest context in converted candidate"
+      ]
     }
   ]
 }
