@@ -14,7 +14,7 @@ defines the corresponding rules and later validation gates.
 
 ## What stays and what moves
 
-- Keep all unpainted geography, authentic surface context and the complete Monitor
+- Keep all unpainted geography except the explicit corrections below, authentic surface context and the complete Monitor
   system on Map0. Natural terrain connected to retained geography supplies a
   conservative coastline guard; whole shore objects override rough paint.
 - Move the detached black allocations north of Fawn, including their complete
@@ -30,9 +30,8 @@ defines the corresponding rules and later validation gates.
 - Recommend keeping the complete selected Claw-side detached allocation together
   on Map1, including its tiny snowy turret context. This removes the earlier
   artificial turret/cave split; it is a specific owner choice below.
-- Retain the amber ocean structure provisionally on Map0. Its purpose remains
-  unknown after bounded static investigation; no essential design depends on
-  solving it now.
+- Move the complete upper-left void/island allocation and amber ocean structure to Map1 under the explicit owner correction. Amber purpose/access remains unverified; its removal is an owner geographic decision.
+- Replace the three extreme upper-left, upper-right and lower-right shore fragments with full ocean during later ocean work; no Map1 copies are required. This approves design scope only, not conversion.
 
 The 83 earlier surface-context overlaps resolve into 41 Sunrise/Balance
 components, 32 inert storage patches and ten detached Fawn-north components.
@@ -40,6 +39,14 @@ Native roofed/roofless comparisons distinguish these allocations from the
 authentic city/mainland. This is not permission to migrate ordinary buildings.
 The 168 pending components are resolved by their selected geographic allocations,
 not by individually replaying their rooms or treating review envelopes as cuts.
+
+## Applied owner corrections — December 6
+
+The upper-left allocation is selected from original nonwater flat instances within its native source frame X48–255/Y0–95: 16,640 exact cells, with whole roots and surrounding void context. The frame is a bounded source selector, not a rectangular terrain cut. Its original wooden island and the surrounding black/ethereal allocation stay together on Map1. The corner shore at X0/Y0 is separate.
+
+The amber allocation transfers all323 canonical roots (322 terrain instances and one ring) to Map1. Its original purpose remains unverified. No new teleport, NPC or schedule map changes result from these corrections; the 88 native intermap links remain unchanged.
+
+Three corner shore selectors cover1,920 exact natural-flat/whole-surf footprint cells and21 original surf roots (seven per corner). They remain in the Map0 fidelity baseline until ocean work, then become full ocean with those surf instances removed. There is no Map1 copy or preservation requirement. This is explicit owner-approved ocean scope; other vacated coastlines remain uncertain. Original assets remain immutable and no resource conversion is authorized now.
 
 ## Exact extensions beyond the paint
 
@@ -64,10 +71,10 @@ stair at450,2613 and item at439,2637 demonstrate why the early smaller scene box
 were incomplete. These source-supported scene selectors replace those provisional
 boxes. Whole objects extending past a selector are never clipped.
 
-Across the complete proposal, 671 migrating whole roots have some logical/native
+Across the complete proposal, 994 migrating whole roots have some logical/native
 roof footprint outside the paint. Their exact IDs, footprint algorithm and
 fingerprint are retained locally. This count includes the floor extensions,
-opening tails and ordinary whole-object overhang; it is not 671 new owner questions.
+opening tails and ordinary whole-object overhang; it is not 994 new owner questions.
 
 ## Opening and the ocean structure
 
@@ -86,8 +93,7 @@ one movable ring at2086,2518,0, with no placed teleport egg. Existing fixed trav
 actor and schedule inventories do not establish access. A bounded original-usecode
 constant scan found no function containing both ring-anchor coordinate literals;
 that does not exclude computed or dynamic references. Its purpose cannot be
-reliably named from these facts. Recommendation: retain it, document the uncertainty
-and continue; no exhaustive negative proof or quest replay is warranted.
+reliably named from these facts. The subsequent explicit owner decision moves it toMap1, including the ring, while preserving the uncertainty. No exhaustive negative proof or quest replay is warranted.
 
 ## Quantitative comparison
 
@@ -96,7 +102,7 @@ with a converted or accepted candidate.
 
 | Inventory | Earlier hypothesis | Revised proposal |
 | --- | ---: | ---: |
-| Canonical world roots Map0 / Map1 | 137,856 / 154,961 | 194,007 / 98,810 |
+| Canonical world roots Map0 / Map1 | 137,856 / 154,961 | 193,684 / 99,133 |
 | World-contained descendants Map0 / Map1 | 1,536 / 1,795 | 2,476 / 855 |
 | Coordinate eggs needing native Type11 | 83 | 88 |
 | Coordinate eggs staying native Type7 on Map0 / Map1 | 6 / 223 | 62 / 162 |
@@ -104,7 +110,7 @@ with a converted or accepted candidate.
 | Initial actor records Map0 / Map1 | 218 / 138 | 249 / 107 |
 | Original schedule rows Map0 / Map1 | 490 / 91 | 504 / 77 |
 | Proposed mutable roof/object projections | 26,352 conditional candidates | 0 |
-| Map1 exact terrain preservation union | 1,717,637 tiles | 1,503,947 tiles |
+| Map1 exact terrain preservation union | 1,717,637 tiles | 1,523,400 tiles |
 
 The modeled-floor inventory covers all9,285 components (including tiny fragments):
 3,788 retained and5,497 proposed migrated. All292,817 canonical world roots and
@@ -117,9 +123,9 @@ original control/Wait/story conditions. This is not24 automatic crossings.
 Script-created actors retain native creation
 identity and their revised scene destinations.
 
-The terrain dry run requires1,051 extra unique templates beyond the original3,072,
-giving4,123: safely within native16-bit template indices. It emits fingerprints,
-not converted resources. Future ocean recovery has2,995,898 candidate tiles after
+The terrain dry run requires1,070 extra unique templates beyond the original3,072,
+giving4,142: safely within native16-bit template indices. It emits fingerprints,
+not converted resources. Future ocean recovery has3,000,606 candidate tiles after
 retained objects/floors and authentic geography are excluded. That is a later
 review scope, **not an ocean-fill mask or an established reconstructed coastline**.
 
@@ -164,16 +170,16 @@ not an engine inability to retain the turret. If it represents an authentic isle
 that you want preserved, choose that alternative and regenerate the affected
 selectors and bindings before freeze.
 
-O1, Fawn city retention and provisional amber retention do not need renewed approval. No original save is migrated automatically.
+O1, Fawn city retention and owner-directed amber migration do not need renewed approval. No original save is migrated automatically.
 No game resources, normal configs or saves were modified for this design.
 
 ## Local visual review and verification
 
-The local gallery contains full-world roofed/roofless6144-pixel PNGs and seven
+The local gallery contains full-world roofed/roofless6144-pixel PNGs and ten
 paired detailed native map comparisons, generally at8 pixels per world tile.
 They show the original graphics with exact translucent data-derived overlays,
 not invented replacement geography. Map1 preservation context is not synonymous
-with a future Map0 ocean edit. Gold marks exact additional floor cells; unshaded
+with a future Map0 ocean edit. Cyan marks exact future corner ocean cleanup without Map1 copies. Gold marks exact additional floor cells; unshaded
 geography remains Map0. The gallery and copyrighted images stay local.
 
 Validation comprises the existing structural/provenance suite plus the new

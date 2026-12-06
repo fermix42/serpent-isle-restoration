@@ -3,58 +3,76 @@
   "scope": "Local copyrighted native Exult imagery with exact proposed selectors; images not published",
   "images": [
     {
-      "name": "Amber-ocean-structure-retained.png",
+      "name": "Amber-ocean-structure-migrate.png",
       "width": 5120,
       "height": 2158,
-      "sha256": "ab4bd1d9f389df615f78ae0c0e8ff2a2685277398a212a1f1014b2bb50e451a0"
+      "sha256": "c7d6d424690913e91b7c95744db7cf5e0a0601fc04f7ac4e2875b3fa8edd1a3c"
     },
     {
       "name": "Claw-complete-detached-allocation.png",
       "width": 4864,
       "height": 3182,
-      "sha256": "613dc0db4f6ae260eeb9dd093277151fda82d1d4d684b27af58eadb14886568f"
+      "sha256": "01ccde9a8155d34046f15baebec86e2c5896f487ed9c7d0632cbfa59d5030789"
     },
     {
       "name": "Crypt-storage-edge-extension.png",
       "width": 4608,
       "height": 3246,
-      "sha256": "4160badfa591dd4212ac5df6d5e5c89f2f5aaa08b2f931224d9ea7f919d046bb"
+      "sha256": "e7d289118a7f4d4edc0fa362d73610d4952be98e2281d467878d7ba7590d48a3"
     },
     {
       "name": "Dream-whole-building-extension.png",
       "width": 4608,
       "height": 2670,
-      "sha256": "1ab4dc8b8630458e8858f404b6a27884e5e3711cad6c86a2a287275f74d7a8e9"
+      "sha256": "5641fe99a743e0e943e0f6f0419e8cb5dd5fd0e26f07ae89c58643920e79bcbd"
     },
     {
       "name": "Fawn-city-retained-north-pods-migrate.png",
       "width": 5632,
       "height": 3694,
-      "sha256": "fe4f91cfaea5494defb981a86afe113c8cc990cc1600dbf896d6e52de0b18d80"
+      "sha256": "135f59577c3ddaad3f7adb4c7137a4e7b3ed2eb6c6828dbe7cad2f47f988ac8c"
+    },
+    {
+      "name": "Lower-right-corner-ocean-cleanup.png",
+      "width": 1536,
+      "height": 878,
+      "sha256": "c6bf0aee7b4256a555e5064cef2ee08cabf65ebdbc6252594280da119963fbb2"
     },
     {
       "name": "North-Sunrise-Balance-and-detached-forest.png",
       "width": 8704,
       "height": 1838,
-      "sha256": "f14720b05f251bf57b04615ea058eedca5019f72e71937dc8104d5fd367d8f88"
+      "sha256": "c5038a09ba1197af5c48223ade2966c671c145dbd3954b3e981d6832774873de"
     },
     {
       "name": "Opening-two-stages-and-real-shore.png",
       "width": 5632,
       "height": 2670,
-      "sha256": "b95a47caf6f2aacc46892c2f218fa5c5bc8f70a322f6d9203fc8806fad33cadb"
+      "sha256": "a0290817992c23b1ab3eaed59ed2996d75aa5fd9697561c786492bc4bbba1491"
+    },
+    {
+      "name": "Upper-left-void-island-and-corner-cleanup.png",
+      "width": 4608,
+      "height": 2158,
+      "sha256": "34fb703c9714081b36225e228b9034514248e5f55dcdb3aad836cf2b72451b5d"
+    },
+    {
+      "name": "Upper-right-corner-ocean-cleanup.png",
+      "width": 1536,
+      "height": 878,
+      "sha256": "e70ae2905206c1f4e48ab2bb94b5beb531291ae783cb61bd83c161ab079710cb"
     },
     {
       "name": "World-roofed.png",
       "width": 6144,
       "height": 6254,
-      "sha256": "7da1db15ae7d0ef19fa9b382428fa7b71fe0c33268ad51a25470b13e97320f7a"
+      "sha256": "7f30007b4f7df4fda62f1d0424124e1bc9368423119c2b6b3a1bc65b95c0834c"
     },
     {
       "name": "World-roofless.png",
       "width": 6144,
       "height": 6254,
-      "sha256": "3641c8ace1fa5cc345a8d43e20afaaafd39e8474428eaf5774ab53415e7dc7ca"
+      "sha256": "d3b0948020cd93f488ecf890da46d40ff721de94047cabc0cf5b93e5dcf3486d"
     }
   ],
   "native_roofed_sections": 144,
@@ -67,14 +85,15 @@
   "full_world_render_pixels_per_tile": 2,
   "default_detail_pixels_per_tile": 8,
   "large_northern_detail_pixels_per_tile": 4,
-  "actual_renderer_input_sha256": "65af60b9cc01d782a77cbf398f4f3fb8356d801bf1c0bfc90b6987714d594e4a",
-  "selector_geometry_semantic_sha256": "a3e26ff1eca9801a886942488a686f8ef20169914ab302105b6897bac8a403a5",
+  "actual_renderer_input_sha256": "5daaaa128e108ff12aafca59742d876f4165acef7f6c4c6be210ddb8c5676889",
+  "selector_geometry_semantic_sha256": "faa7e849cb5f0efbb5cf60efa79458eb76a6bd9dc1af2278122cff9409ebc446",
   "current_selector_geometry_equivalent": true,
-  "serialization_note": "Initial Monitor span order came from a set; current compiler sorts component IDs. Exact coordinates/coverage are identical and PNGs do not depend on disjoint same-color span order.",
+  "serialization_note": "Exact current selector file rendered; normalized list geometry separately fingerprinted.",
   "source_atlas_manifest": "validation/native-atlas-20261205.json",
   "renderer": "tools/render_owner_partition_review.ps1",
-  "renderer_sha256": "4f80b24b079f1c66cc8893e92182b31e41d4ab87a89677773e47d6fcb4c8c10a",
+  "renderer_sha256": "68ec0f06f17f3eea538fbb5b2e9126a3c3f1f44b7bdfa8ee12ff2a32faa1dc69",
   "rendered_worlds": "Original Map0 roofed/roofless; proposed overlays, not converted-map rendering",
   "future_coastline_or_ocean_fill_depicted": false,
-  "gallery": "Local index.html; no imagery uploads"
+  "gallery": "Local index.html; no imagery uploads",
+  "corner_cleanup_depicted_as_overlay_only": true
 }

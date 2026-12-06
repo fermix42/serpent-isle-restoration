@@ -72,3 +72,5 @@ Team or Ultima release; see [NOTICE](NOTICE.md).
 Latest WP2 progress: both remaining forest sources passed native arrival checks; all initial forest outbound/return placements are now individually observed. See [curated validation](validation/forest-additional-20261205.json).
 
 Public engine dependency: [DWD issue](https://github.com/fermix42/dwd-exult/issues/1) and [published development branch](https://github.com/fermix42/dwd-exult/tree/codex/si-restoration-cli). Publication tracker[#10](https://github.com/fermix42/serpent-isle-restoration/issues/10) is complete; no release or campaign acceptance is implied.
+
+Current owner corrections: upper-left void/island and amber structure migrateMap1; extreme upper-left, upper-right and lower-right shore fragments become ocean during WP7 without Map1 copies. Fawn and Monitor stayMap0. No conversion is authorized. See the consolidated M1 owner review for exact selectors.

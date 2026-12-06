@@ -69,7 +69,7 @@ local. Planner work never authorizes conversion or M1 acceptance.
 The December5 owner export is approximate. Explicit subsequent owner direction
 supersedes its generic unclassified default for this review: unpainted areas must
 NOT be relocated and stayMap0. Painted migration focus must exclude authentic
-mainland terrain/coast/mountains/buildings. Amber is investigation, not migration.
+mainland terrain/coast/mountains/buildings. Amber moves toMap1 under the subsequent explicit owner correction.
 Preserve the original export unchanged; record this interpretation separately.
 Whole-component extensions beyond paint require an explicit reconciliation proposal,
 never automatic expansion or a new seam at the brush edge.
@@ -82,6 +82,9 @@ current decisions and counts. Keep historical inventories as traceability eviden
 Fawn city staysMap0; only the detached black allocations north of it are relocation
 focus. Preserve authentic mainland/coast/underground context despite rough paint.
 Complete source-supported scene/roof extensions are proposals for consolidated
-owner review, not permission to expand migration automatically. Amber retainsMap0
-provisionally under existing owner direction. No map conversion, usecode migration
+owner review, not permission to expand migration automatically. Amber moves toMap1 under the subsequent explicit owner correction. No map conversion, usecode migration
 or production engine integration until the applicable M1/work-package approval.
+
+## Subsequent explicit owner corrections — December6
+
+Upper-left void/island allocation and whole amber structure migrateMap1. Amber purpose remains unverified; owner geography overrides prior provisional retention. Three extreme upper-left, upper-right and lower-right shore fragments become full ocean during later ocean work, without Map1 preservation copies. Apply exact native flat/whole-root selectors, not bounding-box cuts. Fawn and Monitor remainMap0. These instructions do not authorize conversion or M1 acceptance.

@@ -34,7 +34,7 @@ def main():
              'reports':reports,'not_tested':['Converted-world collision and rendering','Natural opening on separated candidate','Campaign/Silver Seed fidelity','Engine/usecode implementation','Ocean restoration/sailing','Owner acceptance'],
              'receipt_commit_rule':'Receipt-only successor is not itself relabeled as the tested source; tested_commit/tree identify actual execution',
              'prior_preliminary_failures':'Retained locally. Duplicate-shore tail/retention classification defects corrected from original terrain evidence; an obsolete fixed template-count assertion replaced by the actual native capacity invariant.'}
-    a.output.write_text(json.dumps(receipt,indent=2)+'\n')
+    a.output.write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps({k:receipt[k] for k in ('tested_commit','pass','checks_total','checks_passed')}))
     return int(not receipt['pass'])
 

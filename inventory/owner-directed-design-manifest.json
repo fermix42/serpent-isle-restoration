@@ -10,59 +10,59 @@
   "matrix_files": {
     "partition-design": {
       "path": "inventory/owner-directed-partition-design.json",
-      "sha256": "f1f42d5dec3e3980f54a4cc0a4498f89338d250a9a8399c46b7af81df154cba9"
+      "sha256": "f238362f9b9fadb4711debf0c285a172a70bc515aa8ba8fb7af798a72d9c36b2"
     },
     "components": {
       "path": "inventory/owner-directed-components.json",
-      "sha256": "0fe617084461e53141a985b98a85c3538a95204ad2c278cbca1419dc3c962d9c"
+      "sha256": "2453308ad9c5d71987bfd93b73aec0854ee2e2bf75fd2de9fab95237669788dc"
     },
     "regions": {
       "path": "inventory/owner-directed-regions.json",
-      "sha256": "d55d88d415f3571091d764da0fdbbf6889db78f8200836238dcb5a75c89fe278"
+      "sha256": "9373536fb21cf5bc5c394a86219abd57324e580d88cbb375330ad2a3942c692f"
     },
     "transitions": {
       "path": "inventory/owner-directed-transitions.json",
-      "sha256": "b6e56d4aebea6888896a51cf7ca9d6f1c52b8b0d185eeaac1b20bd9e5aee71ad"
+      "sha256": "24e65e75ef68d60b1fac457d9845d44a145c8c452fea99389b8280fc2d90549f"
     },
     "literal-movement": {
       "path": "inventory/owner-directed-literal-movement.json",
-      "sha256": "2944d7a0a76671d079e5c717ffa4c08107e522954c1f15d78bdd8d8a636b53b5"
+      "sha256": "682d32e187937830ada69735a814bc055c015b86c3e8adedf0c5254a6cc3b62e"
     },
     "movement-contracts": {
       "path": "inventory/owner-directed-movement-contracts.json",
-      "sha256": "e6da15d6c40ad94698a1d07922ab7f6cd5d380fd0284a940eb1c47a3befef5b1"
+      "sha256": "6525904fc9cfdfe3c3ee0590f9608f251e5f9a894bb36b4ca132cc1a06ad0772"
     },
     "computed-destinations": {
       "path": "inventory/owner-directed-computed-destinations.json",
-      "sha256": "3ff3dfd0deb407eb33ca5cc9e7a9c9a2598e3b3b858ed4a15304cbd48bbac308"
+      "sha256": "5022dc583e8306eaec4fbb74bbce0d7cb06f9750cef7da45da165b2e90946b96"
     },
     "placement-table": {
       "path": "inventory/owner-directed-placement-table.json",
-      "sha256": "ae8ac633ad07eb836935c9ac5a70f0d44f46f01526156e6c8724275e51f5a715"
+      "sha256": "4fde52ed20bca78517133e69a268dc9df9deb3564072b6e53cbf436c245538b0"
     },
     "actors": {
       "path": "inventory/owner-directed-actors.json",
-      "sha256": "94d19be396148b4e05e1209a2aab87277f68259662ada441734c8c5cfd626e88"
+      "sha256": "e42bfff15e3f47961c0f4dddd35ca5c42646f51088c774ca8cf69ec74ab4a6af"
     },
     "schedules": {
       "path": "inventory/owner-directed-schedules.json",
-      "sha256": "d01eac8faeeeb971bb38593d83fcb977fb3f5f8f7d49c60be4f8e5b90cb75080"
+      "sha256": "65231efa2841901fcc5485a1e622ad0d422597fc06f41ad31e06353554de2bf0"
     },
     "runtime-replacements": {
       "path": "inventory/owner-directed-runtime-replacements.json",
-      "sha256": "998cbbd509dd06c6ac6973176188805ebcccea42bcfc8403b6677188e565caf0"
+      "sha256": "e979f7fde9b83469caa43b67810e9cfcd833112bc8beaef9b8f5a185ce375e54"
     },
     "created-actors": {
       "path": "inventory/owner-directed-created-actors.json",
-      "sha256": "918e1e6d302ca10dd26970c57dee7570af5e9f950d06d71e94526c817847ae68"
+      "sha256": "21c6e169b70bd9e44e3abb8888f6fdf81a35f3032519a9f400fee8cf9c4c056c"
     },
     "spatial-dependencies": {
       "path": "inventory/owner-directed-spatial-dependencies.json",
-      "sha256": "c0636b548a73df606e984e42463ad7095e9edc6b08cc66ff4aa632f0ee4830f7"
+      "sha256": "f99b644b75e9f07c4713c796bc43382a4d94a50fecc12165b1257b3f5402f044"
     },
     "classifier-probes": {
       "path": "inventory/owner-directed-classifier-probes.json",
-      "sha256": "4779909375fd316a2ec9f6cd0dedd60d9fab40d443223f038bfd92ed885ab0f8"
+      "sha256": "9234474eb1afb9cae3fea98171f0134ca6ddce748a146c3a3506ef51d8df0d6a"
     },
     "engine-scope": {
       "path": "inventory/owner-directed-engine-scope.json",
@@ -70,11 +70,11 @@
     },
     "opening-and-ocean-review": {
       "path": "inventory/owner-directed-opening-and-ocean-review.json",
-      "sha256": "fd664de903db42d88ca417855b9a4899e0a7c3e343824036762558891948a3ba"
+      "sha256": "0b8094cb6f0a46d4b2e0a2cf6159bb11ed2e28df263e8373f739c220cf51aefa"
     },
     "native-fixups": {
       "path": "inventory/owner-directed-native-fixups.json",
-      "sha256": "d0f487043dea651063b643973eb2274edc50347b0d858aed739b7144ae13ed67"
+      "sha256": "80436042759b20a7272552d77cfa1fde60087f2d5ad103f6e0606c2040fc9a9c"
     }
   },
   "owner_decisions_pending": [
@@ -91,7 +91,7 @@
     "Paint is approximate; preserve authentic mainland",
     "Fawn city staysMap0; only black detached areas north are relocation focus",
     "Both duplicate opening shoresMap1; genuine shoreMap0; ship stationary",
-    "Amber structure provisionallyMap0 after bounded inconclusive investigation",
+    "Owner correction: upper-left void/island and amber structure Map1; three corner shores future ocean without Map1 copies",
     "Player sailingMap0 only",
     "Native Type11 preferred"
   ],

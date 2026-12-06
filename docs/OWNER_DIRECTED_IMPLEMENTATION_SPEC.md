@@ -23,7 +23,7 @@ are emitted as candidate game resources. Reproduce into a fresh local directory.
 The proposed rules, in order:
 
 1. The original export remains unchanged. Apply the explicit owner clarification:
-   unpainted means retainMap0. Amber means investigate/retain provisionally.
+   unpainted means retainMap0 except subsequent explicit owner corrections: upper-left void/island and amber migrateMap1; three extreme corner shore fragments become ocean without Map1 preservation copies.
 2. Interpret migration paint as focus. Select whole original modeled components
    touched by that focus; their seeds reproduce exact floor spans. Select neither
    an entire named review envelope nor a floor's bounding rectangle.
@@ -63,6 +63,12 @@ inventory identity remains `(original NPC ID, native inventory tree)` in the
 single unchanged NPC resource; runtime-created objects follow native identity
 allocation and are not fabricated initial roots.
 
+## Explicit owner correction selectors
+
+Use `tools/owner_geographic_corrections.py` with original instance terrain and canonical roots. Upper-left native frame X48–255/Y0–95 supplies exactly16,640 nonwater original flat cells; select whole source roots by complete allocation and preserve its black/ethereal context. The frame is not a blind rectangle cut. Amber X1984–2175/Y2432–2559 moves all323 whole roots, including its ring, toMap1. Source purpose/access remains unverified.
+
+Three extreme corner source frames identify only original natural flats and whole surf footprints, not every cell in their boxes. The exact1,920-cell cleanup mask and21 surf-root identities bind future WP7 removal/ocean replacement. No Map1 copy is made. Keep the original Map0 fidelity stage until WP7; do not implement cleanup or ocean fill during design. Native saved state and original resources are never rewritten here. Fawn and approved Monitor retain absolute protection.
+
 ## Terrain and record serialization
 
 Original terrain templates are shared by world instances and maps. Never edit an
@@ -80,7 +86,7 @@ For a future approved converter:
   canonical Map1 RLE instances. Use native void elsewhere. Never blindly copy a
   whole source chunk containing Map0-owned RLE scenery intoMap1.
 - Include full selected component floors, complete native root/roof footprints,
-  both complete opening contexts and all917 reviewed Map1 authored points in
+  both complete opening contexts and reviewed Map1 authored points except the explicit corner terrain exclusions in
   that union. The terrain under a coordinate is preserved even when the recovered
   architectural model supplies no chamber. Preserve authored invalid/void points
   as authored; this is not permission to repair them.
@@ -98,7 +104,7 @@ For a future approved converter:
 
 The future recovery candidate mask combines selected storage/complete context,
 then excludes retained floor geometry, all Map0 root footprints, the native
-surface guard, Fawn city, amber and O1. It defines later WP7 investigation scope.
+surface guard, Fawn city and O1, except the explicitly directed three corner cleanup masks. Amber is migrated, not protected retention. It defines later WP7 investigation scope.
 Actual fill/coastline reconstruction is separately reviewed; the original data
 does not establish every intended coastline inside vacated storage. Do not render
 speculative water as established geography in M1 visuals.
@@ -274,3 +280,5 @@ does not certify candidate collision, natural opening, complete campaign behavio
 save migration or M1 acceptance. New material geometry consequences return to the
 owner with bounded evidence; routine implementation details do not require repeated
 approval once their work package is expressly authorized.
+
+Four existing authored references at three corner coordinates (0,0;8,8;3066,3066) do not authorize copying corner land toMap1. Preserve their original computed/caller/schedule semantics and native Map1 void; the exact exclusions are recorded in `corner_authored_point_terrain_exemptions`. Candidate runtime behavior remains NOT TESTED.

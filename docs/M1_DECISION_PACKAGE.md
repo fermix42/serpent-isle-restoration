@@ -6,7 +6,7 @@ The current package is [M1_OWNER_REVIEW.md](M1_OWNER_REVIEW.md), with the
 
 O1 remains approved. Fawn city and authentic mainland stayMap0; detached northern
 black allocations are the owner-directed Fawn relocation focus. Exact whole-region
-extensions and R1–R4 are proposed for review. Amber staysMap0 provisionally.
+extensions and R1–R4 are proposed for review. Explicit owner corrections move the upper-left void/island and amber toMap1; three extreme corner shore fragments become ocean without Map1 copies during later ocean work. Fawn and Monitor stayMap0.
 
 The machine-readable current entry is
 [owner-directed-design-manifest.json](../inventory/owner-directed-design-manifest.json).

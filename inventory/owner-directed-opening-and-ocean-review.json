@@ -38,7 +38,7 @@
   "amber": {
     "same_function_literal_pair_ring_XY_candidates": [],
     "method": "Scan existing parsed pushi constants for both ring anchor values; absence is not proof against computed, packed, template or dynamic references",
-    "conclusion": "Purpose and access not established; provisional Map0 retention; no further exhaustive search required"
+    "conclusion": "Purpose and access remain unverified; explicit owner geographic decision moves whole structure toMap1 and removes it fromMap0; no further exhaustive search required"
   },
   "pass": true
 }

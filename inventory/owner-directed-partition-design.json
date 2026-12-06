@@ -13,17 +13,17 @@
     "0": 3788
   },
   "canonical_root_maps": {
-    "1": 98810,
-    "0": 194007
+    "1": 99133,
+    "0": 193684
   },
   "contained_maps": {
     "0": 2476,
     "1": 855
   },
-  "canonical_root_selection_sha256": "ff4107c6b5d278013354fc73716e4fc406c531717224fa14d441ae8f34f55b92",
+  "canonical_root_selection_sha256": "af0a5800461951e89466889c9a8d57daea3112859cb8a5d8bcba9a90c828f9fc",
   "contained_selection_sha256": "233a6acca2b532daf20521422ae127ec11a9d739d501bff173014251168a7aec",
-  "map1_preserved_tiles": 1503947,
-  "map1_preservation_mask_sha256": "5a4fcdd9ad7409a2febb57a8a0a257dc0b3f9e421ec363aa74750dc7474b0460",
+  "map1_preserved_tiles": 1523400,
+  "map1_preservation_mask_sha256": "ad414c33ac97b8a822233a31a4b032138ec4c003b17d6e64e64c4be5d5f4bceb",
   "opaque_native_actor_resources": [
     {
       "member": "npc.dat",
@@ -37,26 +37,26 @@
     }
   ],
   "identity_count_scope": "Canonical world IFIX/IREG/terrain roots and their IREG contents; original NPC.DAT inventories are additionally preserved unchanged once, not counted as those3331 IREG descendants",
-  "whole_roots_extending_beyond_paint": 671,
-  "whole_root_extension_ids_sha256": "04aacf48cb79c91b65444ad5cc20e41a5a583e8a02b38d52a23f34dfa8f96534",
-  "future_ocean_recovery_candidate_tiles": 2995898,
-  "future_ocean_recovery_candidate_sha256": "1f9976412286246843ceeab0af25f9705f46322bd5a20807bfaa419f1b1f9ec6",
+  "whole_roots_extending_beyond_paint": 994,
+  "whole_root_extension_ids_sha256": "33012ba4b8efa3252f5890f7f5c797fe8b229b383dcb52125077f7e90297584c",
+  "future_ocean_recovery_candidate_tiles": 3000606,
+  "future_ocean_recovery_candidate_sha256": "14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd",
   "future_ocean_fill_authorized": false,
   "map0_flat_policy": "Keep original nonRLE flats; retain canonical Map0 RLE cells; replace migrated RLE cells with native void pending separately approved ocean recovery",
   "map1_flat_policy": "Keep original nonRLE flats only under preservation union; keep canonical Map1 RLE cells; native void elsewhere; no duplicate original RLE object",
   "terrain_template_dry_run": {
     "scope": "Dry-run instance template fingerprints only; no u7map/u7chunks/IFIX/IREG resources emitted",
     "original_template_count": 3072,
-    "additional_unique_templates": 1051,
-    "proposed_template_pool_upper_bound": 4123,
+    "additional_unique_templates": 1070,
+    "proposed_template_pool_upper_bound": 4142,
     "fits_original_unsigned16_template_indices": true,
-    "template_assignment_fingerprint_sha256": "6bb7e2ec77fa57a59e4ca14621258c10adb19b0048e195b5eb3b5ff18413fcbb",
+    "template_assignment_fingerprint_sha256": "8aef053776babd633e7e3b413e143a9a94a9f42aa4c94850a2540900b087c1a3",
     "counts": {
-      "Map1_original_nonRLE_flat_instances": 1444845,
-      "RLE_map0": 128673,
-      "changed_map1_chunk_instances": 31291,
-      "RLE_map1": 59089,
-      "changed_map0_chunk_instances": 4510
+      "RLE_map0": 128351,
+      "changed_map1_chunk_instances": 31226,
+      "Map1_original_nonRLE_flat_instances": 1463976,
+      "RLE_map1": 59411,
+      "changed_map0_chunk_instances": 4558
     },
     "Map0_rule": "Keep original nonRLE flats; retain canonical Map0 RLE cells; replace migrated RLE cells with native void pending separately approved ocean recovery",
     "Map1_rule": "Keep original nonRLE flats only under preservation union; keep canonical Map1 RLE cells; native void elsewhere; no duplicate original RLE object",
@@ -188,8 +188,46 @@
     "effective_retention_guard_tiles": 2482709
   },
   "surface_protected_component_ids": [],
+  "corner_authored_point_terrain_exemptions": [
+    {
+      "site": "literal:93A:C66",
+      "xyz": [
+        0,
+        0,
+        0
+      ],
+      "treatment": "Preserve authored coordinate/map semantics; no original corner shore terrain copied toMap1; native void there"
+    },
+    {
+      "site": "9AC:0A3:caller_759:152",
+      "xyz": [
+        0,
+        0,
+        0
+      ],
+      "treatment": "Preserve authored coordinate/map semantics; no original corner shore terrain copied toMap1; native void there"
+    },
+    {
+      "site": "schedule:0",
+      "xyz": [
+        8,
+        8,
+        0
+      ],
+      "treatment": "Preserve authored coordinate/map semantics; no original corner shore terrain copied toMap1; native void there"
+    },
+    {
+      "site": "schedule:1",
+      "xyz": [
+        3066,
+        3066,
+        0
+      ],
+      "treatment": "Preserve authored coordinate/map semantics; no original corner shore terrain copied toMap1; native void there"
+    }
+  ],
   "mandatory_map1_authored_points": 917,
-  "additional_authored_point_terrain_cells": 84,
+  "additional_authored_point_terrain_cells": 8,
   "native11_bounded_review": {
     "frames": {
       "5": 79,
@@ -293,12 +331,73 @@
     1215,
     1951
   ],
-  "amber_retention_extent": [
+  "amber_migration_extent": [
     1984,
     2432,
     2175,
     2559
   ],
+  "owner_geographic_corrections": {
+    "authority": "Explicit owner correction: complete upper-left void/island and amber toMap1; three extreme corner shores become ocean without Map1 preservation; Fawn and Monitor stayMap0; no conversion",
+    "upper_left_source_context_frame": [
+      48,
+      0,
+      255,
+      95
+    ],
+    "upper_left_exact_nonwater_flat_tiles": 16640,
+    "upper_left_exact_nonwater_flat_mask_sha256": "6fe1945a80588406d2ebdece8066f0ae29804611661e4d3fe3a010e60312bda3",
+    "corner_source_frames": [
+      [
+        0,
+        0,
+        47,
+        47
+      ],
+      [
+        3024,
+        0,
+        3071,
+        47
+      ],
+      [
+        3024,
+        3024,
+        3071,
+        3071
+      ]
+    ],
+    "corner_cleanup_tiles": 1920,
+    "corner_cleanup_mask_sha256": "a3299c7ee6f6aeddd9133606359045e52e57c0b0528436dd5d81812c72c7f7ac",
+    "corner_surf_root_ids": [
+      "TERRAIN:00B40F",
+      "TERRAIN:005417",
+      "TERRAIN:00541F",
+      "TERRAIN:00B417",
+      "TERRAIN:011407",
+      "TERRAIN:01140F",
+      "TERRAIN:017407",
+      "TERRAIN:005FE7",
+      "TERRAIN:005FEF",
+      "TERRAIN:00BFEF",
+      "TERRAIN:00BFF7",
+      "TERRAIN:011FF7",
+      "TERRAIN:011FFF",
+      "TERRAIN:017FFF",
+      "TERRAIN:8EDFFF",
+      "TERRAIN:8F3FF7",
+      "TERRAIN:8F3FFF",
+      "TERRAIN:8F9FEF",
+      "TERRAIN:8FFFE7",
+      "TERRAIN:8FFFEF",
+      "TERRAIN:8F9FF7"
+    ],
+    "corner_surf_roots": 21,
+    "corner_rule": "Keep native Map0 fidelity baseline until ocean work; then replace exact natural flats and whole surf footprints with ocean, remove listed surf roots; no Map1 copy. Original data remains immutable.",
+    "amber_map": 1,
+    "purpose_unverified": true,
+    "conversion_authorized": false
+  },
   "transitions": {
     "NATIVE_TYPE11": 88,
     "NATIVE_TYPE7_MAP0": 62,
@@ -748,7 +847,7 @@
     "Approve complete Claw offstage allocation including isolated snowy turret context, avoiding an artificial turret/cave split",
     "Accept or amend M1 engineering specification; separately authorize WP4/WP5 and retained prerequisites if desired; no approval assumed"
   ],
-  "binding_provisional_treatment": "Amber ocean structure remainsMap0 under existing owner instruction when bounded purpose investigation is inconclusive; no renewed approval required",
+  "binding_provisional_treatment": "Explicit owner corrections bind upper-left void/island and amber toMap1; corner shore cleanup is approved design scope, deferred to ocean work without preservation copy",
   "not_tested": [
     "Converted-world collision/visual/gameplay fidelity",
     "WP4/WP5 implementation",

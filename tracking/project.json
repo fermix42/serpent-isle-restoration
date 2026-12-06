@@ -187,8 +187,8 @@
     "proposal": "inventory/owner-directed-partition-design.json",
     "implementation": "NOT_STARTED",
     "canonical_root_maps": {
-      "1": 98810,
-      "0": 194007
+      "1": 99133,
+      "0": 193684
     },
     "contained_maps": {
       "0": 2476,
@@ -211,7 +211,68 @@
     },
     "mutable_projections": 0,
     "new_continuous_cuts": 0,
-    "latest_validation": "validation/owner-directed-m1-execution.json"
+    "latest_validation": "validation/owner-directed-m1-execution.json",
+    "owner_corrections": {
+      "authority": "Explicit owner correction: complete upper-left void/island and amber toMap1; three extreme corner shores become ocean without Map1 preservation; Fawn and Monitor stayMap0; no conversion",
+      "upper_left_source_context_frame": [
+        48,
+        0,
+        255,
+        95
+      ],
+      "upper_left_exact_nonwater_flat_tiles": 16640,
+      "upper_left_exact_nonwater_flat_mask_sha256": "6fe1945a80588406d2ebdece8066f0ae29804611661e4d3fe3a010e60312bda3",
+      "corner_source_frames": [
+        [
+          0,
+          0,
+          47,
+          47
+        ],
+        [
+          3024,
+          0,
+          3071,
+          47
+        ],
+        [
+          3024,
+          3024,
+          3071,
+          3071
+        ]
+      ],
+      "corner_cleanup_tiles": 1920,
+      "corner_cleanup_mask_sha256": "a3299c7ee6f6aeddd9133606359045e52e57c0b0528436dd5d81812c72c7f7ac",
+      "corner_surf_root_ids": [
+        "TERRAIN:00B40F",
+        "TERRAIN:005417",
+        "TERRAIN:00541F",
+        "TERRAIN:00B417",
+        "TERRAIN:011407",
+        "TERRAIN:01140F",
+        "TERRAIN:017407",
+        "TERRAIN:005FE7",
+        "TERRAIN:005FEF",
+        "TERRAIN:00BFEF",
+        "TERRAIN:00BFF7",
+        "TERRAIN:011FF7",
+        "TERRAIN:011FFF",
+        "TERRAIN:017FFF",
+        "TERRAIN:8EDFFF",
+        "TERRAIN:8F3FF7",
+        "TERRAIN:8F3FFF",
+        "TERRAIN:8F9FEF",
+        "TERRAIN:8FFFE7",
+        "TERRAIN:8FFFEF",
+        "TERRAIN:8F9FF7"
+      ],
+      "corner_surf_roots": 21,
+      "corner_rule": "Keep native Map0 fidelity baseline until ocean work; then replace exact natural flats and whole surf footprints with ocean, remove listed surf roots; no Map1 copy. Original data remains immutable.",
+      "amber_map": 1,
+      "purpose_unverified": true,
+      "conversion_authorized": false
+    }
   },
   "research_artifacts": {
     "world_record_ownership": "docs/WORLD_RECORD_OWNERSHIP.md",
