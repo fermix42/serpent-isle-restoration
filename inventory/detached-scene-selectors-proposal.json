@@ -74,6 +74,24 @@
         "Static footprint closure is not native collision or travel certification",
         "Preserve source/return direction,water/statue geometry,eggs,original ordering and quest context in converted candidate"
       ]
+    },
+    {
+      "id": "FAWN_NORTH_STRAW_CELL_POD",
+      "proposed_map": 1,
+      "anchor_xy_inclusive": [
+        976,
+        1552,
+        1023,
+        1583
+      ],
+      "lift_policy": "All original stored lifts; one detached allocation including source stair egg at4 and roofs at15; whole roots/descendants",
+      "terrain_policy": "Three by two original chunks at chunk coordinates x61..63,y97..98; preserve complete room and negative-space context",
+      "basis": "Native roofed atlas4B and original148-root context show one detached straw-cell pod. T-136 source1013,1578,4 is the only root anchored at4; T-173 returns1013,1574,0 within the same room. No justified internal map cut; classify whole pod together. Actual Fawn town lower rooms and upper structures are a separate allocation review.",
+      "gates": [
+        "Owner acceptance of detached room allocation; no ordinary town upper structures selected",
+        "Preserve original source lifts and directed teleport behavior; existing original arrivals are not converted-world certification",
+        "Native room/root/layer fidelity and return geometry in generated candidate"
+      ]
     }
   ]
 }

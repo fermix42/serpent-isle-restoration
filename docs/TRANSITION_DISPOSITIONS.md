@@ -8,8 +8,8 @@ approved complete structural volumes or converted-world runtime results.
 
 |Treatment|Directed records|
 |---|---:|
-|Native type11 intermap conversion candidates|83|
-|Retain native coordinate type7 within Map1|226|
+|Native type11 intermap conversion candidates|82|
+|Retain native coordinate type7 within Map1|227|
 |Retain native coordinate type7 within Map0|3|
 |Retain native same-map marker lookup|8|
 |Preserve original unmatched-marker no-op|2|
@@ -134,3 +134,11 @@ one of the83 converted sources. No direct external-table call or literal6B6
 reference was found in the original instruction scan. Dynamic dispatch, later
 caller/egg movement/creation/mutation and map-domain correctness remain separate;
 this bounded result does not certify the broader625-site consumer set.
+
+## Fawn north pod correction
+
+The whole north straw-cell pod now proposes Map1, including T-136 source at lift4
+and T-173 return at lift0. This corrects the unsupported isolated Map0 stair assignment
+without changing originalXYZ/activation/direction. T-136 becomes same-Map1 native7;
+82 intermap candidates/227 native7Map1 rows supersede the prior83/226 count.
+Actual town lower-storey eligibility and upper-structure retention remain separate.

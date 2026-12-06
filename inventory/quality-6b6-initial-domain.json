@@ -5,7 +5,7 @@
   "query_site": "6B6:159",
   "query_radius": 30,
   "fixture_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-  "transition_policy_semantic_sha256": "57dc2bbff0f38fbbbabf6db77ed91c2fd79eb94c748fee62f3b6fc1499eb468f",
+  "transition_policy_semantic_sha256": "79f2813b6c1835737167a2461fc2100c33c28bfd15ef511d87b792840dd5bc75",
   "initial_type5_callers": [
     {
       "caller_root_id": "u7ireg5a:00006F",
@@ -128,7 +128,7 @@
       "within_query_radius30": false
     }
   ],
-  "converted_source_count": 83,
+  "converted_source_count": 82,
   "minimum_wrapped_xy_distance": 200,
   "finding": "No proposed converted source lies within radius30 of any of the ten original type5 callers, even before map or lift filtering. All initial caller qualities are1.",
   "limits": [

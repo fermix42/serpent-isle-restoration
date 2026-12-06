@@ -7,9 +7,9 @@
     "upper": "e7bbb76264770b4072350ba7a098fbf20f373b47a48b05b94569950ac81fdf3f"
   },
   "rule_policy_semantic_sha256": "d14269bdb560a0e07fc618c90021580a9381b17b5b8c0cf82b2d3319d83917ef",
-  "scene_policy_semantic_sha256": "6867e8a0fd2c57ddc94f2a7f80bdff0875ccb00ef726404306c8d17afc4fd7a4",
+  "scene_policy_semantic_sha256": "52ab6cc6e6ef6081e9b960ef87e2ffcd145316934ccac78aabb97a823ed05ada",
   "shared_roof_policy_semantic_sha256": "b8430f17a8f4af3f2dc305e099117b8db440c17da137a8c6167e868d1bf8116c",
-  "transition_policy_semantic_sha256": "57dc2bbff0f38fbbbabf6db77ed91c2fd79eb94c748fee62f3b6fc1499eb468f",
+  "transition_policy_semantic_sha256": "79f2813b6c1835737167a2461fc2100c33c28bfd15ef511d87b792840dd5bc75",
   "endpoint_policy_semantic_sha256": "5962d87ff25d44945f97b48d68fab104a14ead51df2153447549acd36f20ba52",
   "native_fixup_policy_semantic_sha256": "41419b2e2f67d8b4a435680b835f0e9168b5900e5b6b958612f8e340b162827b",
   "native_fixup_bindings": [
@@ -163,26 +163,26 @@
   "transition_root_mismatches": [],
   "root_count": 292817,
   "root_maps": {
-    "0": 135648,
-    "1": 157169
+    "0": 135500,
+    "1": 157317
   },
   "descendant_maps": {
-    "0": 1533,
-    "1": 1798
+    "0": 1519,
+    "1": 1812
   },
   "rule_counts": {
     "UNSELECTED_ORIGINAL_MAP0_RETENTION": 123068,
     "MOUNTAIN_CONTEXT_OWNER": 26700,
     "UPPER_INTERIOR": 6140,
-    "NO_FLOOR_STORED_ROOF_CONTEXT": 25529,
-    "UNAMBIGUOUS_ROOT_CONTACT": 110333,
-    "EXACT_DETACHED_SCENE": 838,
+    "NO_FLOOR_STORED_ROOF_CONTEXT": 25500,
+    "UNAMBIGUOUS_ROOT_CONTACT": 110215,
+    "EXACT_DETACHED_SCENE": 986,
     "EXACT_CAVE_EDGE_LIGHT": 1,
     "EXACT_SHARED_SNOW_ROOF_ORIGINAL": 10,
     "EXACT_ACTUAL_SITE_RETENTION_VOLUME": 67,
     "EXACT_MOUNTAIN_SIDE_CONTEXT": 7,
     "EXACT_ACTUAL_SITE_MEMORIAL_SUPERSTRUCTURE": 6,
-    "EXACT_REVIEWED_TRANSITION_SOURCE": 31,
+    "EXACT_REVIEWED_TRANSITION_SOURCE": 30,
     "BARGE_ASSEMBLY": 32,
     "EXACT_LORTHONDO_RAISED_PROPS": 42,
     "EXACT_CAVERN_GARDEN_FRAMES": 2,
@@ -191,46 +191,47 @@
   },
   "gate_counts": {
     "ROOF_CONTEXT_POLICY_PENDING": 26700,
-    "DETACHED_SCENE_ACCEPTANCE_PENDING": 838,
-    "ABOVEGROUND_ELIGIBILITY_PENDING": 438,
+    "DETACHED_SCENE_ACCEPTANCE_PENDING": 986,
+    "ABOVEGROUND_ELIGIBILITY_PENDING": 439,
     "SHARED_SNOW_ROOF_CONTEXT_PENDING": 10,
     "CONTEXT_COPY_POLICY_PENDING": 18,
-    "SOURCE_ALLOCATION_STRUCTURAL_CLOSURE_PENDING": 31
+    "SOURCE_ALLOCATION_STRUCTURAL_CLOSURE_PENDING": 30
   },
   "exact_scene_root_counts": {
     "NORTHERN_STARFIELD_DAIS": 226,
     "NORTHERN_LAVA_SHRINE": 465,
     "FURNACE_NORTHERN_EXCHANGE": 115,
+    "FAWN_NORTH_STRAW_CELL_POD": 148,
     "POTHOS_DETACHED_CORRIDOR": 32
   },
   "scene_exception_conflicts": [],
   "unresolved_root_ids": [],
-  "plan_semantic_sha256": "70e2251ebb53f196af096d53735722320da9f34b163628f5c663e563388b9008",
+  "plan_semantic_sha256": "36e1bdf199b8dd84c3ad3dce8873cac3a57c9aa6378cfd4329d1859943443ddf",
   "preserved_cell_mask_audit": {
     "scope": "Proposed2D preserved-terrain union only; not collision, complete volumes or a fill authorization",
     "fill_authorized": false,
     "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
     "binding_policy_semantic_sha256": {
-      "literal-movement-bindings-proposal.json": "fbd547041d1da96635e31cbfa96b8d0afe0a39ca0d9a5bfcdb20580a8efa2aac",
-      "computed-authored-bindings-proposal.json": "1ea5f95930db24e69848bd0f181b5d0976f958885f92626a614ed63a8518000b",
-      "npc-placement-bindings-proposal.json": "43308f2ee574f501e96c1aa3e69f2e89f40d374ba56ec476a3ecc854a26f3a2c",
-      "actor-schedule-map-bindings-proposal.json": "82aa98eb463523dfcbb49ebd46fe6bff043900268f9c4a05ee063c239faf4af4"
+      "literal-movement-bindings-proposal.json": "b46e57a701b12f1dcee394c8bb71e993c4e09181e84fb9a77e32218a8bd1fd0e",
+      "computed-authored-bindings-proposal.json": "134b557913a9234a64f4a40be27b5816c45cfd33224ecedc5c16e3565ca7c6d9",
+      "npc-placement-bindings-proposal.json": "8e67ad64684c9e86840c38310139839bd0d24ed8c64518a92b6f6824f835f9f0",
+      "actor-schedule-map-bindings-proposal.json": "e585e514cb152882ce6214a1072c47680f772939b396f881bbcbcfc94de8f31b"
     },
     "floor_mask_sha256": "3cf7cd5f15fd94f4e1e5e9864cbf5e6f515a5ae0622adb55a79ee50bc096e66d",
-    "mask_sha256": "3e153602c79344d9a8e6b26a2cb978c1a31d7284f0e15af9ceae49d9f5391e4e",
+    "mask_sha256": "c508293e5f0a66c29968f79ea4705cffc8994dd82d9f6ce27199101a84abebc3",
     "stages": {
       "original_proposed_floor": 1007612,
-      "with_map1_root_footprints": 1717985,
-      "with_exact_detached_scenes": 1739862,
-      "with_proposed_collar_planes": 1739874
+      "with_map1_root_footprints": 1719521,
+      "with_exact_detached_scenes": 1741398,
+      "with_proposed_collar_planes": 1741410
     },
     "cut_policy_semantic_sha256": "74156003aa2b72eca2514c2929912c0926994d387016803dd4b29e85d5ff65d3",
     "point_counts": {
-      "transition_source": 273,
+      "transition_source": 274,
       "transition_destination": 268,
       "initial_marker": 3,
-      "literal_move": 62,
-      "computed_point": 289,
+      "literal_move": 63,
+      "computed_point": 294,
       "npc_table": 1,
       "initial_actor": 138,
       "original_schedule": 92
@@ -262,16 +263,6 @@
         "xyz": [
           948,
           1778,
-          0
-        ],
-        "preserved": false
-      },
-      {
-        "kind": "transition_destination",
-        "id": "T-173",
-        "xyz": [
-          1013,
-          1574,
           0
         ],
         "preserved": false

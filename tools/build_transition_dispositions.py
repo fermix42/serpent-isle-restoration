@@ -51,6 +51,7 @@ def main():
     regions = read('inventory/regions.json')['regions']
     endpoint_reviews = read('inventory/transition-endpoint-reviews.json')
     anchor_policy = read('inventory/spatial-anchor-reviews.json')
+    scene_policy = read('inventory/detached-scene-selectors-proposal.json')
     anchor_reviews = {}
     for area in anchor_policy['areas']:
         for xyz in area['points_xyz']:
@@ -94,6 +95,13 @@ def main():
                 a, b, c, d, e, f = area['retention_volume_xyz_inclusive']
                 if a <= x <= d and b <= y <= e and c <= z <= f:
                     return {'map': area['proposed_map'], 'basis': 'EXACT_ACTUAL_SITE_RETENTION_VOLUME', 'component_ids': [], 'area': area['id']}
+        selected_scenes = [r for r in scene_policy['scenes'] if r['anchor_xy_inclusive'][0]<=x<=r['anchor_xy_inclusive'][2] and r['anchor_xy_inclusive'][1]<=y<=r['anchor_xy_inclusive'][3]]
+        if len(selected_scenes)>1:
+            raise ValueError('Overlapping exact scene selectors')
+        if selected_scenes:
+            scene = selected_scenes[0]
+            return {'map':scene['proposed_map'],'basis':'EXACT_DETACHED_SCENE_SELECTOR','component_ids':[],
+                    'area':scene['id'],'source_reference':'inventory/detached-scene-selectors-proposal.json'}
         label = floor[y*N+x]
         if label and z < 5:
             cid = chambers[label-1]['id']
@@ -189,6 +197,7 @@ def main():
               'input_sha256': {k: hashlib.sha256(v.read_bytes()).hexdigest() for k, v in [('inventory', args.inventory), ('records', args.records), ('root_contacts', args.root_contacts), ('upper_layers', args.upper_layers)]},
               'endpoint_policy_semantic_sha256': hashlib.sha256(json.dumps(endpoint_reviews, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'anchor_policy_semantic_sha256': hashlib.sha256(json.dumps(anchor_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+              'scene_policy_semantic_sha256': hashlib.sha256(json.dumps(scene_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'component_policy_semantic_sha256': hashlib.sha256(json.dumps(component_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'off_envelope_policy_semantic_sha256': hashlib.sha256(json.dumps(off_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'crosswalk_policy_semantic_sha256': hashlib.sha256(json.dumps(crosswalk, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),

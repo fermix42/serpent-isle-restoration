@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_WHOLE_NORTH_POD_RECONCILED; TOWN_LOWER_LAYER_ELIGIBILITY_PENDING",
+  "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+  "transition_matrix_semantic_sha256": "79f2813b6c1835737167a2461fc2100c33c28bfd15ef511d87b792840dd5bc75",
+  "scope": "Bounded Fawn structural context only; boxes are not migration polygons and raw record counts are not native geometry proof",
+  "areas": [
+    {
+      "id": "FAWN_NORTH_STRAW_CELL_CONTEXT",
+      "review_xy_inclusive": [
+        976,
+        1552,
+        1023,
+        1583
+      ],
+      "status": "DETACHED_CONTEXT_REVIEW; NOT_APPROVED_VOLUME",
+      "root_count": 148,
+      "root_ids_semantic_sha256": "86c4f41db81152732d9c1e05f0c5f5b936e3ac4a837cbe94624e8414ea5bb9be",
+      "descendant_count": 14,
+      "stored_lift_counts": {
+        "15": 24,
+        "2": 4,
+        "0": 118,
+        "1": 1,
+        "4": 1
+      },
+      "kind_counts": {
+        "IFIX": 24,
+        "IREG": 33,
+        "TERRAIN_RLE": 91
+      }
+    },
+    {
+      "id": "FAWN_LOWER_STOREY_CONTEXT",
+      "review_xy_inclusive": [
+        928,
+        1760,
+        991,
+        1823
+      ],
+      "status": "REVIEW_ENVELOPE_ONLY; CONTAINS_ACTUAL_TOWN_UPPER_STRUCTURES",
+      "root_count": 792,
+      "root_ids_semantic_sha256": "00d2aa59e9f55fb8bca5cc42affc9b532e4dd5de724490795501b47d976fe705",
+      "descendant_count": 33,
+      "stored_lift_counts": {
+        "11": 112,
+        "6": 193,
+        "5": 144,
+        "0": 274,
+        "4": 15,
+        "3": 3,
+        "1": 9,
+        "9": 4,
+        "7": 8,
+        "12": 1,
+        "8": 6,
+        "2": 23
+      },
+      "kind_counts": {
+        "IFIX": 413,
+        "IREG": 236,
+        "TERRAIN_RLE": 143
+      }
+    }
+  ],
+  "reviewed_transitions": [
+    {
+      "id": "T-136",
+      "source_xyz": [
+        1013,
+        1578,
+        4
+      ],
+      "destination_xyz": [
+        984,
+        1800,
+        0
+      ],
+      "source_map": 1,
+      "destination_map": 1
+    },
+    {
+      "id": "T-137",
+      "source_xyz": [
+        939,
+        1605,
+        1
+      ],
+      "destination_xyz": [
+        948,
+        1778,
+        0
+      ],
+      "source_map": 0,
+      "destination_map": 1
+    },
+    {
+      "id": "T-173",
+      "source_xyz": [
+        984,
+        1798,
+        0
+      ],
+      "destination_xyz": [
+        1013,
+        1574,
+        0
+      ],
+      "source_map": 1,
+      "destination_map": 1
+    }
+  ],
+  "findings": [
+    "North straw-cell pod now proposes one Map1 allocation including T-136 stair at lift4 and T-173 return at lift0. Actual town lower rooms remain separate.",
+    "T-136/T-137 destinations984,1800,0 and948,1778,0 lie below actual town structures with many stored lifts5/6/11. Do not migrate those upper structures through a whole-XY box.",
+    "Retain original encoded lifts and accepted arrival observations; actual arrival is not proof of coherent proposed region ownership.",
+    "Resolve original lower-storey semantics and whole-room/root context before changing map treatments. Aboveground actual-site retention remains binding."
+  ],
+  "native_render_evidence": [
+    "Local native roofed sections4B/57; roofless export alone hides upper structures and is insufficient."
+  ],
+  "decision_status": "One consolidated review package; no owner acceptance inferred",
+  "prior_assignment_issue": "Former T-136 sourceMap0 at lift4 split the same room from T-173 destinationMap1 at lift0 without an explicit cut; whole-pod Map1 proposal supersedes it."
+}

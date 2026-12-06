@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "scope": "Proposed bindings of reviewed authored computed subdomains; coverage limits apply per domain",
-  "transition_matrix_semantic_sha256": "57dc2bbff0f38fbbbabf6db77ed91c2fd79eb94c748fee62f3b6fc1499eb468f",
+  "transition_matrix_semantic_sha256": "79f2813b6c1835737167a2461fc2100c33c28bfd15ef511d87b792840dd5bc75",
   "domain_policy_semantic_sha256": "e9145ab3c1550e7f6d9e2c5cadb0cd337c8b5130e460cc596e2fdc443f6e6f2b",
   "counts": {
     "domains": 41,
     "points": 468,
     "proposed_maps": {
-      "0": 179,
-      "1": 289
+      "0": 174,
+      "1": 294
     }
   },
   "domains": [
@@ -392,11 +392,11 @@
             0
           ],
           "proposed_binding": {
-            "map": 0,
-            "basis": "EXACT_AUTHORED_FLOOR",
-            "component_ids": [
-              "C-3D4-61C"
-            ]
+            "map": 1,
+            "basis": "EXACT_DETACHED_SCENE_SELECTOR",
+            "component_ids": [],
+            "area": "FAWN_NORTH_STRAW_CELL_POD",
+            "source_reference": "inventory/detached-scene-selectors-proposal.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []
@@ -4854,11 +4854,11 @@
             0
           ],
           "proposed_binding": {
-            "map": 0,
-            "basis": "EXACT_AUTHORED_FLOOR",
-            "component_ids": [
-              "C-3D4-614"
-            ]
+            "map": 1,
+            "basis": "EXACT_DETACHED_SCENE_SELECTOR",
+            "component_ids": [],
+            "area": "FAWN_NORTH_STRAW_CELL_POD",
+            "source_reference": "inventory/detached-scene-selectors-proposal.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []
@@ -4872,11 +4872,11 @@
             0
           ],
           "proposed_binding": {
-            "map": 0,
-            "basis": "EXACT_AUTHORED_FLOOR",
-            "component_ids": [
-              "C-3D4-614"
-            ]
+            "map": 1,
+            "basis": "EXACT_DETACHED_SCENE_SELECTOR",
+            "component_ids": [],
+            "area": "FAWN_NORTH_STRAW_CELL_POD",
+            "source_reference": "inventory/detached-scene-selectors-proposal.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []
@@ -4890,11 +4890,11 @@
             0
           ],
           "proposed_binding": {
-            "map": 0,
-            "basis": "EXACT_AUTHORED_FLOOR",
-            "component_ids": [
-              "C-3D4-614"
-            ]
+            "map": 1,
+            "basis": "EXACT_DETACHED_SCENE_SELECTOR",
+            "component_ids": [],
+            "area": "FAWN_NORTH_STRAW_CELL_POD",
+            "source_reference": "inventory/detached-scene-selectors-proposal.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []
@@ -4908,11 +4908,11 @@
             0
           ],
           "proposed_binding": {
-            "map": 0,
-            "basis": "EXACT_AUTHORED_FLOOR",
-            "component_ids": [
-              "C-3D4-614"
-            ]
+            "map": 1,
+            "basis": "EXACT_DETACHED_SCENE_SELECTOR",
+            "component_ids": [],
+            "area": "FAWN_NORTH_STRAW_CELL_POD",
+            "source_reference": "inventory/detached-scene-selectors-proposal.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []

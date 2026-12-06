@@ -492,3 +492,24 @@ now135648Map0/157169Map1; descendants1533Map0/1798Map1. All330 transition identi
 checks remain consistent. The1739874-cell analysis union still excludes T-016/136/
 137/173/192/196/218 destinations and unused schedule536. Fill authorization is false;
 Fawn layering/eligibility, lower-storey and original void targets remain separate.
+
+## Whole north-pod reconciliation and preserved-mask result
+
+The FAWN_NORTH_STRAW_CELL_POD scene selector uses inclusiveXY976..1023,1552..1583,
+all stored lifts.148 roots/14 descendants and zero raw-TFA crossing footprints give
+one proposed allocation for T-136 lift4 source and T-173 lift0 return. Exact scenes
+now participate directly in authored-point resolution, above baseline component
+recommendations and below exact retention/anchor overrides. No city upper structure
+is selected through the separate lower-room review envelope.
+
+Only T-136 changes numeric transition treatment: intermap candidate to native7Map1.
+One literal and five computed destination records follow the same scene, including
+the625 arrest target. Recomputed6B6 separation remains200..222tiles from the82
+remaining conversion sources, outside radius30. OriginalXYZ/flags/native observations
+are unchanged. Actor and schedule numeric point totals remain unchanged.
+
+Current root proposals135500Map0/157317Map1, descendants1519/1812. The analysis
+union1741410cells covers1133 Map1 point records except T-016/136/137/192/196/218
+destinations and unused schedule536. Fill remains unauthorized. The concrete room
+proposal resolves an internal split; actual town lower-storey, upper retention and
+remaining void/platform context are not approved or inferred from this result.

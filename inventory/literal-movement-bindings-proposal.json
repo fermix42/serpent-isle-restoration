@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "scope": "All literal movement destinations; proposed spatial evidence only, not branch/caller/quest or final 3D closure",
-  "transition_matrix_semantic_sha256": "57dc2bbff0f38fbbbabf6db77ed91c2fd79eb94c748fee62f3b6fc1499eb468f",
+  "transition_matrix_semantic_sha256": "79f2813b6c1835737167a2461fc2100c33c28bfd15ef511d87b792840dd5bc75",
   "counts": {
     "literal_sites": 158,
     "proposed_maps": {
-      "0": 96,
-      "1": 62
+      "0": 95,
+      "1": 63
     },
     "conditional_sites": 0
   },
@@ -273,11 +273,11 @@
         0
       ],
       "proposed_binding": {
-        "map": 0,
-        "basis": "EXACT_AUTHORED_FLOOR",
-        "component_ids": [
-          "C-3D7-625"
-        ]
+        "map": 1,
+        "basis": "EXACT_DETACHED_SCENE_SELECTOR",
+        "component_ids": [],
+        "area": "FAWN_NORTH_STRAW_CELL_POD",
+        "source_reference": "inventory/detached-scene-selectors-proposal.json"
       },
       "effective_destination_xyz": [
         988,

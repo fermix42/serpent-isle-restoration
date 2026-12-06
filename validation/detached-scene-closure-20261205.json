@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Original raw-TFA footprint/whole-root closure; not native collision or conversion PASS",
   "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-  "policy_semantic_sha256": "6867e8a0fd2c57ddc94f2a7f80bdff0875ccb00ef726404306c8d17afc4fd7a4",
+  "policy_semantic_sha256": "52ab6cc6e6ef6081e9b960ef87e2ffcd145316934ccac78aabb97a823ed05ada",
   "scenes": [
     {
       "id": "NORTHERN_LAVA_SHRINE",
@@ -326,6 +326,35 @@
           "root_id": "u7ireg61:000310",
           "native_type": 2,
           "stored_lift": 0
+        }
+      ]
+    },
+    {
+      "id": "FAWN_NORTH_STRAW_CELL_POD",
+      "root_count": 148,
+      "root_ids_semantic_sha256": "86c4f41db81152732d9c1e05f0c5f5b936e3ac4a837cbe94624e8414ea5bb9be",
+      "contained_descendant_count": 14,
+      "descendant_ids_semantic_sha256": "2921e0ec951aa1bec0ef2ad4265cf021b8461f4579d624b64ebf9ddaf669f56e",
+      "source_kind_counts": {
+        "u7ifix": 24,
+        "u7ireg": 33,
+        "TERRAI": 91
+      },
+      "stored_lift_counts": {
+        "15": 24,
+        "2": 4,
+        "0": 118,
+        "1": 1,
+        "4": 1
+      },
+      "initial_type5_function_counts": {},
+      "outgoing_footprint_roots": [],
+      "incoming_footprint_roots": [],
+      "egg_dependencies": [
+        {
+          "root_id": "u7ireg4b:000170",
+          "native_type": 7,
+          "stored_lift": 4
         }
       ]
     }

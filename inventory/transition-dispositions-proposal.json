@@ -9,14 +9,15 @@
   },
   "endpoint_policy_semantic_sha256": "5962d87ff25d44945f97b48d68fab104a14ead51df2153447549acd36f20ba52",
   "anchor_policy_semantic_sha256": "154947ff07c28dab2973f461cddb6169c818d3f3df8af9e9bd3f184a5516c7f1",
+  "scene_policy_semantic_sha256": "52ab6cc6e6ef6081e9b960ef87e2ffcd145316934ccac78aabb97a823ed05ada",
   "component_policy_semantic_sha256": "40d7a1217973dfd9b5d0fb8f29edd91b9b9697aad89504ca18d3dc32b68ce3ef",
-  "off_envelope_policy_semantic_sha256": "31c2b940124511f07aac6d280c7a1628e84637758cf86120853e973488f7a62e",
+  "off_envelope_policy_semantic_sha256": "1e8562e636c9142ce9d626ed29fcec22942b05e9594a330e2c25c4736070df9a",
   "crosswalk_policy_semantic_sha256": "707fefa72c69353d31395ec69186f53a29d467d59311ae401f20dbbf0a173efe",
   "counts": {
     "records": 322,
     "treatments": {
-      "CONVERT_TO_NATIVE_INTERMAP_TYPE11": 83,
-      "KEEP_NATIVE_TYPE7_ON_MAP1": 226,
+      "CONVERT_TO_NATIVE_INTERMAP_TYPE11": 82,
+      "KEEP_NATIVE_TYPE7_ON_MAP1": 227,
       "KEEP_NATIVE_SAME_MAP_MARKER": 8,
       "PRESERVE_ORIGINAL_UNMATCHED_MARKER_NOOP": 2,
       "KEEP_NATIVE_TYPE7_ON_MAP0": 3
@@ -1052,9 +1053,6 @@
         "map": 1,
         "basis": "EXACT_ENDPOINT_STATIC_CONTEXT_REVIEW",
         "component_ids": [],
-        "review_context_units": [
-          "U13"
-        ],
         "area": "FURNACE_NORTHERN_EXCHANGE",
         "source_reference": "inventory/transition-endpoint-reviews.json"
       },
@@ -1105,9 +1103,6 @@
         "map": 1,
         "basis": "EXACT_ENDPOINT_STATIC_CONTEXT_REVIEW",
         "component_ids": [],
-        "review_context_units": [
-          "U13"
-        ],
         "area": "FURNACE_NORTHERN_EXCHANGE",
         "source_reference": "inventory/transition-endpoint-reviews.json"
       },
@@ -7104,17 +7099,10 @@
         0
       ],
       "source_binding": {
-        "map": 0,
+        "map": 1,
         "basis": "RETAIN_SOURCE_REVIEWED_OFF_ENVELOPE_PROPOSAL",
-        "component_ids": [
-          "C-3EE-61C"
-        ],
-        "roof_ids": [
-          "u7ifix4b:0008E0",
-          "u7ifix4b:0008E4",
-          "u7ifix4b:0008E8",
-          "u7ifix4b:0008EC"
-        ],
+        "component_ids": [],
+        "area": "FAWN_NORTH_STRAW_CELL_POD",
         "source_reference": "inventory/off-envelope-dispositions-proposal.json"
       },
       "destination_binding": {
@@ -7123,7 +7111,7 @@
         "component_ids": [],
         "source_reference": "inventory/off-envelope-dispositions-proposal.json"
       },
-      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
       "conditional_aboveground_components": [],
       "inherited_review_flags": [
         "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
@@ -7141,7 +7129,7 @@
         "original_coordinate_or_marker_selector": 255,
         "directionality": "Directed source record; do not infer a reverse link without its own record."
       },
-      "type11_contract": "Coordinate conversion replaces native egg kind and destination-map low byte; preserve activation fields/high destination bytes/XYZ. Native intermap script-visible quality semantics differ; audit quality-sensitive consumers separately.",
+      "type11_contract": null,
       "native_hatch_dependency": null,
       "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "approval": "PENDING",
@@ -8998,9 +8986,8 @@
       "destination_binding": {
         "map": 1,
         "basis": "RETAIN_SOURCE_REVIEWED_OFF_ENVELOPE_PROPOSAL",
-        "component_ids": [
-          "C-3EE-61C"
-        ],
+        "component_ids": [],
+        "area": "FAWN_NORTH_STRAW_CELL_POD",
         "source_reference": "inventory/off-envelope-dispositions-proposal.json"
       },
       "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
@@ -9596,9 +9583,6 @@
         "map": 1,
         "basis": "EXACT_ENDPOINT_STATIC_CONTEXT_REVIEW",
         "component_ids": [],
-        "review_context_units": [
-          "U13"
-        ],
         "area": "FURNACE_NORTHERN_EXCHANGE",
         "source_reference": "inventory/transition-endpoint-reviews.json"
       },
@@ -9738,6 +9722,7 @@
         "map": 1,
         "basis": "RETAIN_SOURCE_REVIEWED_OFF_ENVELOPE_PROPOSAL",
         "component_ids": [],
+        "area": "POTHOS_DETACHED_CORRIDOR",
         "source_reference": "inventory/off-envelope-dispositions-proposal.json"
       },
       "destination_binding": {
@@ -9843,9 +9828,6 @@
         "map": 1,
         "basis": "EXACT_ENDPOINT_STATIC_CONTEXT_REVIEW",
         "component_ids": [],
-        "review_context_units": [
-          "U16"
-        ],
         "area": "POTHOS_DETACHED_CORRIDOR",
         "source_reference": "inventory/transition-endpoint-reviews.json"
       },
@@ -10986,9 +10968,6 @@
         "map": 1,
         "basis": "EXACT_ENDPOINT_STATIC_CONTEXT_REVIEW",
         "component_ids": [],
-        "review_context_units": [
-          "U13"
-        ],
         "area": "FURNACE_NORTHERN_EXCHANGE",
         "source_reference": "inventory/transition-endpoint-reviews.json"
       },

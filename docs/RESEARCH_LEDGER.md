@@ -729,3 +729,23 @@ upper-room pair alongside the northern components. Root gates also propagate exp
 aboveground eligibility flags on migrated reviewed-source roots, not only component
 flags. This preserves the owner's actual-site retention policy while Fawn geometry
 remains unresolved; no Map1 proposal is treated as acceptance.
+
+## Fawn layer-context inconsistency
+
+Native roofed4B/57 and original bounded records expose a current proposed split:
+T-136 sourceMap0 at lift4 and T-173 returnMap1 at lift0 occupy one detached north
+straw-cell context148roots/14descendants. The sole lift4 root is the source egg;
+labels/elevation do not justify a separate surface owner. A second792-root envelope
+contains actual town upper geometry and is explicitly not a migration polygon.
+Recorded the inconsistency and retained all original native observations; map
+assignments remain unchanged pending coherent room/layer reconciliation.
+
+## Coherent Fawn north-pod proposal
+
+Applied exact whole-pod scene148roots/14descendants; corrected proposed T-136 source
+Map0→Map1 so stair/return share the same allocation. Added exact scenes to common
+point resolver:17D literal,625 arrest target and four9AC destination records nowMap1.
+Only T-136 numeric transition treatment changes; intermap candidates82/native7Map1
+227.6B6 distances recomputed200..222>30. Current literal95/63 and computed174/294;
+actors/schedules unchanged. Root proposals135500/157317, preserved mask1741410cells;
+6 teleport targets plus unused536 still omitted. Original fields/observations intact.

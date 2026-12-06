@@ -141,7 +141,7 @@ remain unresolved. This is per-domain evidence, not five fully closed helpers.
 | Site | Reviewed domain | Proposed result / limits |
 | --- | --- | --- |
 |7E0:2EA|19 marker-selector table assignments|Four Map0, ten Map1, five unresolved. Selector0 bypasses the move; other nonzero selectors use the authored fallback. Preserve marker selection/order and query map domain.|
-|625:3D4|Three classifier-selected arrest destinations|All proposedMap0. Preserve classifier conditions and prison/party handling; no map assignment from the arresting actor.|
+|625:3D4|Three classifier-selected arrest destinations|Two proposedMap0 and north-pod target992,1568,0 proposedMap1 after whole-scene reconciliation. Preserve classifier conditions and prison/party handling; no map assignment from arresting actor.|
 |8BF:4B5|Two fully overwritten authored arms|Both proposedMap1; the earlier Avatar capture supplies the branch test rather than the destination map.|
 |8FA:164|Four fallback XY bases, effectiveZ0|All proposedMap0. The separate saved-return arm still uses a parallel persisted capture map.|
 |7DF:45A|Formation base3000,714,1|Base proposedMap0; actor/item offset and retained-Z footprints still require closure. Preserve quality212 early abort.|
@@ -379,3 +379,11 @@ Current proposals:158 literal sites (96Map0/62Map1),468 computed domain records
 remain pending. Historical totals above remain dated snapshots. Point-map closure
 is not final 3D ownership, dynamic control-flow closure or native traversal proof.
 All322 transition treatments remain unchanged; no runtime PASS was added.
+
+## Current Fawn scene bindings
+
+Five exact detached scene selectors now participate in the shared authored-point
+resolver. North-pod reconciliation changes17D:12E plus one625 arrest target and four
+9AC destination records toMap1. Current literal totals95Map0/63Map1; computed
+468records174Map0/294Map1. Earlier totals above remain prior checkpoints. All
+original operands/guards and destinationXYZ are unchanged; approvals remain pending.

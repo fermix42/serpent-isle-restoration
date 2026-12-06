@@ -231,8 +231,8 @@
     },
     {
       "id": "T-136",
-      "source_name": "Fawn ground-floor room stair",
-      "destination_name": "Displaced Fawn upper room",
+      "source_name": "Fawn north detached straw-cell stair",
+      "destination_name": "Fawn town lower-storey barrel room",
       "source_xyz": [
         1013,
         1578,
@@ -240,16 +240,17 @@
       ],
       "destination_hex_xy": "3D8,708",
       "destination_z": 0,
-      "proposed_source_map": 0,
+      "proposed_source_map": 1,
       "proposed_destination_map": 1,
-      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
       "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "flags": [
         "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
       ],
       "approval": "PENDING",
       "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
-      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim.",
+      "source_context_correction": "Original source-map0 recommendation isolated the lift4 stair egg from its detached room and nearby lift0 return. Whole-pod Map1 proposal supersedes that unsupported split; town lower-room eligibility remains pending."
     },
     {
       "id": "T-137",
@@ -435,8 +436,8 @@
     },
     {
       "id": "T-173",
-      "source_name": "Displaced Fawn upper room",
-      "destination_name": "Fawn ground-floor room",
+      "source_name": "Fawn town lower-storey barrel room",
+      "destination_name": "Fawn north detached straw-cell landing",
       "source_xyz": [
         984,
         1798,
