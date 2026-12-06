@@ -334,3 +334,35 @@ cell/template recipe must join the approved manifest and the same readback check
 These are implementation constraints, not a claim that a converter, template variants
 or separated initgame have been produced. Whole-world selectors and the unresolved
 context/terrain choices must be finished before this serialization plan can run.
+
+
+## Classifier caller map origins
+
+The [classifier caller census](../inventory/geographic-classifier-callers.json)
+resolves the historical56-callers wording:56 functions contain94 direct calls,
+90 to994 and4 to993. The shared994 body captures Avatar XYZ and calls993. Its
+90 callers therefore obtain map qualification at the wrapper's Avatar capture;
+they do not each require an invented authored destination. The direct6AF:0A4 call
+uses Avatar position captured at6AF:047. Direct994:00D is the wrapper's own call.
+Direct8F9:009 and8FA:0BC use8F7's saved position and require the matching persisted
+saved map, rather than the current Avatar's map.
+
+The [94-site disposition matrix](../inventory/geographic-classifier-dispositions-proposal.json)
+assigns map-value origin, WP5 location and future validation to every direct site.
+It preserves all30 caller-function diagnostics and eight literal-reference candidates
+without claiming branch reachability or dynamic entry closure. Existing117-site
+movement-helper caller output remains semantically identical after adding the
+classifier-only audit mode.
+
+The shared classifier must preserve original semantic return codes at their owning
+allocations while consulting the approved map-qualified partition. A blanket
+Map1-wilderness return would break special/city-related interiors; vacated Map0
+coordinates must not impersonate the migrated region merely because XYZ match.
+Final semantic region rules still depend on the approved allocation definitions.
+Saved-return validation must change maps between capture/classification and include
+save/load. This is source/map-origin closure, not final classifier implementation.
+
+
+The [single consolidated decision package](M1_DECISION_PACKAGE.md) now separates
+consequential choices and recommendations from independent technical closure. It is
+a preparation draft, not an approval request or a claim that M1 is ready.

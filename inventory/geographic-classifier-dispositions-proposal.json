@@ -1,0 +1,1055 @@
+{
+  "schema_version": 1,
+  "approval": "PENDING",
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "caller_index_semantic_sha256": "487436f9f771e453f7405d9c157c1e663a33057827efd3de804a3161e29369c7",
+  "scope": "All94 direct classifier-call map origins across56 functions; not exhaustive dynamic entry or original return-code branch certification",
+  "shared_semantic_rule": "Resolve semantic geographic class from the approved map-qualified region partition while preserving original return codes at original owning allocations. Do not return a blanket wilderness code for all Map1 locations. Vacated Map0 copies must not impersonate migrated original regions. Keep original classifier fallback and comparison boundaries where their semantic region remains applicable.",
+  "source_review": "994 consists of Avatar(-356) get_object_position then993;6AF:047 also captures Avatar.8F9:000 and8FA:0B3 call8F7 before993. Saved XYZ requires separately persisted map metadata from the existing saved-return design.",
+  "calls": [
+    {
+      "id": "0FA:070",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "103:000",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 103"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "109:01B",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "109:400",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "13E:019",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "13E:1E3",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "16B:005",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "19C:0A1",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "19C:0C2",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "19C:0E7",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "1D6:0D7",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "1D6:0F8",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "207:008",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "207:072",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "207:10E",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "294:013",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 294"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "363:007",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 363"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "36A:12D",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 36A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "36A:177",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 36A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "36A:1BD",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 36A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "36A:203",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 36A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "36A:241",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 36A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "36A:287",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 36A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "3A6:010",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "3BB:10F",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "400:07C",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "400:9A3",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "401:4CB",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 401"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "402:07C",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 402"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "402:087",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 402"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "402:660",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 402"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "403:A1A",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 403"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "41A:013",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "41A:8FE",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "41C:2A0",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41C"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "41C:2F9",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41C"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "41C:71C",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41C"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "41C:861",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41C"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "427:020",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 427"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "428:02D",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 428"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "42A:01D",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "42B:013",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42B"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "42C:093",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42C"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "42D:013",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42D"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "435:028",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 435"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "435:055",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 435"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "43A:080",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43A"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "43D:023",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43D"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "43D:052",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43D"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "440:5A8",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 440"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "444:024",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 444"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "448:0CC",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "448:1C9",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "44B:006",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44B"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "451:020",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 451"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "49B:01D",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 49B"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "49D:012",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "49E:012",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "4A8:013",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4A8"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "4CF:013",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4CF"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "4D1:00D",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D1"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "4D3:00D",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D3"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "4D4:019",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D4"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "60C:007",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "625:0E0",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "625:0F0",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "625:100",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "625:184",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "625:19A",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "625:1B0",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "625:36E",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "625:387",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "625:3A0",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "646:05B",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "6AF:0A4",
+      "callee": "993",
+      "map_domain": "CAPTURED_AVATAR_MAP",
+      "required_treatment": "Capture Avatar outermost XYZ/map together at6AF:047; preserve capture timing before this classifier call.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "7DE:02D",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "87D:000",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "87D:01C",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "87F:008",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "8AB:000",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "8EE:000",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "8F9:009",
+      "callee": "993",
+      "map_domain": "SAVED_8F7_POSITION_MAP",
+      "required_treatment": "Use the persisted map paired with the exact8F7 saved position returned at8F9:000, not current Avatar map.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "8FA:0BC",
+      "callee": "993",
+      "map_domain": "SAVED_8F7_POSITION_MAP",
+      "required_treatment": "Use the persisted map paired with the exact8F7 saved position returned at8FA:0B3; preserve original fallback/selection order.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "8FC:011",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "916:018",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "916:035",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "916:04B",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "994:00D",
+      "callee": "993",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Pair Avatar XYZ/map captured by994:003, preserve wrapper return value and callers.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "9B0:00A",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "9B0:078",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "9B0:0E6",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "9B0:154",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "9B0:1B4",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    },
+    {
+      "id": "9B0:206",
+      "callee": "994",
+      "map_domain": "LIVE_AVATAR_WRAPPER_MAP",
+      "required_treatment": "Map-qualify the shared994 wrapper at its Avatar capture. Keep this caller return-code logic and branch guards unchanged.",
+      "implementation": "WP5 restoration classifier wrapper/capture metadata; no global legacy XYZ-array contract change",
+      "validation": "Same XYZ on opposite map, original semantic region/return code, unknown fallback; saved arms round-trip across map changes and save/load",
+      "analysis_diagnostics": [],
+      "coverage": "MAP_VALUE_ORIGIN_SPECIFIED; FINAL_SEMANTIC_REGION_RULES_AND_BRANCH_ELIGIBILITY_NOT_CERTIFIED"
+    }
+  ]
+}

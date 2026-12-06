@@ -373,7 +373,10 @@
     "root_transition_identity_checks": 330,
     "root_transition_mismatches": 0,
     "native_fixup_candidate_bindings": 17,
-    "root_ownership_scope": "Proposed numeric owners only; context/eligibility/allocation completeness gates remain. Contact-free stored-roof rule corrects earlier64 teleporter discrepancies."
+    "root_ownership_scope": "Proposed numeric owners only; context/eligibility/allocation completeness gates remain. Contact-free stored-roof rule corrects earlier64 teleporter discrepancies.",
+    "classifier_direct_calls": 94,
+    "classifier_caller_functions": 56,
+    "classifier_map_origin_dispositions": 94
   },
   "engine_design_dependencies": [
     {
@@ -382,5 +385,11 @@
       "status": "SPECIFIED_NOT_IMPLEMENTED",
       "contract": "inventory/restoration-save-partition-contract.json"
     }
-  ]
+  ],
+  "m1_decision_package": {
+    "path": "docs/M1_DECISION_PACKAGE.md",
+    "status": "PREPARATION_DRAFT; NOT_READY_FOR_APPROVAL",
+    "owner_request_pending": false,
+    "independent_technical_work_remaining": true
+  }
 }

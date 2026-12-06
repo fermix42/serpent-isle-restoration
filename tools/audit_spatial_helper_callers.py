@@ -23,7 +23,10 @@ def main():
     p.add_argument('--engine-source',type=Path,required=True)
     p.add_argument('--usecode',type=Path,required=True)
     p.add_argument('--output',type=Path,required=True)
+    p.add_argument('--classifier-callers',action='store_true',
+                   help='Index993 authored-position and994 Avatar-wrapper callers instead of movement helpers')
     args = p.parse_args()
+    targets = {0x993:[],0x994:[]} if args.classifier_callers else TARGETS
     text = (args.engine_source/'tools/uctools.h').read_text()
     pattern = r'opcode_desc\{\s*(nullptr|"[^"]*")\s*,\s*(\d+),\s*(\w+),\s*(\d+),\s*(\d+)\s*\}\s*,?\s*//\s*([0-9a-fA-F]{2})\b'
     descriptors = {int(c,16):(None if n=='nullptr' else n[1:-1],int(s),k,int(a),int(b)) for n,s,k,a,b,c in re.findall(pattern,text)}
@@ -41,9 +44,9 @@ def main():
     for fid,fn in program.items():
         for off,op,data in fn['ops']:
             target = fn['externs'][word(data)] if op==0x24 else word(data) if op==0x47 else None
-            if target in TARGETS:
+            if target in targets:
                 candidates.append((fid,off,target))
-            if op==0x1F and word(data) in TARGETS:
+            if op==0x1F and word(data) in targets:
                 literal_refs.append({'id':f'{fid:03X}:{off:03X}','value':f'{word(data):03X}',
                                      'status':'LITERAL_REFERENCE_CANDIDATE; MAY_BE_NON_FUNCTION_DATA'})
     analyses = {}
@@ -60,11 +63,11 @@ def main():
         sid = f'{fid:03X}:{off:03X}'
         observed,issues = analyses[fid]
         values = observed.get(sid,{}).get('arguments_local_order')
-        rows.append({'id':sid,'callee':f'{target:03X}','movement_sites':TARGETS[target],
+        rows.append({'id':sid,'callee':f'{target:03X}','movement_sites':targets[target],
                      'arguments_local_order':values,'analysis_diagnostics':issues,
                      'status':'CONSERVATIVE_CALLER_CANDIDATE; NOT_ARGUMENT_OR_MAP_CLOSURE'})
     result = {'schema_version':1,'source_sha256':hashlib.sha256(payload).hexdigest(),
-              'scope':'All syntactic original direct calls/calle to four spatial helpers; five movement sites',
+              'scope':'All syntactic original direct calls/calle to993/994 geographic classifiers; not full caller semantic closure' if args.classifier_callers else 'All syntactic original direct calls/calle to four spatial helpers; five movement sites',
               'argument_order_source':'usecode/ucinternal.cc call_function stores popped args into locals[num_args-i-1]',
               'limits':['Origin atoms are unions, not concrete evaluated scalar/array values',
                         'Direct-call coverage does not establish dynamic/scheduled entry completeness',

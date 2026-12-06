@@ -643,3 +643,21 @@ separately gated Map1 cave-wall context. Numeric root counts135792Map0/157025Map
 all330 teleport/marker checks agree. Reconciled17 initial native-fixup candidates
 across13 rules: Skullcrusher and SS lever Map1, other found candidates Map0, Neyobi
 fur absent. Context state/geometry and native patch execution remain future gates.
+
+## Classifier map-origin matrix
+
+Original-source census gives94 direct calls across56 functions (90to994,4to993),
+clarifying the earlier caller count. All94 now have proposed map-origin contracts:
+91shared Avatar-wrapper cases, one earlier Avatar capture and two8F7 saved-position
+consumers. Caller diagnostics30 and literal candidates8 retained. Default movement
+helper census117sites reproduces unchanged after adding classifier audit mode.
+Final semantic region rules/approval remain open; no blanket Map1 fallback or code
+implementation was introduced.
+
+## Consolidated decision package preparation
+
+Prepared the required single M1 owner package with concrete cut, northern eligibility,
+special-scene, context-state and pre-ocean exterior choices/recommendations. Kept
+independent interface/geometry/classifier/dependency work explicit; not presented as
+an approval request and not treated as M1 readiness. Existing scope/retention/save
+constraints remain fixed rather than repeatedly reopened.
