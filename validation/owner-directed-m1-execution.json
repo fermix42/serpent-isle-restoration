@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "tested_commit": "57d3d141f3c8a99750f71734bae04181d9c18935",
-  "tested_tree": "c9f3d22696ed4853484af92115f608f2b2168e23",
-  "tested_at_utc": "2026-12-06T07:00:31.274163+00:00",
+  "tested_commit": "2aeff3da5bc19baf5f4d37a8a4cf22a7499e1451",
+  "tested_tree": "cbaeb21fdc5ac24733c720b93938839298a5f8b4",
+  "tested_at_utc": "2026-12-06T07:11:19.893189+00:00",
   "scope": "Executed structural/provenance and private-selector design validation only; no converted resources, native candidate runtime or owner acceptance",
   "worktree_clean_before_and_after": true,
   "pass": true,
