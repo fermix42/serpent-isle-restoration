@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "tested_commit": "6c83c44dfc315f1a3363193d0cf94ba22dcf0907",
+  "scope": "Local planner only; no conversion, gameplay or M1 acceptance",
+  "application_sha256": {
+    "index.html": "fb10fd15bf8911a69aa1b044a76f99728fc9a8596302b2ca2dda69f4d0f1eded",
+    "planner.css": "0dd91692ca71d610ae35d49a727be962b433ee1836e4d9672d8e1e0ab3951d83",
+    "core.js": "d6ce6a83ac77b93e30e0b8b592f875d8bc22f8a922de29a3afb3839f18ad361c",
+    "planner.js": "97d8f8908865355c266f274cf69d0d6628110a69891db73f084e39409b101654"
+  },
+  "datasetId": "58ce671144c7d50d69b3f7673a2332c09562b85f460a12d346204a7bd9840626",
+  "native_tiles_verified": 288,
+  "core_checks_passed": 9,
+  "reconciliation_synthetic_checks_passed": 5,
+  "browser_checks": [
+    {
+      "name": "initial world is unclassified; approved Monitor is separate and exact",
+      "pass": true
+    },
+    {
+      "name": "local autosave is available in standalone file mode",
+      "pass": true
+    },
+    {
+      "name": "native2048 tiles load at structure scale",
+      "pass": true
+    },
+    {
+      "name": "wheel zoom keeps original world coordinate fixed beneath cursor",
+      "pass": true
+    },
+    {
+      "name": "roofed/roofless switch preserves viewport and scale",
+      "pass": true
+    },
+    {
+      "name": "actual canvas click selects original16x16 world square",
+      "pass": true
+    },
+    {
+      "name": "undo removes a square selection",
+      "pass": true
+    },
+    {
+      "name": "redo restores the square",
+      "pass": true
+    },
+    {
+      "name": "region names/notes autosave",
+      "pass": true
+    },
+    {
+      "name": "rectangle drag snaps to exact world grid",
+      "pass": true
+    },
+    {
+      "name": "eraser removes direction without assigning another category",
+      "pass": true
+    },
+    {
+      "name": "eraser is undoable",
+      "pass": true
+    },
+    {
+      "name": "fast pointer painting fills crossed grid squares",
+      "pass": true
+    },
+    {
+      "name": "Space-drag pans with a paint tool without painting",
+      "pass": true
+    },
+    {
+      "name": "reload restores classifications metadata and viewport",
+      "pass": true
+    },
+    {
+      "name": "JSON download contains geographic intent and no image payload",
+      "pass": true
+    },
+    {
+      "name": "new edit changes draft before import",
+      "pass": true
+    },
+    {
+      "name": "actual JSON file import round-trips all owner intent and metadata",
+      "pass": true
+    },
+    {
+      "name": "import replacement is undoable",
+      "pass": true
+    },
+    {
+      "name": "bad coordinate import is refused without draft loss",
+      "pass": true
+    },
+    {
+      "name": "approved Monitor overlap is flagged without rewritingO1",
+      "pass": true
+    },
+    {
+      "name": "high-DPI world-edge selection stays inside original world",
+      "pass": true
+    },
+    {
+      "name": "cursor reports original world coordinates at highDPI",
+      "pass": true
+    },
+    {
+      "name": "no uncaught browser JavaScript exceptions",
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "private_artifacts": "Screenshots, imagery, downloads and disposable browser profiles retained locally; not published",
+  "execution_note": "Planner tests executed immediately before commit; committed application bytes match recorded local bundle hashes. Structural receipt executed against clean committed revision."
+}
