@@ -9,6 +9,7 @@ from collections import Counter,defaultdict
 import hashlib
 import json
 from pathlib import Path
+import re
 
 from native_usecode import Assembler,Function,array_set,descriptors,instructions,intrinsic,intrinsic_ids,local,pop,push,read_functions
 
@@ -52,6 +53,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for key in ['engine-source','usecode','private-selectors','output']:p.add_argument('--'+key,type=Path,required=True)
     p.add_argument('--include-shared-helpers',action='store_true')
+    p.add_argument('--include-classifiers',action='store_true')
     a=p.parse_args();output=a.output.resolve();workspace=ROOT.parents[1]
     if not output.is_relative_to(workspace/'test-output') or output.exists():
         raise ValueError('Use a fresh private workspace test-output directory')
@@ -71,10 +73,10 @@ def main():
     implementation={r['site']:r for r in read('inventory/wp5-implementation-bindings.json')['bindings']}
     ocean=(a.private_selectors/'future-ocean-recovery-candidates.bin').read_bytes()
     for binding in implementation.values():
-        if digest(ocean)!=binding['approved_ocean_sha256'] or any(ocean[y*3072+x]!=1 for x,y in binding['required_selected_cells']):
+        if digest(ocean)!=binding['approved_ocean_sha256'] or any(ocean[y*3072+x]!=1 for x,y in binding.get('required_selected_cells',[])) or any(ocean[y*3072+x]!=0 for x,y in binding.get('required_unselected_cells',[])):
             raise ValueError('Implementation point reconciliation does not match accepted stencil')
     patches=defaultdict(dict);allocated=defaultdict(int);capture_maps=defaultdict(set);rows=[];helpers=[]
-    capture_tails={};entry_prefixes={};shared=None
+    capture_tails={};entry_prefixes={};shared=None;classifier=None
     helper_cache={};next_helper=0xa000
     if any(f.id>=next_helper for f in functions):raise ValueError('Generated function range collides')
     def slot(fid):
@@ -127,6 +129,9 @@ def main():
     if a.include_shared_helpers:
         from usecode_shared_helpers import apply
         shared=apply(read,original,ops,desc,ids,patches,capture_maps,capture_tails,entry_prefixes,helpers,rows,slot,point_lookup)
+    if a.include_classifiers:
+        from usecode_classifier import apply
+        classifier=apply(read,original,ops,desc,ids,patches,capture_maps,entry_prefixes,helpers,rows,slot,ocean,shared)
     for (fid,off),map_slots in capture_maps.items():
         op,data=ops[fid][off]
         if op!=0x38 or int.from_bytes(data[:2],'little')!=ids['get_object_position'] or data[2]!=1:
@@ -140,20 +145,31 @@ def main():
             changed,result=f.rewrite(desc,patches[f.id],allocated[f.id],entry_prefixes.get(f.id,b''));results.append({'function':f'{f.id:03X}',**result});rewritten.append(changed)
         else:rewritten.append(f)
     result=b''.join(f.encode() for f in rewritten+helpers)
+    baseline={f.id:f.encode() for f in functions}
+    patch_functions=[f for f in rewritten+helpers if f.id not in baseline or f.encode()!=baseline[f.id]]
+    builtin_ids=set()
+    for name in ['game_time_si.uc','quiz_si.uc']:
+        text=(a.engine_source/'data'/name).read_text(encoding='utf-8')
+        builtin_ids.update(int(v,16) for v in re.findall(r'(?:void|var)\s+\w+\s+0x([0-9a-fA-F]+)\s*\(',text))
+    if builtin_ids & {f.id for f in patch_functions}:raise ValueError('Selected function overlaps an accepted native builtin; requires compositional migration')
+    patch_resource=b''.join(f.encode() for f in patch_functions)
     decoded=read_functions(result)
     if len(decoded)!=len(functions)+len(helpers):raise ValueError('Emitted function accounting mismatch')
     for f in decoded:instructions(f.code,desc)
     if b''.join(f.encode() for f in decoded)!=result:raise ValueError('Native-format Usecode readback mismatch')
     output.mkdir(parents=True);(output/'.incomplete').write_text('WP5 movement component; do not install or launch\n')
     (output/'usecode').write_bytes(result)
+    (output/'usecode-patch').write_bytes(patch_resource)
     report={'schema_version':1,'stage':'MOVEMENT_COMPONENT_ONLY','installable_candidate':False,
             'input_sha256':digest(raw),'output_sha256':digest(result),'original_functions':len(functions),
-            'generated_functions':len(helpers),'generated_authored_lookup_functions':len(helpers)-(1 if shared else 0),'movement_sites':len(rows),
+            'patch_sha256':digest(patch_resource),'patch_functions':len(patch_functions),
+            'native_builtin_overrides_preserved':[f'{fid:03X}' for fid in sorted(builtin_ids)],
+            'generated_functions':len(helpers),'generated_authored_lookup_functions':len(helpers)-(1 if shared else 0)-(1 if classifier else 0),'movement_sites':len(rows),
             'applied_sites':sum(r['status'].startswith('APPLIED') for r in rows),
             'preserved_dormant_sites':sum(r['status'].startswith('PRESERVED_DORMANT') for r in rows),
             'unresolved_sites':[r for r in rows if r['status'].startswith('UNRESOLVED')],
             'paired_capture_sites':len(capture_maps),'strategies':dict(Counter(r.get('strategy','UNRESOLVED') for r in rows)),
-            'native_readback':True,'function_relocation':results,'sites':rows,'shared_helper_closure':shared,
+            'native_readback':True,'function_relocation':results,'sites':rows,'shared_helper_closure':shared,'classifier':classifier,
             'remaining':([] if shared else ['Shared helper map interfaces','Packed saved return map'])+['Remaining schedule/camera/classifier/query/creation integration','Original opening and integrated candidate validation']}
     (output/'movement-component.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({k:report[k] for k in ['stage','movement_sites','applied_sites','paired_capture_sites','generated_authored_lookup_functions','native_readback']}))

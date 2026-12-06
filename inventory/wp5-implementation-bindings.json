@@ -11,6 +11,17 @@
       "approved_ocean_sha256": "14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd",
       "required_selected_cells": [[1678, 256], [1678, 285]],
       "new_owner_decision_required": false
+    },
+    {
+      "site": "759:2F1",
+      "rule": "AUTHORED_OPENING_RELATIVE_CROSSING",
+      "destination_map": 0,
+      "destination_expression": "Original Avatar XYZ capture plus176 in X; preserve original Y/Z and all guards",
+      "basis": "The accepted opening review explicitly requires this relative move to leave Map01 staging and arrive on the genuine Map00 shoreline. Its authored scene destination supersedes the generic LIVE_POSITION companion-map rule at this one site.",
+      "source_contract": "inventory/owner-directed-opening-and-ocean-review.json#opening",
+      "approved_ocean_sha256": "14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd",
+      "required_unselected_cells": [[574, 2483], [654, 2483]],
+      "new_owner_decision_required": false
     }
   ]
 }

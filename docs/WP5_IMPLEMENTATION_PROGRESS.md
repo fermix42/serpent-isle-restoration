@@ -110,3 +110,26 @@ The output still has `.incomplete`: remaining schedule replacement sites,
 classifier/query/creation integration, original opening and candidate installation/
 validation are not supplied by movement closure. Add `--include-shared-helpers` to
 the earlier component conversion command to reproduce this shared stage.
+
+## Map-qualified original geographic classifier
+
+`--include-classifiers` qualifies the32 specific original993 returns using the
+approved ownership stencil. Original predicate order, strict bounds, return codes
+and northern/southern fallback results remain intact. A foreign allocation falls
+through to the next original clause. Four direct993 callers carry their paired
+map;90 callers of the unchanged994 interface remain unchanged.
+
+An ordinary native extended Usecode function implements the immutable geographic
+policy with a bounded decision tree. Independent native bytecode readback checks
+all9,437,184 cells against the approved stencil, including3,000,606 selected cells.
+Sixteen structural checks and20 focused native classifier checks PASS. The latter
+are reused because993,994 and the policy function remain byte-identical between
+the tested and final reconciled component outputs. See
+`validation/wp5-classifier-component-execution.json`.
+
+The converter also emits a sparse `usecode-patch` containing only changed/new
+functions. The final patch must use that file as `usecode`, preserving accepted
+DWD native built-ins950/98C. The complete local resource is readback evidence only.
+The explicit759:2F1 opening transfer binds Map00 under the already approved shore
+contract; original computedXYZ and guards remain unchanged. Natural opening
+integration is underway; this component remains incomplete and uninstalled.
