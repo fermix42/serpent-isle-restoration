@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "tested_commit": "2aeff3da5bc19baf5f4d37a8a4cf22a7499e1451",
-  "tested_tree": "cbaeb21fdc5ac24733c720b93938839298a5f8b4",
-  "tested_at_utc": "2026-12-06T07:11:19.893189+00:00",
+  "tested_commit": "6c897a71ea179f32dbfc7c51d39475bd8cb70a05",
+  "tested_tree": "350a3abcaff61fe16b20c7c82eb30bb750135349",
+  "tested_at_utc": "2026-12-06T14:20:22.667619+00:00",
   "scope": "Executed structural/provenance and private-selector design validation only; no converted resources, native candidate runtime or owner acceptance",
   "worktree_clean_before_and_after": true,
   "pass": true,
-  "checks_total": 217,
-  "checks_passed": 217,
-  "partition_semantic_sha256": "beebb01d41c861e047beae4bf1ea05b2fc0cfa3ce40debb6f92a417d4497d02c",
+  "checks_total": 221,
+  "checks_passed": 221,
+  "partition_semantic_sha256": "ef48309cc59c7ca0c264957755a40132dbdc7bb3a9ac09b5fc043d2daafe3c9b",
   "private_input_fingerprints": {
     "inventory-v2.json": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
     "m1-world-records-barge-aware.json": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
@@ -20,7 +20,7 @@
       "validator": "tools/validate_project.py",
       "returncode": 0,
       "pass": true,
-      "stdout_sha256": "f24941af60b23f174705fa8da6ec6aa6ae84e669912ddbf329e1497fb6f60426",
+      "stdout_sha256": "3c539049d98a4e30cce4afbcfb791711bd64e801e051644291dba95e53a0a138",
       "checks": [
         {
           "check": "regions count",
@@ -636,7 +636,7 @@
       "validator": "tools/validate_owner_partition_design.py",
       "returncode": 0,
       "pass": true,
-      "stdout_sha256": "8a26264f57f941e622faee86d9136093ff18c22ae61f4c5a3fe3746ecdb2d105",
+      "stdout_sha256": "c7b6c43d74c5402e02c0b1c474f28cb74a9610529a124d34455924a3c0182d03",
       "checks": [
         {
           "check": "all292817 canonical world roots exactly once",
@@ -727,7 +727,7 @@
           "pass": true
         },
         {
-          "check": "all917 selected authored points preserved",
+          "check": "selected authored points preserved with explicit owner corner terrain exclusions",
           "pass": true
         },
         {
@@ -735,11 +735,27 @@
           "pass": true
         },
         {
+          "check": "upper-left complete allocation migrates",
+          "pass": true
+        },
+        {
+          "check": "correction selectors reproduce original instance data",
+          "pass": true
+        },
+        {
+          "check": "whole upper-left original nonwater context preserved",
+          "pass": true
+        },
+        {
+          "check": "corner cleanup never copied to Map1",
+          "pass": true
+        },
+        {
           "check": "both complete opening stages migrate",
           "pass": true
         },
         {
-          "check": "amber ocean structure retained",
+          "check": "amber ocean structure migrates by owner direction",
           "pass": true
         },
         {
@@ -775,7 +791,7 @@
           "pass": true
         },
         {
-          "check": "intermap count88 recalculated",
+          "check": "intermap count recalculated",
           "pass": true
         },
         {
@@ -887,7 +903,7 @@
           "pass": true
         },
         {
-          "check": "all9 local copyrighted PNGs match dimensions and fingerprints",
+          "check": "all12 local copyrighted PNGs match dimensions and fingerprints",
           "pass": true
         },
         {
