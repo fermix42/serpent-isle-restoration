@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "approval": "PENDING",
+  "scope": "Preserve original flat cells at authored Map1 void anchors; not safe landing certification, new walkable rooms or roof/volume closure",
+  "map": 1,
+  "points": [
+    {"id": "T-016", "kind": "transition_destination", "xy": [1514, 2088], "expected_original_word_hex": "1430"},
+    {"id": "T-196", "kind": "transition_destination", "xy": [1654, 2087], "expected_original_word_hex": "1430"},
+    {"id": "536", "kind": "original_schedule", "xy": [897, 1371], "expected_original_word_hex": "1430"}
+  ],
+  "rule": "Copy the complete original cell word, including reflection bits, without repairing original questionable destinations or activating unused actors. Source-flat equality with candidate fill does not waive preservation provenance or roof/collision validation."
+}

@@ -851,3 +851,24 @@ WP5 engine/usecode prerequisites, structural readback, isolated integration and
 later WP6 campaign acceptance. Engineering closure remains not achieved; owner
 review is not ready. Existing134 checks are not substituted for geometry/interface
 completeness or candidate tests. No implementation or additional runtime run.
+
+## Four landing proposals, linked context and exact analysis masks
+
+All four changing-flat destinations retain whole originalMap0 contexts. T-192's
+177-root structure and T-218's49-root clearing join Fawn retention. T-147/T-192
+become0→1/1→0, T-218 stays native7Map0. Totals83intermap/223native7Map1/6native7Map0;
+canonical owners135505/157312. Actor/schedule and movement point totals unchanged.
+Three original void flats are preserved explicitly without repair/safety claims.
+
+Local-only masks9437184bytes each preserve1741758Map1/9406720Map0 cells. Zero
+omissions among1126/1160 respective points and zero conflicts among162205Map0
+canonical/context footprint checks. Public reports retain hashes/recipes, not bytes.
+Proposed linked contexts select26734 roots:26700 canonicalMap1→Map0 and34 canonical
+Map0→Map1 representations, including six retained memorial upper structure roots.
+Original entry-column checks find cache ceiling5 and memorial roof11; not full
+actor clearance. State/identity/query/mutation and view/seam contracts are explicit;
+SI camera cached activation remains a no-op, view-only loading avoids travel purges.
+
+Consolidated decision content now uses exact choices/current counts. Final handoff
+awaits remaining R04 affected-domain closure. A clean-revision receipt writer
+records the actual executed source tree; no conversion or M1 acceptance claimed.

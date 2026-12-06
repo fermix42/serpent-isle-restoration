@@ -103,3 +103,11 @@ transport under O1. Final generation must have one authoritative seam mechanism,
 not independently active eggs plus actor transfers that can double-trigger.
 Geometry, consolidated owner review, engine implementation and candidate tests
 remain pending; existing original stairs stay outside this mechanism.
+
+[Common context/view interfaces](SPATIAL_CONTEXT_INTERFACES.md) now specify receiving-
+map references, view preparation/composition/picking and atomic seam operations.
+SI activate_cached remains a no-op; view-only map changes must not invoke travel
+script/weather purges. All six retained memorial upper roots supply linkedMap1
+context to preserve lower-passage overhead collision. Low-layer anchors do not
+clip actor bodies; full footprints, flying/raised poses and mutable-overhead cases
+remain mandatory candidate checks.

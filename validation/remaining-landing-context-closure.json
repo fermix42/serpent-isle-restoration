@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Original raw-TFA footprint/whole-root closure; not native collision or conversion PASS",
   "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-  "policy_semantic_sha256": "2a64143919ea13a3647d20dcd5e94ecfde2031c629da53fddaf9f158d6a5239e",
+  "policy_semantic_sha256": "9ab5a10dc72cc8cf7056fb8db434f0e0f05111d07bbab47c2747ae95312605a5",
   "scenes": [
     {
       "id": "T192_RAISED_STRUCTURE_CONTEXT",

@@ -418,16 +418,21 @@
       ],
       "destination_hex_xy": "188,872",
       "destination_z": 0,
-      "proposed_source_map": 1,
+      "proposed_source_map": 0,
       "proposed_destination_map": 1,
-      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
       "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
       "flags": [
         "LOWER_STOREY_SCOPE_AND_LIFT_CUT_REVIEW; raised physical floor above source requires explicit layer policy"
       ],
       "approval": "PENDING",
-      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
-      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+      "boundary_status": "EXACT_WHOLE_CONTEXT_RETENTION_PROPOSED",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim.",
+      "prior_map_proposal": [
+        1,
+        1
+      ],
+      "retention_reference": "inventory/remaining-landing-context-proposals.json"
     },
     {
       "id": "T-166",
@@ -622,7 +627,7 @@
     {
       "id": "T-192",
       "source_name": "Detached room pod",
-      "destination_name": "Lower-storey room under raised floor",
+      "destination_name": "Raised structure retained at original exterior site",
       "source_xyz": [
         394,
         2162,
@@ -631,15 +636,20 @@
       "destination_hex_xy": "685,6D2",
       "destination_z": 0,
       "proposed_source_map": 1,
-      "proposed_destination_map": 1,
-      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
       "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
       "flags": [
         "LOWER_STOREY_SCOPE_AND_LIFT_CUT_REVIEW; raised physical floor above source requires explicit layer policy"
       ],
       "approval": "PENDING",
-      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
-      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+      "boundary_status": "EXACT_WHOLE_CONTEXT_RETENTION_PROPOSED",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim.",
+      "prior_map_proposal": [
+        1,
+        1
+      ],
+      "retention_reference": "inventory/remaining-landing-context-proposals.json"
     },
     {
       "id": "T-196",
@@ -728,7 +738,7 @@
     {
       "id": "T-218",
       "source_name": "Monitor surface building",
-      "destination_name": "Cavern garden/platform room",
+      "destination_name": "Statue/platform clearing retained on original map",
       "source_xyz": [
         878,
         2648,
@@ -737,13 +747,18 @@
       "destination_hex_xy": "687,8B1",
       "destination_z": 0,
       "proposed_source_map": 0,
-      "proposed_destination_map": 1,
-      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "proposed_destination_map": 0,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP0",
       "native_runtime_status": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
       "flags": [],
       "approval": "PENDING",
-      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
-      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+      "boundary_status": "EXACT_WHOLE_CONTEXT_RETENTION_PROPOSED",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim.",
+      "prior_map_proposal": [
+        0,
+        1
+      ],
+      "retention_reference": "inventory/remaining-landing-context-proposals.json"
     }
   ],
   "eligibility_policy": "Aboveground structures at their actual sites stay Map0; detached upper-floor/tower proposals require footprint-conflict evidence. Numerical proposals are not conversion instructions."

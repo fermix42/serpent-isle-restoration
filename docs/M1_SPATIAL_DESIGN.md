@@ -541,3 +541,20 @@ T-196/T-218 and unused536 outside; only T-192/T-218 have changing base flats.
 Fill remains unauthorized. Actor/schedule and movement destination map totals
 are unchanged. The [bounded town script review](FAWN_TOWN_SCRIPT_REVIEW.md)
 preserves original guards and owner-map requirements for6B1/6B2/6B8/734.
+
+## Current landing/context proposal
+
+All four changing-flat destinations T-136/T-137/T-192/T-218 retain complete
+originalMap0 contexts. T-147/T-192 become reciprocal intermap proposals and
+T-218 stays native7Map0. Totals83intermap/223native7Map1/6native7Map0; canonical
+owners135505Map0/157312Map1. Original XYZ/activation fields/runtime statuses remain.
+
+[Exact analysis masks](EXACT_PRESERVATION_MASKS.md) preserve1741758Map1 cells and
+9406720Map0 cells, covering1126/1160 reviewed points with no omissions. Map0 passes
+162205 canonical/context footprint checks. No fill or geometry acceptance follows.
+The [linked-context rule](../inventory/shared-context-state-contract.json) selects
+26734 canonical roots, including six memorial upper pieces needed for the lower
+passage's overhead context. Proposed representations share canonical identity/state;
+they are not extra original roots. [Context/view/seam interfaces](SPATIAL_CONTEXT_INTERFACES.md)
+specify the substantive conditional engine scope. Final owner handoff still needs
+the R04 affected-domain audit; candidate behavior remains NOT TESTED.

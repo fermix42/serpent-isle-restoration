@@ -5,7 +5,7 @@
   "query_site": "6B6:159",
   "query_radius": 30,
   "fixture_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-  "transition_policy_semantic_sha256": "05a52bd8e9c57add0679863eebe11ea1971e654cce05bb15514bd7b3ac967bb6",
+  "transition_policy_semantic_sha256": "5a90a4f48c3b8f7d50143f565aba8f98f4e21e43cabfae7e23317ba45032e839",
   "initial_type5_callers": [
     {
       "caller_root_id": "u7ireg5a:00006F",
@@ -15,8 +15,8 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 203,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 133,
       "within_query_radius30": false
     },
     {
@@ -27,8 +27,8 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 203,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 133,
       "within_query_radius30": false
     },
     {
@@ -39,8 +39,8 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 206,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 136,
       "within_query_radius30": false
     },
     {
@@ -51,8 +51,8 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 200,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 130,
       "within_query_radius30": false
     },
     {
@@ -63,8 +63,8 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 207,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 137,
       "within_query_radius30": false
     },
     {
@@ -75,8 +75,8 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 202,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 132,
       "within_query_radius30": false
     },
     {
@@ -87,8 +87,8 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 222,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 152,
       "within_query_radius30": false
     },
     {
@@ -99,8 +99,8 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 214,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 144,
       "within_query_radius30": false
     },
     {
@@ -111,8 +111,8 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 222,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 152,
       "within_query_radius30": false
     },
     {
@@ -123,12 +123,12 @@
         0
       ],
       "initial_quality": 1,
-      "nearest_converted_source": "T-146",
-      "wrapped_xy_chebyshev_distance": 214,
+      "nearest_converted_source": "T-147",
+      "wrapped_xy_chebyshev_distance": 144,
       "within_query_radius30": false
     }
   ],
-  "converted_source_count": 82,
+  "converted_source_count": 83,
   "minimum_wrapped_xy_distance": 200,
   "finding": "No proposed converted source lies within radius30 of any of the ten original type5 callers, even before map or lift filtering. All initial caller qualities are1.",
   "limits": [

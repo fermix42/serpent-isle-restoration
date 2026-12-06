@@ -72,8 +72,12 @@
         "u7ireg66:000295",
         "u7ireg66:0005BD"
       ],
-      "treatment": "MAP1_WITH_OWNING_SCENE",
-      "basis": "Two nonsolid door-frame decorations associated with the same cavern/garden allocation; no independent upper floor/roof body at these anchors. Preserve single roots; this is not a generic rule for elevated doors."
+      "treatment": "MAP1_WITH_OWNING_SCENE_EXCEPT_EXACT_ACTUAL_SITE_RETENTION",
+      "basis": "Two nonsolid door-frame decorations associated with the same cavern/garden allocation; no independent upper floor/roof body at these anchors. Preserve single roots; this is not a generic rule for elevated doors. Exact T218 whole-context Map0 retention supersedes the earlier inferred cave assignment for000295; other frame remains subject to its own scene policy.",
+      "prior_treatment": "MAP1_WITH_OWNING_SCENE",
+      "retention_override_roots": [
+        "u7ireg66:000295"
+      ]
     },
     {
       "id": "CAVE_EDGE_LIGHT",

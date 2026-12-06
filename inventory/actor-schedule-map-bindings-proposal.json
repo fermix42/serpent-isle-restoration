@@ -9,7 +9,7 @@
     "Point bindings are proposed evidence, not final actor-footprint or 3D structural closure"
   ],
   "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
-  "transition_matrix_semantic_sha256": "05a52bd8e9c57add0679863eebe11ea1971e654cce05bb15514bd7b3ac967bb6",
+  "transition_matrix_semantic_sha256": "5a90a4f48c3b8f7d50143f565aba8f98f4e21e43cabfae7e23317ba45032e839",
   "counts": {
     "actors": 356,
     "active_actors": 267,

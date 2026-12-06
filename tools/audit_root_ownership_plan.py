@@ -16,7 +16,7 @@ def digest(value):
     return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':')).encode()).hexdigest()
 
 
-def audit_preserved_mask(args,read,records,owners,scenes,transitions):
+def audit_preserved_mask(args,read,records,owners,scenes,transitions,context_rows):
     mask = bytearray(args.floor_mask.read_bytes())
     cross = read('inventory/native-coverage-crosswalk-proposal.json')
     if len(mask)!=3072*3072 or set(mask)-{0,1} or hashlib.sha256(mask).hexdigest()!=cross['ownership_mask_sha256']:
@@ -39,6 +39,15 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions):
             for dx in range(w):
                 mask[((y-dy)%3072)*3072+(x-dx)%3072] = 1
     stages['with_map1_root_footprints'] = sum(mask)
+    source_roots = {r['id']:r for r in records if r['parent_id'] is None}
+    for context in context_rows:
+        if context['projection_map']!=1:
+            continue
+        r = source_roots[context['canonical_id']]
+        x,y,z = r['world_xyz'];w,h = r['dimensions_xy']
+        for dy in range(h):
+            for dx in range(w):mask[((y-dy)%3072)*3072+(x-dx)%3072] = 1
+    stages['with_map1_linked_context_footprints'] = sum(mask)
     for scene in scenes['scenes']:
         x0,y0,x1,y1 = scene['anchor_xy_inclusive']
         for y in range(y0,y1+1):
@@ -56,14 +65,36 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions):
             leg = cut[direction]
             for y in range(leg['y_inclusive'][0],leg['y_inclusive'][1]+1):mask[y*3072+leg['source_x']] = 1
     stages['with_proposed_collar_planes'] = sum(mask)
+    required_flats = read('inventory/mandatory-terrain-preservation-points.json')
+    if required_flats['map']!=1:
+        raise ValueError('Mandatory terrain point map mismatch')
+    for row in required_flats['points']:
+        x,y = row['xy'];mask[y*3072+x] = 1
+    stages['with_authored_void_flat_preservation'] = sum(mask)
+    map0_mask = bytearray(b'\1'*(3072*3072))
+    for scene in scenes['scenes']:
+        x0,y0,x1,y1 = scene['anchor_xy_inclusive']
+        for y in range(y0,y1+1):map0_mask[y*3072+x0:y*3072+x1+1] = b'\0'*(x1-x0+1)
+    map0_context_ids = {r['canonical_id'] for r in context_rows if r['projection_map']==0}
+    map0_footprint_checks = 0;map0_footprint_conflicts = []
+    for r in source_roots.values():
+        if owners[r['id']]!=0 and r['id'] not in map0_context_ids:
+            continue
+        map0_footprint_checks += 1
+        x,y,z = r['world_xyz'];w,h = r['dimensions_xy']
+        if any(not map0_mask[((y-dy)%3072)*3072+(x-dx)%3072] for dy in range(h) for dx in range(w)):
+            map0_footprint_conflicts.append(r['id'])
     for area in exclusions:
         x0,y0,z0,x1,y1,z1 = area['retention_volume_xyz_inclusive']
         if any(mask[y*3072+x] for y in range(y0,y1+1) for x in range(x0,x1+1)):
             raise ValueError('Map1 footprint/scene/collar conflicts with full-column Map0 retention')
     points = []
+    map0_points = []
     def add(kind,label,xyz,mapnum):
         if mapnum==1:
             points.append({'kind':kind,'id':label,'xyz':xyz,'preserved':bool(mask[xyz[1]*3072+xyz[0]])})
+        elif mapnum==0:
+            map0_points.append({'kind':kind,'id':label,'xyz':xyz,'preserved':bool(map0_mask[xyz[1]*3072+xyz[0]])})
     for row in transitions['transitions']:
         add('transition_source',row['id'],row['source_xyz'],row['source_binding']['map'])
         if row['destination_xyz'] is not None:add('transition_destination',row['id'],row['destination_xyz'],row['destination_binding']['map'])
@@ -87,6 +118,12 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions):
     mapdata = (args.static/'u7map').read_bytes();chunks = (args.static/'u7chunks').read_bytes()
     if hashlib.sha256(mapdata).hexdigest()!=fill['source_map_sha256'] or hashlib.sha256(chunks).hexdigest()!=fill['source_chunks_sha256']:
         raise ValueError('Candidate fill source terrain mismatch')
+    for row in required_flats['points']:
+        x,y = row['xy'];sc = y//256*12+x//256;chunk = y%256//16*16+x%256//16
+        template = struct.unpack_from('<H',mapdata,(sc*256+chunk)*2)[0]
+        wordval = struct.unpack_from('<H',chunks,template*512+(y%16*16+x%16)*2)[0]
+        if wordval!=int(row['expected_original_word_hex'],16):
+            raise ValueError('Mandatory authored void flat source mismatch')
     outside = [r for r in points if not r['preserved']]
     for row in outside:
         x,y,z = row['xyz'];sc = y//256*12+x//256;chunk = y%256//16*16+x%256//16
@@ -97,12 +134,39 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions):
         row['original_cell_word_hex'] = f'{wordval:04x}'
         row['base_flat_matches_proposed_fill'] = wordval==int(fill['terrain_cell_word_hex'],16)
         row['scope'] = 'BASE_FLAT_ONLY; ROOF_VOLUME_IDENTITY_AND_SAFETY_NOT_CERTIFIED'
+    if args.preserved_mask_output:
+        target = args.preserved_mask_output.resolve()
+        repo = Path(__file__).resolve().parents[1]
+        if repo==target or repo in target.parents:
+            raise ValueError('Raw analysis mask must stay outside public research repository')
+        if target.exists():
+            if target.read_bytes()!=mask:
+                raise ValueError('Refuse to overwrite a different retained analysis mask')
+        else:
+            target.write_bytes(mask)
+    if args.map0_preserved_mask_output:
+        target = args.map0_preserved_mask_output.resolve()
+        repo = Path(__file__).resolve().parents[1]
+        if repo==target or repo in target.parents:
+            raise ValueError('Raw Map0 analysis mask must remain local')
+        if target.exists():
+            if target.read_bytes()!=map0_mask:
+                raise ValueError('Refuse to overwrite a different Map0 analysis mask')
+        else:
+            target.write_bytes(map0_mask)
     return {'scope':'Proposed2D preserved-terrain union only; not collision, complete volumes or a fill authorization',
             'fill_authorized':False,'inventory_sha256':hashlib.sha256(args.inventory.read_bytes()).hexdigest(),
             'binding_policy_semantic_sha256':{name:digest(read('inventory/'+name)) for name in ('literal-movement-bindings-proposal.json','computed-authored-bindings-proposal.json','npc-placement-bindings-proposal.json','actor-schedule-map-bindings-proposal.json')},
             'floor_mask_sha256':cross['ownership_mask_sha256'],'mask_sha256':hashlib.sha256(mask).hexdigest(),
             'stages':stages,'cut_policy_semantic_sha256':digest(cuts),'point_counts':dict(Counter(r['kind'] for r in points)),
             'candidate_fill_policy_semantic_sha256':digest(fill),
+            'mandatory_terrain_points_policy_semantic_sha256':digest(required_flats),
+            'linked_context_policy_semantic_sha256':digest(read('inventory/shared-context-state-contract.json')),
+            'map0_terrain_proposal':{'scope':'Retain original terrain outside the five exact detached-scene allocations before WP7; not full ocean restoration or native movement proof',
+                                     'preserved_cells':sum(map0_mask),'mask_sha256':hashlib.sha256(map0_mask).hexdigest(),
+                                     'reviewed_points':len(map0_points),'outside_preserved_mask':[r for r in map0_points if not r['preserved']],
+                                     'root_and_context_footprint_checks':map0_footprint_checks,'footprint_conflicts':map0_footprint_conflicts,
+                                     'fill_authorized':False},
             'outside_mask_base_flat_counts':dict(Counter('UNCHANGED_BASE_FLAT' if r['base_flat_matches_proposed_fill'] else 'BASE_FLAT_WOULD_CHANGE' for r in outside)),
             'outside_preserved_mask':outside}
 
@@ -114,6 +178,10 @@ def main():
     p.add_argument('--upper',type=Path,required=True)
     p.add_argument('--static',type=Path,required=True)
     p.add_argument('--floor-mask',type=Path)
+    p.add_argument('--preserved-mask-output',type=Path,
+                   help='Optional local-only analysis mask; never game resource output')
+    p.add_argument('--map0-preserved-mask-output',type=Path,
+                   help='Optional local-only conservative Map0 terrain mask; never game resources')
     p.add_argument('--inventory',type=Path)
     p.add_argument('--output',type=Path,required=True)
     a = p.parse_args()
@@ -160,9 +228,15 @@ def main():
         if len(selected)>1:
             raise ValueError('Overlapping scene selectors')
         flags = []
-        if rid in groups:
+        if retained:
+            owner = retained[0]['proposed_map'];tag = 'EXACT_ACTUAL_SITE_RETENTION_VOLUME'
+            if selected and owner!=selected[0]['proposed_map']:
+                conflicts.append(rid)
+        elif rid in groups:
             group = groups[rid];tag = 'EXACT_'+group['id']
             owner = 0 if group['treatment'].startswith('RETAIN_MAP0') else 1
+            if group['id']=='ACTUAL_SITE_MEMORIAL_SUPERSTRUCTURE':
+                flags.append('SHARED_SUPERSTRUCTURE_CONTEXT_PENDING')
             if 'gate' in group:
                 flags.append('CONTEXT_COPY_POLICY_PENDING')
             if selected and owner!=selected[0]['proposed_map']:
@@ -229,6 +303,11 @@ def main():
         counts[tag] += 1
         plan.append({'root_id':rid,'map':owner,'rule':tag,'gates':sorted(flags)})
     owners = {r['root_id']:r['map'] for r in plan}
+    context_policy = read('inventory/shared-context-state-contract.json')
+    context_gates = {'ROOF_CONTEXT_POLICY_PENDING','SHARED_SNOW_ROOF_CONTEXT_PENDING','CONTEXT_COPY_POLICY_PENDING','SHARED_SUPERSTRUCTURE_CONTEXT_PENDING'}
+    context_rows = [{'canonical_id':r['root_id'],'canonical_map':r['map'],'projection_map':1-r['map'],
+                     'source_gates':sorted(set(r['gates'])&context_gates)}
+                    for r in plan if set(r['gates'])&context_gates]
     if counts['EXACT_SHARED_SNOW_ROOF_ORIGINAL']!=len(shared_ids) or len(shared_ids)!=len(shared['root_ids']):
         raise ValueError('Missing/duplicate shared roof identities')
     if counts['EXACT_SHARED_SNOW_TERRAIN_ORIGINAL']!=len(shared_terrain) or len(shared_terrain)!=len(shared['terrain_context_roots']):
@@ -258,8 +337,15 @@ def main():
               'exact_scene_root_counts':dict(scene_counts),'scene_exception_conflicts':conflicts,
               'unresolved_root_ids':[r['root_id'] for r in plan if r['map'] is None],
               'plan_semantic_sha256':digest(plan)}
+    result['linked_context_proposal'] = {
+        'scope':'Exact proposed context selection; no projection objects generated or runtime behavior certified',
+        'policy_semantic_sha256':digest(context_policy),'selection_semantic_sha256':digest(context_rows),
+        'canonical_roots':len(context_rows),'projection_count':len(context_rows),
+        'canonical_map_counts':dict(Counter(str(r['canonical_map']) for r in context_rows)),
+        'projection_map_counts':dict(Counter(str(r['projection_map']) for r in context_rows)),
+        'identity_rule':'One canonical original root; opposite-map representations share state and canonical identity under proposed engine contract'}
     if a.floor_mask:
-        result['preserved_cell_mask_audit'] = audit_preserved_mask(a,read,records,owners,scenes,transition_policy)
+        result['preserved_cell_mask_audit'] = audit_preserved_mask(a,read,records,owners,scenes,transition_policy,context_rows)
     a.output.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(result))
 

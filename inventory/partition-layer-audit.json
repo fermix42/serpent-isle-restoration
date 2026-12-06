@@ -1,7 +1,7 @@
 {
   "scope": "Global proposed XY/root/lift audit, not complete3D volumes or native traversal certification",
   "ownership_semantic_sha256": "40d7a1217973dfd9b5d0fb8f29edd91b9b9697aad89504ca18d3dc32b68ce3ef",
-  "root_rules_semantic_sha256": "d14269bdb560a0e07fc618c90021580a9381b17b5b8c0cf82b2d3319d83917ef",
+  "root_rules_semantic_sha256": "6020145fcd9d0e546459318233c17093575fc4a869edc5f58423f0f2711b434a",
   "input_sha256": {
     "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
     "inventory": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",

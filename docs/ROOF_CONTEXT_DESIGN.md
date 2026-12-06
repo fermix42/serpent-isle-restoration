@@ -51,3 +51,23 @@ behavior. Candidate validation must compare metadata and light sets on both maps
 actual movement/lift obstruction, visual occlusion, query identity and any affected
 mutation across save/load and cache lifecycle. Current static owner counts do not
 discharge this gate. A final choice belongs to the one consolidated owner package.
+
+## Concrete proposed state rule
+
+The [linked-context contract](../inventory/shared-context-state-contract.json)
+now defines one canonical original root with map-specific representations, not
+independent mutable copies. The exact rule selects26734 roots:26700 canonical
+Map1 roots project original context toMap0, and34 canonicalMap0 roots supply
+Map1 context. This preserves original surface context before later ocean work;
+exact detached scenes take precedence and are not silently recreated onMap0.
+The root report records selection/policy hashes. Canonical owner counts do not
+include projections as additional original roots.
+
+All properties are preserved, including collision, visuals, native metadata and
+query/mutation identity. Shared mutations invalidate both contexts, scripts and
+animation tick once, and native persistence behavior remains the reference.
+Proposed sirctx.map/sirctx.dat bind canonical IDs and native record locators without
+quality-byte repurposing, duplicate NPC numbers or duplicate archive roots.
+The [common interface design](SPATIAL_CONTEXT_INTERFACES.md) identifies reference,
+view, query, render and path integration. This is a substantive conditional engine
+facility; owner scope approval and candidate validation remain mandatory.

@@ -300,7 +300,7 @@
         "inventory/remaining-landing-context-proposals.json",
         "inventory/shared-snow-roof-boundary-proposal.json"
       ],
-      "remaining": "Finish whole volume/terrain/roof/aperture selectors and outstanding landing/context choices",
+      "remaining": "Consolidated review of complete proposed selectors and conditional northern fragments; native geometry/property acceptance remains later candidate validation",
       "validation_ids": [
         "V04",
         "V10"
@@ -373,14 +373,16 @@
     {
       "id": "R07",
       "deliverable": "Necessary engine enhancements",
-      "current_evidence_status": "PARTIAL_INTERFACE_SPECIFICATION",
+      "current_evidence_status": "PROPOSED_INTERFACES_SPECIFIED; OWNER_SCOPE_AND_CANDIDATE_VALIDATION_PENDING",
       "evidence": [
         "inventory/map-aware-query-interface-proposal.json",
         "inventory/remote-chunk-roof-context-contract.json",
         "docs/CONTINUOUS_CUT_TRANSPORT_DESIGN.md",
-        "inventory/camera-dispositions-proposal.json"
+        "inventory/camera-dispositions-proposal.json",
+        "docs/SPATIAL_CONTEXT_INTERFACES.md",
+        "inventory/shared-context-state-contract.json"
       ],
-      "remaining": "Finish exact view/seam/context interfaces; keep demonstrated engine gaps narrowly scoped and implementation deferred",
+      "remaining": "Consolidated owner review of substantive seam/context engine scope; validate concrete implementation inWP5, preserving source-supported semantics",
       "validation_ids": [
         "V10",
         "V11",

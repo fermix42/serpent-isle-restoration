@@ -1,39 +1,92 @@
 {
   "schema_version": 1,
   "approval": "PENDING",
-  "status": "BOUNDED_CONTEXT_EVIDENCE; NOT_CONSUMED_BY_OWNERSHIP_RESOLVER",
+  "status": "WHOLE_CONTEXT_MAP0_RETENTION_PROPOSED_AND_INTEGRATED; OWNER_REVIEW_PENDING",
   "scope": "Exact review selectors for the two remaining terrain-changing landings; these do not establish migration eligibility or complete region boundaries",
   "scenes": [
     {
       "id": "T192_RAISED_STRUCTURE_CONTEXT",
-      "anchor_xy_inclusive": [1648, 1728, 1695, 1775],
-      "current_endpoint_map_proposal": 1,
-      "landing_xyz": [1669, 1746, 0],
-      "terrain_chunks_xy_inclusive": [103, 108, 105, 110],
+      "anchor_xy_inclusive": [
+        1648,
+        1728,
+        1695,
+        1775
+      ],
+      "landing_xyz": [
+        1669,
+        1746,
+        0
+      ],
+      "terrain_chunks_xy_inclusive": [
+        103,
+        108,
+        105,
+        110
+      ],
       "basis": "Native roofed section4E shows a raised structure in exterior land context. Original records include16 floor roots at lift5, ground equipment, stairs and reciprocal T-147. Being below floor5 is insufficient to establish migration eligibility.",
-      "recommendation": "Keep the whole structure together provisionally; do not split at lift5. Determine actual-site versus detached storage eligibility before choosing Map0 retention or Map1 relocation. Current endpointMap1 remains unaccepted.",
-      "known_links": ["T-192 destination", "T-147 source"],
+      "recommendation": "Retain original whole context onMap0 under the actual-site/no-positive-migration-evidence policy. No Map1 island or new perimeter cut. Original arrival safety remains unverified.",
+      "known_links": [
+        "T-192 destination",
+        "T-147 source"
+      ],
       "acceptance_gates": [
         "Actual-site retention versus independently substantiated detached-storage/separation requirement",
         "Coherent whole-root/lift/terrain choice including T-147/T-192 and source pod",
         "Native arrival and collision at authored lift0 remain unverified; no safe landing or automatic repair inferred"
-      ]
+      ],
+      "proposed_map": 0,
+      "lift_policy": "All original stored lifts0..255; whole roots/descendants; no floor5 split",
+      "prior_endpoint_map_proposal": 1
     },
     {
       "id": "T218_STATUE_PLATFORM_CLEARING_CONTEXT",
-      "anchor_xy_inclusive": [1664, 2208, 1695, 2239],
-      "current_endpoint_map_proposal": 1,
-      "landing_xyz": [1671, 2225, 0],
-      "terrain_chunks_xy_inclusive": [104, 138, 105, 139],
+      "anchor_xy_inclusive": [
+        1664,
+        2208,
+        1695,
+        2239
+      ],
+      "landing_xyz": [
+        1671,
+        2225,
+        0
+      ],
+      "terrain_chunks_xy_inclusive": [
+        104,
+        138,
+        105,
+        139
+      ],
       "basis": "Native roofed section66 shows an open statue/platform clearing among palms and mountain context. The landing lies south of the platform footprint, so preserving only that object cannot preserve its arrival terrain. The earlier cavern-garden name is descriptive, not proven canonical geography.",
-      "recommendation": "Preserve original landing terrain with its complete local platform/statue context if the containing allocation is approvedMap1. This bounded selector is not the whole palm/mountain allocation and must not introduce a new perimeter cut through it.",
-      "known_links": ["T-218 destination"],
+      "recommendation": "Retain original whole context onMap0 under the actual-site/no-positive-migration-evidence policy. No Map1 island or new perimeter cut. Original arrival safety remains unverified.",
+      "known_links": [
+        "T-218 destination"
+      ],
       "acceptance_gates": [
         "Containing allocation ownership and continuity beyond this local selector",
         "Preserve all original terrain cells in the context, not just root footprints or the destination point",
         "Native authored arrival remains unverified; do not infer safety from an empty rectangular footprint intersection",
         "No implicit ocean restoration, new boundary portals or movement repair"
-      ]
+      ],
+      "proposed_map": 0,
+      "lift_policy": "All original stored lifts0..255; whole roots/descendants; no floor5 split",
+      "prior_endpoint_map_proposal": 1,
+      "bounded_neighbor_evidence": {
+        "baseline_revision": "e68ad199d91f0f4f205ff38a812d98c71ad9a5d3",
+        "outer_ring": [
+          1663,
+          2207,
+          1696,
+          2240
+        ],
+        "sample_lift": 0,
+        "points": 132,
+        "proposed_map_counts": {
+          "0": 115,
+          "1": 17
+        },
+        "method": "Common point resolver before new local retention selector; map proposals, not native collision. No circular test against the new selector."
+      }
     }
   ]
 }

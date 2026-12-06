@@ -210,6 +210,54 @@
           "endpoint": "source"
         }
       ]
+    },
+    {
+      "id": "T192_RAISED_STRUCTURE_CONTEXT",
+      "name": "T192 Raised Structure Context",
+      "proposed_map": 0,
+      "basis": "Native roofed section4E shows a raised structure in exterior land context. Original records include16 floor roots at lift5, ground equipment, stairs and reciprocal T-147. Being below floor5 is insufficient to establish migration eligibility. No positive migration requirement established; retain original whole context.",
+      "retention_volume_xyz_inclusive": [
+        1648,
+        1728,
+        0,
+        1695,
+        1775,
+        255
+      ],
+      "selector_source": "inventory/remaining-landing-context-proposals.json",
+      "map1_floor_mask_exclusion": true,
+      "bindings": [
+        {
+          "transition": "T-147",
+          "endpoint": "source"
+        },
+        {
+          "transition": "T-192",
+          "endpoint": "destination"
+        }
+      ]
+    },
+    {
+      "id": "T218_STATUE_PLATFORM_CLEARING_CONTEXT",
+      "name": "T218 Statue Platform Clearing Context",
+      "proposed_map": 0,
+      "basis": "Native roofed section66 shows an open statue/platform clearing among palms and mountain context. The landing lies south of the platform footprint, so preserving only that object cannot preserve its arrival terrain. The earlier cavern-garden name is descriptive, not proven canonical geography. No positive migration requirement established; retain original whole context.",
+      "retention_volume_xyz_inclusive": [
+        1664,
+        2208,
+        0,
+        1695,
+        2239,
+        255
+      ],
+      "selector_source": "inventory/remaining-landing-context-proposals.json",
+      "map1_floor_mask_exclusion": true,
+      "bindings": [
+        {
+          "transition": "T-218",
+          "endpoint": "destination"
+        }
+      ]
     }
   ]
 }

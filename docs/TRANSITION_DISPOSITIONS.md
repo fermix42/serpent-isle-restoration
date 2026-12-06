@@ -8,9 +8,9 @@ approved complete structural volumes or converted-world runtime results.
 
 |Treatment|Directed records|
 |---|---:|
-|Native type11 intermap conversion candidates|82|
-|Retain native coordinate type7 within Map1|225|
-|Retain native coordinate type7 within Map0|5|
+|Native type11 intermap conversion candidates|83|
+|Retain native coordinate type7 within Map1|223|
+|Retain native coordinate type7 within Map0|6|
 |Retain native same-map marker lookup|8|
 |Preserve original unmatched-marker no-op|2|
 
@@ -151,3 +151,13 @@ under their current northern-hatch binding. The intermap count remains82, while
 Map1 native7 falls to225 and Map0 native7 rises to5. Earlier82/227/3 figures
 above describe historical checkpoints. No original XYZ, flags or runtime
 observations changed. Northern-hatch allocation eligibility remains separate.
+
+## All four changing-flat destination contexts reconciled
+
+T-136/T-137 actual Fawn town, T-192 raised structure and T-218 statue/platform
+clearing now retain whole original Map0 contexts under the no-positive-migration-
+requirement policy. T-147/T-192 become reciprocal0→1/1→0 proposals with the
+original detached pod. T-218 remains native7Map0. Totals83intermap/223native7Map1/
+6native7Map0 supersede earlier checkpoints. This is proposed ownership, not
+verified original arrival safety; T-192/T-218 remain NOT TESTED in the selected
+native suite. Original XYZ, source criteria/flags and directionality are unchanged.

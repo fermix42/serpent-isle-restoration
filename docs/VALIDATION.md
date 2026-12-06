@@ -1,5 +1,13 @@
 # Validation and fidelity plan
 
+Produce exact-revision structural receipts with
+`python tools/write_structural_receipt.py --output validation/structural-execution-receipt.json`
+from a clean committed research tree. The tool executes validation, records the
+tested commit/tree, interpreter, command/result and individual checks, and rejects
+a changed worktree. Commit output as a receipt-only successor; do not relabel that
+successor as executed. Candidate/native gameplay, campaign and owner approval
+remain separate evidence.
+
 ## Evidence levels
 
 1. Structural catalogue validation: IDs/counts, source references, known unresolved
