@@ -1,10 +1,9 @@
 # Consolidated owner decision package — proposed M1 scope
 
-This is the single consolidated set of consequential choices, with exact proposed
-selectors, recommendations and consequences. It is not owner approval, M1 acceptance
-or conversion permission. Final handoff remains pending the remaining R04 affected-
-domain disposition audit; no approval question is pending in chat. Earlier package
-revisions and superseded counts remain in Git and the research ledger.
+**Ready for owner review.** This is the implementation-ready proposed design and
+single set of consequential choices. It is not owner approval, M1 acceptance or
+conversion permission. No implementation begins until the selected partition and
+engine scope pass the owner design gate. Earlier revisions remain in Git/history.
 
 ## Constraints already established
 
@@ -18,7 +17,7 @@ map conversion, ocean restoration or sailing is authorized by this document.
 
 | ID | Concrete scope and recommendation | Consequence and review boundary |
 | --- | --- | --- |
-| O1 | Preserve full continuous-world behavior at cache x799/800,y2680..2683,z0 and memorial x801/802,y2630..2633,z0. Use the [seam contract](CONTINUOUS_CUT_TRANSPORT_DESIGN.md) and [context interfaces](SPATIAL_CONTEXT_INTERFACES.md). | Requires nonparty movement/pursuit, action/callback continuation and clipped view/interaction/projectile behavior. The16 native egg definitions are geometry demonstrators only. Accept substantive engine scope or revise these cuts before conversion; do not silently accept stopped NPCs, lost callbacks or invisible barriers. |
+| O1 | Prefer [A: retain the33-component Monitor cluster0](BOUNDARY_ALTERNATIVES.md),10908 floor cells, up to existing authored teleport/stair boundaries. Choose B: full relocation/seams if freeing this footprint is required. | A avoids both new mouth seams and preserves local native movement/callback/interaction, but retains coastal/mountain/cave footprint and may constrain later ocean work. B uses exact cache/memorial planes plus the full [seam contract](CONTINUOUS_CUT_TRANSPORT_DESIGN.md); nearby doors/collars do not remove the need. The16 native eggs remain demonstrators, never the accepted fidelity solution alone. |
 | O2 | Resolve20 conditional northern tower-fragment components together with their seven dependent transition rows: T-011/012/013/014/015/016/175. Retain actual-site upper structures0; authorize detachedMap1 treatment only for a demonstrated storage/footprint requirement. | Current quantitative matrices retain their explicitly conditionalMap1 proposals, not approval. Changing this choice requires regenerating component/root/transition and every affected point/actor/schedule policy together. No alternative counts are asserted without execution. The separate northern Fawn hatch remains bounded retention pending positive migration evidence; it is not the reconciled town section. |
 | O3 | Approve or revise five complete detached scenes onMap1: lava shrine2560..2639,0..79; starfield dais2304..2431,0..127; Furnace exchange2560..2623,80..127; Pothos corridor320..351,2080..2175; Fawn north pod976..1023,1552..1583, all stored lifts. | [Exact selectors](../inventory/detached-scene-selectors-proposal.json),986 roots/23 descendants and [script contracts](../inventory/detached-scene-script-contracts.json). Preserve original hazards, raised props, eggs and outboundMap0 targets. This does not move ordinary towers or create new portals. |
 | O4 | Use [linked canonical contexts](../inventory/shared-context-state-contract.json) for the exact26734-root selection:26700 canonicalMap1 roots project originalMap0 context;34 canonicalMap0 roots supplyMap1 context. | One state/identity, receiving-map geometry/query context, mutations invalidate both views, scripts/animation advance once. Native objects have one chunk and pointer identity; independently copied roofs do not satisfy the rule. This is a substantive conditional engine facility. If declined, revise the affected partition before conversion; do not assume IFIX immutable or drop physical/query behavior. |
@@ -65,18 +64,40 @@ DWD dependencies2/3/4 cover save/initial actor/schedules; dependency5 covers
 owner-map dungeon metadata during remote IFIX loading. No redundant generic
 teleport/creation intrinsic is proposed.
 
-## Remaining handoff and later validation
+## Design closure and later validation
 
-Complete the R04 affected-domain audit for remaining query/environment/path/scene
-rules, retaining bounded dynamic targets and diagnostics. It must distinguish
-unchanged behavior from required data/usecode/engine correction; counting indexed
-sites alone cannot discharge it. Then reconcile any consequent policy changes and
-present this package once. Do not reopen accepted entrance/quest research or
-require authentic full playthroughs to establish static facts.
+The [bounded operation specification](SPATIAL_OPERATION_REWRITE_CONTRACT.md)
+completes R04 design treatment using conservative provenance rules for world
+operations. All17 mechanism families have treatment/location/validation; all59
+environment sites and234 path-family sites have explicit native-domain rules.
+Keep original controls, diagnostics and bounded dynamic entry limits. WP5 must
+prove actual source propagation/compatibility and reject ambiguous escaping values
+before candidate launch. That implementation gate is not a demand for exhaustive
+M1 reverse engineering or a claim that every branch was runtime-tested.
+
+The selected owner parameters must be materialized and all linked metadata rebound
+before S0 freeze. Current executed matrices/masks describe B, including the explicitly
+conditional northern proposals. A has exact reproducible component selectors and a
+whole-allocation retention rule; its downstream counts are not silently claimed to
+be B's counts. Apply the chosen variant deterministically before conversion. Material
+new geometry/footprint consequences return for review rather than adding hidden cuts.
 
 [The M1 manifest](../inventory/m1-validation-order-manifest.json) maps all11 requested
 deliverables,12 implementation stages and20 candidate validation requirements.
-The structural execution receipt names the exact tested commit/tree; a receipt-only
-successor is not relabeled as that tested revision. Candidate runtime, full campaign
-qualification and owner gameplay acceptance remain later NOT TESTED gates. No
-structural green result constitutes M1 acceptance or permission to convert maps.
+All required decisions are now consolidated here. Known risks are the coastal
+footprint tradeoff, conditional north allocation, substantive linked-context/seam
+engine work and unverified original T-192/T-218 arrival safety. Candidate physics,
+all-map save/load, compatibility, scenes and campaign acceptance remain later tests.
+
+The structural execution receipt names the exact tested commit/tree. Receipt-only
+successors are not relabeled as executed. No structural result constitutes M1 owner
+acceptance, campaignPASS or permission to convert maps. WP2/WP3 engineering proposals
+are complete for owner review; formal acceptance remains pending. Ocean/sailing remain
+out of scope.
+
+## Teleporter compatibility requirement
+
+The83 historical native11 candidate labels denote cross-map routing, not an
+unconditional type conversion. Use the [selector-preserving routing contract](TELEPORT_SELECTOR_COMPATIBILITY.md): unchanged original type7/quality plus
+restoration-only destination-map metadata. Preserve mutable marker selection and
+save identity. Native11 substitution requires separate compatibility proof.

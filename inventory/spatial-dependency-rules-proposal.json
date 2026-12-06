@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approval": "PENDING",
-  "scope": "Mechanism-level treatment and validation contracts; not all indexed calls are defects or fully resolved branches",
+  "scope": "Conservative design treatment for every indexed mechanism; implementation must prove map provenance/native compatibility, not infer unreviewedMap0. Not runtime/branch certification.",
   "rules": [
     {
       "id": "MOVEMENT",
@@ -11,7 +11,8 @@
       "change_kind": "USE_EXISTING_API_AND_SITE_MATRIX",
       "implementation": "WP5 movement-dispositions and authored/live/caller bindings",
       "treatment": "Use each existing263-site correction domain and destination map; preserve identity,XYZ,guards and party semantics.",
-      "validation": "Site-specific movement validation and actual arrival/map; no dispatch-only PASS."
+      "validation": "Site-specific movement validation and actual arrival/map; no dispatch-only PASS.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "POSITION_CAPTURE",
@@ -21,7 +22,8 @@
       "change_kind": "USECODE_WHEN_MAP_ESCAPES",
       "implementation": "WP5 capture/return/relative consumers",
       "treatment": "Retain legacyXYZ result. Pair with matching outermost-owner map where value crosses calls,delays,returns or maps; no new position intrinsic.",
-      "validation": "Contained owner,invalid reference,relative arithmetic,remove-after-capture and save/load."
+      "validation": "Contained owner,invalid reference,relative arithmetic,remove-after-capture and save/load.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "GLOBAL_IDENTITY",
@@ -34,7 +36,8 @@
       "change_kind": "PRESERVE",
       "implementation": "Existing identity operations",
       "treatment": "Preserve one global NPC registry and party identity; map separation never duplicates actors.",
-      "validation": "Unique IDs and original party/NPC results on both maps."
+      "validation": "Unique IDs and original party/NPC results on both maps.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "PARTY_MEMBERSHIP",
@@ -45,7 +48,8 @@
       "change_kind": "PRESERVE_WITH_TRANSPORT_REVIEW",
       "implementation": "WP5 original callers and approved cut contract",
       "treatment": "Keep native membership/eligibility. Membership is not an authored destination map or proof of cross-map following.",
-      "validation": "Join/dismiss/rejoin,waiting/dead exclusions and identity across map/save changes."
+      "validation": "Join/dismiss/rejoin,waiting/dead exclusions and identity across map/save changes.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "WORLD_OR_INVENTORY_QUERY",
@@ -57,8 +61,9 @@
       ],
       "change_kind": "CONDITIONAL_USECODE_AND_NARROW_ENGINE",
       "implementation": "WP5 map-aware query interface; retain container branches",
-      "treatment": "Qualify affected world-query map from origin provenance. Preserve inventory/party searches and native array/filter/order semantics. Do not switch Avatar/view to query.",
-      "validation": "Explicit map,duplicateXYZ,unloaded targets,filters/order and original inventory behavior."
+      "treatment": "Conservatively qualify all world-query origins using object/context,captured position/map,authored selector or bound caller provenance; preserve inventory/party branches and native arrays/filter/order. Elide only proven same-map equivalents. Never switch Avatar/view or infer absence from unsupported unloaded access.",
+      "validation": "Explicit map,duplicateXYZ,unloaded targets,filters/order and original inventory behavior.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "SCHEDULE_STATE",
@@ -74,7 +79,8 @@
       "change_kind": "CONDITIONAL_USECODE_AND_NARROW_ENGINE",
       "implementation": "WP5 actor-schedule map interface",
       "treatment": "Attach maps to original/replacement/pending/restored duties where required; retain type-only/get/control behavior. Destination metadata does not implement transport.",
-      "validation": "Override/revert,sameXYZ-otherMap,currentWait/combat/party,inactive-map and save/load."
+      "validation": "Override/revert,sameXYZ-otherMap,currentWait/combat/party,inactive-map and save/load.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "PATH_AND_CALLBACK",
@@ -88,8 +94,9 @@
       ],
       "change_kind": "CONDITIONAL_USECODE_AND_CUT_ENGINE",
       "implementation": "WP5 approved path/callback and nonparty-cut contracts",
-      "treatment": "Preserve native local paths and callbacks; noXYZ/map fourth element for path arrays. Cross-cut paths need explicit transit/failure/continuation; map-aware proximity where required.",
-      "validation": "Same/cross-map path,blocked gate,callback success/failure,interruption and mid-route save."
+      "treatment": "Use explicit destination map outsideXYZ for any required crossing. SI path optional seventh argument follows always; generic path optional sixth follows simode; reachability optional second map. Preserve native local paths, original stair semantics and callback owners. Do not invent routes or generic warps. Use the bounded88D/8E7/90F source rules and required seam contract.",
+      "validation": "Same/cross-map path,blocked gate,callback success/failure,interruption and mid-route save.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "PROXIMITY_AND_TERRAIN",
@@ -106,8 +113,9 @@
       ],
       "change_kind": "CONDITIONAL_MAP_DOMAIN_GUARD",
       "implementation": "WP5 receiver/position predicates; narrow native support only if demonstrated",
-      "treatment": "Establish intended object/terrain map before interpreting proximity or collision. Preserve numeric legacy metrics and valid same-map semantics; no blanket global distance redefinition.",
-      "validation": "EqualXYZ across maps,receiver offscreen/contained,terrain/footprint and original fallbacks."
+      "treatment": "Use the intended physical/receiver domain and preserve the native predicate, not universal map equality. Declared originally continuous seam regions retain original range/viewport/can-act behavior; apply obstruction only where native did. Other distinct-map domains do not become local from equalXYZ. Terrain queries use explicit owner map.",
+      "validation": "EqualXYZ across maps,receiver offscreen/contained,terrain/footprint and original fallbacks.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "CREATE_AND_PLACE",
@@ -121,7 +129,8 @@
       "change_kind": "USE_EXISTING_APIS_WHERE_SUFFICIENT",
       "implementation": "WP5 creation/placement/owner consumers",
       "treatment": "Preserve last-created stack,lifetime and container insertion. update_last_created already acceptsXYZ/map;create_new_object2 delegates to it. Qualify world placement from authored/captured provenance; no redundant placement intrinsic.",
-      "validation": "Create/place/give/remove,source capture before destruction,nested inventory,delayed placement and save/load."
+      "validation": "Create/place/give/remove,source capture before destruction,nested inventory,delayed placement and save/load.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "WORLD_MUTATION",
@@ -137,7 +146,8 @@
       "change_kind": "CONDITIONAL_IDENTITY_AND_WORLD_DOMAIN",
       "implementation": "WP5 mutation/selection site; native lifecycle retained",
       "treatment": "Preserve exact selected identity and lifetime. Qualify area/created/resurrection destinations or selection map where affected; do not mutate a sameXYZ object on another map.",
-      "validation": "Exact target,area filters,created/removed actors,delays and persistence without duplicates."
+      "validation": "Exact target,area filters,created/removed actors,delays and persistence without duplicates.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "BARGE_ASSEMBLY",
@@ -149,7 +159,8 @@
       "change_kind": "CONDITIONAL_ASSEMBLY_DOMAIN",
       "implementation": "WP5 original barge paths; ownership assembly rules",
       "treatment": "Keep world members with their assembly,distinct from contained inventory. Resolve assembly/map without globally assuming all barges are surface vessels. Sailing remains out of scope.",
-      "validation": "Native membership/gather/direction,Spinebreaker platform,surface staging and save/load."
+      "validation": "Native membership/gather/direction,Spinebreaker platform,surface staging and save/load.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "NATIVE_SAVED_POSITION",
@@ -160,7 +171,8 @@
       "change_kind": "PRESERVE_EXISTING_MAP_PERSISTENCE",
       "implementation": "Existing native saved-position contract",
       "treatment": "Native saved position already carries map. Retain it for active-map source; review any demonstrated remote capture because native capture takes active map.",
-      "validation": "Capture/cross/load/return and explicit remote-source domain if affected."
+      "validation": "Capture/cross/load/return and explicit remote-source domain if affected.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "CAMERA",
@@ -170,7 +182,8 @@
       "change_kind": "SITE_MATRIX_AND_CONDITIONAL_VIEW_SUPPORT",
       "implementation": "WP5 fifteen-site camera disposition matrix",
       "treatment": "Use recorded target-map domains; preserve Avatar location and original scene controls. Different-map view/cache behavior needs explicit support.",
-      "validation": "Same/different maps,equalXYZ,cached scene,return/interruption and save/load."
+      "validation": "Same/different maps,equalXYZ,cached scene,return/interruption and save/load.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "ATTACHED_SCRIPT",
@@ -181,7 +194,8 @@
       "change_kind": "CONDITIONAL_PAYLOAD_DOMAIN",
       "implementation": "WP5 attached script and delayed spatial consumers",
       "treatment": "Preserve original item identity,delay,ordering,opcode semantics and persistence. Map-qualify escaping spatial values/queries at execution; no global rewriting of all script arrays.",
-      "validation": "Owner changes map,unload/reload,destroyed owner,delayed callback and saved pending script."
+      "validation": "Owner changes map,unload/reload,destroyed owner,delayed callback and saved pending script.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "AUDIO_INITIATION",
@@ -193,7 +207,8 @@
       "change_kind": "PRESERVE_ACCEPTED_AUDIO_REVIEW_GEOGRAPHIC_GUARDS",
       "implementation": "WP5 original geographic initiation predicates only where affected",
       "treatment": "Preserve accepted backends,synthesis,IDs,global score and original timing/guards. Review map-sensitive geographic initiation without changing frozen engine/audio implementation.",
-      "validation": "Original initiation/return behavior in relevant scenes; no audio feature regression claim from structural checks."
+      "validation": "Original initiation/return behavior in relevant scenes; no audio feature regression claim from structural checks.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "VISUAL_EFFECT",
@@ -207,7 +222,8 @@
       "change_kind": "CONDITIONAL_SCENE_VIEW_DOMAIN",
       "implementation": "WP5 effect/view scene contracts",
       "treatment": "Keep original effect/art/timing and source identity. Captured positions and remote scene effects require intended map/view domain; do not change assets or fabricate Avatar travel.",
-      "validation": "Correct scene/map,equalXYZ,delayed/remote effects,return and original display behavior."
+      "validation": "Correct scene/map,equalXYZ,delayed/remote effects,return and original display behavior.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
     {
       "id": "WORLD_ENVIRONMENT",
@@ -223,8 +239,10 @@
       ],
       "change_kind": "CONDITIONAL_GEOGRAPHIC_ENVIRONMENT",
       "implementation": "WP5 semantic geographic/actor/view predicates",
-      "treatment": "Distinguish global state from actor/geographic/view effects. Preserve original global time/quest state and actor identity; qualify affected regional weather/lighting targets without per-map quest-state copies.",
-      "validation": "Original regional transitions,inactive-map events,delayed weather/light,actor temperature and save/load."
+      "treatment": "Preserve native global weather/effects,palette,ambient and special-light control; keep actor temperature and outermost actor/gear/light identities. Do not invent per-map quest/climate state. Qualify surrounding geographic initiation rules and explicit view metadata only.",
+      "validation": "Original regional transitions,inactive-map events,delayed weather/light,actor temperature and save/load.",
+      "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     }
-  ]
+  ],
+  "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
 }

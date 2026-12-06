@@ -28,10 +28,11 @@ def main():
         if site['intrinsic'] not in by_name:
             raise ValueError('Missing intrinsic treatment: '+site['intrinsic'])
         rows.append({'id':site['id'],'intrinsic':site['intrinsic'],'rule':by_name[site['intrinsic']],
-                     'coverage':'MECHANISM_CONTRACT_ONLY; SITE_APPLICABILITY_AND_FINAL_OWNER_REVIEW_RETAINED'})
+                     'coverage':'DESIGN_TREATMENT_ASSIGNED; NOT_RUNTIME_OR_BRANCH_CERTIFICATION'})
     report = {'schema_version':1,'approval':'PENDING','source_sha256':source['source_sha256'],
               'source_index_semantic_sha256':digest(source),'rule_policy_semantic_sha256':digest(policy),
-              'scope':'Every indexed site links to treatment/implementation/validation; not defect count or final spatial/branch certification',
+              'scope':'Every indexed site has conservative design treatment/implementation/validation; not defect count or runtime/branch certification',
+              'design_contract':'docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md',
               'counts':dict(Counter(r['rule'] for r in rows)),'sites':rows}
     out = json.dumps({k:v for k,v in report.items() if k!='sites'},indent=2)[:-2]+',\n  "sites": [\n'
     out += ',\n'.join('    '+json.dumps(r) for r in rows)+'\n  ]\n}\n'

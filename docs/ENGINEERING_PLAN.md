@@ -1,5 +1,9 @@
 # Engineering plan
 
+**Current status:** [M1 proposal ready for owner review](M1_READINESS_REPORT.md).
+Earlier research snapshots below remain historical context. Owner acceptance is
+pending; no conversion or game implementation is authorized.
+
 The architecture is a working strategy; map cuts and scope choices are gates, not defaults.
 
 ## WP1 — Research consolidation and project baseline

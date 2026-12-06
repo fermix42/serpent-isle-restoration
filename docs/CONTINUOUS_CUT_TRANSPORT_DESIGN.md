@@ -111,3 +111,10 @@ script/weather purges. All six retained memorial upper roots supply linkedMap1
 context to preserve lower-passage overhead collision. Low-layer anchors do not
 clip actor bodies; full footprints, flying/raised poses and mutable-overhead cases
 remain mandatory candidate checks.
+
+The [bounded alternative assessment](BOUNDARY_ALTERNATIVES.md) recommends retaining
+the complete33-component Monitor allocation onMap0 where its footprint is acceptable.
+That avoids these two new seams; it does not prove every other separation can avoid
+them. Retain this mechanism wherever required relocation genuinely cuts continuity.
+Pure distance/viewport predicates retain native semantics across the declared
+continuous spaces; do not add obstruction tests native did not perform.

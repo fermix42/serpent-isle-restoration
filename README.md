@@ -1,5 +1,9 @@
 # Serpent Isle Restoration
 
+**Current status:** [M1 proposal ready for owner review](docs/M1_READINESS_REPORT.md).
+Earlier research snapshots below remain historical context. Owner acceptance is
+pending; no conversion or game implementation is authorized.
+
 Preserve the original Serpent Isle campaign while restoring its physical geography:
 separate underground/displaced regions from Map0, restore ocean/coastlines and,
 after fidelity acceptance, enable meaningful maritime travel.

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "scope": "M1 deliverable audit and proposed implementation/validation order; no implementation or acceptance claim",
-  "m1_engineering_closure": "NOT_ACHIEVED",
-  "owner_review_ready": false,
+  "m1_engineering_closure": "PROPOSED_DESIGN_READY_FOR_OWNER_REVIEW",
+  "owner_review_ready": true,
   "implementation_authorized": false,
   "phases": [
     {
       "id": "G0",
       "name": "M1_REVIEW",
-      "purpose": "Finish independent design, then review one proposed partition",
+      "purpose": "Review complete proposed design and bind consequential owner choices",
       "work_package": "none",
       "depends_on": [],
-      "state": "RESEARCH_ACTIVE"
+      "state": "READY_FOR_OWNER_REVIEW"
     },
     {
       "id": "S0",
@@ -36,7 +36,7 @@
     {
       "id": "E1",
       "name": "OWNING_MAP_LOADING",
-      "purpose": "Implement/reconcile owner-map queries, roof setup and fixup loading without view changes",
+      "purpose": "Implement/reconcile owner-map queries, roof setup and fixup loading without view changes; restoration type7 routing preserves original quality/marker semantics",
       "work_package": "WP5",
       "depends_on": [
         "S0"
@@ -167,7 +167,7 @@
       "id": "V05",
       "method": "static_and_native_representatives",
       "scope": "322 directed teleport records with coordinate/type/activation fields",
-      "required_result": "Preserve XYZ, directionality, source criteria/lift/flags/probability; test distinct mechanisms/exceptions and no arrival recursion; do not demand all original quests during M1",
+      "required_result": "Preserve XYZ, directionality, source criteria/lift/flags/probability; test distinct mechanisms/exceptions and no arrival recursion; do not demand all original quests during M1; preserve original type7 quality reads/writes and selector switching using separate map metadata; unconditional native11 replacement fails",
       "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
     },
     {
@@ -244,7 +244,7 @@
       "id": "V16",
       "method": "native_round_trip",
       "scope": "All-map world deltas, actor maps, saved positions and schedule state",
-      "required_result": "Loaded/unloaded maps persist together; native saved-map returns retained; restoration parallel captures/pending duty maps round-trip; no half-transfer or initial-map reset",
+      "required_result": "Loaded/unloaded maps persist together; native saved-map returns retained; restoration parallel captures/pending duty maps round-trip; no half-transfer or initial-map reset; teleporter mutable fields/stable routing identity and canonical context state round-trip",
       "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
     },
     {
@@ -280,12 +280,12 @@
     {
       "id": "R01",
       "deliverable": "Authoritative region ownership",
-      "current_evidence_status": "PARTIAL_PROPOSAL",
+      "current_evidence_status": "COMPLETE_PROPOSED_OWNER_RULES; OWNER_CHOICE_PENDING",
       "evidence": [
         "inventory/component-ownership-proposal.json",
         "inventory/root-ownership-reconciliation-proposal.json"
       ],
-      "remaining": "Resolve eligibility, unselected/context completeness and owner review; numeric owners alone are insufficient",
+      "remaining": "Owner chooses partition parameters; retain provisionalMap0 defaults and explicit northern conditional set. Regenerate selected variant beforeS0 freeze, without changing original records.",
       "validation_ids": [
         "V02",
         "V04"
@@ -294,13 +294,15 @@
     {
       "id": "R02",
       "deliverable": "Exact boundaries and lifts",
-      "current_evidence_status": "PARTIAL_PROPOSAL",
+      "current_evidence_status": "EXACT_PROPOSED_SELECTORS_AND_RETENTION_ALTERNATIVE",
       "evidence": [
         "inventory/entrance-cut-proposals.json",
         "inventory/remaining-landing-context-proposals.json",
-        "inventory/shared-snow-roof-boundary-proposal.json"
+        "inventory/shared-snow-roof-boundary-proposal.json",
+        "docs/EXACT_PRESERVATION_MASKS.md",
+        "inventory/monitor-boundary-alternatives.json"
       ],
-      "remaining": "Consolidated review of complete proposed selectors and conditional northern fragments; native geometry/property acceptance remains later candidate validation",
+      "remaining": "Owner chooses native-boundary retention versus required relocation/seams; futureV04 validates actual collision/lifts, not only stencil geometry.",
       "validation_ids": [
         "V04",
         "V10"
@@ -309,12 +311,12 @@
     {
       "id": "R03",
       "deliverable": "Complete transition disposition",
-      "current_evidence_status": "NUMERIC_MATRIX_COMPLETE_GEOMETRY_DEPENDENT",
+      "current_evidence_status": "COMPLETE_EXECUTED_FULL_SEPARATION_PROPOSAL; ALTERNATIVE_PARAMETER_EXPLICIT",
       "evidence": [
         "inventory/transition-dispositions-proposal.json",
         "inventory/off-envelope-dispositions-proposal.json"
       ],
-      "remaining": "Bind final selectors and preserve dynamic marker behavior; remaining uncertainty explicit",
+      "remaining": "Current322 matrix is full-separation caseB; rebind chosen33-component retention caseA before schema freeze if accepted. No silent count relabeling.",
       "validation_ids": [
         "V05",
         "V06"
@@ -323,13 +325,14 @@
     {
       "id": "R04",
       "deliverable": "Spatial dependency/correction matrix",
-      "current_evidence_status": "MECHANISM_AND_SELECTED_DOMAIN_COVERAGE",
+      "current_evidence_status": "DESIGN_TREATMENTS_ASSIGNED_WITH_BOUNDED_SOURCE_RULES",
       "evidence": [
         "inventory/spatial-dependency-dispositions-proposal.json",
         "inventory/literal-movement-bindings-proposal.json",
-        "inventory/computed-authored-bindings-proposal.json"
+        "inventory/computed-authored-bindings-proposal.json",
+        "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
       ],
-      "remaining": "Finish final affected domain corrections for query/environment/view/context; index membership is not per-branch closure",
+      "remaining": "WP5 must prove provenance propagation and native compatibility; reject ambiguous escaping values/unsupported operations before candidate launch. No exhaustive M1 branch replay required.",
       "validation_ids": [
         "V07",
         "V11",
@@ -343,13 +346,13 @@
     {
       "id": "R05",
       "deliverable": "NPC and schedule strategy",
-      "current_evidence_status": "INTERFACES_SPECIFIED_FINAL_GEOGRAPHY_PENDING",
+      "current_evidence_status": "MIGRATION_STRATEGY_AND_INTERFACES_SPECIFIED",
       "evidence": [
         "inventory/actor-schedule-map-interface-proposal.json",
         "inventory/actor-schedule-map-bindings-proposal.json",
         "inventory/runtime-schedule-replacement-bindings-proposal.json"
       ],
-      "remaining": "Reconcile final owners/routes and concrete continuous-cut behavior; retain unused and quest state",
+      "remaining": "Apply final owner-selected partition; retain global identity, unused/control states and original dynamic schedule behavior. Candidate validation remainsV08/V09.",
       "validation_ids": [
         "V08",
         "V09",
@@ -392,12 +395,12 @@
     {
       "id": "R08",
       "deliverable": "Deterministic conversion specification",
-      "current_evidence_status": "SPECIFIED_RULES_UNFROZEN",
+      "current_evidence_status": "DETERMINISTIC_CONVERSION_SPECIFIED; OWNER_PARAMETERS_PENDING",
       "evidence": [
         "docs/M1_SPATIAL_DESIGN.md",
         "inventory/root-layer-rules-proposal.json"
       ],
-      "remaining": "Freeze complete approved ownership/context recipe and immutable inputs before WP4; no converter execution during research",
+      "remaining": "Freeze the owner-selected variant/input/rule digests atS0; converter implementation/readback belongs toWP4.",
       "validation_ids": [
         "V01",
         "V02",
@@ -452,11 +455,12 @@
     {
       "id": "R11",
       "deliverable": "Remaining risks and owner decisions",
-      "current_evidence_status": "PREPARATION_DRAFT_NOT_READY",
+      "current_evidence_status": "CONSOLIDATED_OWNER_REVIEW_PACKAGE_READY",
       "evidence": [
-        "docs/M1_DECISION_PACKAGE.md"
+        "docs/M1_DECISION_PACKAGE.md",
+        "docs/BOUNDARY_ALTERNATIVES.md"
       ],
-      "remaining": "Complete independent design then present one coherent package; do not infer boundary approval or M1 acceptance",
+      "remaining": "Owner chooses consequential partition/engine scope. No M1 acceptance, implementation permission or campaignPASS inferred.",
       "validation_ids": [
         "V04",
         "V10",
@@ -471,5 +475,8 @@
     "No authentic quest replay requirement for static research closure",
     "No second engine build or alternate simulation",
     "No public proprietary resources, raw fixtures or private saves"
-  ]
+  ],
+  "m1_owner_acceptance": "PENDING",
+  "boundary_alternative": "inventory/monitor-boundary-alternatives.json",
+  "teleporter_selector_contract": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md"
 }

@@ -235,7 +235,8 @@ def main():
         elif rid in groups:
             group = groups[rid];tag = 'EXACT_'+group['id']
             owner = 0 if group['treatment'].startswith('RETAIN_MAP0') else 1
-            if group['id']=='ACTUAL_SITE_MEMORIAL_SUPERSTRUCTURE':
+            if group['id']=='ACTUAL_SITE_MEMORIAL_SUPERSTRUCTURE' and any(
+                    1 in contacts[member]['candidate_maps'] for member in group['root_ids']):
                 flags.append('SHARED_SUPERSTRUCTURE_CONTEXT_PENDING')
             if 'gate' in group:
                 flags.append('CONTEXT_COPY_POLICY_PENDING')

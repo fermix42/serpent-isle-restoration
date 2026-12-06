@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "All1391 larger components and197 residuals have proposed ownership;34 off-envelope links and322 transitions have explicit proposed treatments. Numeric point maps cover158 literal sites,468 computed-domain records,356 actors and581 schedule rows without numeric gaps. Two detached scenes have exact proposed whole-root/chunk selectors. Final whole-world structural selectors, roof/context state handling, continuous-cut behavior and consolidated owner approval remain; no WP4/WP5 implementation.",
+  "snapshot": "M1 proposed specification complete for owner review: four landing contexts retained, exact terrain/context policies,322 transition bindings and8782 dependency dispositions. Prefer33-component Monitor retention if coastal footprint acceptable; full seam fallback specified. Owner acceptance pending; no conversion or game implementation.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -65,14 +65,14 @@
     },
     "WP2": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3",
-      "status": "RESEARCH_PARTIAL",
+      "status": "PROPOSED_DESIGN_COMPLETE; OWNER_REVIEW_PENDING",
       "dependencies": [
         "WP1"
       ]
     },
     "WP3": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4",
-      "status": "RESEARCH_PARTIAL",
+      "status": "PROPOSED_DESIGN_COMPLETE; OWNER_REVIEW_PENDING",
       "dependencies": [
         "WP1",
         "WP2"
@@ -141,8 +141,8 @@
       "WP2",
       "WP3"
     ],
-    "result": "Global component/root/lift batch; explicit1391 recommendations,58 upper exceptions and bounded barge semantic correction. No game implementation.",
-    "evidence": "docs/GLOBAL_PARTITION_LAYERS.md"
+    "result": "M1 proposed specification complete for owner review: four landing contexts retained, exact terrain/context policies,322 transition bindings and8782 dependency dispositions. Prefer33-component Monitor retention if coastal footprint acceptable; full seam fallback specified. Owner acceptance pending; no conversion or game implementation.",
+    "evidence": "docs/M1_READINESS_REPORT.md"
   },
   "publication_policy": {
     "project": "public open-source community project",
@@ -463,9 +463,9 @@
   ],
   "m1_decision_package": {
     "path": "docs/M1_DECISION_PACKAGE.md",
-    "status": "PREPARATION_DRAFT; NOT_READY_FOR_APPROVAL",
-    "owner_request_pending": false,
-    "independent_technical_work_remaining": true
+    "status": "READY_FOR_OWNER_REVIEW; ACCEPTANCE_PENDING",
+    "owner_request_pending": true,
+    "independent_technical_work_remaining": false
   },
   "m1_deliverable_audit": {
     "manifest": "inventory/m1-validation-order-manifest.json",
@@ -473,12 +473,14 @@
     "deliverables": 11,
     "implementation_stages": 12,
     "candidate_validation_requirements": 20,
-    "engineering_closure": "NOT_ACHIEVED",
-    "owner_review_ready": false,
-    "independent_gaps": [
-      "Remaining R04 affected query/environment/path/scene domain disposition audit; bounded dynamic targets and diagnostics retained"
-    ],
+    "engineering_closure": "PROPOSED_DESIGN_READY_FOR_OWNER_REVIEW",
+    "owner_review_ready": true,
+    "independent_gaps": [],
     "scope": "Traceability/order structure is checked; no candidate execution or implementation approval inferred",
-    "decision_content": "Consolidated with exact landing retentions, two mask recipes and substantive linked-context/seam scope; final approval handoff withheld pending R04 closure"
+    "decision_content": "Complete consolidated proposal; recommends33-component Monitor retention to avoid two new seams where footprint acceptable. Full separation/seam option retained with explicit cost. No conversion authorization.",
+    "owner_acceptance": "PENDING",
+    "bounded_boundary_assessment": "inventory/monitor-boundary-alternatives.json",
+    "dependency_design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md",
+    "selector_compatibility": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md"
   }
 }

@@ -58,8 +58,8 @@ def validate(root):
          and {v for r in deliverables for v in r['validation_ids']} == test_ids
          and all(t['scope'] and t['method'] and t['required_result'] for t in tests)},
         {'check': 'research order manifest does not claim implementation or candidate acceptance',
-         'pass': manifest['m1_engineering_closure'] == 'NOT_ACHIEVED'
-         and manifest['owner_review_ready'] is False and manifest['implementation_authorized'] is False
+         'pass': manifest['m1_engineering_closure'] == 'PROPOSED_DESIGN_READY_FOR_OWNER_REVIEW'
+         and manifest['owner_review_ready'] is True and manifest['m1_owner_acceptance']=='PENDING' and manifest['implementation_authorized'] is False
          and all(t['execution_status'] == 'NOT_TESTED_ON_SEPARATED_CANDIDATE' for t in tests)
          and all(p['state'] == 'NOT_STARTED' for p in phases if p['id'] != 'G0')},
     ]

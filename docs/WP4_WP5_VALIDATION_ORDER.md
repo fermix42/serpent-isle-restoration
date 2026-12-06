@@ -4,8 +4,9 @@ The [machine-readable manifest](../inventory/m1-validation-order-manifest.json)
 maps all11 requested M1 deliverables to current evidence, remaining work and20
 validation requirements. It also defines a12-stage dependency graph. This is a
 design artifact, not implementation permission, M1 acceptance or candidate PASS.
-The manifest currently reports engineering closure not achieved and owner review
-not ready. Independent technical gaps remain; no approval question is pending.
+The manifest reports proposed design ready for owner review, with M1 acceptance
+and implementation authorization still pending. Owner choices select the partition
+parameters; candidate/runtime evidence remains separate.
 
 ## Order and dependencies
 
@@ -64,10 +65,16 @@ but still depends on proposed regions. Save/NPC/schedule/conversion contracts ex
 that does not freeze incomplete ownership or prove runtime acceptance. Indexing
 8782 intrinsic sites is mechanism traceability, not8782 completed branch audits.
 
-Before proposing M1 engineering closure, resolve independent selector/context and
-view/seam interface work, reconcile all linked policies and prepare final cases
-from the approved allocation/mechanism domains. Then present consequential choices
-once using the [consolidated package](M1_DECISION_PACKAGE.md), with recommendations,
-exact affected selectors and consequences. Do not seek approval of vague unfinished
-geometry or claim acceptance on the owner's behalf. Campaign validation stays in
-WP6; no actual world conversion is part of the present read-only research scope.
+The [consolidated package](M1_DECISION_PACKAGE.md) now contains the proposed
+selectors, linked-context/view/seam interfaces, boundary alternative and explicit
+consequences. Owner selection precedes deterministic rebinding/schema freeze.
+Candidate cases derive from that selected variant; an unsupported implementation
+or new material geometry consequence is a hard gate, not silent permission to
+guess. Campaign validation stays inWP6; no conversion belongs to current research.
+
+## Teleporter compatibility requirement
+
+The83 historical native11 candidate labels denote cross-map routing, not an
+unconditional type conversion. Use the [selector-preserving routing contract](TELEPORT_SELECTOR_COMPATIBILITY.md): unchanged original type7/quality plus
+restoration-only destination-map metadata. Preserve mutable marker selection and
+save identity. Native11 substitution requires separate compatibility proof.

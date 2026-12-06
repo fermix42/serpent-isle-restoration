@@ -72,9 +72,12 @@ component seed rather than the older U03 rectangle.
 - Move the curtain as one root and retain2A6 frame-toggle semantics. Cross-map
   clicking/view context at new cuts belongs to the continuous-cut contract.
 - Keep usecode egg `u7ireg7b:0008AC` and function6F5 in their original scene.
-  Its three `npc_nearby` sites00A/011/018 need same-map qualification before the
-  existing visibility/can-act predicate. Native `npc_nearby` checks viewport XY,
-  not map; a waiting companion left on the other map must not count as present.
+  Its three `npc_nearby` sites00A/011/018 need the intended physical-region domain
+  with the original viewport/can-act predicate. Map inequality alone is insufficient
+  at a new cut through previously continuous space: do not automatically erase a
+  nearby waiting companion or invent line-of-sight filtering native never used.
+  The bounded retention alternative keeps this scene nativeMap0; a required seam
+  must preserve the original predicate through its declared spatial relationship.
 - 6F5:02D approaches unique NPC211 Thoxa. Native `Actor::approach_another` already
   supports intermap relocation; do not introduce redundant generic actor transport.
   `approach_avatar` has an earlier distance-only shortcut: audit differing-map
