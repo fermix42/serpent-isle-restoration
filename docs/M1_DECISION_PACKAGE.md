@@ -101,3 +101,22 @@ remain valid; resolving these layers does not require replaying quests.
 The post-run protection comparison found all2148 protected entries unchanged,
 with zero changed entries and zero added paths. Raw runs and game imagery remain
 local.
+
+### Fawn actual-site retention proposal
+
+Paired native roofed/roofless atlas context supports retaining the actual-town
+section XY928..991,1760..1823 on Map0 at all original lifts. Its
+[exact selector](../inventory/fawn-actual-site-retention-proposal.json) has a
+[reproduced closure](../validation/fawn-actual-site-retention-closure.json):792 roots,
+33 contained descendants and zero incoming/outgoing raw footprints. It covers
+the T-136/T-137 town landings and T-173 town stair, while excluding the detached
+northern straw-cell pod. This applies the actual-site policy to the whole bounded
+town section rather than moving its lower layer because floor5 is above it.
+
+The existing numeric matrices still assign these town points to Map1. They are
+explicitly unreconciled with this new retention proposal and are not candidate
+generation inputs. Next, integrate the selector in the common point/root resolver,
+regenerate linked transition/movement/actor/schedule/native-fixup and preservation
+reports, and review the section's source scripts6B1/6B2/6B8/734. Do not patch only
+the two landing points. The old four terrain-changing gaps are not yet numerically
+reduced; ownership integration must precede that count change.

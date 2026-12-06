@@ -793,3 +793,14 @@ nonparty crossing and bounded cross-aperture view/interaction/combat. The16 nati
 egg proposals are explicitly geometry demonstrators, not accepted final transport.
 Original stairs and Thoxa's deliberate approach semantics remain separate. Final
 geometry, owner review, implementation and candidate runtime tests remain pending.
+
+## Fawn actual-town section retention proposal
+
+Reinspected paired native57 and roofed4B alongside the original stored layers.
+Propose retaining the complete bounded waterfront town section928..991,1760..1823
+on Map0 at all lifts, distinct from the detached northern straw-cell pod. Existing
+root audit reproduces792roots/33descendants with zero incoming/outgoing footprints;
+source type5 dependencies are6B1/6B2/6B8/734. This applies the actual-site policy,
+not a blanket rule that everything under a stored floor migrates. Common resolver
+and linked numeric matrices are explicitly pending reconciliation; their current
+Map1 town bindings do not authorize candidate generation. Original data unchanged.

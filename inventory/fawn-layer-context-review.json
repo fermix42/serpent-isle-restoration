@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "PROPOSED_WHOLE_NORTH_POD_RECONCILED; TOWN_LOWER_LAYER_ELIGIBILITY_PENDING",
+  "status": "NORTH_POD_MAP1_PROPOSAL; ACTUAL_TOWN_SECTION_MAP0_RETENTION_PROPOSED; SHARED_BINDINGS_PENDING",
   "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
   "transition_matrix_semantic_sha256": "79f2813b6c1835737167a2461fc2100c33c28bfd15ef511d87b792840dd5bc75",
   "scope": "Bounded Fawn structural context only; boxes are not migration polygons and raw record counts are not native geometry proof",
@@ -114,11 +114,15 @@
     "North straw-cell pod now proposes one Map1 allocation including T-136 stair at lift4 and T-173 return at lift0. Actual town lower rooms remain separate.",
     "T-136/T-137 destinations984,1800,0 and948,1778,0 lie below actual town structures with many stored lifts5/6/11. Do not migrate those upper structures through a whole-XY box.",
     "Retain original encoded lifts and accepted arrival observations; actual arrival is not proof of coherent proposed region ownership.",
-    "Resolve original lower-storey semantics and whole-room/root context before changing map treatments. Aboveground actual-site retention remains binding."
+    "Resolve original lower-storey semantics and whole-room/root context before changing map treatments. Aboveground actual-site retention remains binding.",
+    "Paired native roofed/roofless town context now supports retaining the bounded actual-town section on Map0 at all stored lifts:792roots/33descendants, no incoming/outgoing raw footprints. Existing numeric town Map1 bindings are explicitly pending common-resolver reconciliation; do not generate from them."
   ],
   "native_render_evidence": [
-    "Local native roofed sections4B/57; roofless export alone hides upper structures and is insufficient."
+    "Local native roofed sections4B/57; roofless export alone hides upper structures and is insufficient.",
+    "Reinspected paired roofed/roofless57 and roofed4B: actual waterfront buildings/boardwalk differ from detached northern black-space straw-cell pod; raster remains local."
   ],
   "decision_status": "One consolidated review package; no owner acceptance inferred",
-  "prior_assignment_issue": "Former T-136 sourceMap0 at lift4 split the same room from T-173 destinationMap1 at lift0 without an explicit cut; whole-pod Map1 proposal supersedes it."
+  "prior_assignment_issue": "Former T-136 sourceMap0 at lift4 split the same room from T-173 destinationMap1 at lift0 without an explicit cut; whole-pod Map1 proposal supersedes it.",
+  "retention_proposal": "inventory/fawn-actual-site-retention-proposal.json",
+  "retention_closure": "validation/fawn-actual-site-retention-closure.json"
 }

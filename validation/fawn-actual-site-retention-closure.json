@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "scope": "Original raw-TFA footprint/whole-root closure; not native collision or conversion PASS",
+  "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+  "policy_semantic_sha256": "f0447174ff51dc265f8ad6fec10d8ad61b1c777256dd0af58422ced987aeec9c",
+  "scenes": [
+    {
+      "id": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION",
+      "root_count": 792,
+      "root_ids_semantic_sha256": "00d2aa59e9f55fb8bca5cc42affc9b532e4dd5de724490795501b47d976fe705",
+      "contained_descendant_count": 33,
+      "descendant_ids_semantic_sha256": "ea772db613cbe355673a18e07b38b6e01d3c32cb9581d77abcd812e82c4a4dd7",
+      "source_kind_counts": {
+        "u7ifix": 413,
+        "u7ireg": 236,
+        "TERRAI": 143
+      },
+      "stored_lift_counts": {
+        "11": 112,
+        "6": 193,
+        "5": 144,
+        "0": 274,
+        "4": 15,
+        "3": 3,
+        "1": 9,
+        "9": 4,
+        "7": 8,
+        "12": 1,
+        "8": 6,
+        "2": 23
+      },
+      "initial_type5_function_counts": {
+        "6B8": 1,
+        "6B2": 3,
+        "734": 4,
+        "6B1": 1
+      },
+      "outgoing_footprint_roots": [],
+      "incoming_footprint_roots": [],
+      "egg_dependencies": [
+        {
+          "root_id": "u7ireg4b:001318",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:0013B3",
+          "native_type": 8,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:0013C0",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:001484",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:001853",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:001867",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:0018A5",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:0018B2",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:0018C6",
+          "native_type": 7,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:0018DB",
+          "native_type": 8,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:0018E8",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg4b:001990",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg57:0000C9",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg57:0000D6",
+          "native_type": 8,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg57:000162",
+          "native_type": 7,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg57:000235",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg57:000244",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg57:0002C2",
+          "native_type": 5,
+          "stored_lift": 0
+        }
+      ]
+    }
+  ]
+}

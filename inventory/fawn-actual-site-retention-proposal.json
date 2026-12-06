@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "approval": "PENDING",
+  "status": "EXACT_RETENTION_SELECTOR_PROPOSED; SHARED_BINDING_RECONCILIATION_PENDING",
+  "scope": "Bounded actual-site Fawn town section; not the detached north straw-cell allocation or all Fawn geography",
+  "scenes": [
+    {
+      "id": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION",
+      "proposed_map": 0,
+      "anchor_xy_inclusive": [928, 1760, 991, 1823],
+      "lift_policy": "All stored lifts, whole roots and contained descendants; retain the town structure rather than slicing below floor5",
+      "terrain_policy": "Retain original terrain at chunk x58..61,y110..113; no ocean/fill or second-map context copy authorized",
+      "basis": "Native paired roofed/roofless sections4B/57 show these points in actual waterfront town buildings/boardwalk geography. Original records place T-136/T-137 landings beneath floors5 and roofs11 at that same town site. Floor height is not a migration criterion.",
+      "affected_known_points": [
+        {"transition": "T-136", "endpoint": "destination", "xyz": [984, 1800, 0]},
+        {"transition": "T-137", "endpoint": "destination", "xyz": [948, 1778, 0]},
+        {"transition": "T-173", "endpoint": "source", "xyz": [984, 1798, 0]}
+      ],
+      "limits": [
+        "This is a retention proposal, not yet consumed by the common point/root resolver. Current numeric bindings remain unreconciled and must not be used to generate a candidate.",
+        "The bound does not assert canonical shop/room names or complete city boundaries.",
+        "Zero raw footprint crossings is structural evidence, not native collision or interaction certification.",
+        "The detached north straw-cell pod remains a separate Map1 proposal; a stair between it and the town section becomes intermap under this retention choice."
+      ]
+    }
+  ]
+}
