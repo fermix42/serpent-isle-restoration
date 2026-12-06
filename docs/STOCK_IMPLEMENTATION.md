@@ -43,6 +43,24 @@ registration. This is CLI-assisted compatibility evidence, not official acceptan
 `validation/stock-prototype-native-interface.json` records native argument counts
 and provenance. Remaining scene/dungeon/schedule/environment/identity work is open.
 
+The existing representative transition scenario also passes eight baseline
+assertions (`stock-baseline-transitions-a`): T145 Map0-to-Map1 and T107 return
+arrivals, native save/load on each map, all356 identities retained, and T067 within
+the snowy Map1 allocation. Entrance teleportation is explicitly synthetic setup;
+the subsequent movement and egg arrivals are real native actions, not a campaign
+completion claim. See `validation/stock-baseline-transitions.json`.
+The existing scenario now accepts a patch path and mod identity so the same tests
+can run conventional prototypes without depending on an installed DWD candidate.
+
+Schedule work must include the initial-map/later-duty differences already present
+in the accepted inventory (notably Hawk, Ded_Automaton and Sabrina), in addition
+to authored runtime replacements. No actor has multiple destination maps within
+its original schedule list, but initial placement and a later duty can differ.
+Native Wait placeholders are not physical arrival targets. Ordinary mapless
+schedules alone do not establish faithful map handoff for these cases. Investigate
+activation-time native scripting rather than declaring an engine requirement or
+moving actors eagerly at future-duty assignment.
+
 ## First implementation checkpoint
 
 The official Windows 1.12.1-1 installer was obtained through the official download
