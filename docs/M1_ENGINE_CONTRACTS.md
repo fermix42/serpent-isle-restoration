@@ -202,3 +202,27 @@ hard partition guard. This issue is distinct from CLI teleport setup issue1; it 
 not reopen publication issue10 or authorize implementation. Required validation
 includes all existing archive modes, resume/new-game paths and rejection before any
 working-state mutation.
+
+
+## Proposed explicit map query interface
+
+The [query interface proposal](../inventory/map-aware-query-interface-proposal.json)
+adds explicit restoration-only map parameters outside existing coordinate arrays:
+fifth argument for find_nearby, fourth for find_nearest, fifth for world branches
+of find_object. Existing IDs and omitted-parameter behavior remain native. Do not
+reinterpret click_on_item's four-element origin asXYZ/map, or replace its quality/
+frame-bearing five-element form. Container/party inventory branches retain identity
+semantics and are excluded from this world-query extension.
+
+The nearby template currently binds gmap to Game_window::map, even when an object's
+origin is on another map. An explicit backend map context is required; changing the
+Avatar/view to perform a query would be a behavior change. Preserve exact filters,
+wrapping, radius-zero XY matching, Object_reverse_sorter ordering, nearest squaredXYZ
+and strict tie handling, plus the native70A workaround. An explicit query map does
+not globally redefine legacy proximity or receiver-map rules in native schedules.
+
+Target-chunk loading must preserve persistent deltas and normal owner-routed fixes,
+without manufacturing Avatar proximity/cached hatches or advancing time. An empty
+result from an unsupported unloaded-map operation is not evidence of absence.
+Same/different-map, duplicateXYZ, nested-owner, unloaded/reloaded and ordinary-caller
+checks belong to the future candidate validation. No query extension is implemented.

@@ -378,7 +378,13 @@
     "classifier_caller_functions": 56,
     "classifier_map_origin_dispositions": 94,
     "camera_target_map_dispositions": 15,
-    "actor_schedule_interface": "inventory/actor-schedule-map-interface-proposal.json"
+    "actor_schedule_interface": "inventory/actor-schedule-map-interface-proposal.json",
+    "indexed_intrinsic_mechanism_contracts": {
+      "sites": 8782,
+      "rules": 17,
+      "scope": "Mechanism traceability; not defect count or final per-branch map closure"
+    },
+    "query_interface": "inventory/map-aware-query-interface-proposal.json"
   },
   "engine_design_dependencies": [
     {

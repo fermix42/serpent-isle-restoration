@@ -393,3 +393,35 @@ combinations execute or approve a broad camera redesign. Native candidate checks
 must cover same/different maps, equal XYZ, cached scene eggs, return, interruption
 and save/load. The existing scenery-query census reproduces unchanged after adding
 the camera audit mode; no engine/rendering implementation was changed.
+
+
+## Indexed dependency to implementation-contract matrix
+
+The [complete indexed-site matrix](../inventory/spatial-dependency-dispositions-proposal.json)
+links all8782 intrinsic candidates to17 explicit
+[treatment/location/validation rules](../inventory/spatial-dependency-rules-proposal.json).
+This supplies traceability for the original census, not8782 defects or completed
+per-branch map assignments. Site applicability, final semantic owner and existing
+source diagnostics remain governed by the specific movement/query/classifier/camera/
+actor supplements. Direct external classifier calls retain their separate94-site matrix.
+
+The rules distinguish preserved global identity, ordinary party membership, existing
+map-qualified placement/saved-position APIs, restoration usecode corrections and
+conditional narrow engine requirements. `update_last_created` already reads a fourth
+map element; `create_new_object2` delegates to that placement path. Use those native
+facilities rather than proposing redundant creation/placement intrinsics.
+
+Coverage includes1421 schedule-state,824 world-or-inventory query,1578 attached-script,
+838 position-capture,947 creation/placement,234 path/callback and239 proximity/terrain
+sites, as well as the263 movement sites.668 audio-initiation calls retain accepted
+backends/IDs/synthesis and original timing; only demonstrated geographic initiation
+predicates belong to restoration usecode review. No audio implementation is reopened.
+602 visual-effect and59 environment sites have explicit scene/global-state contracts
+without claiming every event needs changes. Global quest/identity state is never
+copied per map.
+
+Mechanism coverage does not settle cross-map transport, roof/context state, unknown
+remote targets or final geographic classes. It allows equivalent operations to share
+one implementation/validation contract while exceptions retain their own records.
+The matrix is reproducible with tools/build_spatial_dependency_dispositions.py and
+contains technical IDs/rule links only, not original bytecode or resource payloads.

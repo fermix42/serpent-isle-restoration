@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_OPT_IN_INTERFACE; NOT_IMPLEMENTED",
+  "activation": "Only validated restoration opt-in; existing argument forms retain native behavior without an explicit destination-map parameter",
+  "interfaces": {
+    "find_nearby": "Propose optional fifth map argument after existing origin,shape,distance,mask. Keep origin array contracts unchanged:4-element click_on_item,3-elementXYZ,5-elementXYZ/quality/frame. Do not put a map into those arrays.",
+    "find_nearest": "Propose optional fourth map argument after origin,shape,distance; preserve outermost-origin lookup, native squaredXYZ distance and first-best tie behavior, plus existing function70A/shape154/distance0 workaround.",
+    "find_object": "Propose optional fifth map argument for world-location/viewport-origin branches only. Object/container/party inventory branches retain identity/containment semantics and need no map qualification. Reject a map argument on an unsupported branch rather than guessing a new query type.",
+    "native_backend": "Pass an explicit Game_map context through the existing nearby iterator/backend; omitted context retains native Game_window::map behavior. Do not globally redefine all object searches or change intrinsic IDs."
+  },
+  "map_origin_rules": [
+    "Authored world positions use approved region map; live object searches use the outermost world owner map captured with XYZ",
+    "Saved/relative positions retain destination-base map rather than Avatar current map",
+    "Map number is explicit outside coordinate/quality/frame arrays; validate against declared restoration maps before querying",
+    "Contained-item owner traversal uses existing get_container; invalid/unplaced owner behavior remains explicit",
+    "No Avatar, camera or active-game-map switch to execute a remote query"
+  ],
+  "semantics_to_preserve": [
+    "Exact radius/wrapping/shape/mask/quality/frame filters; radius0 nativeXY behavior",
+    "find_nearby Object_reverse_sorter ordering and scalar/empty return conventions",
+    "find_nearest native squaredXYZ metric, strict first-best ties and existing70A workaround",
+    "Container/party inventory search and original identity, including selected726 inventory calls",
+    "Destroyed-reference invalidation and source capture timing; no sameXYZ surrogate object",
+    "Shared handler behavior on Map0 and Map1; no hard-coded dungeon map in generic handlers"
+  ],
+  "chunk_state_contract": [
+    "Resolve required target chunks through normal persistent map/chunk loading without moving the Avatar or advancing game time",
+    "Preserve ordinary world-loading fixups routed to their approved owner map; never reset existing deltas or reinstantiate duplicate roots",
+    "Remote lookup must not manufacture Avatar-proximity or cached-in hatch events merely to make targets visible",
+    "Specify/reuse normal cache lifecycle; do not add a network service, alternate engine or separate simulated world",
+    "If a required unloaded-map operation is unsupported, fail explicitly until its normal engine adapter exists; do not certify an empty result as target absence"
+  ],
+  "validation": [
+    "SameXYZ/shape on both maps yields only requested-map matches; native same-map results/order unchanged",
+    "All origin array shapes, quality/frame filters, radius0 and wrapping preserve legacy interpretation",
+    "Remote unloaded/reloaded target preserves root identity/deltas, normal fixups, no extra proximity/cached hatches",
+    "Source and Avatar on different maps, nested containers, invalid/unplaced/destroyed references",
+    "Nearest tie ordering, squaredXYZ distance and70A workaround remain unchanged",
+    "No changes to Avatar map/position, camera/view, input ownership, unrelated chunks or protected saves/configs",
+    "Original non-restoration callers and six selected726 inventory searches retain native behavior"
+  ],
+  "native_evidence": [
+    "usecode/intrinsics.cc:find_nearby currently forwards four arguments;find_nearest three;find_object branches on world location versus owner",
+    "usecode/ucinternal.cc:find_nearby preserves3/4/5-element origin contracts and Object_reverse_sorter",
+    "usecode/ucinternal.cc:find_nearest gets outermost owner and compares squaredXYZ with strict less-than",
+    "objs/find_nearby.h:nearby iterator binds gmap=gwin->get_map() regardless of source object map",
+    "tools/compiler/ucsym.cc:intrinsic call emits actual argument count; optional map arguments fit existing bytecode encoding"
+  ],
+  "affected_contract_examples": [
+    "inventory/detached-scene-script-contracts.json:72B and shared7B2 scene queries",
+    "inventory/transition-dispositions-proposal.json:dynamic marker owner/search domains",
+    "inventory/native-map-fixups.json:explicit owner-map native query routing, preserving registration/filter behavior"
+  ]
+}

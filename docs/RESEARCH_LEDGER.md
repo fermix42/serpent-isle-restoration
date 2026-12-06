@@ -681,3 +681,19 @@ sirsched.dat runtime state. Compiler source verifies actual argument-count encod
 can represent the proposed six-argument call without a new opcode/intrinsic ID.
 Preserve existing callers, unused actors, saved current maps and pending target state;
 transport remains separate from destination metadata. No implementation changes.
+
+## Explicit map query interface contract
+
+Read native intrinsic wrappers, nearby backend and nearest implementation. Specified
+optional map arguments outside legacy origin arrays and explicit backend map context,
+retaining filters/order/nearest metric and workaround. Excluded inventory branches;
+defined remote chunk/delta/loading/hatch constraints rather than switching Avatar/view
+or treating unloaded targets as absent. No source/game implementation changes.
+
+## Complete indexed intrinsic mechanism matrix
+
+All8782 original indexed sites now link to17 explicit change-kind, implementation,
+treatment and future validation contracts; source/site/policy provenance reconciles.
+This is mechanism traceability, not8782 proven defects or full branch/map closure.
+Source confirms native update_last_createdXYZ/map and create_new_object2 delegation;
+no redundant placement enhancement required. Accepted audio remains protected.
