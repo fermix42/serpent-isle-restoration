@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_DESIGN_ONLY",
+  "partition_sha256": "beebb01d41c861e047beae4bf1ea05b2fc0cfa3ce40debb6f92a417d4497d02c",
+  "rows": [
+    {
+      "site": "403:341",
+      "receiver_npc": 3,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            2428,
+            1124,
+            0
+          ],
+          "revised_map": 0
+        }
+      ]
+    },
+    {
+      "site": "428:179",
+      "receiver_npc": 40,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            1283,
+            2247,
+            0
+          ],
+          "revised_map": 0
+        }
+      ]
+    },
+    {
+      "site": "428:297",
+      "receiver_npc": 40,
+      "duties": [
+        {
+          "slot": 0,
+          "activity": 26,
+          "xyz": [
+            1283,
+            2247,
+            0
+          ],
+          "revised_map": 0
+        }
+      ]
+    },
+    {
+      "site": "490:160",
+      "receiver_npc": 144,
+      "duties": [
+        {
+          "slot": 1,
+          "activity": 11,
+          "xyz": [
+            932,
+            872,
+            0
+          ],
+          "revised_map": 0
+        },
+        {
+          "slot": 3,
+          "activity": 16,
+          "xyz": [
+            1073,
+            840,
+            0
+          ],
+          "revised_map": 0
+        },
+        {
+          "slot": 6,
+          "activity": 14,
+          "xyz": [
+            1063,
+            845,
+            0
+          ],
+          "revised_map": 0
+        }
+      ]
+    }
+  ]
+}

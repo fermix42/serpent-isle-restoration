@@ -73,3 +73,15 @@ mainland terrain/coast/mountains/buildings. Amber is investigation, not migratio
 Preserve the original export unchanged; record this interpretation separately.
 Whole-component extensions beyond paint require an explicit reconciliation proposal,
 never automatic expansion or a new seam at the brush edge.
+
+## Revised M1 review authority
+
+The owner-directed whole-allocation proposal supersedes earlier numeric partition
+hypotheses. Use docs/M1_OWNER_REVIEW.md and the owner-directed design manifest for
+current decisions and counts. Keep historical inventories as traceability evidence.
+Fawn city staysMap0; only the detached black allocations north of it are relocation
+focus. Preserve authentic mainland/coast/underground context despite rough paint.
+Complete source-supported scene/roof extensions are proposals for consolidated
+owner review, not permission to expand migration automatically. Amber retainsMap0
+provisionally under existing owner direction. No map conversion, usecode migration
+or production engine integration until the applicable M1/work-package approval.

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_DESIGN_ONLY",
+  "partition_sha256": "beebb01d41c861e047beae4bf1ea05b2fc0cfa3ce40debb6f92a417d4497d02c",
+  "rows": [
+    {
+      "id": "northern_logic_rectangle",
+      "xy": [
+        1392,
+        496
+      ],
+      "owning_map": 0,
+      "preserve_original_return": 21,
+      "opposite_map_contract": "Do not impersonate migrated authored allocation; apply original geographic fallback except retained authentic overlap"
+    },
+    {
+      "id": "northern_tolerance_rectangle",
+      "xy": [
+        1536,
+        512
+      ],
+      "owning_map": 0,
+      "preserve_original_return": 22,
+      "opposite_map_contract": "Do not impersonate migrated authored allocation; apply original geographic fallback except retained authentic overlap"
+    },
+    {
+      "id": "castle_inside",
+      "xy": [
+        1711,
+        1341
+      ],
+      "owning_map": 0,
+      "preserve_original_return": 0,
+      "opposite_map_contract": "Do not impersonate migrated authored allocation; apply original geographic fallback except retained authentic overlap"
+    },
+    {
+      "id": "castle_excluded_left_edge",
+      "xy": [
+        1710,
+        1341
+      ],
+      "owning_map": 0,
+      "preserve_original_return": -1,
+      "opposite_map_contract": "Do not impersonate migrated authored allocation; apply original geographic fallback except retained authentic overlap"
+    },
+    {
+      "id": "castle_excluded_top_edge",
+      "xy": [
+        1711,
+        1340
+      ],
+      "owning_map": 0,
+      "preserve_original_return": -1,
+      "opposite_map_contract": "Do not impersonate migrated authored allocation; apply original geographic fallback except retained authentic overlap"
+    },
+    {
+      "id": "programmers_island_original",
+      "xy": [
+        384,
+        1920
+      ],
+      "owning_map": 1,
+      "preserve_original_return": 30,
+      "opposite_map_contract": "Do not impersonate migrated authored allocation; apply original geographic fallback except retained authentic overlap"
+    },
+    {
+      "id": "maze_rectangle_shadowed_by_silver_seed",
+      "xy": [
+        2384,
+        2640
+      ],
+      "owning_map": 1,
+      "preserve_original_return": 32,
+      "opposite_map_contract": "Do not impersonate migrated authored allocation; apply original geographic fallback except retained authentic overlap"
+    },
+    {
+      "id": "northern_fallback",
+      "xy": [
+        2816,
+        512
+      ],
+      "owning_map": 1,
+      "preserve_original_return": 8,
+      "opposite_map_contract": "Do not impersonate migrated authored allocation; apply original geographic fallback except retained authentic overlap"
+    },
+    {
+      "id": "southern_fallback",
+      "xy": [
+        2048,
+        2304
+      ],
+      "owning_map": 0,
+      "preserve_original_return": -1,
+      "opposite_map_contract": "Do not impersonate migrated authored allocation; apply original geographic fallback except retained authentic overlap"
+    }
+  ]
+}

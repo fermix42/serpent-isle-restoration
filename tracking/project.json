@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Owner approvedO1: complete33-component Monitor allocation remainsMap0;2357 associated roots/17 contents, native entrances, no Monitor seams. Permanent geographic-purpose policy screens whole proposal;798 numericMap1 hypotheses lack explicit geographic justification and are blocked from conversion/engine scope. Other M1 decisions pending; no implementation.",
+  "snapshot": "Owner-directed revised M1 design ready for consolidated owner review, not accepted. Fawn city/mainland/Monitor retainMap0; complete selected displaced allocations proposedMap1. All292817 world roots assigned once;88 native intermap candidates. Exact extensions and R1-R4 await owner review. No conversion or implementation.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -65,14 +65,14 @@
     },
     "WP2": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3",
-      "status": "O1_APPROVED_APPLIED; REMAINING_GEOGRAPHIC_SCOPE_PENDING",
+      "status": "REVISED_GEOGRAPHIC_SPECIFICATION_READY_FOR_OWNER_REVIEW",
       "dependencies": [
         "WP1"
       ]
     },
     "WP3": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4",
-      "status": "MONITOR_ARTIFICIAL_BOUNDARIES_REMOVED; OTHER_REQUIREMENTS_CONDITIONAL",
+      "status": "REVISED_MINIMAL_ENGINE_CONTRACTS_READY_FOR_OWNER_REVIEW_NOT_IMPLEMENTED",
       "dependencies": [
         "WP1",
         "WP2"
@@ -141,8 +141,8 @@
       "WP2",
       "WP3"
     ],
-    "result": "Owner approvedO1: complete33-component Monitor allocation remainsMap0;2357 associated roots/17 contents, native entrances, no Monitor seams. Permanent geographic-purpose policy screens whole proposal;798 numericMap1 hypotheses lack explicit geographic justification and are blocked from conversion/engine scope. Other M1 decisions pending; no implementation.",
-    "evidence": "docs/M1_DECISION_PACKAGE.md"
+    "result": "Owner-directed revised M1 design ready for consolidated owner review, not accepted. Fawn city/mainland/Monitor retainMap0; complete selected displaced allocations proposedMap1. All292817 world roots assigned once;88 native intermap candidates. Exact extensions and R1-R4 await owner review. No conversion or implementation.",
+    "evidence": "docs/M1_OWNER_REVIEW.md"
   },
   "publication_policy": {
     "project": "public open-source community project",
@@ -182,6 +182,135 @@
     "engine_candidate_is_ancestor": true
   },
   "m1_design_progress": {
+    "status": "READY_FOR_OWNER_REVIEW_NOT_ACCEPTED",
+    "manifest": "inventory/owner-directed-design-manifest.json",
+    "proposal": "inventory/owner-directed-partition-design.json",
+    "implementation": "NOT_STARTED",
+    "canonical_root_maps": {
+      "1": 98810,
+      "0": 194007
+    },
+    "contained_maps": {
+      "0": 2476,
+      "1": 855
+    },
+    "transition_treatments": {
+      "NATIVE_TYPE11": 88,
+      "NATIVE_TYPE7_MAP0": 62,
+      "PRESERVE_NATIVE_MARKER_QUERY": 8,
+      "NATIVE_TYPE7_MAP1": 162,
+      "PRESERVE_ORIGINAL_UNMATCHED_NOOP": 2
+    },
+    "initial_actor_maps": {
+      "1": 107,
+      "0": 249
+    },
+    "schedule_maps": {
+      "1": 77,
+      "0": 504
+    },
+    "mutable_projections": 0,
+    "new_continuous_cuts": 0,
+    "latest_validation": "validation/owner-directed-m1-execution.json"
+  },
+  "research_artifacts": {
+    "world_record_ownership": "docs/WORLD_RECORD_OWNERSHIP.md",
+    "floor_reproduction": "validation/world-record-floor-reproduction-20261205.json",
+    "floor_cells": 1139856,
+    "reconstructed_component_ids_bounds_sizes": 9285,
+    "exact_cell_set_match": true,
+    "native_geometry_equivalence": false,
+    "implementation": "NOT_STARTED"
+  },
+  "m1_research_checkpoint": {
+    "scope": "Current proposed variant; historical model retained under historical_m1_research_checkpoint",
+    "owner_review_package": "docs/M1_OWNER_REVIEW.md",
+    "independent_design_work": "COMPLETE_FOR_PROPOSED_VARIANT",
+    "remaining": "R1-R4 owner judgments; candidate runtime remains later NOT_TESTED"
+  },
+  "engine_design_dependencies": [
+    {
+      "url": "https://github.com/fermix42/dwd-exult/issues/2",
+      "scope": "Restoration opt-in pre-extraction save partition compatibility guard",
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "contract": "inventory/restoration-save-partition-contract.json"
+    },
+    {
+      "url": "https://github.com/fermix42/dwd-exult/issues/3",
+      "scope": "Opt-in initial actor map before placement",
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "contract": "inventory/actor-schedule-map-interface-proposal.json"
+    },
+    {
+      "url": "https://github.com/fermix42/dwd-exult/issues/4",
+      "scope": "Opt-in schedule destination map state/persistence; transport separate",
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "contract": "inventory/actor-schedule-map-interface-proposal.json"
+    },
+    {
+      "url": "https://github.com/fermix42/dwd-exult/issues/5",
+      "scope": "Owner-map dungeon metadata during remote IFIX load",
+      "status": "SOURCE_CONFIRMED_SPECIFIED_NOT_IMPLEMENTED_RUNTIME_NOT_TESTED",
+      "contract": "inventory/remote-chunk-roof-context-contract.json"
+    },
+    {
+      "url": "https://github.com/fermix42/dwd-exult/issues/6",
+      "scope": "Native scripted camera selects target owning map without Avatar movement; concrete Moon Eye dependency",
+      "status": "SOURCE_SUPPORTED_DESIGN_NOT_IMPLEMENTED",
+      "contract": "inventory/owner-directed-engine-scope.json"
+    }
+  ],
+  "m1_decision_package": {
+    "path": "docs/M1_OWNER_REVIEW.md",
+    "status": "READY_FOR_CONSOLIDATED_OWNER_REVIEW",
+    "owner_request_pending": true,
+    "independent_technical_work_remaining": false
+  },
+  "m1_deliverable_audit": {
+    "manifest": "inventory/owner-directed-design-manifest.json",
+    "order_document": "docs/OWNER_DIRECTED_IMPLEMENTATION_SPEC.md",
+    "engineering_closure": "OWNER_DIRECTED_DESIGN_COMPLETE_FOR_REVIEW",
+    "owner_review_ready": true,
+    "independent_gaps": [],
+    "owner_acceptance": "PENDING_EXCEPT_O1",
+    "approved_decisions": [
+      "O1"
+    ],
+    "remaining_owner_decisions": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "scope": "Exact proposed selectors and engineering contracts; no candidate runtime certification, conversion or acceptance"
+  },
+  "approved_monitor_retention": {
+    "component_count": 33,
+    "floor_cells": 10908,
+    "context_xy_cells": 24117,
+    "associated_roots": 2357,
+    "native_roof_roots": 376,
+    "associated_root_ids_sha256": "ad8c8cfe26c63f495fa1d1171066ad01691b14720b397d3d43fe93bbb95d2d56",
+    "all_associated_roots_map0": true,
+    "new_monitor_seams": 0
+  },
+  "geographic_eligibility": {
+    "path": "inventory/owner-directed-design-manifest.json",
+    "historical_gate": "inventory/geographic-migration-eligibility.json",
+    "old798_hypotheses": "Superseded by owner-directed retention/complete-allocation proposal; no individual replay restarted",
+    "full_M1_acceptance": false
+  },
+  "owner_directed_geographic_planner": {
+    "status": "OWNER_INPUT_RECONCILED; FINAL_PROPOSED_DESIGN_READY_FOR_REVIEW",
+    "source": "planner/README.md",
+    "automatic_reclassification": "OWNER_DIRECTED_DOMAIN_RECONCILIATION_ONLY",
+    "unselected": "RETAIN_MAP0_BY_SUBSEQUENT_EXPLICIT_OWNER_DIRECTION",
+    "conversion_authorized": false,
+    "M1_accepted": false,
+    "reconciliation": "inventory/owner-geographic-intent-reconciliation.json",
+    "current_design": "inventory/owner-directed-partition-design.json"
+  },
+  "historical_m1_design_progress": {
     "ownership_unresolved": 197,
     "off_envelope_records_pending_disposition": 34,
     "coordinate_arrivals_audited": 312,
@@ -345,16 +474,7 @@
       "crosswalk_complete": false
     }
   },
-  "research_artifacts": {
-    "world_record_ownership": "docs/WORLD_RECORD_OWNERSHIP.md",
-    "floor_reproduction": "validation/world-record-floor-reproduction-20261205.json",
-    "floor_cells": 1139856,
-    "reconstructed_component_ids_bounds_sizes": 9285,
-    "exact_cell_set_match": true,
-    "native_geometry_equivalence": false,
-    "implementation": "NOT_STARTED"
-  },
-  "m1_research_checkpoint": {
+  "historical_m1_research_checkpoint": {
     "published_reference": "e14d940295c1b83104469b51f72a0a0c347225c2",
     "reference_scope": "Published scene/eligibility checkpoint; subsequent documented script dispositions may be newer",
     "proposed_transition_records": 322,
@@ -438,39 +558,7 @@
     },
     "scope": "Approved MonitorA numeric binding; remainingMap1 numerics are hypotheses subject to geographic eligibility"
   },
-  "engine_design_dependencies": [
-    {
-      "url": "https://github.com/fermix42/dwd-exult/issues/2",
-      "scope": "Restoration opt-in pre-extraction save partition compatibility guard",
-      "status": "SPECIFIED_NOT_IMPLEMENTED",
-      "contract": "inventory/restoration-save-partition-contract.json"
-    },
-    {
-      "url": "https://github.com/fermix42/dwd-exult/issues/3",
-      "scope": "Opt-in initial actor map before placement",
-      "status": "SPECIFIED_NOT_IMPLEMENTED",
-      "contract": "inventory/actor-schedule-map-interface-proposal.json"
-    },
-    {
-      "url": "https://github.com/fermix42/dwd-exult/issues/4",
-      "scope": "Opt-in schedule destination map state/persistence; transport separate",
-      "status": "SPECIFIED_NOT_IMPLEMENTED",
-      "contract": "inventory/actor-schedule-map-interface-proposal.json"
-    },
-    {
-      "url": "https://github.com/fermix42/dwd-exult/issues/5",
-      "scope": "Owner-map dungeon metadata during remote IFIX load",
-      "status": "SOURCE_CONFIRMED_SPECIFIED_NOT_IMPLEMENTED_RUNTIME_NOT_TESTED",
-      "contract": "inventory/remote-chunk-roof-context-contract.json"
-    }
-  ],
-  "m1_decision_package": {
-    "path": "docs/M1_DECISION_PACKAGE.md",
-    "status": "O1_APPROVED; REMAINING_DECISIONS_AND_GEOGRAPHIC_GATE_PENDING",
-    "owner_request_pending": false,
-    "independent_technical_work_remaining": true
-  },
-  "m1_deliverable_audit": {
+  "historical_m1_deliverable_audit": {
     "manifest": "inventory/m1-validation-order-manifest.json",
     "order_document": "docs/WP4_WP5_VALIDATION_ORDER.md",
     "deliverables": 11,
@@ -497,29 +585,5 @@
       "O4",
       "O5"
     ]
-  },
-  "approved_monitor_retention": {
-    "component_count": 33,
-    "floor_cells": 10908,
-    "context_xy_cells": 24117,
-    "associated_roots": 2357,
-    "native_roof_roots": 376,
-    "associated_root_ids_sha256": "ad8c8cfe26c63f495fa1d1171066ad01691b14720b397d3d43fe93bbb95d2d56",
-    "all_associated_roots_map0": true,
-    "new_monitor_seams": 0
-  },
-  "geographic_eligibility": {
-    "path": "inventory/geographic-migration-eligibility.json",
-    "pending_component_hypotheses": 798,
-    "full_M1_acceptance": false
-  },
-  "owner_directed_geographic_planner": {
-    "status": "OWNER_EXPORT_RECEIVED_RECONCILED_WITH_EXPLICIT_RETENTION_DEFAULT",
-    "source": "planner/README.md",
-    "automatic_reclassification": "OWNER_DIRECTED_DOMAIN_RECONCILIATION_ONLY",
-    "unselected": "RETAIN_MAP0_BY_SUBSEQUENT_EXPLICIT_OWNER_DIRECTION",
-    "conversion_authorized": false,
-    "M1_accepted": false,
-    "reconciliation": "inventory/owner-geographic-intent-reconciliation.json"
   }
 }

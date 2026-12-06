@@ -1,15 +1,14 @@
 # Serpent Isle Restoration
 
-**Current owner-input update:** The planner export has been received and reconciled.
-Subsequent explicit owner clarification says unpainted geography stays on Map0;
-paint is approximate focus and cannot relocate authentic mainland context.
-See [reconciliation](docs/OWNER_GEOGRAPHIC_RECONCILIATION.md). Earlier numeric proposals remain historical; no conversion or M1 acceptance.
+**Current status: revised M1 ready for owner review; not accepted.**
 
-Owner review now uses the [local geographic planner](planner/README.md). Owner selections are now received; explicit unpainted retention applies.
-
-**Current status:** [O1 approved; remaining geographic scope pending](docs/M1_READINESS_REPORT.md).
-Earlier research snapshots below remain historical context. Full M1 acceptance is
-pending; no conversion or game implementation is authorized.
+Read the [consolidated owner review](docs/M1_OWNER_REVIEW.md),
+[implementation specification](docs/OWNER_DIRECTED_IMPLEMENTATION_SPEC.md) and
+[current machine-readable manifest](inventory/owner-directed-design-manifest.json).
+Fawn city, authentic mainland and Monitor stayMap0. Only selected displaced
+allocations are proposed for Map1. Copyrighted visual review files remain local.
+No game conversion, usecode migration, production engine integration, ocean
+restoration or sailing implementation has begun.
 
 Preserve the original Serpent Isle campaign while restoring its physical geography:
 separate underground/displaced regions from Map0, restore ocean/coastlines and,

@@ -1,5 +1,11 @@
 # Exact terrain preservation masks — approved MonitorA binding
 
+**Current owner-directed supersession:** [M1 owner review](M1_OWNER_REVIEW.md) and
+[implementation specification](OWNER_DIRECTED_IMPLEMENTATION_SPEC.md) control the
+revised scope. Numerical counts and cut/projection examples below are historical
+where superseded. No continuous-cut or shared mutable projection backend is
+required by the revised proposal. No implementation or M1 acceptance is implied.
+
 These are local analysis masks, not converted game resources or permission to fill
 terrain. They describe approved Monitor retention plus remaining numeric hypotheses;
 the geographic eligibility gate and other owner choices still apply.

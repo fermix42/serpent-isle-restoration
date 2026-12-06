@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "scope": "Local copyrighted native Exult imagery with exact proposed selectors; images not published",
+  "images": [
+    {
+      "name": "Amber-ocean-structure-retained.png",
+      "width": 5120,
+      "height": 2158,
+      "sha256": "ab4bd1d9f389df615f78ae0c0e8ff2a2685277398a212a1f1014b2bb50e451a0"
+    },
+    {
+      "name": "Claw-complete-detached-allocation.png",
+      "width": 4864,
+      "height": 3182,
+      "sha256": "613dc0db4f6ae260eeb9dd093277151fda82d1d4d684b27af58eadb14886568f"
+    },
+    {
+      "name": "Crypt-storage-edge-extension.png",
+      "width": 4608,
+      "height": 3246,
+      "sha256": "4160badfa591dd4212ac5df6d5e5c89f2f5aaa08b2f931224d9ea7f919d046bb"
+    },
+    {
+      "name": "Dream-whole-building-extension.png",
+      "width": 4608,
+      "height": 2670,
+      "sha256": "1ab4dc8b8630458e8858f404b6a27884e5e3711cad6c86a2a287275f74d7a8e9"
+    },
+    {
+      "name": "Fawn-city-retained-north-pods-migrate.png",
+      "width": 5632,
+      "height": 3694,
+      "sha256": "fe4f91cfaea5494defb981a86afe113c8cc990cc1600dbf896d6e52de0b18d80"
+    },
+    {
+      "name": "North-Sunrise-Balance-and-detached-forest.png",
+      "width": 8704,
+      "height": 1838,
+      "sha256": "f14720b05f251bf57b04615ea058eedca5019f72e71937dc8104d5fd367d8f88"
+    },
+    {
+      "name": "Opening-two-stages-and-real-shore.png",
+      "width": 5632,
+      "height": 2670,
+      "sha256": "b95a47caf6f2aacc46892c2f218fa5c5bc8f70a322f6d9203fc8806fad33cadb"
+    },
+    {
+      "name": "World-roofed.png",
+      "width": 6144,
+      "height": 6254,
+      "sha256": "7da1db15ae7d0ef19fa9b382428fa7b71fe0c33268ad51a25470b13e97320f7a"
+    },
+    {
+      "name": "World-roofless.png",
+      "width": 6144,
+      "height": 6254,
+      "sha256": "3641c8ace1fa5cc345a8d43e20afaaafd39e8474428eaf5774ab53415e7dc7ca"
+    }
+  ],
+  "native_roofed_sections": 144,
+  "native_roofless_sections": 144,
+  "world_dimensions": [
+    3072,
+    3072
+  ],
+  "native_pixels_per_world_tile": 8,
+  "full_world_render_pixels_per_tile": 2,
+  "default_detail_pixels_per_tile": 8,
+  "large_northern_detail_pixels_per_tile": 4,
+  "actual_renderer_input_sha256": "65af60b9cc01d782a77cbf398f4f3fb8356d801bf1c0bfc90b6987714d594e4a",
+  "selector_geometry_semantic_sha256": "a3e26ff1eca9801a886942488a686f8ef20169914ab302105b6897bac8a403a5",
+  "current_selector_geometry_equivalent": true,
+  "serialization_note": "Initial Monitor span order came from a set; current compiler sorts component IDs. Exact coordinates/coverage are identical and PNGs do not depend on disjoint same-color span order.",
+  "source_atlas_manifest": "validation/native-atlas-20261205.json",
+  "renderer": "tools/render_owner_partition_review.ps1",
+  "renderer_sha256": "4f80b24b079f1c66cc8893e92182b31e41d4ab87a89677773e47d6fcb4c8c10a",
+  "rendered_worlds": "Original Map0 roofed/roofless; proposed overlays, not converted-map rendering",
+  "future_coastline_or_ocean_fill_depicted": false,
+  "gallery": "Local index.html; no imagery uploads"
+}

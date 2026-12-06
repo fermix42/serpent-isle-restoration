@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "status": "REVIEW_ONLY; NO_ENGINE_IMPLEMENTATION",
+  "requirements": [
+    {
+      "id": "CONTINUOUS_CUT_TRANSPORT",
+      "disposition": "ELIMINATED",
+      "basis": "Preserve native mainland networks and complete detached allocations; no new walking seam. O1 removes both prior Monitor cuts."
+    },
+    {
+      "id": "CROSS_MAP_PURSUIT_PATH_CONTINUATION",
+      "disposition": "ELIMINATED",
+      "basis": "No continuous partition seam for ordinary pursuit/path continuation; authored teleport/schedule changes use explicit destinations."
+    },
+    {
+      "id": "CROSS_MAP_COMBAT_INTERACTION",
+      "disposition": "ELIMINATED",
+      "basis": "No adjacent playable map seam or paired interactive projections. Combat/interaction remains local to each complete allocation."
+    },
+    {
+      "id": "SHARED_MUTABLE_ROOF_OBJECT_PROJECTIONS",
+      "disposition": "ELIMINATED",
+      "basis": "Whole-context owners and Dream fragments close all mixed root contacts. Zero derived object/roof projections in this proposal."
+    },
+    {
+      "id": "PARALLEL_TELEPORT_ROUTING_METADATA",
+      "disposition": "ELIMINATED",
+      "basis": "88 recalculated coordinate crossings use native Type11. Retain original frame0/5 and source activation fields; no siregg.map."
+    },
+    {
+      "id": "EARLY_INITIAL_ACTOR_MAP_ASSIGNMENT",
+      "disposition": "RETAINED_GENERAL_OPT_IN",
+      "basis": "107 initial actors nowMap1. actorio.cc forces original new-game map0 before placement/inventory; validated mod map assignments must precede native placement. Keep NPC.DAT unchanged once."
+    },
+    {
+      "id": "SCHEDULE_DESTINATION_MAP_STATE",
+      "disposition": "RETAINED_REDUCED_GENERAL_OPT_IN",
+      "basis": "77 authored dutiesMap1; four nonunused mixed initial/duty domains (Iolo,Hawk,Ded_Automaton,Sabrina). Preserve Wait/party/dead/story controls; a mixed domain is not proof of a required walking route."
+    },
+    {
+      "id": "SAVE_PARTITION_PREFLIGHT_AND_PERSISTENCE",
+      "disposition": "RETAINED_GENERAL_OPT_IN",
+      "basis": "Reject incompatible partition saves before extracting/replacing gamedat. Native saved actor maps remain; persist explicit schedule/return metadata. No automatic original/SI Fixes save migration."
+    },
+    {
+      "id": "OWNING_MAP_NATIVE_LOADING_METADATA",
+      "disposition": "RETAINED_GENERAL_CORRECTNESS_FIX",
+      "basis": "Game_map IFIX metadata must bind to the map being loaded, including inactive Map1; shared roof templates do not imply shared mutable objects. Skullcrusher, dock and Silver Seed fixup owners are rebound."
+    },
+    {
+      "id": "INDEPENDENT_REMOTE_CAMERA_VIEW",
+      "disposition": "RETAINED_NARROW_GENERIC_VIEW",
+      "basis": "Moon\u2019s Eye207 and helper9B6 have four of six reviewed authored destinations nowMap1; Avatar remains at the viewing item. Native set_camera_actor scrolls the current map and does not select the target map. Preserve remote view and return without moving Avatar or activating wrong-map eggs."
+    },
+    {
+      "id": "EXPLICIT_MAP_WORLD_QUERIES",
+      "disposition": "CONDITIONAL_NATIVE_FIRST",
+      "basis": "Prefer native object-origin queries and ordinary usecode map provenance. Coordinate-array/unloaded remote searches require a narrowly scoped generic API only where native object-origin rewriting cannot preserve arguments/order/loading; no blanket new backend for824 query candidates."
+    },
+    {
+      "id": "SAVED_POSITION_OWNER_MAP",
+      "disposition": "CONDITIONAL_NATIVE_FIRST",
+      "basis": "Native saved_map already exists. Preserve the three reviewed native calls; usecode captures carry destination map where needed. Change native capture only if a reviewed non-Avatar owner/view mismatch demonstrates it."
+    },
+    {
+      "id": "MAP1_PLAYER_SAILING",
+      "disposition": "EXCLUDED",
+      "basis": "All five native barge assemblies remainMap0. Opening ship consists of stationary pieces. Player-controlled sailing isMap0 only; no Map1 sailing subsystem."
+    }
+  ],
+  "constraints": [
+    "No integration of paused combat/execution-context/Native Wait experiments",
+    "Keep original Exult one executable/build and ordinary mod behavior without opt-in",
+    "Use existing detailed save/actor/schedule/query contracts only to the extent retained by this revised scope",
+    "A conditional facility is not permission to implement it without a demonstrated call-site need"
+  ],
+  "engine_issues": {
+    "save": "https://github.com/fermix42/dwd-exult/issues/2",
+    "initial_actors": "https://github.com/fermix42/dwd-exult/issues/3",
+    "schedules": "https://github.com/fermix42/dwd-exult/issues/4",
+    "owning_map": "https://github.com/fermix42/dwd-exult/issues/5",
+    "camera": "https://github.com/fermix42/dwd-exult/issues/6"
+  }
+}

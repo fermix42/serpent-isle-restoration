@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "status": "READY_FOR_CONSOLIDATED_OWNER_REVIEW",
+  "owner_review_ready": true,
+  "independent_technical_work_remaining_for_proposed_variant": false,
+  "M1_accepted": false,
+  "implementation_authorized": false,
+  "owner_package": "docs/M1_OWNER_REVIEW.md",
+  "implementation_specification": "docs/OWNER_DIRECTED_IMPLEMENTATION_SPEC.md",
+  "matrix_files": {
+    "partition-design": {
+      "path": "inventory/owner-directed-partition-design.json",
+      "sha256": "f1f42d5dec3e3980f54a4cc0a4498f89338d250a9a8399c46b7af81df154cba9"
+    },
+    "components": {
+      "path": "inventory/owner-directed-components.json",
+      "sha256": "0fe617084461e53141a985b98a85c3538a95204ad2c278cbca1419dc3c962d9c"
+    },
+    "regions": {
+      "path": "inventory/owner-directed-regions.json",
+      "sha256": "d55d88d415f3571091d764da0fdbbf6889db78f8200836238dcb5a75c89fe278"
+    },
+    "transitions": {
+      "path": "inventory/owner-directed-transitions.json",
+      "sha256": "b6e56d4aebea6888896a51cf7ca9d6f1c52b8b0d185eeaac1b20bd9e5aee71ad"
+    },
+    "literal-movement": {
+      "path": "inventory/owner-directed-literal-movement.json",
+      "sha256": "2944d7a0a76671d079e5c717ffa4c08107e522954c1f15d78bdd8d8a636b53b5"
+    },
+    "movement-contracts": {
+      "path": "inventory/owner-directed-movement-contracts.json",
+      "sha256": "e6da15d6c40ad94698a1d07922ab7f6cd5d380fd0284a940eb1c47a3befef5b1"
+    },
+    "computed-destinations": {
+      "path": "inventory/owner-directed-computed-destinations.json",
+      "sha256": "3ff3dfd0deb407eb33ca5cc9e7a9c9a2598e3b3b858ed4a15304cbd48bbac308"
+    },
+    "placement-table": {
+      "path": "inventory/owner-directed-placement-table.json",
+      "sha256": "ae8ac633ad07eb836935c9ac5a70f0d44f46f01526156e6c8724275e51f5a715"
+    },
+    "actors": {
+      "path": "inventory/owner-directed-actors.json",
+      "sha256": "94d19be396148b4e05e1209a2aab87277f68259662ada441734c8c5cfd626e88"
+    },
+    "schedules": {
+      "path": "inventory/owner-directed-schedules.json",
+      "sha256": "d01eac8faeeeb971bb38593d83fcb977fb3f5f8f7d49c60be4f8e5b90cb75080"
+    },
+    "runtime-replacements": {
+      "path": "inventory/owner-directed-runtime-replacements.json",
+      "sha256": "998cbbd509dd06c6ac6973176188805ebcccea42bcfc8403b6677188e565caf0"
+    },
+    "created-actors": {
+      "path": "inventory/owner-directed-created-actors.json",
+      "sha256": "918e1e6d302ca10dd26970c57dee7570af5e9f950d06d71e94526c817847ae68"
+    },
+    "spatial-dependencies": {
+      "path": "inventory/owner-directed-spatial-dependencies.json",
+      "sha256": "c0636b548a73df606e984e42463ad7095e9edc6b08cc66ff4aa632f0ee4830f7"
+    },
+    "classifier-probes": {
+      "path": "inventory/owner-directed-classifier-probes.json",
+      "sha256": "4779909375fd316a2ec9f6cd0dedd60d9fab40d443223f038bfd92ed885ab0f8"
+    },
+    "engine-scope": {
+      "path": "inventory/owner-directed-engine-scope.json",
+      "sha256": "893ff18e2ad225564bb17f1377ab44296d0fe697eae7f436869d98c3d56043ab"
+    },
+    "opening-and-ocean-review": {
+      "path": "inventory/owner-directed-opening-and-ocean-review.json",
+      "sha256": "fd664de903db42d88ca417855b9a4899e0a7c3e343824036762558891948a3ba"
+    },
+    "native-fixups": {
+      "path": "inventory/owner-directed-native-fixups.json",
+      "sha256": "d0f487043dea651063b643973eb2274edc50347b0d858aed739b7144ae13ed67"
+    }
+  },
+  "owner_decisions_pending": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "approved_M1_decisions": [
+    "O1"
+  ],
+  "standing_owner_direction": [
+    "Unpainted staysMap0",
+    "Paint is approximate; preserve authentic mainland",
+    "Fawn city staysMap0; only black detached areas north are relocation focus",
+    "Both duplicate opening shoresMap1; genuine shoreMap0; ship stationary",
+    "Amber structure provisionallyMap0 after bounded inconclusive investigation",
+    "Player sailingMap0 only",
+    "Native Type11 preferred"
+  ],
+  "source_checkpoint": "0a8ecdc872ceb71a236e00e157ef02493d87c4f7",
+  "legacy_model_status": "Historical original research matrices retained for traceability; their83 intermap/root/projection totals are superseded by these owner-directed matrices",
+  "future_validation_reference": "inventory/m1-validation-order-manifest.json; retain its20 candidate requirements, supersede old geographic/cut/projection scope with this specification",
+  "candidate_runtime_status": "NOT_TESTED; NO_CANDIDATE_GENERATED",
+  "next_action": "Owner reviews R1-R4; changed choices require deterministic regeneration and validation before S0 freeze. No conversion without applicable approval."
+}

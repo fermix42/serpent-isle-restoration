@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_DESIGN_ONLY",
+  "partition_sha256": "beebb01d41c861e047beae4bf1ea05b2fc0cfa3ce40debb6f92a417d4497d02c",
+  "rows": [
+    {
+      "name": "Isstanar",
+      "function": "612",
+      "map": 1
+    },
+    {
+      "name": "Elissa",
+      "function": "612",
+      "map": 1
+    },
+    {
+      "name": "Surok",
+      "function": "612",
+      "map": 1
+    },
+    {
+      "name": "Tsandar",
+      "function": "612",
+      "map": 1
+    },
+    {
+      "name": "Fiend",
+      "function": "612",
+      "map": 1
+    },
+    {
+      "name": "Yurel",
+      "function": "612",
+      "map": 1
+    },
+    {
+      "name": "Draxinar",
+      "function": "612",
+      "map": 1
+    }
+  ]
+}

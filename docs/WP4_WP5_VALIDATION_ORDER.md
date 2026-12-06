@@ -1,5 +1,11 @@
 # Proposed WP4/WP5 implementation and validation order
 
+**Current owner-directed supersession:** [M1 owner review](M1_OWNER_REVIEW.md) and
+[implementation specification](OWNER_DIRECTED_IMPLEMENTATION_SPEC.md) control the
+revised scope. Numerical counts and cut/projection examples below are historical
+where superseded. No continuous-cut or shared mutable projection backend is
+required by the revised proposal. No implementation or M1 acceptance is implied.
+
 The [machine-readable manifest](../inventory/m1-validation-order-manifest.json)
 maps all11 requested M1 deliverables to current evidence, remaining work and20
 validation requirements. It also defines a12-stage dependency graph. This is a

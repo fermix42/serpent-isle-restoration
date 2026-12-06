@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "source_usecode_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "scope": "Bounded original source checks; no bytecode/disassembly published; not native campaign execution",
+  "opening": {
+    "initial_Avatar": [
+      478,
+      2483,
+      0
+    ],
+    "initial_party_map": 1,
+    "guarded_32B_move_site": "32B:041",
+    "guarded_32B_destination": [
+      398,
+      2483,
+      1
+    ],
+    "759_relative_move_site": "759:2F1",
+    "759_X_offset": 176,
+    "759_map_contract": "Preserve computedXYZ; transfer Avatar from complete Map1 staging context to genuine Map0 shore",
+    "759_companion_staging_site": "759:0DC",
+    "759_companion_stage_base": [
+      1520,
+      1933,
+      0
+    ],
+    "759_companion_stage_map": 0,
+    "759_Iolo_move_site": "759:2B7",
+    "759_Iolo_destination": [
+      1064,
+      2503,
+      0
+    ],
+    "759_Iolo_destination_map": 0,
+    "guarded_equipment_exchange": "759:478/4D9/4FB/53E/563; preserve original inventory/party branches, random draws, quantities, qualities and order",
+    "stationary_ship": "Original ship/rail pieces; no opening barge assembly or simulated sailing required"
+  },
+  "amber": {
+    "same_function_literal_pair_ring_XY_candidates": [],
+    "method": "Scan existing parsed pushi constants for both ring anchor values; absence is not proof against computed, packed, template or dynamic references",
+    "conclusion": "Purpose and access not established; provisional Map0 retention; no further exhaustive search required"
+  },
+  "pass": true
+}

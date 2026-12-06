@@ -1,0 +1,759 @@
+{
+  "schema_version": 1,
+  "status": "OWNER_REVIEW_PROPOSAL; NO_CONVERSION",
+  "source_datasetId": "58ce671144c7d50d69b3f7673a2332c09562b85f460a12d346204a7bd9840626",
+  "selection_file_sha256": "56046b85b7eb3027505ebb6ded99c4fa31405c85832b87efed482892e1d27913",
+  "inputs": {
+    "inventory-v2.json": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
+    "m1-world-records-barge-aware.json": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+    "global-partition-root-contacts-approved-monitor-A.json": "e336a7c346c96b47f0d5507c5b5bb72adb51733b915eb7a82677d7c14d3369a4"
+  },
+  "component_maps": {
+    "1": 5497,
+    "0": 3788
+  },
+  "canonical_root_maps": {
+    "1": 98810,
+    "0": 194007
+  },
+  "contained_maps": {
+    "0": 2476,
+    "1": 855
+  },
+  "canonical_root_selection_sha256": "ff4107c6b5d278013354fc73716e4fc406c531717224fa14d441ae8f34f55b92",
+  "contained_selection_sha256": "233a6acca2b532daf20521422ae127ec11a9d739d501bff173014251168a7aec",
+  "map1_preserved_tiles": 1503947,
+  "map1_preservation_mask_sha256": "5a4fcdd9ad7409a2febb57a8a0a257dc0b3f9e421ec363aa74750dc7474b0460",
+  "opaque_native_actor_resources": [
+    {
+      "member": "npc.dat",
+      "payload_sha256": "8e90048055987fd5efc9cfbc177ca0ef790cf3d9fbe1c22b55f69326c896bbcd",
+      "treatment": "Preserve original global resource once; NPC inventories inherit their unique actor, unchanged bytes; map assignments supplied separately"
+    },
+    {
+      "member": "schedule.dat",
+      "payload_sha256": "e09a7bd9cf401d079ea273b31f8e4048946b818e3eae2c4966f0b093e5e07a8e",
+      "treatment": "Preserve original global resource once; NPC inventories inherit their unique actor, unchanged bytes; map assignments supplied separately"
+    }
+  ],
+  "identity_count_scope": "Canonical world IFIX/IREG/terrain roots and their IREG contents; original NPC.DAT inventories are additionally preserved unchanged once, not counted as those3331 IREG descendants",
+  "whole_roots_extending_beyond_paint": 671,
+  "whole_root_extension_ids_sha256": "04aacf48cb79c91b65444ad5cc20e41a5a583e8a02b38d52a23f34dfa8f96534",
+  "future_ocean_recovery_candidate_tiles": 2995898,
+  "future_ocean_recovery_candidate_sha256": "1f9976412286246843ceeab0af25f9705f46322bd5a20807bfaa419f1b1f9ec6",
+  "future_ocean_fill_authorized": false,
+  "map0_flat_policy": "Keep original nonRLE flats; retain canonical Map0 RLE cells; replace migrated RLE cells with native void pending separately approved ocean recovery",
+  "map1_flat_policy": "Keep original nonRLE flats only under preservation union; keep canonical Map1 RLE cells; native void elsewhere; no duplicate original RLE object",
+  "terrain_template_dry_run": {
+    "scope": "Dry-run instance template fingerprints only; no u7map/u7chunks/IFIX/IREG resources emitted",
+    "original_template_count": 3072,
+    "additional_unique_templates": 1051,
+    "proposed_template_pool_upper_bound": 4123,
+    "fits_original_unsigned16_template_indices": true,
+    "template_assignment_fingerprint_sha256": "6bb7e2ec77fa57a59e4ca14621258c10adb19b0048e195b5eb3b5ff18413fcbb",
+    "counts": {
+      "Map1_original_nonRLE_flat_instances": 1444845,
+      "RLE_map0": 128673,
+      "changed_map1_chunk_instances": 31291,
+      "RLE_map1": 59089,
+      "changed_map0_chunk_instances": 4510
+    },
+    "Map0_rule": "Keep original nonRLE flats; retain canonical Map0 RLE cells; replace migrated RLE cells with native void pending separately approved ocean recovery",
+    "Map1_rule": "Keep original nonRLE flats only under preservation union; keep canonical Map1 RLE cells; native void elsewhere; no duplicate original RLE object",
+    "shared_template_rule": "Original pool indices remain stable; hash-deduplicate complete512-byte derived chunks and append in deterministic map/instance order, then rewrite only owned map-instance references",
+    "fill_authorized": false
+  },
+  "new_derived_object_projections": 0,
+  "mixed_root_contacts_after_whole_allocation_extension": 0,
+  "protected_footprint_intersections": 0,
+  "monitor_roots_retained": 2357,
+  "authentic_surface_protection": {
+    "native_natural_tiles": 2346920,
+    "retained_connected_natural_tiles": 2126119,
+    "retained_natural_groups": 15800,
+    "retention_guard_with_two_tile_apron": 2739272,
+    "basis": "Original natural-flat four-neighbor allocation touches unpainted/retain/investigate owner direction; two-tile shoreline protection apron; not native reachability or future ocean design",
+    "natural_shape_ids": [
+      9,
+      10,
+      11,
+      16,
+      22,
+      23,
+      25,
+      28,
+      29,
+      31,
+      32,
+      33,
+      41,
+      66,
+      67,
+      72,
+      73,
+      78,
+      79,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      111,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      234
+    ],
+    "proposed_authored_special_world_exception": [
+      1280,
+      0,
+      2031,
+      415
+    ],
+    "proposed_complete_Dream_context_exception": [
+      2816,
+      1280,
+      3071,
+      1535
+    ],
+    "authored_opening_duplicate_shore_exceptions": [
+      [
+        384,
+        2432,
+        463,
+        2655
+      ],
+      [
+        464,
+        2432,
+        543,
+        2655
+      ]
+    ],
+    "effective_retention_guard_sha256": "43acab569e92596d54d35693a3bdba61d510b8e8b1111e48f7028fa6d4c402ca",
+    "effective_retention_guard_tiles": 2482709
+  },
+  "surface_protected_component_ids": [],
+  "mandatory_map1_authored_points": 917,
+  "additional_authored_point_terrain_cells": 84,
+  "native11_bounded_review": {
+    "frames": {
+      "5": 79,
+      "0": 9
+    },
+    "all_coordinate_selector255": true,
+    "no_new_native_hatch_dependency": true,
+    "6b6_initial_caller_distances": [
+      {
+        "root_id": "u7ireg5a:00006F",
+        "quality": 1,
+        "nearest_native11_chebyshev": 133
+      },
+      {
+        "root_id": "u7ireg5a:000083",
+        "quality": 1,
+        "nearest_native11_chebyshev": 133
+      },
+      {
+        "root_id": "u7ireg5a:0000A5",
+        "quality": 1,
+        "nearest_native11_chebyshev": 136
+      },
+      {
+        "root_id": "u7ireg5a:0000E2",
+        "quality": 1,
+        "nearest_native11_chebyshev": 130
+      },
+      {
+        "root_id": "u7ireg5a:0000F0",
+        "quality": 1,
+        "nearest_native11_chebyshev": 137
+      },
+      {
+        "root_id": "u7ireg5a:000151",
+        "quality": 1,
+        "nearest_native11_chebyshev": 132
+      },
+      {
+        "root_id": "u7ireg5a:0001C7",
+        "quality": 1,
+        "nearest_native11_chebyshev": 152
+      },
+      {
+        "root_id": "u7ireg5a:0001DB",
+        "quality": 1,
+        "nearest_native11_chebyshev": 144
+      },
+      {
+        "root_id": "u7ireg5a:000244",
+        "quality": 1,
+        "nearest_native11_chebyshev": 152
+      },
+      {
+        "root_id": "u7ireg5a:000251",
+        "quality": 1,
+        "nearest_native11_chebyshev": 144
+      }
+    ],
+    "representative_native_evidence": "Reuse existing22 passing assertions with recorded original fixture failures; same kind/frame class, no new runtime claims"
+  },
+  "exact_extension_component_ids": [
+    "C-0EC-2D0",
+    "C-B92-512",
+    "C-B36-58A",
+    "C-B32-591",
+    "C-B52-591",
+    "C-B6C-592",
+    "C-B79-592",
+    "C-B7C-593",
+    "C-B7A-59C",
+    "C-B6C-59D",
+    "C-B70-5A0",
+    "C-B33-5A1"
+  ],
+  "additional_floor_tiles_outside_paint": 3870,
+  "additional_wholly_unpainted_Dream_components": [
+    "C-B52-591",
+    "C-B6C-592",
+    "C-B6C-59D",
+    "C-B79-592",
+    "C-B7A-59C"
+  ],
+  "opening_stage_context_boxes": [
+    [
+      384,
+      2432,
+      463,
+      2655
+    ],
+    [
+      464,
+      2432,
+      543,
+      2655
+    ]
+  ],
+  "fawn_city_conservative_retention_guard": [
+    800,
+    1632,
+    1215,
+    1951
+  ],
+  "amber_retention_extent": [
+    1984,
+    2432,
+    2175,
+    2559
+  ],
+  "transitions": {
+    "NATIVE_TYPE11": 88,
+    "NATIVE_TYPE7_MAP0": 62,
+    "PRESERVE_NATIVE_MARKER_QUERY": 8,
+    "NATIVE_TYPE7_MAP1": 162,
+    "PRESERVE_ORIGINAL_UNMATCHED_NOOP": 2
+  },
+  "initial_actors": {
+    "1": 107,
+    "0": 249
+  },
+  "schedules": {
+    "1": 77,
+    "0": 504
+  },
+  "mixed_actor_domains": [
+    {
+      "npc": 3,
+      "unused": false,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 40,
+      "unused": false,
+      "initial_map": 0,
+      "schedule_maps": [
+        1
+      ]
+    },
+    {
+      "npc": 185,
+      "unused": false,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 217,
+      "unused": false,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 233,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 234,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 235,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 236,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 237,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 238,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 239,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 240,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 241,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 242,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 243,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 244,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 245,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 246,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 249,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 251,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 252,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 253,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 254,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    },
+    {
+      "npc": 255,
+      "unused": true,
+      "initial_map": 1,
+      "schedule_maps": [
+        0
+      ]
+    }
+  ],
+  "literal_destinations": {
+    "0": 111,
+    "1": 47
+  },
+  "computed_destinations": {
+    "1": 263,
+    "0": 205
+  },
+  "barge_assemblies": [
+    {
+      "root_id": "u7ireg1b:00011E",
+      "map": 0,
+      "world_members": 9
+    },
+    {
+      "root_id": "u7ireg20:000172",
+      "map": 0,
+      "world_members": 5
+    },
+    {
+      "root_id": "u7ireg38:0002D5",
+      "map": 0,
+      "world_members": 0
+    },
+    {
+      "root_id": "u7ireg5d:000C48",
+      "map": 0,
+      "world_members": 8
+    },
+    {
+      "root_id": "u7ireg65:000A5E",
+      "map": 0,
+      "world_members": 5
+    }
+  ],
+  "native_fixups": [
+    {
+      "id": "NF-pirate-egg",
+      "candidate_root_maps": [
+        {
+          "id": "u7ireg56:00053F",
+          "map": 0
+        }
+      ],
+      "registration_map": 0,
+      "destination_map": null,
+      "native_action": "REMOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-pirate-egg",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-monitor-carpet-high",
+      "candidate_root_maps": [
+        {
+          "id": "u7ifix7c:000884",
+          "map": 0
+        },
+        {
+          "id": "u7ifix7c:000888",
+          "map": 0
+        }
+      ],
+      "registration_map": 0,
+      "destination_map": null,
+      "native_action": "REMOVE_ALL",
+      "source_contract": "native-map-fixups.json#NF-monitor-carpet-high",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-monitor-carpet-middle",
+      "candidate_root_maps": [
+        {
+          "id": "u7ifix7c:0008B4",
+          "map": 0
+        },
+        {
+          "id": "u7ifix7c:0008C0",
+          "map": 0
+        },
+        {
+          "id": "u7ifix7c:0008C4",
+          "map": 0
+        }
+      ],
+      "registration_map": 0,
+      "destination_map": null,
+      "native_action": "REMOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-monitor-carpet-middle",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-monitor-carpet-low",
+      "candidate_root_maps": [
+        {
+          "id": "u7ifix7c:0008B4",
+          "map": 0
+        },
+        {
+          "id": "u7ifix7c:0008C0",
+          "map": 0
+        },
+        {
+          "id": "u7ifix7c:0008C4",
+          "map": 0
+        }
+      ],
+      "registration_map": 0,
+      "destination_map": null,
+      "native_action": "REMOVE_ALL",
+      "source_contract": "native-map-fixups.json#NF-monitor-carpet-low",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-neyobi-fur",
+      "candidate_root_maps": [],
+      "registration_map": 0,
+      "destination_map": 0,
+      "native_action": "MOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-neyobi-fur",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-moonshade-bread",
+      "candidate_root_maps": [
+        {
+          "id": "u7ireg5d:000F11",
+          "map": 0
+        }
+      ],
+      "registration_map": 0,
+      "destination_map": null,
+      "native_action": "REMOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-moonshade-bread",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-moonshade-flour",
+      "candidate_root_maps": [
+        {
+          "id": "u7ireg5d:000F26",
+          "map": 0
+        }
+      ],
+      "registration_map": 0,
+      "destination_map": null,
+      "native_action": "REMOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-moonshade-flour",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-moonshade-dough",
+      "candidate_root_maps": [
+        {
+          "id": "u7ireg5d:000F18",
+          "map": 0
+        }
+      ],
+      "registration_map": 0,
+      "destination_map": null,
+      "native_action": "REMOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-moonshade-dough",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-skullcrusher-instrument-a",
+      "candidate_root_maps": [
+        {
+          "id": "u7ireg54:000854",
+          "map": 1
+        }
+      ],
+      "registration_map": 1,
+      "destination_map": null,
+      "native_action": "REMOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-skullcrusher-instrument-a",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-skullcrusher-instrument-b",
+      "candidate_root_maps": [
+        {
+          "id": "u7ireg54:000A76",
+          "map": 1
+        }
+      ],
+      "registration_map": 1,
+      "destination_map": null,
+      "native_action": "REMOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-skullcrusher-instrument-b",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-skullcrusher-spider-egg",
+      "candidate_root_maps": [
+        {
+          "id": "u7ireg54:00086A",
+          "map": 1
+        }
+      ],
+      "registration_map": 1,
+      "destination_map": null,
+      "native_action": "REMOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-skullcrusher-spider-egg",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-thoxa-dock-weather",
+      "candidate_root_maps": [
+        {
+          "id": "u7ireg6d:0002A6",
+          "map": 1
+        }
+      ],
+      "registration_map": 1,
+      "destination_map": null,
+      "native_action": "REMOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-thoxa-dock-weather",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    },
+    {
+      "id": "NF-silver-seed-lever",
+      "candidate_root_maps": [
+        {
+          "id": "u7ireg83:00081C",
+          "map": 1
+        }
+      ],
+      "registration_map": 1,
+      "destination_map": 1,
+      "native_action": "MOVE_ONE",
+      "source_contract": "native-map-fixups.json#NF-silver-seed-lever",
+      "contract": "Keep original radius/shape/frame/quality/order/lift behavior; register on owning map, never whichever map is currently viewed; preserve original hatch rules"
+    }
+  ],
+  "required_owner_decisions": [
+    "Approve proposed exact complete selected offstage partition, including detached aboveground Sunrise/Balance and inert storage patches; authentic Fawn city stays0 under existing explicit direction",
+    "Approve exact Dream/crypt whole-component extensions, complete opening tails and associated whole-root context beyond paint",
+    "Approve complete Claw offstage allocation including isolated snowy turret context, avoiding an artificial turret/cave split",
+    "Accept or amend M1 engineering specification; separately authorize WP4/WP5 and retained prerequisites if desired; no approval assumed"
+  ],
+  "binding_provisional_treatment": "Amber ocean structure remainsMap0 under existing owner instruction when bounded purpose investigation is inconclusive; no renewed approval required",
+  "not_tested": [
+    "Converted-world collision/visual/gameplay fidelity",
+    "WP4/WP5 implementation",
+    "Ocean restoration/sailing"
+  ],
+  "conversion_authorized": false,
+  "M1_accepted": false
+}

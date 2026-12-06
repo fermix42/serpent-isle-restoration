@@ -1,0 +1,1787 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_DESIGN_ONLY",
+  "partition_sha256": "beebb01d41c861e047beae4bf1ea05b2fc0cfa3ce40debb6f92a417d4497d02c",
+  "rows": [
+    {
+      "npc": 0,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 1,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 2,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 3,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 4,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 5,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 6,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 7,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 8,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 9,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 10,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 11,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 12,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 13,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 14,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 15,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 16,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 17,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 18,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 19,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 20,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 21,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 22,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 23,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 24,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 25,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 26,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 27,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 28,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 29,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 30,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 31,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 32,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 33,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 34,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 35,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 36,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 37,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 38,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 39,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 40,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 41,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 42,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 43,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 44,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 45,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 46,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 47,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 48,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 49,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 50,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 51,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 52,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 53,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 54,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 55,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 56,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 57,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 58,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 59,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 60,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 61,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 62,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 63,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 64,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 65,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 66,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 67,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 68,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 69,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 70,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 71,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 72,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 73,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 74,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 75,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 76,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 77,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 78,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 79,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 80,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 81,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 82,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 83,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 84,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 85,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 86,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 87,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 88,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 89,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 90,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 91,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 92,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 93,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 94,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 95,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 96,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 97,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 98,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 99,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 100,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 101,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 102,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 103,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 104,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 105,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 106,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 107,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 108,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 109,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 110,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 111,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 112,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 113,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 114,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 115,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 116,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 117,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 118,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 119,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 120,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 121,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 122,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 123,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 124,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 125,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 126,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 127,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 128,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 129,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 130,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 131,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 132,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 133,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 134,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 135,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 136,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 137,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 138,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 139,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 140,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 141,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 142,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 143,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 144,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 145,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 146,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 147,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 148,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 149,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 150,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 151,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 152,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 153,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 154,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 155,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 156,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 157,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 158,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 159,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 160,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 161,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 162,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 163,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 164,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 165,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 166,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 167,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 168,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 169,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 170,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 171,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 172,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 173,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 174,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 175,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 176,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 177,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 178,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 179,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 180,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 181,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 182,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 183,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 184,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 185,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 186,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 187,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 188,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 189,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 190,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 191,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 192,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 193,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 194,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 195,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 196,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 197,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 198,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 199,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 200,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 201,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 202,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 203,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 204,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 205,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 206,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 207,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 208,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 209,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 210,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 211,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 212,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 213,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 214,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 215,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 216,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 217,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 218,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 219,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 220,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 221,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 222,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 223,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 224,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 225,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 226,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 227,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 228,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 229,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 230,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 231,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 232,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 233,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 234,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 235,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 236,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 237,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 238,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 239,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 240,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 241,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 242,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 243,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 244,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 245,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 246,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 247,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 248,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 249,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 250,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 251,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 252,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 253,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 254,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 255,
+      "unused": true,
+      "map": 1
+    },
+    {
+      "npc": 256,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 257,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 258,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 259,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 260,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 261,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 262,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 263,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 264,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 265,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 266,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 267,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 268,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 269,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 270,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 271,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 272,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 273,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 274,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 275,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 276,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 277,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 278,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 279,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 280,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 281,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 282,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 283,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 284,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 285,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 286,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 287,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 288,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 289,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 290,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 291,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 292,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 293,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 294,
+      "unused": false,
+      "map": 1
+    },
+    {
+      "npc": 295,
+      "unused": false,
+      "map": 0
+    },
+    {
+      "npc": 296,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 297,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 298,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 299,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 300,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 301,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 302,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 303,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 304,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 305,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 306,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 307,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 308,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 309,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 310,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 311,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 312,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 313,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 314,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 315,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 316,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 317,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 318,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 319,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 320,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 321,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 322,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 323,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 324,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 325,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 326,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 327,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 328,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 329,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 330,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 331,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 332,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 333,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 334,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 335,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 336,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 337,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 338,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 339,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 340,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 341,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 342,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 343,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 344,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 345,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 346,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 347,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 348,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 349,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 350,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 351,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 352,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 353,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 354,
+      "unused": true,
+      "map": 0
+    },
+    {
+      "npc": 355,
+      "unused": true,
+      "map": 0
+    }
+  ]
+}

@@ -288,7 +288,15 @@ def main():
  check('native11 representative evidence retains22 passing assertions and original fixture failures',len(successful11)==2 and sum(len(r['checks']) for r in successful11)==22 and all(all(c['pass'] for c in r['checks']) and r['exit_code']==0 and r['cleanup_complete'] for r in successful11) and any('frame0' in c['name'] for r in successful11 for c in r['checks']) and len(failed11)==1 and sum(not c['pass'] for c in failed11[0]['checks'])==2 and all(c['name'].endswith('_path') for c in failed11[0]['checks'] if not c['pass']))
 
  track=data['tracking/project.json']
- check('owner review readiness does not claim implementation or acceptance',track['m1_deliverable_audit']['owner_review_ready'] is False and track['m1_deliverable_audit']['owner_acceptance']=='PENDING_EXCEPT_O1' and track['m1_decision_package']['independent_technical_work_remaining'] and track['m1_deliverable_audit']['approved_decisions']==['O1'] and track['m1_deliverable_audit']['remaining_owner_decisions']==['O2','O3','O4','O5'])
+ current_owner=read('inventory/owner-directed-design-manifest.json') if (ROOT/'inventory/owner-directed-design-manifest.json').exists() else None
+ check('owner review readiness does not claim implementation or acceptance',
+       (track['m1_deliverable_audit']['owner_review_ready'] is True and current_owner['owner_review_ready'] is True
+        and not current_owner['M1_accepted'] and not current_owner['implementation_authorized']
+        and not track['m1_decision_package']['independent_technical_work_remaining']
+        and track['m1_deliverable_audit']['owner_acceptance']=='PENDING_EXCEPT_O1'
+        and track['m1_deliverable_audit']['approved_decisions']==['O1']
+        and track['m1_deliverable_audit']['remaining_owner_decisions']==['R1','R2','R3','R4']) if current_owner else
+       (track['m1_deliverable_audit']['owner_review_ready'] is False and track['m1_deliverable_audit']['owner_acceptance']=='PENDING_EXCEPT_O1'))
  geo=read('inventory/geographic-migration-eligibility.json')
  from audit_geographic_eligibility import build as build_geo
  check('permanent geographic gate covers all existing candidates without blanket approval',geo==build_geo() and len(geo['rows'])==1391 and len(geo['approved_fragment_component_ids'])==27 and sum(r['geographic_status'].startswith('GEOGRAPHIC_') for r in geo['rows'])==798 and not any(r['conversion_authorized'] for r in geo['rows']))
