@@ -66,3 +66,47 @@ python tools/test_cli/usecode_relocation_checks.py --run FRESH_RUN --base-patch 
 The complete original resource and native imagery stay local. Source/tooling,
 technical bindings and curated execution receipts may be public under the standing
 engineering authorization. WP6 campaign qualification, WP7 and WP8 remain unstarted.
+
+## Shared helper and packed-return closure
+
+`--include-shared-helpers` extends the same relocation pass to261 applied movement
+sites plus two preserved dormant8F2 sites; zero movement sites remain unresolved.
+The existing entry review found no original direct/literal/NPC/egg entry for8F2.
+Its native body and unusual loop remain byte-identical; arbitrary computed entry
+remains unproven and no new restoration caller is invented.
+
+9AC gains one highest native argument slot for destination map. Its original four
+arguments retain their indices, its two original locals shift by one, and all113
+reviewed direct callers push their bound map after original argument evaluation.
+Nine captured-base caller domains retain their paired owner maps; complete
+literal/random domains use approved bindings. Negative-X calls still capture the
+actor's live map inside9AC and skip the original immediate-move arm. The original
+2428,1124 fallback is explicitly Map00; source binding is checked against the
+accepted authored replacement inventory. Both schedule calls carry their intended
+map rather than an unrelated current/initial actor map.
+
+85D's two complete reviewed caller domains bind Map01.9B6 derives its map from its
+six approved authored destinations and applies it to native creation, movement and
+duties, preserving original creation selection, flags, effects, fade/camera sequence
+and caller interface. Its camera uses the already implemented native owner view.
+
+Packed return capture8F6:03F stores the same Avatar capture's map in a new helper's
+native persisted Usecode static, encoded map+1. Original quality slots, guards and
+8F7's legacyXYZ decoder remain unchanged. Only the original8FA saved arm at0130
+reads that companion map; original fallback arms remain Map00. Native save/load
+restores the stored map even after it was overwritten on the other map before
+loading, then real movement returns the selected actor independently of Avatar.
+
+Two fresh shared-stage outputs and reports match byte for byte.15 structural
+checks PASS, including declared9AC signature change, schedule arity changes,
+original external call identities, all original data/externs, native branch targets,
+and byte-identical8F2/8F7. Eight native checks exercise the original transformed9AC
+positive/negative arms on both maps, sameXYZ cross-map arrival, and saved companion
+map restoration in both directions after deliberately changing live stored state.
+No original quest flags are forced. Original packed-return branches, the complete
+Moon Eye sequence and campaign timing remain integration/qualification work.
+
+The output still has `.incomplete`: remaining schedule replacement sites,
+classifier/query/creation integration, original opening and candidate installation/
+validation are not supplied by movement closure. Add `--include-shared-helpers` to
+the earlier component conversion command to reproduce this shared stage.

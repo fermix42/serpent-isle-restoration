@@ -51,6 +51,7 @@ def point_map_function(fid,points):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for key in ['engine-source','usecode','private-selectors','output']:p.add_argument('--'+key,type=Path,required=True)
+    p.add_argument('--include-shared-helpers',action='store_true')
     a=p.parse_args();output=a.output.resolve();workspace=ROOT.parents[1]
     if not output.is_relative_to(workspace/'test-output') or output.exists():
         raise ValueError('Use a fresh private workspace test-output directory')
@@ -73,6 +74,7 @@ def main():
         if digest(ocean)!=binding['approved_ocean_sha256'] or any(ocean[y*3072+x]!=1 for x,y in binding['required_selected_cells']):
             raise ValueError('Implementation point reconciliation does not match accepted stencil')
     patches=defaultdict(dict);allocated=defaultdict(int);capture_maps=defaultdict(set);rows=[];helpers=[]
+    capture_tails={};entry_prefixes={};shared=None
     helper_cache={};next_helper=0xa000
     if any(f.id>=next_helper for f in functions):raise ValueError('Generated function range collides')
     def slot(fid):
@@ -122,16 +124,20 @@ def main():
         detail={'id':sid,'rule':rule,'strategy':strategy,'status':'APPLIED_NATIVE_ARRAY_MAP_WITHOUT_GUARD_CHANGE'}
         if points is not None:detail['lookup_function']=f'{int.from_bytes(expression[-4:],"little"):04X}'
         rows.append(detail)
+    if a.include_shared_helpers:
+        from usecode_shared_helpers import apply
+        shared=apply(read,original,ops,desc,ids,patches,capture_maps,capture_tails,entry_prefixes,helpers,rows,slot,point_lookup)
     for (fid,off),map_slots in capture_maps.items():
         op,data=ops[fid][off]
         if op!=0x38 or int.from_bytes(data[:2],'little')!=ids['get_object_position'] or data[2]!=1:
             raise ValueError('Approved position capture does not match native getter')
         ref,owner=slot(fid),slot(fid)
-        patches[fid][off]=owner_capture(bytes([op])+data,ref,owner,sorted(map_slots),ids)
+        patches[fid][off]=owner_capture(bytes([op])+data,ref,owner,sorted(map_slots),ids)+capture_tails.get((fid,off),b'')
     results=[];rewritten=[]
     for f in functions:
+        f=original[f.id]
         if f.id in patches:
-            changed,result=f.rewrite(desc,patches[f.id],allocated[f.id]);results.append({'function':f'{f.id:03X}',**result});rewritten.append(changed)
+            changed,result=f.rewrite(desc,patches[f.id],allocated[f.id],entry_prefixes.get(f.id,b''));results.append({'function':f'{f.id:03X}',**result});rewritten.append(changed)
         else:rewritten.append(f)
     result=b''.join(f.encode() for f in rewritten+helpers)
     decoded=read_functions(result)
@@ -142,12 +148,13 @@ def main():
     (output/'usecode').write_bytes(result)
     report={'schema_version':1,'stage':'MOVEMENT_COMPONENT_ONLY','installable_candidate':False,
             'input_sha256':digest(raw),'output_sha256':digest(result),'original_functions':len(functions),
-            'generated_authored_lookup_functions':len(helpers),'movement_sites':len(rows),
+            'generated_functions':len(helpers),'generated_authored_lookup_functions':len(helpers)-(1 if shared else 0),'movement_sites':len(rows),
             'applied_sites':sum(r['status'].startswith('APPLIED') for r in rows),
+            'preserved_dormant_sites':sum(r['status'].startswith('PRESERVED_DORMANT') for r in rows),
             'unresolved_sites':[r for r in rows if r['status'].startswith('UNRESOLVED')],
             'paired_capture_sites':len(capture_maps),'strategies':dict(Counter(r.get('strategy','UNRESOLVED') for r in rows)),
-            'native_readback':True,'function_relocation':results,'sites':rows,
-            'remaining':['Shared helper map interfaces','Packed saved return map','Schedule/camera/classifier/query/creation integration','Original opening and integrated candidate validation']}
+            'native_readback':True,'function_relocation':results,'sites':rows,'shared_helper_closure':shared,
+            'remaining':([] if shared else ['Shared helper map interfaces','Packed saved return map'])+['Remaining schedule/camera/classifier/query/creation integration','Original opening and integrated candidate validation']}
     (output/'movement-component.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({k:report[k] for k in ['stage','movement_sites','applied_sites','paired_capture_sites','generated_authored_lookup_functions','native_readback']}))
     return 0

@@ -24,7 +24,8 @@ def main():
     check('source fingerprint retained',report['input_sha256']==hashlib.sha256(original).hexdigest())
     check('emitted fingerprint matches actual resource',report['output_sha256']==hashlib.sha256(first).hexdigest())
     changed={int(r['function'],16):r for r in report['function_relocation']}
-    check('all1237 original function IDs retained once with five distinct generated helpers',len(source)==1237 and set(source)<=set(output) and len(output)-len(source)==report['generated_authored_lookup_functions']==5)
+    shared=report.get('shared_helper_closure')
+    check('all1237 original function IDs retained once with declared generated helpers',len(source)==1237 and set(source)<=set(output) and len(output)-len(source)==report['generated_functions']==(7 if shared else 5))
     def header(data,start):
         fid,size=struct.unpack_from('<HH',data,start);length=struct.unpack_from('<H',data,start+4)[0];end=start+4+size
         at=start+6+length;argc,local_count,externs=struct.unpack_from('<HHH',data,at)
@@ -32,10 +33,11 @@ def main():
     data_ok=True;unchanged=True;locals_ok=True
     for fid,(_,start,argc,local_count,ops) in source.items():
         after=output[fid];before_header=header(original,start);after_header=header(first,after[1])
-        data_ok &= all(before_header[i]==after_header[i] for i in [0,1,3])
+        data_ok &= all(before_header[i]==after_header[i] for i in [0,3])
+        data_ok &= after_header[1]==before_header[1]+(1 if shared and fid==0x9ac else 0)
         locals_ok &= after[3]-local_count==changed.get(fid,{}).get('extra_locals',0)
         if fid not in changed:unchanged &= before_header[-1]==after_header[-1]
-    check('all original strings data externs and argument counts byte-preserved',data_ok)
+    check('original data/externs preserved and only declared9AC map argument added',data_ok)
     check('all unselected functions byte-identical',unchanged)
     check('only declared scratch and paired-map locals appended',locals_ok)
     def calls(functions):
@@ -43,7 +45,11 @@ def main():
     before=calls(source);after=calls(output);expected=before.copy()
     expected[(ids['get_container'],1,0x38)]+=report['paired_capture_sites']
     expected[(ids['get_map_num'],1,0x38)]+=report['paired_capture_sites']
-    check('all original intrinsic calls and arities retained with only declared pure owner captures',after==expected)
+    if shared:
+        for sid in shared['mapped_schedule_sites']:
+            fid,off=(int(v,16) for v in sid.split(':'));op,data=next((op,data) for pos,op,data in source[fid][-1] if pos==off)
+            expected[(ids['set_new_schedules'],4,op)]-=1;expected[(ids['set_new_schedules'],6,op)]+=1
+    check('original intrinsic calls retained with declared owner captures and schedule map arities',after==expected)
     check('all263 original native move calls retained exactly once',sum(n for (i,argc,op),n in after.items() if i==ids['move_object'])==263)
     def external(functions):return Counter((fid,op,data.hex()) for fid,(_,start,argc,local_count,ops) in functions.items() for off,op,data in ops if op in [0x24,0x47])
     check('all original external calls and caller IDs retained',external(source)==external(output))
@@ -56,7 +62,9 @@ def main():
             width=2 if kind in SHORT_JUMPS else 4
             valid &= off+1+len(data)+int.from_bytes(data[-width:],'little',signed=True) in boundaries;branch_count+=1
     check('every emitted native branch targets an instruction boundary',valid)
-    check('all263 movement sites explicitly accounted with six shared closure sites unresolved',report['movement_sites']==263 and report['applied_sites']==257 and len(report['unresolved_sites'])==6)
+    check('all263 movement sites explicitly accounted with correct closure status',report['movement_sites']==263 and (report['applied_sites']==261 and report['preserved_dormant_sites']==2 and not report['unresolved_sites'] if shared else report['applied_sites']==257 and len(report['unresolved_sites'])==6))
+    if shared:
+        check('dormant8F2 and legacy packedXYZ decoder8F7 remain byte-identical',all(header(original,source[fid][1])[-1]==header(first,output[fid][1])[-1] for fid in [0x8f2,0x8f7]))
     check('output remains explicitly incomplete and uninstalled',not report['installable_candidate'] and (a.first/'.incomplete').is_file())
     result={'pass':all(c['pass'] for c in checks),'scope':'Movement component structural readback, not integrated candidate or campaign qualification','checks':checks,
             'original_functions':len(source),'emitted_functions':len(output),'emitted_branches':branch_count,'applied_movement_sites':report['applied_sites'],

@@ -57,7 +57,7 @@ class Function:
         if extended:return struct.pack('<HHI',0xffff,self.id,len(body))+body
         return struct.pack('<HH',self.id,len(body))+body
 
-    def rewrite(self,desc,replacements,extra_locals=0):
+    def rewrite(self,desc,replacements,extra_locals=0,entry_prefix=b''):
         ops=instructions(self.code,desc);boundaries={off for off,_,_ in ops}|{len(self.code)}
         if set(replacements)-boundaries or len(self.code) in replacements:
             raise ValueError('Replacement is not an original instruction')
@@ -71,7 +71,7 @@ class Function:
             if off in replacements:raise ValueError('Branch replacement needs a separate reviewed transformation')
             branches[off]=(target,width)
         while True:
-            mapping={};pos=0
+            mapping={};pos=len(entry_prefix)
             for off,op,data in ops:
                 mapping[off]=pos;pos+=len(replacements[off]) if off in replacements else 1+len(data)+(2 if off in wide else 0)
             mapping[len(self.code)]=pos;changed=False
@@ -83,7 +83,7 @@ class Function:
                     if promoted not in desc or desc[promoted][2] not in LONG_JUMPS:raise ValueError('Native branch cannot be widened')
                     wide.add(off);changed=True
             if not changed:break
-        result=bytearray()
+        result=bytearray(entry_prefix)
         for off,op,data in ops:
             if off in replacements:result.extend(replacements[off]);continue
             if off in branches:
@@ -104,7 +104,7 @@ class Function:
             if decoded[mapping[off]]!=(op,data):raise ValueError('Unselected instruction changed')
         return output,{'original_instructions':len(ops),'replaced_instructions':len(replacements),
                        'preserved_branch_edges':len(branches),'widened_branches':len(wide),
-                       'data_externs_arguments_unchanged':True,'extra_locals':extra_locals}
+                       'data_externs_arguments_unchanged':True,'extra_locals':extra_locals,'entry_prefix_bytes':len(entry_prefix)}
 
 
 def read_functions(payload):
