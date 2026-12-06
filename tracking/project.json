@@ -437,5 +437,19 @@
     "status": "PREPARATION_DRAFT; NOT_READY_FOR_APPROVAL",
     "owner_request_pending": false,
     "independent_technical_work_remaining": true
+  },
+  "m1_deliverable_audit": {
+    "manifest": "inventory/m1-validation-order-manifest.json",
+    "order_document": "docs/WP4_WP5_VALIDATION_ORDER.md",
+    "deliverables": 11,
+    "implementation_stages": 12,
+    "candidate_validation_requirements": 20,
+    "engineering_closure": "NOT_ACHIEVED",
+    "owner_review_ready": false,
+    "independent_gaps": [
+      "Exact ownership/lift/terrain/context selectors",
+      "Concrete view/seam/context interfaces and affected domain closure"
+    ],
+    "scope": "Traceability/order structure is checked; no candidate execution or implementation approval inferred"
   }
 }

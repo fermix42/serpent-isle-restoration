@@ -264,6 +264,9 @@ def main():
   fv=next(r for r in reviews if r['id']==fs['id']);x0,y0,x1,y1=fs['anchor_xy_inclusive']
   check('Fawn actual-site retention selector matches common resolver and complete root closure',fv['retention_volume_xyz_inclusive']==[x0,y0,0,x1,y1,255] and fv['proposed_map']==fs['proposed_map']==0 and fv['map1_floor_mask_exclusion'] is True and fc['records_sha256']==rootplan['input_sha256']['records'] and fc['policy_semantic_sha256']==hashlib.sha256(json.dumps(fp,sort_keys=True,separators=(',',':')).encode()).hexdigest() and fa['root_count']==792 and fa['contained_descendant_count']==33 and not fa['incoming_footprint_roots'] and not fa['outgoing_footprint_roots'] and fa['root_ids_semantic_sha256']==fr[1]['root_ids_semantic_sha256'])
   check('Fawn town retention changes both stair directions without changing source geometry',set((r['transition'],r['endpoint']) for r in fv['bindings'])=={('T-136','destination'),('T-137','destination'),('T-141','source'),('T-173','source')} and all(mi[r['transition']][r['endpoint']+'_binding']['map']==0 for r in fv['bindings']) and mi['T-136']['source_binding']['map']==mi['T-173']['destination_binding']['map']==1 and all(mi[k]['treatment']=='CONVERT_TO_NATIVE_INTERMAP_TYPE11' for k in ('T-136','T-173')) and all(mi[k]['treatment']=='KEEP_NATIVE_TYPE7_ON_MAP0' for k in ('T-137','T-141')))
+ if (ROOT/'inventory/m1-validation-order-manifest.json').exists():
+  from validate_m1_manifest import validate as validate_m1_manifest
+  checks.extend(validate_m1_manifest(ROOT))
  check('eight linked work packages',len(data['tracking/project.json']['issues'])==8)
  prohibited={'.dat','.flx','.vga','.sav','.cfg','.exe','.dll','.zip','.log','.pdb'}
  files=[p for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','local','__pycache__'} for x in p.relative_to(ROOT).parts)]

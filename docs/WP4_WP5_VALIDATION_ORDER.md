@@ -1,0 +1,73 @@
+# Proposed WP4/WP5 implementation and validation order
+
+The [machine-readable manifest](../inventory/m1-validation-order-manifest.json)
+maps all11 requested M1 deliverables to current evidence, remaining work and20
+validation requirements. It also defines a12-stage dependency graph. This is a
+design artifact, not implementation permission, M1 acceptance or candidate PASS.
+The manifest currently reports engineering closure not achieved and owner review
+not ready. Independent technical gaps remain; no approval question is pending.
+
+## Order and dependencies
+
+| Stage | Work | Required predecessors |
+| --- | --- | --- |
+| G0 | Finish independent M1 design; present one owner package; record approved partition | Existing research, without repeating accepted investigations |
+| S0 | Freeze input/rule digests and interface/archive schemas | G0 |
+| E0 | Save partition preflight before destructive extraction | S0 |
+| E1 | Owning-map remote loading, queries, roof setup and fixup routing | S0 |
+| E2 | Initial actor maps, schedule maps/replacements/revert/persistence | E0,E1 |
+| E3 | Required remote view and continuous-cut interfaces | E1,E2 |
+| D0 | Offline deterministic converter implementation | S0 |
+| D1 | Fresh local staged candidate resources/manifests | D0 |
+| U0 | Restoration usecode corrections against frozen interfaces | S0,E1,E2,E3 |
+| V0 | Structural readback and repeat-generation comparison | D1 |
+| V1 | Disposable separated-candidate integration | E0,E1,E2,E3,U0,V0 |
+| V2 | Original SI/Silver Seed campaign fidelity and owner gameplay acceptance | V1; later WP6 |
+
+After schema freeze, offline data generation and engine prerequisites may progress
+independently. Generation does not authorize launching a partial campaign candidate
+before its required prerequisites pass. Build the same ordinary Exult executable;
+use isolated runtime configs, never a second engine tree or altered simulation.
+If the final partition makes an interface unnecessary, record a bounded reviewed
+not-applicable disposition and its evidence rather than implement redundant code
+or silently skip its dependency. No work in this graph implements ocean or sailing.
+
+## What the validation requirements prove
+
+- V01–V03 cover source/schema contracts, complete root/container/barge identity,
+  resource serialization, shared-template variants and deterministic readback.
+- V04 covers complete spatial volumes and roof/ice/light/collision/visual/exterior
+  properties. A coordinate or root-count match cannot certify this requirement.
+- V05–V07 cover directed egg fields, dynamic markers and scripted movement domains.
+  Reuse original observations and group equivalent mechanisms; target exceptions.
+- V08–V12 cover initial placement order, schedule/control states, continuous cuts,
+  callbacks, remote queries/loading and source-relative creation/delayed work.
+- V13–V14 cover geographic return-code compatibility and scene/camera view domains.
+- V15–V16 cover rejection before extraction and genuine multi-map persistence.
+- V17–V18 cover environmental/proximity behavior, Silver Seed and native fixups.
+- V19 protects original assets, configs, saves, accepted features and experiments.
+- V20 belongs to later campaign/owner acceptance, not exhaustive M1 quest replay.
+
+Each machine-readable requirement states its scope, method and required result.
+All20 currently say NOT TESTED ON SEPARATED CANDIDATE. Accepted original-reference
+evidence remains accepted; this status does not erase it or demand that it be rerun.
+Candidate checks must inspect actual map/arrival, UI/control state and assertions.
+Dispatch, cancellation, clean exit, an empty unsupported query or a fabricated quest
+flag is not a pass. Captures serve visual properties; structured observations serve
+normal gameplay. Retain failures and unsupported domains honestly.
+
+## M1 closure and review boundary
+
+The11 deliverable rows distinguish numeric coverage from authoritative geometry
+and concrete interface completeness. The transition matrix is numerically complete
+but still depends on proposed regions. Save/NPC/schedule/conversion contracts exist;
+that does not freeze incomplete ownership or prove runtime acceptance. Indexing
+8782 intrinsic sites is mechanism traceability, not8782 completed branch audits.
+
+Before proposing M1 engineering closure, resolve independent selector/context and
+view/seam interface work, reconcile all linked policies and prepare final cases
+from the approved allocation/mechanism domains. Then present consequential choices
+once using the [consolidated package](M1_DECISION_PACKAGE.md), with recommendations,
+exact affected selectors and consequences. Do not seek approval of vague unfinished
+geometry or claim acceptance on the owner's behalf. Campaign validation stays in
+WP6; no actual world conversion is part of the present read-only research scope.

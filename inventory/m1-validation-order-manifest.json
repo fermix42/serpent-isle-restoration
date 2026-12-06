@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "scope": "M1 deliverable audit and proposed implementation/validation order; no implementation or acceptance claim",
+  "m1_engineering_closure": "NOT_ACHIEVED",
+  "owner_review_ready": false,
+  "implementation_authorized": false,
+  "phases": [
+    {
+      "id": "G0",
+      "name": "M1_REVIEW",
+      "purpose": "Finish independent design, then review one proposed partition",
+      "work_package": "none",
+      "depends_on": [],
+      "state": "RESEARCH_ACTIVE"
+    },
+    {
+      "id": "S0",
+      "name": "SCHEMA_FREEZE",
+      "purpose": "Freeze approved inputs, rules and interface/archive schemas",
+      "work_package": "WP4_WP5",
+      "depends_on": [
+        "G0"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "E0",
+      "name": "SAVE_GUARD",
+      "purpose": "Implement opt-in partition preflight before destructive extraction",
+      "work_package": "WP5",
+      "depends_on": [
+        "S0"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "E1",
+      "name": "OWNING_MAP_LOADING",
+      "purpose": "Implement/reconcile owner-map queries, roof setup and fixup loading without view changes",
+      "work_package": "WP5",
+      "depends_on": [
+        "S0"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "E2",
+      "name": "ACTOR_SCHEDULE_MAPS",
+      "purpose": "Implement initial placement and schedule map interfaces/persistence",
+      "work_package": "WP5",
+      "depends_on": [
+        "E0",
+        "E1"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "E3",
+      "name": "VIEW_AND_SEAMS",
+      "purpose": "Implement required view/continuous-cut interfaces after exact aperture/property design",
+      "work_package": "WP5",
+      "depends_on": [
+        "E1",
+        "E2"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "D0",
+      "name": "CONVERTER",
+      "purpose": "Implement deterministic offline converter and complete local readback reports",
+      "work_package": "WP4",
+      "depends_on": [
+        "S0"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "D1",
+      "name": "CANDIDATE_DATA",
+      "purpose": "Generate candidate data/manifests in new local staging; no player-tree writes",
+      "work_package": "WP4",
+      "depends_on": [
+        "D0"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "U0",
+      "name": "USECODE",
+      "purpose": "Implement restoration map captures, queries, movements, classifiers and scene corrections",
+      "work_package": "WP5",
+      "depends_on": [
+        "S0",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "V0",
+      "name": "STRUCTURAL_READBACK",
+      "purpose": "Verify exact generated resources, unique roots and repeated hashes",
+      "work_package": "WP4",
+      "depends_on": [
+        "D1"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "V1",
+      "name": "ISOLATED_INTEGRATION",
+      "purpose": "Run candidate only after required engine/data/usecode prerequisites pass",
+      "work_package": "WP5",
+      "depends_on": [
+        "E0",
+        "E1",
+        "E2",
+        "E3",
+        "U0",
+        "V0"
+      ],
+      "state": "NOT_STARTED"
+    },
+    {
+      "id": "V2",
+      "name": "CAMPAIGN_FIDELITY",
+      "purpose": "Qualify original SI/Silver Seed campaign and owner gameplay acceptance",
+      "work_package": "WP6",
+      "depends_on": [
+        "V1"
+      ],
+      "state": "NOT_STARTED"
+    }
+  ],
+  "validation_requirements": [
+    {
+      "id": "V01",
+      "method": "source_and_schema",
+      "scope": "Source hashes, record schemas, source provenance and bounded manifests",
+      "required_result": "Fail before output/load on unknown source, malformed records or incompatible schema",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V02",
+      "method": "static_readback",
+      "scope": "292817 roots,3331 descendants, world barge assemblies and single global NPC registry",
+      "required_result": "Exactly one owning record per original identity; preserve complete contents/readied/script closures; reject conflicts/unassigned selected roots",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V03",
+      "method": "static_readback",
+      "scope": "Shared u7chunks dictionary and per-map templates/resources",
+      "required_result": "Original indices/bytes retained where required; deterministic deduplicated appended variants;16-bit overflow hard-fails; repeated output hashes match",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V04",
+      "method": "native_disposable_and_visual",
+      "scope": "Final ownership volumes, original lifts, context properties and exterior",
+      "required_result": "Test walk/swim/fly/ethereal/raised/multi-tile actors as affected; native ceiling/ice/light, occlusion and original mutable barriers; no unexplained leaks or reachable second surface world",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V05",
+      "method": "static_and_native_representatives",
+      "scope": "322 directed teleport records with coordinate/type/activation fields",
+      "required_result": "Preserve XYZ, directionality, source criteria/lift/flags/probability; test distinct mechanisms/exceptions and no arrival recursion; do not demand all original quests during M1",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V06",
+      "method": "native_disposable",
+      "scope": "Ten marker sources, dynamic lookup and original unmatched arms",
+      "required_result": "Eight initial links resolve by owner/range/quality/frame/order; moved markers remain dynamic; two original no-op paths remain no-ops unless source script state establishes a target",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V07",
+      "method": "static_and_native_representatives",
+      "scope": "263 movement sites,158 literal and105 computed sites with bounded domains",
+      "required_result": "Preserve actors/conditions/delays and each domain; correct separate captured map; retain unsupported branches/diagnostics rather than fabricate progress",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V08",
+      "method": "native_new_game",
+      "scope": "356 initial actors,267 active and89 unused",
+      "required_result": "Apply initial maps before placement/inventory/schedule restoration; unique registry; unused stay unused; loaded saves retain current actor maps",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V09",
+      "method": "native_disposable",
+      "scope": "581 original schedule rows, runtime replacements, revert and pending state",
+      "required_result": "Correct map with original duty/time/type/XYZ; preserve party/dead/wait/quest eligibility; atomic replacement/reversion; cross-map same-XYZ comparison and save/load",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V10",
+      "method": "native_disposable",
+      "scope": "New continuous cuts and actual route/callback ownership",
+      "required_result": "Independent nonparty/party pursuit and schedule transit; final success/failure exactly once; blockage/interruption and reciprocal re-entry; original reach/sight/click/projectiles through apertures",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V11",
+      "method": "native_disposable",
+      "scope": "Map-qualified queries and offscreen target loading",
+      "required_result": "Same-XY duplicates only match requested map; preserve filter/order/nearest ties; owner-map dungeon/ice/light only; no Avatar/view/time/proximity side effects; no false empty on unsupported unloaded target",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V12",
+      "method": "static_and_native_representatives",
+      "scope": "Creation/removal, containers, delayed source-item scenes and captured positions",
+      "required_result": "Use world-owner map through nested containers; preserve identity and native invalid-source behavior; no duplicate actor/object creation or map reset after Avatar leaves",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V13",
+      "method": "static_and_native_representatives",
+      "scope": "94 direct classifier calls and final owning volumes",
+      "required_result": "Preserve original ordered strict predicates/codes/fallback; test boundaries/overlaps/both maps/lifts and saved map across load; nine reference probes are a seed, not full coverage",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V14",
+      "method": "native_and_visual",
+      "scope": "15 camera target domains, scene staging and view-map cache",
+      "required_result": "Remote target view without relocating Avatar; participants/props/eggs stay in approved scene; correct restore and no unrelated scene activation",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V15",
+      "method": "native_negative_load",
+      "scope": "Partition marker and unsupported original/SI Fixes/restoration saves",
+      "required_result": "Reject incompatible identity/schema/input/rules/ABI before any gamedat deletion/extraction in supported archive paths; no load-anyway; preserve source bytes",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V16",
+      "method": "native_round_trip",
+      "scope": "All-map world deltas, actor maps, saved positions and schedule state",
+      "required_result": "Loaded/unloaded maps persist together; native saved-map returns retained; restoration parallel captures/pending duty maps round-trip; no half-transfer or initial-map reset",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V17",
+      "method": "source_and_native_representatives",
+      "scope": "Environment, proximity, distance, audio/effects and event ownership",
+      "required_result": "Apply intended source/Avatar/scene map rule per dependency domain; same-XY different-map actors are not accidentally present; preserve original retained audio behavior",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V18",
+      "method": "static_and_native_representatives",
+      "scope": "Silver Seed, special regions and13 native fixups/17 initial candidates",
+      "required_result": "Preserve expansion/scene identities, original filters/order/radius0 and one-time/delta behavior; no accidental same-XY correction on other map; no invented return link",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V19",
+      "method": "protection_and_coexistence",
+      "scope": "Original assets and normal profile/config/save trees",
+      "required_result": "Compare files and directory membership against accepted baseline; disposable CLI only; no player-tree output or public proprietary fixtures; preserve accepted experiments/audio",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    },
+    {
+      "id": "V20",
+      "method": "later_campaign_and_owner",
+      "scope": "Original SI/Silver Seed campaign acceptance after integration",
+      "required_result": "WP6 practical gameplay/quest fidelity and owner acceptance; do not substitute structural green checks or M1 research for campaign PASS",
+      "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "R01",
+      "deliverable": "Authoritative region ownership",
+      "current_evidence_status": "PARTIAL_PROPOSAL",
+      "evidence": [
+        "inventory/component-ownership-proposal.json",
+        "inventory/root-ownership-reconciliation-proposal.json"
+      ],
+      "remaining": "Resolve eligibility, unselected/context completeness and owner review; numeric owners alone are insufficient",
+      "validation_ids": [
+        "V02",
+        "V04"
+      ]
+    },
+    {
+      "id": "R02",
+      "deliverable": "Exact boundaries and lifts",
+      "current_evidence_status": "PARTIAL_PROPOSAL",
+      "evidence": [
+        "inventory/entrance-cut-proposals.json",
+        "inventory/remaining-landing-context-proposals.json",
+        "inventory/shared-snow-roof-boundary-proposal.json"
+      ],
+      "remaining": "Finish whole volume/terrain/roof/aperture selectors and outstanding landing/context choices",
+      "validation_ids": [
+        "V04",
+        "V10"
+      ]
+    },
+    {
+      "id": "R03",
+      "deliverable": "Complete transition disposition",
+      "current_evidence_status": "NUMERIC_MATRIX_COMPLETE_GEOMETRY_DEPENDENT",
+      "evidence": [
+        "inventory/transition-dispositions-proposal.json",
+        "inventory/off-envelope-dispositions-proposal.json"
+      ],
+      "remaining": "Bind final selectors and preserve dynamic marker behavior; remaining uncertainty explicit",
+      "validation_ids": [
+        "V05",
+        "V06"
+      ]
+    },
+    {
+      "id": "R04",
+      "deliverable": "Spatial dependency/correction matrix",
+      "current_evidence_status": "MECHANISM_AND_SELECTED_DOMAIN_COVERAGE",
+      "evidence": [
+        "inventory/spatial-dependency-dispositions-proposal.json",
+        "inventory/literal-movement-bindings-proposal.json",
+        "inventory/computed-authored-bindings-proposal.json"
+      ],
+      "remaining": "Finish final affected domain corrections for query/environment/view/context; index membership is not per-branch closure",
+      "validation_ids": [
+        "V07",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V17",
+        "V18"
+      ]
+    },
+    {
+      "id": "R05",
+      "deliverable": "NPC and schedule strategy",
+      "current_evidence_status": "INTERFACES_SPECIFIED_FINAL_GEOGRAPHY_PENDING",
+      "evidence": [
+        "inventory/actor-schedule-map-interface-proposal.json",
+        "inventory/actor-schedule-map-bindings-proposal.json",
+        "inventory/runtime-schedule-replacement-bindings-proposal.json"
+      ],
+      "remaining": "Reconcile final owners/routes and concrete continuous-cut behavior; retain unused and quest state",
+      "validation_ids": [
+        "V08",
+        "V09",
+        "V10"
+      ]
+    },
+    {
+      "id": "R06",
+      "deliverable": "Save compatibility strategy",
+      "current_evidence_status": "PROPOSED_CONTRACT_SPECIFIED",
+      "evidence": [
+        "inventory/restoration-save-partition-contract.json",
+        "docs/NPC_SCHEDULE_MAP_DESIGN.md"
+      ],
+      "remaining": "Preserve the distinct new-restoration-game namespace; later verify every archive/load path and state round-trip",
+      "validation_ids": [
+        "V15",
+        "V16"
+      ]
+    },
+    {
+      "id": "R07",
+      "deliverable": "Necessary engine enhancements",
+      "current_evidence_status": "PARTIAL_INTERFACE_SPECIFICATION",
+      "evidence": [
+        "inventory/map-aware-query-interface-proposal.json",
+        "inventory/remote-chunk-roof-context-contract.json",
+        "docs/CONTINUOUS_CUT_TRANSPORT_DESIGN.md",
+        "inventory/camera-dispositions-proposal.json"
+      ],
+      "remaining": "Finish exact view/seam/context interfaces; keep demonstrated engine gaps narrowly scoped and implementation deferred",
+      "validation_ids": [
+        "V10",
+        "V11",
+        "V14"
+      ]
+    },
+    {
+      "id": "R08",
+      "deliverable": "Deterministic conversion specification",
+      "current_evidence_status": "SPECIFIED_RULES_UNFROZEN",
+      "evidence": [
+        "docs/M1_SPATIAL_DESIGN.md",
+        "inventory/root-layer-rules-proposal.json"
+      ],
+      "remaining": "Freeze complete approved ownership/context recipe and immutable inputs before WP4; no converter execution during research",
+      "validation_ids": [
+        "V01",
+        "V02",
+        "V03"
+      ]
+    },
+    {
+      "id": "R09",
+      "deliverable": "WP4/WP5 implementation order",
+      "current_evidence_status": "PROPOSED_ORDER_SPECIFIED",
+      "evidence": [
+        "docs/WP4_WP5_VALIDATION_ORDER.md"
+      ],
+      "remaining": "Freeze interface schemas before data/usecode; require all prerequisites before candidate launch",
+      "validation_ids": [
+        "V01",
+        "V19"
+      ]
+    },
+    {
+      "id": "R10",
+      "deliverable": "Traceable validation requirements",
+      "current_evidence_status": "PROPOSED_VALIDATION_SPECIFIED",
+      "evidence": [
+        "docs/WP4_WP5_VALIDATION_ORDER.md",
+        "docs/VALIDATION.md"
+      ],
+      "remaining": "Assign final allocation/mechanism cases after selectors freeze; reuse accepted baseline evidence; preserve NOT TESTED distinctions",
+      "validation_ids": [
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V19",
+        "V20"
+      ]
+    },
+    {
+      "id": "R11",
+      "deliverable": "Remaining risks and owner decisions",
+      "current_evidence_status": "PREPARATION_DRAFT_NOT_READY",
+      "evidence": [
+        "docs/M1_DECISION_PACKAGE.md"
+      ],
+      "remaining": "Complete independent design then present one coherent package; do not infer boundary approval or M1 acceptance",
+      "validation_ids": [
+        "V04",
+        "V10",
+        "V20"
+      ]
+    }
+  ],
+  "permanent_exclusions": [
+    "No original asset/config/save writes",
+    "No ocean/coastline restoration or sailing in WP4/WP5",
+    "No original/SI Fixes automatic save migration",
+    "No authentic quest replay requirement for static research closure",
+    "No second engine build or alternate simulation",
+    "No public proprietary resources, raw fixtures or private saves"
+  ]
+}

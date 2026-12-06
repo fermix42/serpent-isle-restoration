@@ -841,3 +841,13 @@ split dungeon/ice/light context. Proposed minimum correction uses the owning map
 and preserves native SI lift5/coverage rules. No engine code or game data changed;
 runtime behavior remains NOT TESTED. Added roof/context property distinctions so
 metadata-only derivation is not confused with collision/art/query/state duplication.
+
+## M1 deliverable audit and implementation/validation order
+
+Re-read the full goal and mapped all11 requested deliverables to authoritative
+current artifacts, explicit remaining gaps and20 future validation requirements.
+Added12-stage dependency graph separating schema freeze, offline WP4 generation,
+WP5 engine/usecode prerequisites, structural readback, isolated integration and
+later WP6 campaign acceptance. Engineering closure remains not achieved; owner
+review is not ready. Existing134 checks are not substituted for geometry/interface
+completeness or candidate tests. No implementation or additional runtime run.
