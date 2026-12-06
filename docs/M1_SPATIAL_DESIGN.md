@@ -40,7 +40,7 @@ not repaired by adding a map; preserve original lifetime/reacquisition semantics
 |Classifiers993/994 and56 direct callers|WP5: qualify coordinate regions by map, but retain each caller's intended semantic region class. A single `if map!=0` is insufficient for city cellars, trials and dungeon subregions.|Every original named region anchor; paired identical XYZ on the other map; wilderness/unknown fallback.|
 |Marker eggs|Preserve quality/frame/range, selection order and dynamic marker motion. Resolve on the correct map at hatch time. Preserve unmatched original no-op paths.|Eight initial matching paths, two unmatched paths, moved marker, duplicate marker on another map, save/load.|
 |Coordinate eggs|WP4 data: retain type7 for same-map destinations; type11 only for cross-map links. Preserve all activation fields and directed XYZ. No added portal for an authored same-map link.|All322 rows reconcile; native source activation and return relationship checks. Existing arrival-area audit is a structural baseline.|
-|Continuous walking cuts|WP4 reviewed data: place minimal paired transition zones at approved cuts, with clear landing positions and deliberate source lifts. Do not generate portals from every model seam.|Both directions, alternate approaches, large party, gate/door open and closed, no repeat-transfer loops or surface leaks.|
+|Continuous walking cuts|WP4 reviewed aperture data plus the [opt-in seam contract](CONTINUOUS_CUT_TRANSPORT_DESIGN.md): per-actor transit, continuation and cross-aperture view/interaction. Proposed native eggs are a geometry demonstrator, not final transport. Do not generate cuts from every model seam.|Both directions, alternate approaches, large party, gate/door open and closed, no repeat-transfer loops or surface leaks.|
 |Remote object/egg searches|WP5 helpers plus narrowly scoped engine support if needed: query intended map without switching the Avatar/view. Keep radius, frame, quality and ordering.|Two maps with identical XYZ/shape; offscreen receiver; target chunks unloaded; no unrelated cache-in events.|
 |Script-created/moved objects|WP5: distinguish container insertion from world placement. Create/locate in the intended map; carry map for subsequent position arithmetic. Retain attached scripts and ownership.|Create, delayed move, destroy, unload/reload and save/load; nested containers remain intact.|
 |NPC initialization|WP4 one actor placement manifest; WP5 opt-in loading support before actor placement/schedule restoration where required. No duplicated NPC records on copied maps.|Every active NPC number unique; zero wrong-map initial schedules; natural new-game opening and mod-disabled behavior.|
@@ -313,7 +313,7 @@ The generator plan must enforce these rules before producing candidate resources
 8. Apply type7/type11 transformations from the directed transition matrix, retaining
    original activation/high data bits and lifts. Keep same-map Silver Seed type7
    workaround semantics, dynamic marker lookup and the two original unmatched
-   no-ops. Insert only approved new-cut eggs in declared deterministic order.
+   no-ops. Insert only the approved authoritative new-cut mechanism in declared deterministic order; native demonstrator eggs and actor seam transfers must not independently double-trigger.
 9. Keep NPC records globally unique. Apply the initial-map manifest before native
    placement/restoration, schedule row maps by validated source identity/index and
    runtime overrides by their own state. Do not duplicate npc.dat for the second

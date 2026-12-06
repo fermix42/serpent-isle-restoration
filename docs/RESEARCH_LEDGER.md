@@ -783,3 +783,13 @@ are retained explicitly. SI Fixes' readable replacement differs and is not the
 original compatibility oracle. No original bytecode or complete classifier
 extraction is published. Owning-volume selectors still depend on outstanding
 room geometry; this does not close WP3 or certify candidate behavior.
+
+## Continuous-cut behavior proposal
+
+Specified source-confirmed gaps and proposed restoration-only seam transport for
+the two Monitor cuts. Native party eggs/action-clearing are insufficient. The
+design covers map-qualified routes, per-actor atomic placement, callback ownership,
+nonparty crossing and bounded cross-aperture view/interaction/combat. The16 native
+egg proposals are explicitly geometry demonstrators, not accepted final transport.
+Original stairs and Thoxa's deliberate approach semantics remain separate. Final
+geometry, owner review, implementation and candidate runtime tests remain pending.

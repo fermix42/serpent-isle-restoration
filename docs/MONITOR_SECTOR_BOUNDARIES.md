@@ -101,3 +101,8 @@ Complete roof/terrain/native metadata closure, then incorporate these sectors
 into the complete region/transition/dependency package. The32 arrivals do not
 approve cuts. New NPC crossings, pending paths/callbacks, interaction range and
 view discontinuities remain part of the single consequential owner review.
+
+The [continuous-cut transport design](CONTINUOUS_CUT_TRANSPORT_DESIGN.md) clarifies
+that the16 proposed native eggs are a geometry demonstrator. They cannot alone
+preserve nonparty movement, callbacks or interaction/view through an opening.
+Final generation needs one authoritative seam mechanism, not duplicate triggers.
