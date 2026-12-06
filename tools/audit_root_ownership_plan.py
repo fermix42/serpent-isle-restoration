@@ -15,14 +15,80 @@ def digest(value):
     return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':')).encode()).hexdigest()
 
 
+def audit_preserved_mask(args,read,records,owners,scenes,transitions):
+    mask = bytearray(args.floor_mask.read_bytes())
+    cross = read('inventory/native-coverage-crosswalk-proposal.json')
+    if len(mask)!=3072*3072 or set(mask)-{0,1} or hashlib.sha256(mask).hexdigest()!=cross['ownership_mask_sha256']:
+        raise ValueError('Floor ownership mask mismatch')
+    stages = {'original_proposed_floor':sum(mask)}
+    for r in records:
+        if r['parent_id'] is not None or owners[r['id']]!=1:
+            continue
+        x,y,z = r['world_xyz'];w,h = r['dimensions_xy']
+        for dy in range(h):
+            for dx in range(w):
+                mask[((y-dy)%3072)*3072+(x-dx)%3072] = 1
+    stages['with_map1_root_footprints'] = sum(mask)
+    for scene in scenes['scenes']:
+        x0,y0,x1,y1 = scene['anchor_xy_inclusive']
+        for y in range(y0,y1+1):
+            mask[y*3072+x0:y*3072+x1+1] = b'\1'*(x1-x0+1)
+    stages['with_exact_detached_scenes'] = sum(mask)
+    cuts = read('inventory/entrance-cut-proposals.json')
+    for cut in cuts['entrances']:
+        collar = cut['context_collars'];ys = collar['y_inclusive']
+        xs = collar.get('map1_retains_original_exterior_x_inclusive')
+        if xs is None:
+            x = collar['map1_retains_original_exit_ground_x'];xs = [x,x]
+        for y in range(ys[0],ys[1]+1):
+            for x in range(xs[0],xs[1]+1):mask[y*3072+x] = 1
+        for direction in ('entry','exit'):
+            leg = cut[direction]
+            for y in range(leg['y_inclusive'][0],leg['y_inclusive'][1]+1):mask[y*3072+leg['source_x']] = 1
+    stages['with_proposed_collar_planes'] = sum(mask)
+    points = []
+    def add(kind,label,xyz,mapnum):
+        if mapnum==1:
+            points.append({'kind':kind,'id':label,'xyz':xyz,'preserved':bool(mask[xyz[1]*3072+xyz[0]])})
+    for row in transitions['transitions']:
+        add('transition_source',row['id'],row['source_xyz'],row['source_binding']['map'])
+        if row['destination_xyz'] is not None:add('transition_destination',row['id'],row['destination_xyz'],row['destination_binding']['map'])
+        for mark in row['destination_binding'].get('initial_matches',[]):add('initial_marker',row['id'],mark['xyz'],mark['binding']['map'])
+    for row in read('inventory/literal-movement-bindings-proposal.json')['sites']:
+        add('literal_move',row['id'],row['effective_destination_xyz'],row['proposed_binding']['map'])
+    for row in read('inventory/computed-authored-bindings-proposal.json')['domains']:
+        for n,d in enumerate(row['destinations']):add('computed_point',row['site']+'/'+str(n),d['xyz'],d['proposed_binding']['map'])
+    for row in read('inventory/npc-placement-bindings-proposal.json')['destinations']:
+        add('npc_table',str(row['npc_number'])+'/'+str(row['scene_values']),row['xyz'],row['proposed_binding']['map'])
+    original = json.loads(args.inventory.read_text(encoding='utf-8'))
+    actors = {r['id']:r for r in original['npcs']}
+    bindings = read('inventory/actor-schedule-map-bindings-proposal.json')
+    if hashlib.sha256(args.inventory.read_bytes()).hexdigest()!=bindings['inventory_sha256']:
+        raise ValueError('Original actor/schedule inventory mismatch')
+    for row in bindings['actors']:
+        actor = actors[row['npc']];add('initial_actor',str(row['npc']),[actor['x'],actor['y'],actor['z']],row['proposed_binding']['map'])
+    for row in bindings['schedules']:
+        duty = original['schedules'][row['original_row_index']];add('original_schedule',str(row['original_row_index']),[duty['x'],duty['y'],0],row['proposed_binding']['map'])
+    return {'scope':'Proposed2D preserved-terrain union only; not collision, complete volumes or a fill authorization',
+            'fill_authorized':False,'inventory_sha256':hashlib.sha256(args.inventory.read_bytes()).hexdigest(),
+            'binding_policy_semantic_sha256':{name:digest(read('inventory/'+name)) for name in ('literal-movement-bindings-proposal.json','computed-authored-bindings-proposal.json','npc-placement-bindings-proposal.json','actor-schedule-map-bindings-proposal.json')},
+            'floor_mask_sha256':cross['ownership_mask_sha256'],'mask_sha256':hashlib.sha256(mask).hexdigest(),
+            'stages':stages,'cut_policy_semantic_sha256':digest(cuts),'point_counts':dict(Counter(r['kind'] for r in points)),
+            'outside_preserved_mask':[r for r in points if not r['preserved']]}
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--records',type=Path,required=True)
     p.add_argument('--contacts',type=Path,required=True)
     p.add_argument('--upper',type=Path,required=True)
     p.add_argument('--static',type=Path,required=True)
+    p.add_argument('--floor-mask',type=Path)
+    p.add_argument('--inventory',type=Path)
     p.add_argument('--output',type=Path,required=True)
     a = p.parse_args()
+    if bool(a.floor_mask)!=bool(a.inventory):
+        p.error('--floor-mask and --inventory must be supplied together')
     repo = Path(__file__).resolve().parents[1]
     read = lambda name:json.loads((repo/name).read_text())
     fixture = json.loads(a.records.read_text());records = fixture['records']
@@ -159,6 +225,8 @@ def main():
               'exact_scene_root_counts':dict(scene_counts),'scene_exception_conflicts':conflicts,
               'unresolved_root_ids':[r['root_id'] for r in plan if r['map'] is None],
               'plan_semantic_sha256':digest(plan)}
+    if a.floor_mask:
+        result['preserved_cell_mask_audit'] = audit_preserved_mask(a,read,records,owners,scenes,transition_policy)
     a.output.write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result))
 

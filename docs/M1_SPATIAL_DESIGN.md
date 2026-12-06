@@ -444,3 +444,32 @@ Use per-instance chunk variants only in approved cells; retain source provenance
 WP7 ocean construction remains separate. Preserve authored paths, roofs, structures,
 scene areas and entrance collars. O5's review must include this exact temporary
 material and its limitations rather than a guessed water/void tile.
+
+
+## Preserved-cell mask audit and Furnace exchange selector
+
+The root reconciler can now form an analysis-only2D preservation union: the private
+proposed floor mask, complete Map1 root XY footprints, exact detached scene rectangles
+and declared Monitor collar/plane cells. Its current1736803 cells are not full3D
+volumes, native collision or an approved fill mask. No game terrain is generated.
+The public report carries hashes/counts and bounded omissions; the full byte mask
+is neither published nor used to convert resources.
+
+Cross-check1126 Map1 source/destination/movement/table/actor/schedule point records.
+The first union omitted10 teleport destinations plus unused Kessler row536. This
+shows why full root counts and teleport identity agreement alone cannot approve an
+exterior fill. Do not add isolated landing pixels to hide missing room geometry.
+
+Two omissions are the Furnace northern exchange. The exact proposed allocation is
+inclusiveXY2560..2623,80..127 (chunksx160..163,y5..7), all stored lifts. Native atlas0A
+shows its furnished room separately from the lava shrine;115 roots (20IFIX/37IREG/
+58terrain), no descendants and zero incoming/outgoing raw-TFA footprints. Two original
+type7 eggs at lifts0/3 remain intact. This preserves complete context for reviewed
+T-185/T-213 arrivals without claiming those travel paths have native PASS evidence.
+
+The union now omits nine reviewed points: T-016/136/137/173/190/192/196/218 destinations
+and unused Kessler row536. `fill_authorized` remains false. Each omission needs its
+actual allocation/context resolved; Kessler's unused/void status must not be repaired
+into a new reachable room. Eight teleport targets and this inactive anchor remain
+explicit research work, not a certified candidate boundary. Current proposed root
+maps update to135679Map0/157138Map1; all330 source/marker identity checks still agree.

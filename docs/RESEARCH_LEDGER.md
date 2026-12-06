@@ -706,3 +706,12 @@ Original map/chunk lookup identifies shape48/frame5 at four negative-space sampl
 Its TFA8,0,0 and native terrain checks support a proposed ordinary-walker-blocking
 black candidate fill. Explicitly exclude any claim it blocks fly/swim/ethereal/raised
 movement; exact preserved-cell mask and boundary treatment remain unfinished.
+
+## Preserved-terrain coverage gap audit
+
+Added analysis-only preservation union and1126-point cross-check. Initial union
+omitted10 teleport destinations plus unused Kessler536. Added full Furnace northern
+exchange selector115roots/0descendants/0 footprint crossings, resolving T-185/T-213
+context without claiming native travel PASS. Current mask1736803cells leaves8 teleport
+targets plus unused anchor uncovered; fill_authorized=false. Root proposals now
+135679Map0/157138Map1,330 source/marker identity checks agree. No game output.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Original raw-TFA footprint/whole-root closure; not native collision or conversion PASS",
   "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-  "policy_semantic_sha256": "e6b2cb0d852266bac7f6ea07fa348d3d0507109975be063edc7bde0d135f835f",
+  "policy_semantic_sha256": "aecfbdc8b2343cfe45e319de5abd394822cf62fc41a0ca107e748be3af5ad65c",
   "scenes": [
     {
       "id": "NORTHERN_LAVA_SHRINE",
@@ -183,6 +183,38 @@
           "root_id": "u7ireg09:0008FF",
           "native_type": 5,
           "stored_lift": 0
+        }
+      ]
+    },
+    {
+      "id": "FURNACE_NORTHERN_EXCHANGE",
+      "root_count": 115,
+      "root_ids_semantic_sha256": "1b436128c33ac391e917ae1b296e91ecc66e4ae6c85f7fedf8ee7d7e886312a6",
+      "contained_descendant_count": 0,
+      "descendant_ids_semantic_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_kind_counts": {
+        "u7ifix": 20,
+        "u7ireg": 37,
+        "TERRAI": 58
+      },
+      "stored_lift_counts": {
+        "0": 105,
+        "3": 1,
+        "2": 9
+      },
+      "initial_type5_function_counts": {},
+      "outgoing_footprint_roots": [],
+      "incoming_footprint_roots": [],
+      "egg_dependencies": [
+        {
+          "root_id": "u7ireg0a:0002B0",
+          "native_type": 7,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg0a:0002D2",
+          "native_type": 7,
+          "stored_lift": 3
         }
       ]
     }

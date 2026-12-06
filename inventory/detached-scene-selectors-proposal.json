@@ -38,6 +38,24 @@
         "Native converted-candidate raised geometry, scenery, eggs and scripted arrival/return validation",
         "Original source-record root closure is a static footprint result, not native collision or reachable perimeter proof"
       ]
+    },
+    {
+      "id": "FURNACE_NORTHERN_EXCHANGE",
+      "proposed_map": 1,
+      "anchor_xy_inclusive": [
+        2560,
+        80,
+        2623,
+        127
+      ],
+      "lift_policy": "All original stored lifts; whole roots and true contained descendants, never clip at lift5",
+      "terrain_policy": "Four by three original chunks at chunk coordinates x160..163,y5..7; preserve native references/order and original black separating context",
+      "basis": "Native roofed atlas0A shows a separate furnished exchange allocation south of the lava shrine. Reviewed T-185/T-213 arrivals2585,98,0 and2583,98,0 lie inside; bounds exclude the lava shrine and other eastern allocations.",
+      "gates": [
+        "Owner acceptance of complete detached scene relocation and vacated Map0 treatment",
+        "Original source footprint closure is not native walkability, transition or quest certification",
+        "Converted-candidate exchange geometry,objects,eggs and both original directed travel paths preserve behavior"
+      ]
     }
   ]
 }
