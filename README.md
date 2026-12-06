@@ -1,34 +1,27 @@
-> Current M1: [simplified native two-map owner review](docs/M1_OWNER_REVIEW.md).
-> Full original Map01 terrain, unique gameplay ownership, initial Map00 ocean in
-> WP4. No conversion or engine/usecode implementation authorized. Older cropped
-> terrain metrics below are historical where inconsistent with that review.
-
 # Serpent Isle Restoration
 
-**Current status: revised M1 ready for owner review; not accepted.**
+**Current status: M1 accepted; integrated WP4/WP5 development candidate available for owner review.**
 
-Read the [consolidated owner review](docs/M1_OWNER_REVIEW.md),
-[implementation specification](docs/OWNER_DIRECTED_IMPLEMENTATION_SPEC.md) and
-[current machine-readable manifest](inventory/owner-directed-design-manifest.json).
-Fawn city, authentic mainland and Monitor stayMap0. Only selected displaced
-allocations are proposed for Map1. Copyrighted visual review files remain local.
-No game conversion, usecode migration, production engine integration, ocean
-restoration or sailing implementation has begun.
+The native two-map candidate preserves authentic geography on Map00, restores the
+approved ocean stencil and relocates complete approved allocations to Map01 with
+unique canonical gameplay objects and NPC identities. O1 and R3 Option A remain
+binding. This is not full campaign qualification, release readiness or owner
+acceptance. WP6 campaign execution, WP7 and WP8 have not started.
 
-Preserve the original Serpent Isle campaign while restoring its physical geography:
-separate underground/displaced regions from Map0, restore ocean/coastlines and,
-after fidelity acceptance, enable meaningful maritime travel.
+Read the [integrated candidate handoff](docs/INTEGRATED_CANDIDATE_HANDOFF.md) for
+exact source/artifact identities, isolated local launch, reproducible conversion,
+validation, local native visuals, limits and the proposed WP6 qualification plan.
+The [master tracker](https://github.com/fermix42/serpent-isle-restoration/issues/1),
+[implementation progress](docs/WP5_IMPLEMENTATION_PROGRESS.md) and
+[machine-readable tracking](tracking/project.json) record current execution.
+Original game resources, extracted bytecode, saves and native imagery stay local.
+No release tag or default-branch merge is implied.
 
-This continues the December4–5,2026 investigation. **No game map conversion,
-usecode/NPC migration, ocean restoration or sailing implementation exists yet.**
-The existing engine-only CLI enhancement is recorded separately.
+## Historical research baseline
 
-- [Master tracker](https://github.com/fermix42/serpent-isle-restoration/issues/1) — current activities, dependencies and readiness.
-- Development branch: `codex/restoration-baseline` in this public community repository.
-- [Engineering plan](docs/ENGINEERING_PLAN.md), [baseline](docs/BASELINE.md),
-  [decisions](docs/DECISIONS.md), [research ledger](docs/RESEARCH_LEDGER.md),
-  [validation plan](docs/VALIDATION.md), [progress snapshot](tracking/project.json).
-- [Engine dependency tracker](https://github.com/fermix42/serpent-isle-restoration/issues/10) records the audited DWD engine enhancement and its public issue/branch.
+The following retained research summary predates the approved simplified M1 and
+implemented candidate. Its pending-decision, cropped-terrain and no-implementation
+statements are historical where inconsistent with the current handoff above.
 
 ## Current research
 

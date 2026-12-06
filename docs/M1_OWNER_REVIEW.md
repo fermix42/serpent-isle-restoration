@@ -1,3 +1,8 @@
+> **Implementation checkpoint:** the integrated native candidate is available for
+> owner review. See [handoff](INTEGRATED_CANDIDATE_HANDOFF.md) for exact sources,
+> local launch, validation and limits. Full WP6 campaigns, WP7/WP8 and release
+> remain outside this completed implementation handoff.
+
 > **M1 accepted; WP4/WP5 implementation authorized — December 6.** R1/R2/R4
 > approved; O1 and R3 Option A remain binding. Implement demonstrated prerequisites,
 > deterministic two-map generation, initial Map00 ocean and map-aware integration.

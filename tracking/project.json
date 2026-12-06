@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "M1 accepted: R1/R2/R4 approved; O1/R3 binding. WP4/WP5 and demonstrated engine prerequisites authorized. Work proceeds toward isolated integrated candidate handoff; no campaign acceptance, WP7/WP8 or release.",
+  "snapshot": "M1 accepted; WP4/WP5 integrated isolated candidate handed off for owner review.59 structural,23 integrated native and18 ordinary regression assertions PASS; exact clean-source artifact adds8 native checks. Full WP6 campaigns, WP7/WP8 and release are not started/accepted.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -80,22 +80,22 @@
     },
     "WP4": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/5",
-      "status": "IN_PROGRESS",
+      "status": "IMPLEMENTED_CANDIDATE_HANDOFF",
       "dependencies": [
         "WP2",
         "WP3"
       ],
       "scope": "Two full original terrain maps, unique canonical partition and initial native Map00 ocean replacement; fresh deterministic output/readback",
-      "implementation_progress": "Terrain/IFIX and initial-world IREG components implemented;295 deterministic outputs;36400 IREG identities unique;88 native Type11 conversions.13 terrain/IFIX and19 IREG structural checks PASS. Explicitly incomplete stage; usecode/runtime integration remains."
+      "implementation_progress": "Two complete native maps; exact3000606-cell ocean replacement;71986 IFIX and36400 IREG identities reconciled;296-file deterministic integrated patch.59 integrated structural checks PASS. Full campaign and artistic coast work excluded."
     },
     "WP5": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/6",
-      "status": "IN_PROGRESS",
+      "status": "IMPLEMENTED_CANDIDATE_HANDOFF",
       "dependencies": [
         "WP3",
         "WP4"
       ],
-      "implementation_progress": "Focused native checks: save47/47; NPC20/20; owning dungeon11/11; fixups10/10; authored camera13/13; schedules36/36 including actual route arrival and persistence. Ordinary BG8/8 and SI10/10 retained. Original usecode integration and installed candidate validation remain. Movement component257/263 sites;14 structural and8 native mechanism checks PASS; explicit incomplete stage with six helper/return sites outstanding. Shared movement closure261 applied+2 dormant preserved;15 structural and8 native original-helper/overwritten-state persistence checks PASS."
+      "implementation_progress": "Engine prerequisites implemented;263 movement sites accounted (261 corrected,two dormant preserved),113 shared callers, classifiers, reviewed schedules and scene queries/creation. Natural opening4, travel/identity8, environment8 and installed save guard3 native assertions PASS; ordinary BG8/SI10. Final exact artifact adds8 arrival/save/identity checks. WP6 full branches remain unqualified."
     },
     "WP6": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/7",
@@ -713,15 +713,22 @@
   },
   "implementation_approval": "inventory/approved-m1-implementation.json",
   "implementation_execution": {
-    "status": "IN_PROGRESS_NOT_INSTALLABLE",
-    "restoration_source": "34052f9",
-    "restoration_receipt": "a5814c2",
-    "engine_source": "9093249e2",
-    "engine_receipt": "bc1f7d0f5",
-    "stage": "Movement closure263 accounted; map-qualified original classifier16 structural/20 native checks PASS. Sparse native patch preserves DWD built-ins. Natural opening and remaining WP5 schedule/query/creation integration in progress.",
+    "status": "INTEGRATED_CANDIDATE_HANDOFF",
+    "engine_source": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
+    "engine_behavior_source": "29ad51b89d8dacfb0fcc375d7128fe645752912e",
+    "restoration_source": "6461ad868aa0f821e4a39a948bbcbf7c8f35bae4",
+    "engine_sha256": "aa77323bd578a19e599699e78a235e371f8cebaa84121fc217f88977a030b4a3",
+    "candidate_manifest_sha256": "f32456a8e36ed7b51db6f92248840f1ca2f558ce9561073648bf0dc596f3e4c5",
+    "handoff": "docs/INTEGRATED_CANDIDATE_HANDOFF.md",
+    "structural_checks_passed": 59,
+    "integrated_native_assertions_passed": 23,
+    "ordinary_regression_assertions_passed": 18,
+    "exact_build_native_assertions_passed": 8,
     "campaign_fidelity": "NOT_QUALIFIED",
+    "owner_gameplay_acceptance": "NOT_GRANTED",
+    "WP6": "NOT_STARTED",
     "WP7": "NOT_STARTED",
     "WP8": "NOT_STARTED",
-    "classifier_validation": "validation/wp5-classifier-component-execution.json"
+    "release_ready": false
   }
 }
