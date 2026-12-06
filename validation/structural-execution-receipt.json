@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "scope": "Executed structural/provenance checks only; not native gameplay, conversion, owner approval or M1 acceptance",
-  "tested_commit": "eb7edfb8413cfda213fa57952675692971806101",
-  "tested_tree": "b3a79324af3ca120067746f28abdf565b039ae8c",
-  "tested_at_utc": "2026-12-06T03:41:21.232164+00:00",
+  "tested_commit": "dd453cde697f6826603d1d3f2dd80c038f9e6515",
+  "tested_tree": "6065c2eb4dbb2dcd7b4b7bebbd93c9366eaa8a5d",
+  "tested_at_utc": "2026-12-06T04:31:52.722522+00:00",
   "worktree_clean_before_and_after": true,
   "command": [
     "python",
@@ -12,10 +12,10 @@
   "python_version": "3.14.10",
   "returncode": 0,
   "pass": true,
-  "checks_total": 149,
-  "checks_passed": 149,
-  "files_checked": 177,
-  "stdout_sha256": "00f4a0643d2046156df51f3a145855855d639edd4037e4c92786797b7b67c6fa",
+  "checks_total": 152,
+  "checks_passed": 152,
+  "files_checked": 183,
+  "stdout_sha256": "e46e08e8b90d1f71ea0f66594471dae604df1030728ac982acab087cee59a404",
   "check_results": [
     {
       "check": "regions count",
@@ -450,7 +450,7 @@
       "pass": true
     },
     {
-      "check": "mixed actor entry census covers all ten active candidates and original bindings",
+      "check": "mixed actor entry census covers all nine active candidates and original bindings",
       "pass": true
     },
     {
@@ -578,7 +578,7 @@
       "pass": true
     },
     {
-      "check": "bounded Monitor alternative preserves exact source provenance and unselected status",
+      "check": "approved Monitor allocation preserves exact source provenance and applied design status",
       "pass": true
     },
     {
@@ -595,6 +595,18 @@
     },
     {
       "check": "owner review readiness does not claim implementation or acceptance",
+      "pass": true
+    },
+    {
+      "check": "permanent geographic gate covers all existing candidates without blanket approval",
+      "pass": true
+    },
+    {
+      "check": "approved33-component Monitor allocation retains complete associated native context",
+      "pass": true
+    },
+    {
+      "check": "Monitor artificial cuts projections and Harnna intermap requirement are eliminated",
       "pass": true
     },
     {
