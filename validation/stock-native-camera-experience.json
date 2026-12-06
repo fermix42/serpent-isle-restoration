@@ -1,0 +1,327 @@
+{
+  "scope": "Practical native alternatives and original Monitor vision equivalence; not all camera sites or campaign acceptance",
+  "host_base": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+  "native_context_helper": "A103",
+  "transient_internal_Avatar_map_selection": true,
+  "XYZ_unchanged_in_helper": true,
+  "no_yield_before_Avatar_ownership_restoration": true,
+  "production_engine_changes": false,
+  "desktop_control_used": false,
+  "runs": [
+    {
+      "run": "stock-camera-experience-native-a",
+      "checks": [
+        {
+          "check": "original original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "candidate original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 1,
+          "view_map": 1
+        },
+        {
+          "check": "native viewer preserves original live target view after modal close",
+          "pass": false,
+          "view_map": 0,
+          "camera_map": 1
+        }
+      ],
+      "experience": {
+        "original": {
+          "elapsed_seconds": 24.889,
+          "distinct_capture_hashes": 13,
+          "sampled_remote_route_positions": 69,
+          "clock_advance": 119,
+          "Avatar_maps": [
+            0
+          ],
+          "queue_pause_depths": [
+            0
+          ]
+        },
+        "candidate": {
+          "elapsed_seconds": 24.933,
+          "distinct_capture_hashes": 1,
+          "sampled_remote_route_positions": 1,
+          "clock_advance": 0,
+          "Avatar_maps": [
+            0
+          ],
+          "queue_pause_depths": [
+            1
+          ]
+        }
+      },
+      "CLI_only_observations": "e74874694",
+      "host_executable_sha256": "a94a786dfe03e3ccf4456bad605a283a638c3746782cb996c41f84b593ec98c7",
+      "sampled_remote_route_order_equal": false,
+      "results": {
+        "original": {
+          "assertions": 1,
+          "failures": 0,
+          "result": "PASS",
+          "exit_code": 0
+        },
+        "candidate": {
+          "assertions": 2,
+          "failures": 1,
+          "result": "FAIL",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run": "stock-camera-experience-bridge-d",
+      "checks": [
+        {
+          "check": "original original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "original native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 37.903
+        },
+        {
+          "check": "original Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "original Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 1,
+          "view_map": 1
+        },
+        {
+          "check": "candidate native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 38.69
+        },
+        {
+          "check": "candidate Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "candidate Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "Native camera repeat after save/load returns normally",
+          "pass": true,
+          "elapsed": 41.305
+        },
+        {
+          "check": "Original quest flag changes match native candidate",
+          "pass": true
+        }
+      ],
+      "experience": {
+        "original": {
+          "elapsed_seconds": 37.678,
+          "distinct_capture_hashes": 19,
+          "sampled_remote_route_positions": 99,
+          "clock_advance": 181,
+          "Avatar_maps": [
+            0
+          ],
+          "queue_pause_depths": [
+            0
+          ],
+          "flag_changes": [],
+          "post_observation_state_comparison": {
+            "inventory": true,
+            "equipment": true,
+            "health": true
+          }
+        },
+        "candidate": {
+          "elapsed_seconds": 38.502,
+          "distinct_capture_hashes": 19,
+          "sampled_remote_route_positions": 99,
+          "clock_advance": 185,
+          "Avatar_maps": [
+            0
+          ],
+          "queue_pause_depths": [
+            0
+          ],
+          "flag_changes": [],
+          "post_observation_state_comparison": {
+            "inventory": true,
+            "equipment": true,
+            "health": true
+          }
+        }
+      },
+      "CLI_only_observations": "94a15cb45",
+      "host_executable_sha256": "fcc4feefdf3a5cde8dd3ba31ad745b211f122b200b3bf3106b4d927ef0bd0f1b",
+      "sampled_remote_route_order_equal": true,
+      "results": {
+        "original": {
+          "assertions": 4,
+          "failures": 0,
+          "result": "PASS",
+          "exit_code": 0
+        },
+        "candidate": {
+          "assertions": 5,
+          "failures": 0,
+          "result": "PASS",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run": "stock-camera-experience-menu-a",
+      "checks": [
+        {
+          "check": "original original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "original native menu interruption resumes live scene",
+          "pass": true
+        },
+        {
+          "check": "original native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 39.701
+        },
+        {
+          "check": "original Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "original Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 1,
+          "view_map": 1
+        },
+        {
+          "check": "candidate native menu interruption resumes live scene",
+          "pass": true
+        },
+        {
+          "check": "candidate native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 40.494
+        },
+        {
+          "check": "candidate Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "candidate Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "Original quest flag changes match native candidate",
+          "pass": true
+        },
+        {
+          "check": "Original menu ownership and pause behavior match candidate",
+          "pass": true
+        }
+      ],
+      "experience": {
+        "original": {
+          "elapsed_seconds": 39.445,
+          "distinct_capture_hashes": 19,
+          "sampled_remote_route_positions": 99,
+          "clock_advance": 186,
+          "Avatar_maps": [
+            0
+          ],
+          "queue_pause_depths": [
+            0
+          ],
+          "flag_changes": [],
+          "menu_interruption": {
+            "owner": "modal",
+            "gumps": [
+              "class Gamemenu_gump"
+            ],
+            "clock_advance": 0
+          },
+          "post_observation_state_comparison": {
+            "inventory": true,
+            "equipment": true,
+            "health": true
+          }
+        },
+        "candidate": {
+          "elapsed_seconds": 40.294,
+          "distinct_capture_hashes": 20,
+          "sampled_remote_route_positions": 99,
+          "clock_advance": 190,
+          "Avatar_maps": [
+            0
+          ],
+          "queue_pause_depths": [
+            0
+          ],
+          "flag_changes": [],
+          "menu_interruption": {
+            "owner": "modal",
+            "gumps": [
+              "class Gamemenu_gump"
+            ],
+            "clock_advance": 0
+          },
+          "post_observation_state_comparison": {
+            "inventory": true,
+            "equipment": true,
+            "health": true
+          }
+        }
+      },
+      "CLI_only_observations": "94a15cb45",
+      "host_executable_sha256": "fcc4feefdf3a5cde8dd3ba31ad745b211f122b200b3bf3106b4d927ef0bd0f1b",
+      "sampled_remote_route_order_equal": true,
+      "results": {
+        "original": {
+          "assertions": 5,
+          "failures": 0,
+          "result": "PASS",
+          "exit_code": 0
+        },
+        "candidate": {
+          "assertions": 5,
+          "failures": 0,
+          "result": "PASS",
+          "exit_code": 0
+        }
+      }
+    }
+  ],
+  "retained_nonpassing_attempts": {
+    "stock-camera-experience-bridge-b": "Scenario used Gump-only click API outside a Gump; corrected to native movement key, no gameplay defect inferred"
+  },
+  "remaining": [
+    "Other camera sites and egg/action-sensitive boundaries",
+    "Broader scene/query coverage",
+    "Official executable manual acceptance"
+  ]
+}

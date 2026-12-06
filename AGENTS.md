@@ -12,6 +12,15 @@ failure before presenting an engine requirement for owner review.
 Preserve original timing and behavior. Do not replace a later schedule destination
 with an eager NPC move or silently remove strict save compatibility protection.
 
+Owner camera clarification: relevant Usecode may be restructured if the original
+player-visible experience remains faithful. Compare actual animation, scripted
+events, timing, input, duration and return through practical CLI baseline tests;
+do not reject native display_area merely because its implementation differs from
+set_camera. Exhaust reasonable native alternatives before recommending outside
+assistance. Document transient native map-context techniques explicitly and verify
+Avatar position, flags, party/control and quest-state preservation. A prototype's
+success at one camera site is not acceptance of every site or egg interaction.
+
 Preserve the working DWD candidate while compatibility work proceeds separately.
 Do not revert validated functionality, alter accepted geography or restart M1.
 The current candidate is not certified for stock Exult. A future acceptance gate

@@ -1,0 +1,57 @@
+# Conventional native compatibility generation and local installation
+
+This produces a development candidate, not release or campaign acceptance. Keep
+all generated original-game resources, fixtures, saves and imagery local.
+
+`tools/build_native_candidate.py` accepts original read-only SI assets, the approved
+private ownership selectors/fixtures and official opcode/intrinsic source headers.
+It does not consume the preserved DWD candidate or require DWD production sources.
+The native-only world path emits conventional actor/map/schedule data and preapplied
+static fixes without generating private runtime metadata. Sparse Usecode uses only
+official native intrinsics; schedules/nearby queries use ordinary four arguments.
+
+The reproducibility reference is official `exult/exult@v1.12.1`:
+
+- `tools/uctools.h`: SHA256 `1210f88f048ac4c507c8c560421c37bafe315330aa892d6f73f0d3c98feceb67`.
+- `usecode/siintrinsics.h`: SHA256 `22a9bffea92ebba1d821ef60e94a0527d32403306acbef93fd041a67c7445c85`.
+
+The first native-only build produced293 files byte-identical to PrototypeD. Its
+new source scanner handles multiline intrinsic declarations and duplicate aliases;
+those are not missing engine functions. The native camera option adds the tested
+experimental composition, with remaining site/egg coverage explicitly pending.
+
+From the Restoration repository, reusing the accepted private local inputs:
+
+```powershell
+python tools/build_native_candidate.py --static 'D:/Games/Ultima 7 - Serpent Isle/static' --private-selectors ../../test-output/si-visible-surroundings-final-20261206 --fixtures ../../test-output/si-readonly-inventory-20261204 --engine-source ../../test-output/official-1.12.1-source --official-source-ref exult/exult@v1.12.1 --native-camera-context --output ../../test-output/NEW-native-candidate
+python tools/install_native_candidate.py --candidate ../../test-output/NEW-native-candidate --official-runtime ../../test-output/stock-exult-baseline/verified-runtime-a --game-path 'D:/Games/Ultima 7 - Serpent Isle' --output ../../test-output/NEW-native-install
+```
+
+Use fresh output names. The official runtime is independently prepared by
+`prepare_stock_runtime.py` from extracted official installer files and a verified
+version/provenance receipt. Installation does not execute an installer, launch a
+desktop window, copy saves, or write to original game directories. It copies only
+manifest-verified files and writes the conventional `sirnative01` mod/profile and
+a local launcher. Audio is disabled in this disposable review configuration.
+
+Source/header compatibility against1.12.1 is not final runtime acceptance. The
+installed official executable/data are retained for later owner manual testing.
+CLI development uses the specified pre-Restoration baseline with its matching
+engine data. Trying to feed that different DWD binary official1.12.1 data is
+correctly refused by its CRC check; that is not a mod format failure. A separate
+CLI mod-discovery smoke using matching baseline data passed native Map1 startup
+and isolated mod save/gamedat paths.
+
+## Save isolation and residual protection
+
+This profile has a different native mod identity from preserved `sirdev`; existing
+owner/candidate saves are neither copied nor discovered in its isolated root.
+Native saves/gamedat belong under the root's save tree, outside the mod patch.
+The CLI smoke redirects them into its fresh disposable run as usual.
+
+Ordinary Exult identity checking does not reproduce non-overridable partition/ABI
+validation before archive extraction. Wildcards/"Open anyway" and manually copying
+incompatible saves remain possible. Do not claim the protection guarantees are
+equivalent or silently migrate saves. This residual limitation requires owner
+review at handoff. No new private metadata guard or production engine changes
+are introduced to disguise it.

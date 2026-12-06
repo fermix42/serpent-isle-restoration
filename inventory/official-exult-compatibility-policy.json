@@ -30,7 +30,7 @@
   "acceptance_gate": "Successful fidelity validation on a published official binary or exact unmodified upstream build; DWD/CLI-patched results cannot substitute.",
   "forbidden_shortcuts": [
     "Advertising the current private intrinsic/metadata ABI as official-compatible",
-    "Moving Avatar or duplicating a scene to emulate a remote camera/query",
+    "Leaving Avatar relocated or changing player-visible/quest/control state to emulate a remote camera/query; transient native map-context experiments require explicit documentation and fidelity tests",
     "Eagerly moving an NPC to a later duty destination at schedule assignment",
     "Replacing original scheduling delays with invented constants",
     "Using a played save as initial mod data",

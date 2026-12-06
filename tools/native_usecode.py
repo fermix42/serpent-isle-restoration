@@ -22,9 +22,13 @@ def descriptors(engine):
     return result
 
 
-def intrinsic_ids(engine):
+def intrinsic_table(engine):
     text=(engine/'usecode/siintrinsics.h').read_text(encoding='utf-8')
-    return {name:int(index,16) for name,index in re.findall(r'USECODE_INTRINSIC_PTR\((\w+)\),?\s*//\s*0x([0-9a-fA-F]+)',text)}
+    return {int(index,16):name for name,index in re.findall(r'USECODE_INTRINSIC_PTR\(\s*(\w+)\s*\),?\s*//\s*0x([0-9a-fA-F]+)',text)}
+
+
+def intrinsic_ids(engine):
+    return {name:index for index,name in intrinsic_table(engine).items()}
 
 
 def instructions(code,desc):

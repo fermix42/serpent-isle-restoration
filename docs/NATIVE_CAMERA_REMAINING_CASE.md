@@ -1,5 +1,10 @@
 # Original crystal-ball view: remaining native compatibility case
 
+**Follow-up:** `NATIVE_CAMERA_EXPERIENCE.md` records a practical live native
+composition that now passes the full Monitor vision cycle, with explicit transient
+map-selection semantics and remaining coverage limits. This file preserves the
+earlier failure/native-viewer investigation, not a conclusion of exhaustion.
+
 This is a demonstrated gameplay-path failure under issue12, not an engine-change
 proposal or a claim that all native alternatives are exhausted. Continue other
 portability implementation. No production engine modification is authorized.

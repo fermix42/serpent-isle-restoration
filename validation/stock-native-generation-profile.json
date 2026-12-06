@@ -1,0 +1,25 @@
+{
+  "scope": "Native generation/provenance and conventional profile smoke; no official desktop execution",
+  "official_codegen_ref": "exult/exult@v1.12.1",
+  "official_codegen_sha256": {
+    "tools/uctools.h": "1210f88f048ac4c507c8c560421c37bafe315330aa892d6f73f0d3c98feceb67",
+    "usecode/siintrinsics.h": "22a9bffea92ebba1d821ef60e94a0527d32403306acbef93fd041a67c7445c85"
+  },
+  "native_resource_files": 293,
+  "native_output_byte_identical_to_tested_PrototypeD": true,
+  "private_runtime_metadata": false,
+  "DWD_production_source_required_for_generation": false,
+  "conventional_mod_identity": "sirnative01",
+  "CLI_profile_checks": {
+    "Map1_native_startup": true,
+    "isolated_mod_save_path": true,
+    "isolated_mod_gamedat_path": true
+  },
+  "installed_official_executable_sha256": "267ae92e56910925af60d06cf3e0b6cfe1f54922f3a008ca39de843be9467ef8",
+  "saves_copied": false,
+  "desktop_launch_performed": false,
+  "source_release_reference": "v1.12.1",
+  "official_runtime_acceptance": "PENDING",
+  "save_protection_residual": "Native isolation/identity is not non-overridable pre-extraction ABI validation",
+  "retained_nonpassing_attempt": "stock-conventional-profile-a: baseline binary rejects mismatching older official engine-data CRCs; matching baseline data used for CLI development"
+}

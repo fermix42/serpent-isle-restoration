@@ -57,7 +57,9 @@ def main():
     p.add_argument('--include-runtime-schedules',action='store_true')
     p.add_argument('--include-scene-queries',action='store_true')
     p.add_argument('--stock-prototype',action='store_true',help='Native argument prototype; incomplete fidelity validation')
+    p.add_argument('--native-camera-context',action='store_true',help='Experimental native camera composition')
     a=p.parse_args();output=a.output.resolve();workspace=ROOT.parents[1]
+    if a.native_camera_context and not a.stock_prototype:raise ValueError('Native camera composition is isolated to the stock profile')
     if not output.is_relative_to(workspace/'test-output') or output.exists():
         raise ValueError('Use a fresh private workspace test-output directory')
     approval=read('inventory/approved-m1-implementation.json')
@@ -153,6 +155,10 @@ def main():
         startup=apply(original,ids,helpers,entry_prefixes)
         # A prefix alone still requires including this function in relocation.
         patches[0x6cb]
+    camera=None
+    if a.native_camera_context:
+        from usecode_native_camera import apply
+        camera=apply(original,ops,ids,patches,helpers)
     results=[];rewritten=[]
     for f in functions:
         f=original[f.id]
@@ -163,7 +169,7 @@ def main():
     baseline={f.id:f.encode() for f in functions}
     patch_functions=[f for f in rewritten+helpers if f.id not in baseline or f.encode()!=baseline[f.id]]
     builtin_ids=set()
-    for name in ['game_time_si.uc','quiz_si.uc']:
+    for name in ([] if a.stock_prototype else ['game_time_si.uc','quiz_si.uc']):
         text=(a.engine_source/'data'/name).read_text(encoding='utf-8')
         builtin_ids.update(int(v,16) for v in re.findall(r'(?:void|var)\s+\w+\s+0x([0-9a-fA-F]+)\s*\(',text))
     if builtin_ids & {f.id for f in patch_functions}:raise ValueError('Selected function overlaps an accepted native builtin; requires compositional migration')
@@ -178,10 +184,11 @@ def main():
     report={'schema_version':1,'stage':'MOVEMENT_COMPONENT_ONLY','installable_candidate':False,
             'stock_prototype':a.stock_prototype,
             'stock_startup':startup,
+            'native_camera_context':camera,
             'input_sha256':digest(raw),'output_sha256':digest(result),'original_functions':len(functions),
             'patch_sha256':digest(patch_resource),'patch_functions':len(patch_functions),
             'native_builtin_overrides_preserved':[f'{fid:03X}' for fid in sorted(builtin_ids)],
-            'generated_functions':len(helpers),'generated_authored_lookup_functions':len(helpers)-(1 if shared else 0)-(1 if classifier else 0)-(1 if startup else 0),'movement_sites':len(rows),
+            'generated_functions':len(helpers),'generated_authored_lookup_functions':len(helpers)-(1 if shared else 0)-(1 if classifier else 0)-(1 if startup else 0)-(1 if camera else 0),'movement_sites':len(rows),
             'applied_sites':sum(r['status'].startswith('APPLIED') for r in rows),
             'preserved_dormant_sites':sum(r['status'].startswith('PRESERVED_DORMANT') for r in rows),
             'unresolved_sites':[r for r in rows if r['status'].startswith('UNRESOLVED')],

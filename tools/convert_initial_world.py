@@ -29,6 +29,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ['static','private-selectors','fixtures','output']:
         p.add_argument('--'+name,type=Path,required=True)
+    p.add_argument('--native-data-only',action='store_true')
     a=p.parse_args()
     # Reuse the validated fresh-output/input guard and native terrain/IFIX stage.
     command=[sys.executable,str(ROOT/'tools/convert_terrain_ifix.py')]
@@ -120,9 +121,25 @@ def main():
     if len(npc['npc_maps'])!=356 or len(duties['rows'])!=581:
         raise ValueError('Original actor/duty coverage mismatch')
     map0.append(b'map01'+bytes(8)+write_flex(map1,original[:128]))
-    map0.append(b'sirpart.dat'+bytes(2)+canonical(manifest))
+    actor_conversion=None;fixup_conversion=None
+    if a.native_data_only:
+        from stock_initial_actors import convert
+        owners={r['npc']:r['map'] for r in actors}
+        for i,member in enumerate(map0):
+            if member[:13].split(b'\0')[0]==b'npc.dat':
+                data,rows=convert(member[13:],a.static,owners)
+                map0[i]=member[:13]+data
+                actor_conversion={'actors':len(rows),'inventories_preserved_bytes':sum(r['inventory_bytes'] for r in rows)}
+        if actor_conversion is None:raise ValueError('Original NPC resource missing')
+    else:
+        map0.append(b'sirpart.dat'+bytes(2)+canonical(manifest))
     output=write_flex(map0,original[:128])
-    for name,data in [('initgame.dat',output),('sirpart.dat',canonical(manifest)),('sirnpc.map',canonical(npc)),('sirsch.map',canonical(duties))]:
+    if a.native_data_only:
+        from stock_static_fixups import apply
+        output,fixup_conversion=apply(output,a.static)
+    outputs=[('initgame.dat',output)]
+    if not a.native_data_only:outputs += [('sirpart.dat',canonical(manifest)),('sirnpc.map',canonical(npc)),('sirsch.map',canonical(duties))]
+    for name,data in outputs:
         (a.output/name).write_bytes(data)
         stage['output_sha256'][name]=sha((a.output/name).read_bytes())
     for name,digest in stage['input_sha256'].items():
@@ -130,10 +147,11 @@ def main():
             raise ValueError('Original source changed during conversion')
     (a.output/'ireg-provenance-private.json').write_bytes(canonical(provenance))
     report={'schema_version':1,'stage':'NATIVE_WORLD_COMPONENT_ONLY','installable_candidate':False,
+            'native_data_only':a.native_data_only,'native_actor_conversion':actor_conversion,'native_static_fixups':fixup_conversion,
             'terrain_ifix':stage,'partition_sha256':partition_sha,'generator_source_sha256':rule_hashes,
             'ireg_records':len(provenance),'ireg_map_counts':dict(Counter(str(r['map']) for r in provenance)),
             'native_type11_conversions':converted,'native_type7_and_marker_records_unchanged':234,
-            'opaque_global_resources_unchanged':opaque,'npc_assignments':len(actors),'schedule_assignments':len(schedules),
+            'opaque_global_resources_unchanged':{k:v for k,v in opaque.items() if not a.native_data_only or k!='npc.dat'},'npc_assignments':len(actors),'schedule_assignments':len(schedules),
             'native_record_bytes_and_subtree_readback':True,'original_source_files_unchanged':True,
             'not_implemented_by_this_component':['Engine save/NPC/schedule/camera prerequisite integration','WP5 usecode migration','Natural opening and gameplay qualification','Installed candidate handoff']}
     (a.output/'initial-world-stage.json').write_bytes(canonical(report))

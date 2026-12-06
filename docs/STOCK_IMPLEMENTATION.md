@@ -128,6 +128,24 @@ This is not a production-engine proposal or a claim all native alternatives are
 exhausted. Continue independent compatibility implementation; do not move Avatar
 or duplicate the canonical scene to silently weaken fidelity.
 
+## Owner-directed practical camera continuation
+
+The native alternatives were not exhausted. A live original/candidate comparison
+now passes ten checks for the Monitor starfield vision using an explicitly
+experimental native context composition. It preserves the original route, animated
+scene/event progression, timed return, visible Avatar position/map, original flags,
+party state and repeat after save/load. The helper's transient internal map selection
+is documented, not hidden; additional site/egg/interruption coverage is pending.
+See `docs/NATIVE_CAMERA_EXPERIENCE.md` and `validation/stock-native-camera-experience.json`.
+
+Native generation now works from original assets plus official1.12.1 opcode and
+intrinsic headers without a DWD candidate/source dependency. Its293 resources match
+the earlier tested conventional prototype byte-for-byte before the experimental
+camera addition. The camera profile's function bodies match the tested prototype.
+An isolated official runtime/mod installation exists without launching the desktop.
+See `docs/NATIVE_BUILD_AND_PROFILE.md` for reproduction and the explicitly weaker
+native save-isolation guarantee requiring owner review.
+
 ## First implementation checkpoint
 
 The official Windows 1.12.1-1 installer was obtained through the official download
