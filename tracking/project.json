@@ -839,6 +839,7 @@
     "native_handoff": "docs/NATIVE_PORTABILITY_HANDOFF.md",
     "latest_install_receipt": "validation/stock-native-default-handoff.json",
     "save_identity_limitation_receipt": "validation/stock-native-save-identity.json",
-    "collision_receipt": "validation/stock-native-collision.json"
+    "collision_receipt": "validation/stock-native-collision.json",
+    "owner_official_review_checklist": "docs/OFFICIAL_ACCEPTANCE_CHECKLIST.md"
   }
 }

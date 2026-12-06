@@ -79,6 +79,8 @@ the protection review pending until the owner decides.
 ## Remaining gates and scope boundary
 
 Official-executable gameplay acceptance remains the separate owner manual gate.
+An [initial natural-play review checklist](OFFICIAL_ACCEPTANCE_CHECKLIST.md)
+identifies expected behavior without treating opening success as full acceptance.
 Source/API and CLI-baseline evidence do not substitute for it. Story-dependent
 Edrin/Ale and Sunrise Isle/Balance sequences need appropriate original gameplay
 states; the opening-state probes did not establish them. They are recorded as
