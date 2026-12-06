@@ -1,0 +1,123 @@
+{
+  "pass": true,
+  "scope": "Movement component structural readback, not integrated candidate or campaign qualification",
+  "checks": [
+    {
+      "check": "two fresh output resources byte-identical",
+      "pass": true
+    },
+    {
+      "check": "two fresh reconciliation reports identical",
+      "pass": true
+    },
+    {
+      "check": "source fingerprint retained",
+      "pass": true
+    },
+    {
+      "check": "emitted fingerprint matches actual resource",
+      "pass": true
+    },
+    {
+      "check": "all1237 original function IDs retained once with declared generated helpers",
+      "pass": true
+    },
+    {
+      "check": "original data/externs preserved and only declared9AC map argument added",
+      "pass": true
+    },
+    {
+      "check": "all unselected functions byte-identical",
+      "pass": true
+    },
+    {
+      "check": "only declared scratch and paired-map locals appended",
+      "pass": true
+    },
+    {
+      "check": "original intrinsic calls retained with declared owner captures and schedule map arities",
+      "pass": true
+    },
+    {
+      "check": "all263 original native move calls retained exactly once",
+      "pass": true
+    },
+    {
+      "check": "all original external calls and caller IDs retained",
+      "pass": true
+    },
+    {
+      "check": "every emitted native branch targets an instruction boundary",
+      "pass": true
+    },
+    {
+      "check": "all263 movement sites explicitly accounted with correct closure status",
+      "pass": true
+    },
+    {
+      "check": "dormant8F2 and legacy packedXYZ decoder8F7 remain byte-identical",
+      "pass": true
+    },
+    {
+      "check": "output remains explicitly incomplete and uninstalled",
+      "pass": true
+    }
+  ],
+  "original_functions": 1237,
+  "emitted_functions": 1244,
+  "emitted_branches": 21822,
+  "applied_movement_sites": 261,
+  "unresolved_sites": [],
+  "paired_capture_sites": 61,
+  "output_sha256": "fc2f448fd7b14d4afd9e07433acfbfe79edd3a8601fff3f58df7b28794feb2df",
+  "source_snapshot_commit": "6848a4c",
+  "engine_build_source_commit": "9093249e2",
+  "engine_fixture_tool_commit": "39c009328",
+  "provenance": "Checks executed on the working source subsequently committed without implementation changes; final integrated exact-source rebuild remains pending.",
+  "structural_checks_passed": 15,
+  "native_checks": [
+    {
+      "name": "original9AC positive arm actually moves and schedules on Map01",
+      "pass": true
+    },
+    {
+      "name": "original9AC negative-X arm retains live Map01 position and duty map",
+      "pass": true
+    },
+    {
+      "name": "original9AC positive arm crosses back at identicalXYZ to Map00",
+      "pass": true
+    },
+    {
+      "name": "original9AC negative-X capture preserves Map00 rather than passed sentinel",
+      "pass": true
+    },
+    {
+      "name": "return fixture target moved to opposite map through original helper",
+      "pass": true
+    },
+    {
+      "name": "saved Map00 capture restores over changed Map01 state and returns target from Map01 independently of Avatar",
+      "pass": true
+    },
+    {
+      "name": "reverse return fixture target now on Map00 through original helper",
+      "pass": true
+    },
+    {
+      "name": "saved Map01 capture restores over changed Map00 state and returns target from Map00 independently of Avatar",
+      "pass": true
+    }
+  ],
+  "native_checks_passed": 8,
+  "native_normal_cleanup": true,
+  "native_exit_code": 0,
+  "executable_sha256": "188813587a6751555b00ddea4fbc37f9ef6a9b28a706cf097caf2a9413202cfe",
+  "movement_accounting": {
+    "applied": 261,
+    "preserved_dormant": 2,
+    "unresolved": 0
+  },
+  "saved_map_persistence": "Saved map restored over deliberately changed live map state, then actual target movement verified on opposite map in both directions.",
+  "installable_candidate": false
+}
