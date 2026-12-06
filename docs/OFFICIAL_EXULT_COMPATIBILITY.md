@@ -63,6 +63,22 @@ not permission to require or implement it without demonstrated gameplay need.
 
 ### Why object-origin queries are not a complete replacement
 
+The later bounded72B audit passes six source-contract checks: all ten queries
+take current itemref directly; all four literal self callbacks target Avatar;
+there are no direct extern callers; the one original Map01 entry uses native
+object-placement criterion. After the outbound move, callback itemref is Avatar
+on its new map, rather than the original egg. Binding every callback to the
+initial scene map would change the original behavior. Ordinary native queries
+therefore remain the implemented strategy, with no demonstrated requirement for
+the fifth argument. See `validation/stock-native-trial-context.json`.
+
+Actual trial activation is still NOT TESTED. The proposed walking approach was
+blocked, and walking is not its trigger. Native drop attempts retained legal UI
+refusals; a dispatched source drop had no observed script/control transition.
+The opening fixture does not establish a valid original puzzle state. Do not
+force flags, fabricate items/progress, or describe these attempts as a trial PASS.
+The six-check original7B2 native-context test is separate runtime evidence.
+
 Official `find_nearby` extracts an object's outermost coordinates, but
 `Game_object::find_nearby` ultimately binds its iterator to `gwin->get_map()`.
 Merely replacing a coordinate origin with an object reference does **not** select

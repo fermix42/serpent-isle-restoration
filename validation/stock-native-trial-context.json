@@ -1,0 +1,84 @@
+{
+  "scope": "Bound original72B query context through its static native entry/callback contracts.",
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "input_sha256": {
+    "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+    "selectors": "5e5d004e5bd1dad6c344e0d81aeb48041d5810c3b2f45ead499492ad7c80212e"
+  },
+  "query_sites": [
+    "72B:026",
+    "72B:037",
+    "72B:048",
+    "72B:19E",
+    "72B:239",
+    "72B:24D",
+    "72B:4CF",
+    "72B:4E0",
+    "72B:4F1",
+    "72B:5CF"
+  ],
+  "Avatar_callback_sites": [
+    "72B:135",
+    "72B:3EB",
+    "72B:49D",
+    "72B:6A6"
+  ],
+  "entry_egg_ids": [
+    "u7ireg09:000013"
+  ],
+  "checks": [
+    {
+      "check": "All ten72B ordinary queries receive current itemref directly",
+      "pass": true
+    },
+    {
+      "check": "All literal72B references are its four reviewed self callbacks",
+      "pass": true
+    },
+    {
+      "check": "All four delayed self callbacks target Avatar itemref",
+      "pass": true
+    },
+    {
+      "check": "No original direct extern caller invokes72B remotely",
+      "pass": true
+    },
+    {
+      "check": "One original Type5 entry belongs to relocated Map01",
+      "pass": true
+    },
+    {
+      "check": "Entry uses native object-placement criterion, not actor stepping",
+      "pass": true
+    }
+  ],
+  "interpretation": "Initial local object-placement egg queries use its active scene; delayed queries use Avatar current itemref, including after outbound transfer. Do not bind all callbacks to the initial egg map.",
+  "limitations": [
+    "Static entry/callback contract, not completed trial or quest branch validation.",
+    "Does not establish arbitrary computed function dispatch or every camera/cached-entry context."
+  ],
+  "pass": true,
+  "native_entry_attempts": [
+    {
+      "run": "native-trial-entry-a",
+      "result": "NOT TESTED: proposed walking approach blocked in original/candidate; entry criterion subsequently identified as object placement."
+    },
+    {
+      "run": "native-trial-drop-a",
+      "result": "Fixture failure: unsupported semantic key; use existing native Avatar interaction instead."
+    },
+    {
+      "run": "native-trial-drop-b",
+      "result": "Fixture failure: inventory rendering/selection not settled; no item selected."
+    },
+    {
+      "run": "native-trial-drop-c",
+      "result": "Native drop refused because destination occluded by inventory gump; no forced placement."
+    },
+    {
+      "run": "native-trial-drop-d",
+      "result": "NOT TESTED: source drop dispatched but no observed scene activation (no scripts/control transition); candidate item selection refused as occluded/offscreen."
+    }
+  ],
+  "runtime_conclusion": "Original trial activation remains unqualified. No compatibility failure or unavoidable query-extension requirement demonstrated by these fixture attempts."
+}
