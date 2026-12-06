@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "All literal movement destinations; proposed spatial evidence only, not branch/caller/quest or final 3D closure",
-  "transition_matrix_semantic_sha256": "79f2813b6c1835737167a2461fc2100c33c28bfd15ef511d87b792840dd5bc75",
+  "transition_matrix_semantic_sha256": "05a52bd8e9c57add0679863eebe11ea1971e654cce05bb15514bd7b3ac967bb6",
   "counts": {
     "literal_sites": 158,
     "proposed_maps": {

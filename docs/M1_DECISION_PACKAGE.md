@@ -57,7 +57,7 @@ map number does not establish resource serialization or gameplay acceptance.
 At the current research state, all322 transitions have proposed directed treatments;
 all263 movement sites have correction domains. Numeric point maps cover158 literal
 sites,468 computed-domain records,356 initial actors and581 schedule rows. Root
-reconciliation proposes135500Map0/157317Map1 owners and agrees with330 source/marker
+reconciliation proposes135502Map0/157315Map1 owners and agrees with330 source/marker
 identity checks plus17 initial candidates across13 native fixups. These counts do
 not discharge eligibility, context-state or structural-completeness gates.
 
@@ -76,7 +76,7 @@ The [camera matrix](../inventory/camera-dispositions-proposal.json) specifies al
 target-map origins. These narrow the remaining interface work; neither metadata
 nor target-origin coverage establishes nonparty transport or a cross-map view facility.
 
-The current analysis-only preservation union still omits six reviewed teleport
+The current analysis-only preservation union still omits four reviewed teleport
 destinations and one unused schedule anchor; fill authorization is false. This is
 an independent geometry/context gap to resolve before presenting O5 for approval.
 
@@ -113,10 +113,17 @@ the T-136/T-137 town landings and T-173 town stair, while excluding the detached
 northern straw-cell pod. This applies the actual-site policy to the whole bounded
 town section rather than moving its lower layer because floor5 is above it.
 
-The existing numeric matrices still assign these town points to Map1. They are
-explicitly unreconciled with this new retention proposal and are not candidate
-generation inputs. Next, integrate the selector in the common point/root resolver,
-regenerate linked transition/movement/actor/schedule/native-fixup and preservation
-reports, and review the section's source scripts6B1/6B2/6B8/734. Do not patch only
-the two landing points. The old four terrain-changing gaps are not yet numerically
-reduced; ownership integration must precede that count change.
+The selector is now integrated in the common point/root resolver through its
+matching all-lift retention volume. Linked transition, movement, actor/schedule,
+native-fixup and preservation reports have been regenerated. The town section
+retains792 roots/33descendants; only two stair eggs change root map because the
+other790 roots already retained Map0. T-136/T-173 now connect Map1 north pod and
+Map0 town; T-137/T-141 retain native type7 onMap0 under the current northern-hatch
+binding. That hatch's separate eligibility is not settled by town retention.
+
+The current union preserves1741408 cells and checks1129 Map1 point records.
+Four teleport destinations plus unused schedule536 remain outside: T-016/T-196/
+536 are original same-flat void cases; T-192/T-218 remain two terrain-changing
+cases. Fill authorization is still false. Source handlers6B1/6B2/6B8/734 retain
+their original conditions and require the bounded owner-map treatments recorded
+in [the Fawn script review](FAWN_TOWN_SCRIPT_REVIEW.md).

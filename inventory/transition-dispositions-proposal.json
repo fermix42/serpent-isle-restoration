@@ -7,20 +7,20 @@
     "root_contacts": "6715a582661c7561178992588aa06e00f4803e7baccf4de1a3da1e68157a2981",
     "upper_layers": "e7bbb76264770b4072350ba7a098fbf20f373b47a48b05b94569950ac81fdf3f"
   },
-  "endpoint_policy_semantic_sha256": "5962d87ff25d44945f97b48d68fab104a14ead51df2153447549acd36f20ba52",
+  "endpoint_policy_semantic_sha256": "1902871f739e836277661926ccc2bea25db8d91b7b78b622c9ca339c1df3e6f3",
   "anchor_policy_semantic_sha256": "154947ff07c28dab2973f461cddb6169c818d3f3df8af9e9bd3f184a5516c7f1",
   "scene_policy_semantic_sha256": "52ab6cc6e6ef6081e9b960ef87e2ffcd145316934ccac78aabb97a823ed05ada",
   "component_policy_semantic_sha256": "40d7a1217973dfd9b5d0fb8f29edd91b9b9697aad89504ca18d3dc32b68ce3ef",
-  "off_envelope_policy_semantic_sha256": "1e8562e636c9142ce9d626ed29fcec22942b05e9594a330e2c25c4736070df9a",
+  "off_envelope_policy_semantic_sha256": "4a7f8ba09a0cf6ec69ba9619945a0c709aeb233e9d274cc3027f23c006d42e64",
   "crosswalk_policy_semantic_sha256": "707fefa72c69353d31395ec69186f53a29d467d59311ae401f20dbbf0a173efe",
   "counts": {
     "records": 322,
     "treatments": {
       "CONVERT_TO_NATIVE_INTERMAP_TYPE11": 82,
-      "KEEP_NATIVE_TYPE7_ON_MAP1": 227,
+      "KEEP_NATIVE_TYPE7_ON_MAP1": 225,
       "KEEP_NATIVE_SAME_MAP_MARKER": 8,
       "PRESERVE_ORIGINAL_UNMATCHED_MARKER_NOOP": 2,
-      "KEEP_NATIVE_TYPE7_ON_MAP0": 3
+      "KEEP_NATIVE_TYPE7_ON_MAP0": 5
     },
     "source_binding_pending": 0,
     "coordinate_destination_binding_pending": 0
@@ -7106,12 +7106,13 @@
         "source_reference": "inventory/off-envelope-dispositions-proposal.json"
       },
       "destination_binding": {
-        "map": 1,
-        "basis": "RETAIN_SOURCE_REVIEWED_OFF_ENVELOPE_PROPOSAL",
+        "map": 0,
+        "basis": "EXACT_ENDPOINT_STATIC_CONTEXT_REVIEW",
         "component_ids": [],
-        "source_reference": "inventory/off-envelope-dispositions-proposal.json"
+        "area": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION",
+        "source_reference": "inventory/transition-endpoint-reviews.json"
       },
-      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
       "conditional_aboveground_components": [],
       "inherited_review_flags": [
         "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
@@ -7129,7 +7130,7 @@
         "original_coordinate_or_marker_selector": 255,
         "directionality": "Directed source record; do not infer a reverse link without its own record."
       },
-      "type11_contract": null,
+      "type11_contract": "Coordinate conversion replaces native egg kind and destination-map low byte; preserve activation fields/high destination bytes/XYZ. Native intermap script-visible quality semantics differ; audit quality-sensitive consumers separately.",
       "native_hatch_dependency": null,
       "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "approval": "PENDING",
@@ -7158,12 +7159,13 @@
         "source_reference": "inventory/off-envelope-dispositions-proposal.json"
       },
       "destination_binding": {
-        "map": 1,
-        "basis": "RETAIN_SOURCE_REVIEWED_OFF_ENVELOPE_PROPOSAL",
+        "map": 0,
+        "basis": "EXACT_ENDPOINT_STATIC_CONTEXT_REVIEW",
         "component_ids": [],
-        "source_reference": "inventory/off-envelope-dispositions-proposal.json"
+        "area": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION",
+        "source_reference": "inventory/transition-endpoint-reviews.json"
       },
-      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP0",
       "conditional_aboveground_components": [],
       "inherited_review_flags": [],
       "preserve": {
@@ -7179,7 +7181,7 @@
         "original_coordinate_or_marker_selector": 255,
         "directionality": "Directed source record; do not infer a reverse link without its own record."
       },
-      "type11_contract": "Coordinate conversion replaces native egg kind and destination-map low byte; preserve activation fields/high destination bytes/XYZ. Native intermap script-visible quality semantics differ; audit quality-sensitive consumers separately.",
+      "type11_contract": null,
       "native_hatch_dependency": null,
       "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "approval": "PENDING",
@@ -7348,10 +7350,11 @@
         0
       ],
       "source_binding": {
-        "map": 1,
-        "basis": "RETAIN_SOURCE_REVIEWED_OFF_ENVELOPE_PROPOSAL",
+        "map": 0,
+        "basis": "EXACT_ENDPOINT_STATIC_CONTEXT_REVIEW",
         "component_ids": [],
-        "source_reference": "inventory/off-envelope-dispositions-proposal.json"
+        "area": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION",
+        "source_reference": "inventory/transition-endpoint-reviews.json"
       },
       "destination_binding": {
         "map": 0,
@@ -7361,7 +7364,7 @@
         ],
         "source_reference": "inventory/off-envelope-dispositions-proposal.json"
       },
-      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP0",
       "conditional_aboveground_components": [],
       "inherited_review_flags": [],
       "preserve": {
@@ -7377,7 +7380,7 @@
         "original_coordinate_or_marker_selector": 255,
         "directionality": "Directed source record; do not infer a reverse link without its own record."
       },
-      "type11_contract": "Coordinate conversion replaces native egg kind and destination-map low byte; preserve activation fields/high destination bytes/XYZ. Native intermap script-visible quality semantics differ; audit quality-sensitive consumers separately.",
+      "type11_contract": null,
       "native_hatch_dependency": null,
       "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "approval": "PENDING",
@@ -8978,10 +8981,11 @@
         0
       ],
       "source_binding": {
-        "map": 1,
-        "basis": "RETAIN_SOURCE_REVIEWED_OFF_ENVELOPE_PROPOSAL",
+        "map": 0,
+        "basis": "EXACT_ENDPOINT_STATIC_CONTEXT_REVIEW",
         "component_ids": [],
-        "source_reference": "inventory/off-envelope-dispositions-proposal.json"
+        "area": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION",
+        "source_reference": "inventory/transition-endpoint-reviews.json"
       },
       "destination_binding": {
         "map": 1,
@@ -8990,7 +8994,7 @@
         "area": "FAWN_NORTH_STRAW_CELL_POD",
         "source_reference": "inventory/off-envelope-dispositions-proposal.json"
       },
-      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
       "conditional_aboveground_components": [],
       "inherited_review_flags": [
         "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
@@ -9008,7 +9012,7 @@
         "original_coordinate_or_marker_selector": 255,
         "directionality": "Directed source record; do not infer a reverse link without its own record."
       },
-      "type11_contract": null,
+      "type11_contract": "Coordinate conversion replaces native egg kind and destination-map low byte; preserve activation fields/high destination bytes/XYZ. Native intermap script-visible quality semantics differ; audit quality-sensitive consumers separately.",
       "native_hatch_dependency": null,
       "runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "approval": "PENDING",

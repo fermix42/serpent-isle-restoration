@@ -9,8 +9,8 @@
   "rule_policy_semantic_sha256": "d14269bdb560a0e07fc618c90021580a9381b17b5b8c0cf82b2d3319d83917ef",
   "scene_policy_semantic_sha256": "52ab6cc6e6ef6081e9b960ef87e2ffcd145316934ccac78aabb97a823ed05ada",
   "shared_roof_policy_semantic_sha256": "b8430f17a8f4af3f2dc305e099117b8db440c17da137a8c6167e868d1bf8116c",
-  "transition_policy_semantic_sha256": "79f2813b6c1835737167a2461fc2100c33c28bfd15ef511d87b792840dd5bc75",
-  "endpoint_policy_semantic_sha256": "5962d87ff25d44945f97b48d68fab104a14ead51df2153447549acd36f20ba52",
+  "transition_policy_semantic_sha256": "05a52bd8e9c57add0679863eebe11ea1971e654cce05bb15514bd7b3ac967bb6",
+  "endpoint_policy_semantic_sha256": "1902871f739e836277661926ccc2bea25db8d91b7b78b622c9ca339c1df3e6f3",
   "native_fixup_policy_semantic_sha256": "41419b2e2f67d8b4a435680b835f0e9168b5900e5b6b958612f8e340b162827b",
   "native_fixup_bindings": [
     {
@@ -163,15 +163,15 @@
   "transition_root_mismatches": [],
   "root_count": 292817,
   "root_maps": {
-    "0": 135500,
-    "1": 157317
+    "0": 135502,
+    "1": 157315
   },
   "descendant_maps": {
     "0": 1519,
     "1": 1812
   },
   "rule_counts": {
-    "UNSELECTED_ORIGINAL_MAP0_RETENTION": 123068,
+    "UNSELECTED_ORIGINAL_MAP0_RETENTION": 122278,
     "MOUNTAIN_CONTEXT_OWNER": 26700,
     "UPPER_INTERIOR": 6140,
     "NO_FLOOR_STORED_ROOF_CONTEXT": 25500,
@@ -179,10 +179,10 @@
     "EXACT_DETACHED_SCENE": 986,
     "EXACT_CAVE_EDGE_LIGHT": 1,
     "EXACT_SHARED_SNOW_ROOF_ORIGINAL": 10,
-    "EXACT_ACTUAL_SITE_RETENTION_VOLUME": 67,
+    "EXACT_ACTUAL_SITE_RETENTION_VOLUME": 859,
     "EXACT_MOUNTAIN_SIDE_CONTEXT": 7,
     "EXACT_ACTUAL_SITE_MEMORIAL_SUPERSTRUCTURE": 6,
-    "EXACT_REVIEWED_TRANSITION_SOURCE": 30,
+    "EXACT_REVIEWED_TRANSITION_SOURCE": 28,
     "BARGE_ASSEMBLY": 32,
     "EXACT_LORTHONDO_RAISED_PROPS": 42,
     "EXACT_CAVERN_GARDEN_FRAMES": 2,
@@ -192,10 +192,10 @@
   "gate_counts": {
     "ROOF_CONTEXT_POLICY_PENDING": 26700,
     "DETACHED_SCENE_ACCEPTANCE_PENDING": 986,
-    "ABOVEGROUND_ELIGIBILITY_PENDING": 439,
+    "ABOVEGROUND_ELIGIBILITY_PENDING": 438,
     "SHARED_SNOW_ROOF_CONTEXT_PENDING": 10,
     "CONTEXT_COPY_POLICY_PENDING": 18,
-    "SOURCE_ALLOCATION_STRUCTURAL_CLOSURE_PENDING": 30
+    "SOURCE_ALLOCATION_STRUCTURAL_CLOSURE_PENDING": 28
   },
   "exact_scene_root_counts": {
     "NORTHERN_STARFIELD_DAIS": 226,
@@ -206,29 +206,30 @@
   },
   "scene_exception_conflicts": [],
   "unresolved_root_ids": [],
-  "plan_semantic_sha256": "36e1bdf199b8dd84c3ad3dce8873cac3a57c9aa6378cfd4329d1859943443ddf",
+  "plan_semantic_sha256": "459c84ffe1b309bb368de5377b7db28bf251f76ff0dbe2b0e9d2168f4be7076b",
   "preserved_cell_mask_audit": {
     "scope": "Proposed2D preserved-terrain union only; not collision, complete volumes or a fill authorization",
     "fill_authorized": false,
     "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
     "binding_policy_semantic_sha256": {
-      "literal-movement-bindings-proposal.json": "b46e57a701b12f1dcee394c8bb71e993c4e09181e84fb9a77e32218a8bd1fd0e",
-      "computed-authored-bindings-proposal.json": "134b557913a9234a64f4a40be27b5816c45cfd33224ecedc5c16e3565ca7c6d9",
-      "npc-placement-bindings-proposal.json": "8e67ad64684c9e86840c38310139839bd0d24ed8c64518a92b6f6824f835f9f0",
-      "actor-schedule-map-bindings-proposal.json": "e585e514cb152882ce6214a1072c47680f772939b396f881bbcbcfc94de8f31b"
+      "literal-movement-bindings-proposal.json": "48a5bf3cb6af84b725d114323e5b1ac56f86a4307c45a5dccbf3f4d8905ebdab",
+      "computed-authored-bindings-proposal.json": "2a9708a2535c7902c2585a0f449edada58c5d3e12731632ad68542ad595284cb",
+      "npc-placement-bindings-proposal.json": "7ede198985b08517e0391f2c2ade191e6a77e1862644d585aba20e6054e15baf",
+      "actor-schedule-map-bindings-proposal.json": "8b829be7708bb1745b5d3258b28a26da7029fe1c11e805c051868870e8e86ff3"
     },
     "floor_mask_sha256": "3cf7cd5f15fd94f4e1e5e9864cbf5e6f515a5ae0622adb55a79ee50bc096e66d",
-    "mask_sha256": "c508293e5f0a66c29968f79ea4705cffc8994dd82d9f6ce27199101a84abebc3",
+    "mask_sha256": "71bfb40e945018f7c3f8d6cb7e292b78f1ce8d229f50f6540306cf81c62c4f19",
     "stages": {
       "original_proposed_floor": 1007612,
-      "with_map1_root_footprints": 1719521,
-      "with_exact_detached_scenes": 1741398,
-      "with_proposed_collar_planes": 1741410
+      "after_actual_site_retention_exclusions": 1007612,
+      "with_map1_root_footprints": 1719519,
+      "with_exact_detached_scenes": 1741396,
+      "with_proposed_collar_planes": 1741408
     },
     "cut_policy_semantic_sha256": "74156003aa2b72eca2514c2929912c0926994d387016803dd4b29e85d5ff65d3",
     "point_counts": {
-      "transition_source": 274,
-      "transition_destination": 268,
+      "transition_source": 272,
+      "transition_destination": 266,
       "initial_marker": 3,
       "literal_move": 63,
       "computed_point": 294,
@@ -239,7 +240,7 @@
     "candidate_fill_policy_semantic_sha256": "20d3c196d948570ecc8b311de496fb774c31c8e233b929a0382d8a439be7e7da",
     "outside_mask_base_flat_counts": {
       "UNCHANGED_BASE_FLAT": 3,
-      "BASE_FLAT_WOULD_CHANGE": 4
+      "BASE_FLAT_WOULD_CHANGE": 2
     },
     "outside_preserved_mask": [
       {
@@ -257,40 +258,6 @@
         },
         "original_cell_word_hex": "1430",
         "base_flat_matches_proposed_fill": true,
-        "scope": "BASE_FLAT_ONLY; ROOF_VOLUME_IDENTITY_AND_SAFETY_NOT_CERTIFIED"
-      },
-      {
-        "kind": "transition_destination",
-        "id": "T-136",
-        "xyz": [
-          984,
-          1800,
-          0
-        ],
-        "preserved": false,
-        "original_flat": {
-          "shape": 15,
-          "frame": 4
-        },
-        "original_cell_word_hex": "100f",
-        "base_flat_matches_proposed_fill": false,
-        "scope": "BASE_FLAT_ONLY; ROOF_VOLUME_IDENTITY_AND_SAFETY_NOT_CERTIFIED"
-      },
-      {
-        "kind": "transition_destination",
-        "id": "T-137",
-        "xyz": [
-          948,
-          1778,
-          0
-        ],
-        "preserved": false,
-        "original_flat": {
-          "shape": 15,
-          "frame": 5
-        },
-        "original_cell_word_hex": "140f",
-        "base_flat_matches_proposed_fill": false,
         "scope": "BASE_FLAT_ONLY; ROOF_VOLUME_IDENTITY_AND_SAFETY_NOT_CERTIFIED"
       },
       {

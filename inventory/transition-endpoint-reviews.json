@@ -8,30 +8,81 @@
       "name": "Detached Furnace stair and torture-room exchange",
       "proposed_map": 1,
       "basis": "Native atlas section0A shows the isolated stone/torture-room allocation in black storage space; static records include paired stairs, a door, statues and iron maiden. It connects authored Furnace rooms rather than a surface building.",
-      "bindings": [{"transition": "T-018", "endpoint": "source"}, {"transition": "T-019", "endpoint": "source"}, {"transition": "T-185", "endpoint": "destination"}, {"transition": "T-213", "endpoint": "destination"}]
+      "bindings": [
+        {
+          "transition": "T-018",
+          "endpoint": "source"
+        },
+        {
+          "transition": "T-019",
+          "endpoint": "source"
+        },
+        {
+          "transition": "T-185",
+          "endpoint": "destination"
+        },
+        {
+          "transition": "T-213",
+          "endpoint": "destination"
+        }
+      ]
     },
     {
       "id": "GOBLIN_TOWER_ACTUAL_SITE",
       "name": "Actual-site Goblin Village tower",
       "proposed_map": 0,
       "basis": "Original tower body has ground walls, floor5, walls6, floors10/11 and crenellations12. Retain the real building on Map0; its detached northern cells are a separate allocation. The Knight Test review envelope is not its ownership mask.",
-      "bindings": [{"transition": "T-023", "endpoint": "destination"}, {"transition": "T-193", "endpoint": "source"}]
+      "bindings": [
+        {
+          "transition": "T-023",
+          "endpoint": "destination"
+        },
+        {
+          "transition": "T-193",
+          "endpoint": "source"
+        }
+      ]
     },
     {
       "id": "TOLERANCE_ACTUAL_SITE",
       "name": "Actual-site Temple of Tolerance stair",
       "proposed_map": 0,
       "basis": "Main temple body includes ground walls, floors5/11, upper stairs and exterior trees. Preserve this surface architecture; the detached western lower rooms remain proposed Map1.",
-      "bindings": [{"transition": "T-037", "endpoint": "destination"}, {"transition": "T-038", "endpoint": "source"}]
+      "bindings": [
+        {
+          "transition": "T-037",
+          "endpoint": "destination"
+        },
+        {
+          "transition": "T-038",
+          "endpoint": "source"
+        }
+      ]
     },
     {
       "id": "EXPOSED_TURRET_NEAR_CLAW_CANDIDATES",
       "name": "Exposed snowy turret beside the Claw candidate allocation",
       "proposed_map": 0,
       "basis": "Native atlas26 and original records show an exposed turret with ground crenellations/fences and slate roof5, not a room under a higher mountain ceiling. No necessary ocean-footprint migration is established. Retain it under the aboveground policy; canonical Claw identity is not asserted.",
-      "retention_volume_xyz_inclusive": [752, 864, 0, 767, 879, 15],
+      "retention_volume_xyz_inclusive": [
+        752,
+        864,
+        0,
+        767,
+        879,
+        15
+      ],
       "volume_basis": "Exact16x16 roof grid and perimeter geometry, not the broad U40 review envelope. No current proposed Map1 root contacts occur inside this retention volume.",
-      "bindings": [{"transition": "T-061", "endpoint": "destination"}, {"transition": "T-067", "endpoint": "source"}],
+      "bindings": [
+        {
+          "transition": "T-061",
+          "endpoint": "destination"
+        },
+        {
+          "transition": "T-067",
+          "endpoint": "source"
+        }
+      ],
       "risk": "Revisit only if positive detached-footprint/separation evidence establishes a migration requirement; elevation and indoor status alone do not."
     },
     {
@@ -39,49 +90,126 @@
       "name": "Snowfield Temple of Ethicality ruin stair",
       "proposed_map": 0,
       "basis": "Native atlas2C shows the source in the ruined serpent-temple/pond site on the snowfield. Static records contain ground ruin walls, debris and stairs. Keep the actual surface ruin on Map0; detached trial rooms remain proposed Map1.",
-      "bindings": [{"transition": "T-082", "endpoint": "source"}, {"transition": "T-085", "endpoint": "destination"}]
+      "bindings": [
+        {
+          "transition": "T-082",
+          "endpoint": "source"
+        },
+        {
+          "transition": "T-085",
+          "endpoint": "destination"
+        }
+      ]
     },
     {
       "id": "ERSTAM_ISLAND_LAB_STAIR",
       "name": "Erstam Island laboratory stair",
       "proposed_map": 0,
       "basis": "Original surface laboratory includes tile roofs5/10, upper glass walls, tables and alchemist apparatus. Retain actual island architecture; its interior cave counterpart remains proposed Map1.",
-      "bindings": [{"transition": "T-094", "endpoint": "destination"}]
+      "bindings": [
+        {
+          "transition": "T-094",
+          "endpoint": "destination"
+        }
+      ]
     },
     {
       "id": "GOBLIN_PASSAGE_RAISED_STAIR_A",
       "name": "Goblin Passage northern raised stair",
       "proposed_map": 1,
       "basis": "Original lift5 source is surrounded by cavern terrain, ground stairs/walls and stored mountain ceiling15 in the detached passage layout. Preserve the stair root and lift, rather than defaulting it to Map0 because its anchor lacks a low-floor mask.",
-      "bindings": [{"transition": "T-126", "endpoint": "source"}]
+      "bindings": [
+        {
+          "transition": "T-126",
+          "endpoint": "source"
+        }
+      ]
     },
     {
       "id": "MOONSHADE_CHARNEL_SURFACE",
       "name": "Moonshade charnel-building stair",
       "proposed_map": 0,
       "basis": "Original surface building has slate roof5, ground/broken walls, weeds, blood and corpses. Keep that architecture on Map0; its detached catacomb destination remains proposed Map1.",
-      "bindings": [{"transition": "T-148", "endpoint": "source"}, {"transition": "T-202", "endpoint": "destination"}]
+      "bindings": [
+        {
+          "transition": "T-148",
+          "endpoint": "source"
+        },
+        {
+          "transition": "T-202",
+          "endpoint": "destination"
+        }
+      ]
     },
     {
       "id": "GOBLIN_PASSAGE_RAISED_STAIR_B",
       "name": "Goblin Passage southern raised stair",
       "proposed_map": 1,
       "basis": "Original lift5 source belongs with cavern terrain, stairs and ceiling15 in the detached southern passage allocation. Preserve its authored lift and paired cave destination.",
-      "bindings": [{"transition": "T-169", "endpoint": "source"}]
+      "bindings": [
+        {
+          "transition": "T-169",
+          "endpoint": "source"
+        }
+      ]
     },
     {
       "id": "POTHOS_DETACHED_CORRIDOR",
       "name": "Pothos basement statue corridor",
       "proposed_map": 1,
       "basis": "The unroofed landing is part of the detached basement/corridor allocation, linked from its lower laboratory stair and surrounded by the original statue set. It is distinct from Pothos actual Moonshade house.",
-      "bindings": [{"transition": "T-190", "endpoint": "destination"}]
+      "bindings": [
+        {
+          "transition": "T-190",
+          "endpoint": "destination"
+        }
+      ]
     },
     {
       "id": "FURNACE_COASTAL_RETURN_PLATFORM",
       "name": "Actual coastal return platform beside Furnace",
       "proposed_map": 0,
       "basis": "Native atlas7F places the platform on a grassy coastal strip beside surf and the exterior mountain face, outside the stored Furnace floor. Keep this aboveground platform and its original Monitor return on Map0.",
-      "bindings": [{"transition": "T-220", "endpoint": "source"}]
+      "bindings": [
+        {
+          "transition": "T-220",
+          "endpoint": "source"
+        }
+      ]
+    },
+    {
+      "id": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION",
+      "name": "Actual-site Fawn western town layer section",
+      "proposed_map": 0,
+      "basis": "Native paired roofed/roofless sections4B/57 show these points in actual waterfront town buildings/boardwalk geography. Original records place T-136/T-137 landings beneath floors5 and roofs11 at that same town site. Floor height is not a migration criterion.",
+      "retention_volume_xyz_inclusive": [
+        928,
+        1760,
+        0,
+        991,
+        1823,
+        255
+      ],
+      "selector_source": "inventory/fawn-actual-site-retention-proposal.json",
+      "map1_floor_mask_exclusion": true,
+      "bindings": [
+        {
+          "transition": "T-136",
+          "endpoint": "destination"
+        },
+        {
+          "transition": "T-137",
+          "endpoint": "destination"
+        },
+        {
+          "transition": "T-141",
+          "endpoint": "source"
+        },
+        {
+          "transition": "T-173",
+          "endpoint": "source"
+        }
+      ]
     }
   ]
 }

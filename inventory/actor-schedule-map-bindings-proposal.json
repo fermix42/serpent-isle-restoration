@@ -9,7 +9,7 @@
     "Point bindings are proposed evidence, not final actor-footprint or 3D structural closure"
   ],
   "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
-  "transition_matrix_semantic_sha256": "79f2813b6c1835737167a2461fc2100c33c28bfd15ef511d87b792840dd5bc75",
+  "transition_matrix_semantic_sha256": "05a52bd8e9c57add0679863eebe11ea1971e654cce05bb15514bd7b3ac967bb6",
   "counts": {
     "actors": 356,
     "active_actors": 267,
@@ -5535,8 +5535,9 @@
       "unused_actor": false,
       "proposed_binding": {
         "map": 0,
-        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
-        "component_ids": []
+        "basis": "EXACT_ACTUAL_SITE_RETENTION_VOLUME",
+        "component_ids": [],
+        "area": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION"
       },
       "conditional_aboveground_components": []
     },
@@ -5711,8 +5712,9 @@
       "unused_actor": false,
       "proposed_binding": {
         "map": 0,
-        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
-        "component_ids": []
+        "basis": "EXACT_ACTUAL_SITE_RETENTION_VOLUME",
+        "component_ids": [],
+        "area": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION"
       },
       "conditional_aboveground_components": []
     },
@@ -5722,8 +5724,9 @@
       "unused_actor": false,
       "proposed_binding": {
         "map": 0,
-        "basis": "OUTSIDE_RECORDED_ALLOCATION_EVIDENCE_RETAIN_MAP0",
-        "component_ids": []
+        "basis": "EXACT_ACTUAL_SITE_RETENTION_VOLUME",
+        "component_ids": [],
+        "area": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION"
       },
       "conditional_aboveground_components": []
     },

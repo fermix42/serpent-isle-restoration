@@ -527,3 +527,17 @@ uses147/frame20. These four floors would change under fill and require actual
 room/layer/context preservation. All seven points remain listed in the report, with
 four terrain-changing and three unchanged-base-flat cases distinguished. The fill
 policy/source hashes are verified during lookup. Fill authorization remains false.
+
+## Current Fawn retention reconciliation
+
+The actual-site town selector928..991,1760..1823 retains792roots/33descendants
+onMap0 at all stored lifts. Its four endpoint bindings and common root/point
+resolver agree. Root totals are now135502Map0/157315Map1. The detached north pod
+remainsMap1; T-136/T-173 become intermap, T-137/T-141 native7Map0 under their
+separate northern-hatch binding. That hatch eligibility remains open.
+Transition totals82intermap/225native7Map1/5native7Map0 supersede historical
+82/227/3 references. Preserved union1741408cells/1129points leaves T-016/T-192/
+T-196/T-218 and unused536 outside; only T-192/T-218 have changing base flats.
+Fill remains unauthorized. Actor/schedule and movement destination map totals
+are unchanged. The [bounded town script review](FAWN_TOWN_SCRIPT_REVIEW.md)
+preserves original guards and owner-map requirements for6B1/6B2/6B8/734.

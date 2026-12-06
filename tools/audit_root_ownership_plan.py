@@ -22,6 +22,15 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions):
     if len(mask)!=3072*3072 or set(mask)-{0,1} or hashlib.sha256(mask).hexdigest()!=cross['ownership_mask_sha256']:
         raise ValueError('Floor ownership mask mismatch')
     stages = {'original_proposed_floor':sum(mask)}
+    exclusions = [r for r in read('inventory/transition-endpoint-reviews.json')['areas']
+                  if r.get('map1_floor_mask_exclusion')]
+    for area in exclusions:
+        x0,y0,z0,x1,y1,z1 = area['retention_volume_xyz_inclusive']
+        if area['proposed_map']!=0 or (z0,z1)!=(0,255):
+            raise ValueError('Full-column Map0 exclusion required for2D floor mask')
+        for y in range(y0,y1+1):
+            mask[y*3072+x0:y*3072+x1+1] = b'\0'*(x1-x0+1)
+    stages['after_actual_site_retention_exclusions'] = sum(mask)
     for r in records:
         if r['parent_id'] is not None or owners[r['id']]!=1:
             continue
@@ -47,6 +56,10 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions):
             leg = cut[direction]
             for y in range(leg['y_inclusive'][0],leg['y_inclusive'][1]+1):mask[y*3072+leg['source_x']] = 1
     stages['with_proposed_collar_planes'] = sum(mask)
+    for area in exclusions:
+        x0,y0,z0,x1,y1,z1 = area['retention_volume_xyz_inclusive']
+        if any(mask[y*3072+x] for y in range(y0,y1+1) for x in range(x0,x1+1)):
+            raise ValueError('Map1 footprint/scene/collar conflicts with full-column Map0 retention')
     points = []
     def add(kind,label,xyz,mapnum):
         if mapnum==1:

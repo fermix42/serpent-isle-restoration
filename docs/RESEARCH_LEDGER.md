@@ -804,3 +804,18 @@ source type5 dependencies are6B1/6B2/6B8/734. This applies the actual-site polic
 not a blanket rule that everything under a stored floor migrates. Common resolver
 and linked numeric matrices are explicitly pending reconciliation; their current
 Map1 town bindings do not authorize candidate generation. Original data unchanged.
+
+## Fawn shared-resolver reconciliation
+
+Integrated exact actual-town all-lift retention and regenerated all linked point,
+actor/schedule, mixed-entry, root/native-fixup and preservation reports. Four
+directed endpoints change: T-1361→0 and T-1730→1 become intermap; T-137/T-141
+become native7Map0 under their current separate hatch binding. Totals82intermap,
+225native7Map1,5native7Map0. Source geometry/flags/observations remain unchanged.
+Root totals135502/157315; only two stair roots change map,790 other town roots
+already retained0. No actor/schedule or literal/computed destination map count
+changes. Source review records owner-map treatment for6B1/6B2/6B8/734; no quest replay.
+Mask1741408cells/1129points leaves four teleport destinations plus unused536:
+three unchanged-flat void cases and two terrain-changing cases T-192/T-218.
+Fill remains unauthorized; candidate runtime and separate northern-hatch eligibility
+remain open. Updated checks enforce full selector/closure and both stair directions.

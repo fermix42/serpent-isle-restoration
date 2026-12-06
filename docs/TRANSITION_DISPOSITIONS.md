@@ -9,8 +9,8 @@ approved complete structural volumes or converted-world runtime results.
 |Treatment|Directed records|
 |---|---:|
 |Native type11 intermap conversion candidates|82|
-|Retain native coordinate type7 within Map1|227|
-|Retain native coordinate type7 within Map0|3|
+|Retain native coordinate type7 within Map1|225|
+|Retain native coordinate type7 within Map0|5|
 |Retain native same-map marker lookup|8|
 |Preserve original unmatched-marker no-op|2|
 
@@ -142,3 +142,12 @@ and T-173 return at lift0. This corrects the unsupported isolated Map0 stair ass
 without changing originalXYZ/activation/direction. T-136 becomes same-Map1 native7;
 82 intermap candidates/227 native7Map1 rows supersede the prior83/226 count.
 Actual town lower-storey eligibility and upper-structure retention remain separate.
+
+## Fawn actual-town retention reconciliation
+
+The exact all-lift town selector retains792roots/33descendants onMap0. T-136
+becomes1→0 and T-173 becomes0→1; T-137/T-141 become native type7 onMap0
+under their current northern-hatch binding. The intermap count remains82, while
+Map1 native7 falls to225 and Map0 native7 rises to5. Earlier82/227/3 figures
+above describe historical checkpoints. No original XYZ, flags or runtime
+observations changed. Northern-hatch allocation eligibility remains separate.

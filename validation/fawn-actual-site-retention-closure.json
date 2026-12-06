@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Original raw-TFA footprint/whole-root closure; not native collision or conversion PASS",
   "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-  "policy_semantic_sha256": "f0447174ff51dc265f8ad6fec10d8ad61b1c777256dd0af58422ced987aeec9c",
+  "policy_semantic_sha256": "c74031dabecd278910f2e88c4bee91017ce5c838e76b5d4c5656ba40a0e3a12e",
   "scenes": [
     {
       "id": "FAWN_ACTUAL_TOWN_WESTERN_LAYER_SECTION",

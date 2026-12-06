@@ -241,21 +241,26 @@
       "destination_hex_xy": "3D8,708",
       "destination_z": 0,
       "proposed_source_map": 1,
-      "proposed_destination_map": 1,
-      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "proposed_destination_map": 0,
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
       "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "flags": [
         "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
       ],
       "approval": "PENDING",
-      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
+      "boundary_status": "BOUNDED_ACTUAL_TOWN_RETENTION; OTHER_ENDPOINT_ELIGIBILITY_SEPARATE",
       "naming": "Contextual descriptive names; no canonical property title or author-intent claim.",
-      "source_context_correction": "Original source-map0 recommendation isolated the lift4 stair egg from its detached room and nearby lift0 return. Whole-pod Map1 proposal supersedes that unsupported split; town lower-room eligibility remains pending."
+      "source_context_correction": "Original source-map0 recommendation isolated the lift4 stair egg from its detached room and nearby lift0 return. Whole-pod Map1 proposal supersedes that unsupported split; town lower-room eligibility remains pending.",
+      "prior_map_proposal": [
+        1,
+        1
+      ],
+      "town_retention_reference": "inventory/fawn-actual-site-retention-proposal.json"
     },
     {
       "id": "T-137",
-      "source_name": "Fawn surface hatch room",
-      "destination_name": "Displaced Fawn room",
+      "source_name": "Fawn northern hatch allocation (eligibility not established here)",
+      "destination_name": "Fawn actual-town lower room",
       "source_xyz": [
         939,
         1605,
@@ -264,13 +269,18 @@
       "destination_hex_xy": "3B4,6F2",
       "destination_z": 0,
       "proposed_source_map": 0,
-      "proposed_destination_map": 1,
-      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "proposed_destination_map": 0,
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP0",
       "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "flags": [],
       "approval": "PENDING",
-      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
-      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+      "boundary_status": "BOUNDED_ACTUAL_TOWN_RETENTION; OTHER_ENDPOINT_ELIGIBILITY_SEPARATE",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim.",
+      "prior_map_proposal": [
+        0,
+        1
+      ],
+      "town_retention_reference": "inventory/fawn-actual-site-retention-proposal.json"
     },
     {
       "id": "T-138",
@@ -314,8 +324,8 @@
     },
     {
       "id": "T-141",
-      "source_name": "Displaced Fawn room",
-      "destination_name": "Fawn surface hatch room",
+      "source_name": "Fawn actual-town lower room",
+      "destination_name": "Fawn northern hatch allocation (eligibility not established here)",
       "source_xyz": [
         945,
         1778,
@@ -323,14 +333,19 @@
       ],
       "destination_hex_xy": "3AA,645",
       "destination_z": 0,
-      "proposed_source_map": 1,
+      "proposed_source_map": 0,
       "proposed_destination_map": 0,
-      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
+      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP0",
       "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "flags": [],
       "approval": "PENDING",
-      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
-      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+      "boundary_status": "BOUNDED_ACTUAL_TOWN_RETENTION; OTHER_ENDPOINT_ELIGIBILITY_SEPARATE",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim.",
+      "prior_map_proposal": [
+        1,
+        0
+      ],
+      "town_retention_reference": "inventory/fawn-actual-site-retention-proposal.json"
     },
     {
       "id": "T-142",
@@ -445,16 +460,21 @@
       ],
       "destination_hex_xy": "3F5,626",
       "destination_z": 0,
-      "proposed_source_map": 1,
+      "proposed_source_map": 0,
       "proposed_destination_map": 1,
-      "treatment": "KEEP_NATIVE_TYPE7_ON_MAP1",
+      "treatment": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
       "native_runtime_status": "OBSERVED_NATIVE_ARRIVAL",
       "flags": [
         "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
       ],
       "approval": "PENDING",
-      "boundary_status": "REQUIRES_FINAL_REGION_SELECTOR",
-      "naming": "Contextual descriptive names; no canonical property title or author-intent claim."
+      "boundary_status": "BOUNDED_ACTUAL_TOWN_RETENTION; OTHER_ENDPOINT_ELIGIBILITY_SEPARATE",
+      "naming": "Contextual descriptive names; no canonical property title or author-intent claim.",
+      "prior_map_proposal": [
+        1,
+        1
+      ],
+      "town_retention_reference": "inventory/fawn-actual-site-retention-proposal.json"
     },
     {
       "id": "T-175",
