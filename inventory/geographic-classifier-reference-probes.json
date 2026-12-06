@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "scope": "Nine original993 reference probes; static evaluation, not native execution or full classifier certification",
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "native_semantics": "ucinternal.cc: strict cmplt/cmpgt; jne branches on false; signed16 immediate and jump",
+  "compatibility_rule": "Preserve original ordered predicates, strict edges, return codes and fallbacks for each owning allocation. SI Fixes source is not an interchangeable reference.",
+  "pass": true,
+  "probes": [
+    {
+      "id": "northern_logic_rectangle",
+      "xy": [
+        1392,
+        496
+      ],
+      "expected_return": 21,
+      "actual_return": 21,
+      "pass": true
+    },
+    {
+      "id": "northern_tolerance_rectangle",
+      "xy": [
+        1536,
+        512
+      ],
+      "expected_return": 22,
+      "actual_return": 22,
+      "pass": true
+    },
+    {
+      "id": "castle_inside",
+      "xy": [
+        1711,
+        1341
+      ],
+      "expected_return": 0,
+      "actual_return": 0,
+      "pass": true
+    },
+    {
+      "id": "castle_excluded_left_edge",
+      "xy": [
+        1710,
+        1341
+      ],
+      "expected_return": -1,
+      "actual_return": -1,
+      "pass": true
+    },
+    {
+      "id": "castle_excluded_top_edge",
+      "xy": [
+        1711,
+        1340
+      ],
+      "expected_return": -1,
+      "actual_return": -1,
+      "pass": true
+    },
+    {
+      "id": "programmers_island_original",
+      "xy": [
+        384,
+        1920
+      ],
+      "expected_return": 30,
+      "actual_return": 30,
+      "pass": true
+    },
+    {
+      "id": "maze_rectangle_shadowed_by_silver_seed",
+      "xy": [
+        2384,
+        2640
+      ],
+      "expected_return": 32,
+      "actual_return": 32,
+      "pass": true
+    },
+    {
+      "id": "northern_fallback",
+      "xy": [
+        2816,
+        512
+      ],
+      "expected_return": 8,
+      "actual_return": 8,
+      "pass": true
+    },
+    {
+      "id": "southern_fallback",
+      "xy": [
+        2048,
+        2304
+      ],
+      "expected_return": -1,
+      "actual_return": -1,
+      "pass": true
+    }
+  ]
+}

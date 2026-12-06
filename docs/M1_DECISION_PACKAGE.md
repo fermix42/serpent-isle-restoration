@@ -37,8 +37,10 @@ map number does not establish resource serialization or gameplay acceptance.
   by chosen geometry. Use existing native features where sufficient. Record only
   demonstrated engine gaps; save preflight is already tracked in
   [DWD Exult2](https://github.com/fermix42/dwd-exult/issues/2).
-- Finish semantic map-qualified classifier regions. The94 direct calls now have
-  map origins; the final region classes/return-code behavior still need specification.
+- Finish exact map/layer selectors for the semantic classifier regions. The94
+  direct calls have map origins, and the [classifier contract](GEOGRAPHIC_CLASSIFIER_CONTRACT.md)
+  now specifies original ordered predicates, strict edges, owning-volume behavior
+  and exterior rejection. Final ownership volumes remain incomplete.
 - Consolidate the remaining query/environment/scene dependency rules into a
   traceable correction matrix. Keep bounded dynamic domains explicit; do not replay
   full original quests or require every branch to be manually exercised.
@@ -73,3 +75,25 @@ nor target-origin coverage establishes nonparty transport or a cross-map view fa
 The current analysis-only preservation union still omits six reviewed teleport
 destinations and one unused schedule anchor; fill authorization is false. This is
 an independent geometry/context gap to resolve before presenting O5 for approval.
+
+### Disputed landing layers: bounded original-data evidence
+
+The reproducible [landing-layer audit](../inventory/disputed-landing-layers.json)
+finds six stored root footprints over four disputed landing points. T-136 and
+T-137 each lie below shape829 floors at lift5 and roofs at lift11; T-136 also
+lies below an upper door at lift6. T-192 lies below a shape829 floor at lift5.
+T-218 has no overlapping stored root footprint in this audit. These are exact
+point/rectangle intersections, not collision tests or complete room selections.
+They neither justify migrating actual town upper structures nor prove that the
+lower rooms are geographically underground. The earlier upper-room terminology
+must not be used as ownership evidence. Room eligibility remains unresolved.
+
+Two fresh disposable layer-inspection setups stopped before loading their copied
+research checkpoint: native save/load rejected the startup Avatar's movement
+lock. Source review confirms teleport has the same control guard. No entrance
+or tile check ran, and neither setup counts as a traversal pass. Do not repeat
+the same startup or bypass the lock. Existing accepted entrance observations
+remain valid; resolving these layers does not require replaying quests.
+The post-run protection comparison found all2148 protected entries unchanged,
+with zero changed entries and zero added paths. Raw runs and game imagery remain
+local.

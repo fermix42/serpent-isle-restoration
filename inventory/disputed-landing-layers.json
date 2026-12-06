@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "status": "STATIC_LAYER_EVIDENCE_ONLY; OWNERSHIP_UNRESOLVED",
+  "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+  "limitations": [
+    "Stored rectangular footprints are not native collision, reachability or room boundaries.",
+    "No overlap does not establish empty or safe space; terrain and adjacent geometry still matter.",
+    "A floor above a landing does not establish below-ground geography or migration eligibility.",
+    "Actual-site upper buildings remain Map0; no whole-XY migration is authorized."
+  ],
+  "landings": [
+    {
+      "transition": "T-136",
+      "landing_xyz": [
+        984,
+        1800,
+        0
+      ],
+      "stored_root_footprint_overlaps": [
+        {
+          "id": "u7ifix57:000910",
+          "shape": 966,
+          "frame": 1,
+          "world_xyz": [
+            987,
+            1803,
+            11
+          ],
+          "dimensions_xy": [
+            4,
+            4
+          ],
+          "height": 1,
+          "solid": true,
+          "kind": "IFIX"
+        },
+        {
+          "id": "u7ifix57:000970",
+          "shape": 829,
+          "frame": 1,
+          "world_xyz": [
+            987,
+            1803,
+            5
+          ],
+          "dimensions_xy": [
+            4,
+            4
+          ],
+          "height": 1,
+          "solid": true,
+          "kind": "IFIX"
+        },
+        {
+          "id": "u7ireg57:000100",
+          "shape": 270,
+          "frame": 16,
+          "world_xyz": [
+            985,
+            1800,
+            6
+          ],
+          "dimensions_xy": [
+            4,
+            1
+          ],
+          "height": 5,
+          "solid": true,
+          "kind": "IREG"
+        }
+      ]
+    },
+    {
+      "transition": "T-137",
+      "landing_xyz": [
+        948,
+        1778,
+        0
+      ],
+      "stored_root_footprint_overlaps": [
+        {
+          "id": "u7ifix4b:001B74",
+          "shape": 156,
+          "frame": 1,
+          "world_xyz": [
+            951,
+            1779,
+            11
+          ],
+          "dimensions_xy": [
+            4,
+            4
+          ],
+          "height": 1,
+          "solid": true,
+          "kind": "IFIX"
+        },
+        {
+          "id": "u7ifix4b:001BC4",
+          "shape": 829,
+          "frame": 1,
+          "world_xyz": [
+            951,
+            1779,
+            5
+          ],
+          "dimensions_xy": [
+            4,
+            4
+          ],
+          "height": 1,
+          "solid": true,
+          "kind": "IFIX"
+        }
+      ]
+    },
+    {
+      "transition": "T-192",
+      "landing_xyz": [
+        1669,
+        1746,
+        0
+      ],
+      "stored_root_footprint_overlaps": [
+        {
+          "id": "u7ifix4e:0008FC",
+          "shape": 829,
+          "frame": 4,
+          "world_xyz": [
+            1671,
+            1747,
+            5
+          ],
+          "dimensions_xy": [
+            4,
+            4
+          ],
+          "height": 1,
+          "solid": true,
+          "kind": "IFIX"
+        }
+      ]
+    },
+    {
+      "transition": "T-218",
+      "landing_xyz": [
+        1671,
+        2225,
+        0
+      ],
+      "stored_root_footprint_overlaps": []
+    }
+  ]
+}

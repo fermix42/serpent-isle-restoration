@@ -757,3 +757,29 @@ T-196 and unused536 already use48/frame5, so candidate base fill is a no-op ther
 roof/context/safety still unresolved. T-136/T-137/T-192/T-218 have different original
 floors and remain four terrain-changing preservation blockers. No repair or safe
 landing inferred, no fill authorized and no game resource written.
+
+## Disputed landing layer evidence and refused setup
+
+Added a reproducible original-record footprint audit for the four terrain-changing
+landing gaps. Six roots overlap three points: T-136/T-137 have lift5 floors and
+lift11 roofs; T-136 also has a lift6 door; T-192 has a lift5 floor. T-218 has no
+stored-root overlap. This is point-layer evidence, not a room polygon, collision
+proof or reason to move actual-site upper buildings. Ownership proposals unchanged.
+
+Two disposable CLI layer setups refused checkpoint loading because startup left
+the Avatar movement lock set. Neither executed a teleport or entrance check.
+Native source confirms the same guard protects teleport; no flag bypass or third
+identical retry is justified. Runs closed cleanly but are not traversal passes.
+Post-run protected-resource comparison:2148 entries, zero changed, zero added.
+No game implementation, original resources, normal configuration or saves changed.
+
+## Original classifier compatibility reference
+
+Added nine bounded original993 evaluation probes and a map/layer classifier
+contract. All nine match their reviewed expected results. Original northern
+Logic/Tolerance allocation, strict castle edges, Programmers Island return30,
+Silver Seed precedence over the Maze rectangle and northern/southern fallbacks
+are retained explicitly. SI Fixes' readable replacement differs and is not the
+original compatibility oracle. No original bytecode or complete classifier
+extraction is published. Owning-volume selectors still depend on outstanding
+room geometry; this does not close WP3 or certify candidate behavior.
