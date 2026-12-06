@@ -1,0 +1,91 @@
+{
+  "pass": true,
+  "scope": "Native classifier/policy/sparse-patch structural reconciliation; not campaign qualification",
+  "checks": [
+    {
+      "check": "two fresh complete resources reports and sparse patches identical",
+      "pass": true
+    },
+    {
+      "check": "actual source and output digests match manifest",
+      "pass": true
+    },
+    {
+      "check": "all1237 original functions plus eight new functions read natively",
+      "pass": true
+    },
+    {
+      "check": "original strings and external tables remain byte-identical",
+      "pass": true
+    },
+    {
+      "check": "only declared9AC and993 map arguments added",
+      "pass": true
+    },
+    {
+      "check": "only declared appended locals added",
+      "pass": true
+    },
+    {
+      "check": "all unselected functions unchanged",
+      "pass": true
+    },
+    {
+      "check": "ordinary sparse patch contains exactly changed and new functions",
+      "pass": true
+    },
+    {
+      "check": "accepted native calendar-light and quiz overrides are not shadowed",
+      "pass": true
+    },
+    {
+      "check": "dormant8F2 and legacy packed decoder8F7 remain identical",
+      "pass": true
+    },
+    {
+      "check": "original intrinsic calls retained with declared owner captures and schedule arities",
+      "pass": true
+    },
+    {
+      "check": "every emitted native branch targets a valid instruction boundary",
+      "pass": true
+    },
+    {
+      "check": "all9437184 emitted policy cells exactly match accepted stencil",
+      "pass": true
+    },
+    {
+      "check": "policy is an ordinary bounded native extended function",
+      "pass": true
+    },
+    {
+      "check": "all263 movement sites accounted and classifier callers closed",
+      "pass": true
+    },
+    {
+      "check": "output remains incomplete and uninstalled",
+      "pass": true
+    }
+  ],
+  "validated_policy_cells": 9437184,
+  "selected_policy_cells": 3000606,
+  "policy_native_bytes": 470196,
+  "native_branch_edges": 51244,
+  "original_functions": 1237,
+  "sparse_patch_functions": 171,
+  "full_resource_sha256": "a591704fdf8079970d6e3ccafc4e77bac8fdef1e5a2adadefb8c08723ec1fdd3",
+  "sparse_patch_sha256": "0bdac99c8422f0466a9d69aeca43a8c6eb66a513430ee0b322294b4cd82784ed",
+  "runtime_schedule_sites": [
+    "403:341",
+    "428:179",
+    "428:297",
+    "490:160"
+  ],
+  "destination_maps": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "behavioral_evidence": "Existing36-check native schedule ABI receipt proves optional map argument, replacement/reversion and persistence. Original quest branches at these sites are not campaign-qualified."
+}

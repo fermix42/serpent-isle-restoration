@@ -1,0 +1,54 @@
+{
+  "scope": "Natural converted opening; not full campaign qualification",
+  "engine_source": "9093249e2",
+  "engine_test_tool": "b923837d0",
+  "restoration_source": "34052f9",
+  "checks": [
+    {
+      "check": "Original initial staging begins on Map01",
+      "pass": true
+    },
+    {
+      "check": "Original dialogue progressed through native acknowledgements",
+      "pass": true
+    },
+    {
+      "check": "Original opening reaches controlled genuine Map00 shoreline",
+      "pass": true
+    },
+    {
+      "check": "Opening arrival survives native save/load",
+      "pass": true
+    }
+  ],
+  "result": {
+    "assertions": 4,
+    "failures": 0,
+    "result": "PASS",
+    "exit_code": 0,
+    "termination": "normal"
+  },
+  "observed_map1_initial": [
+    478,
+    2483,
+    0
+  ],
+  "observed_map1_intermediate": [
+    398,
+    2483,
+    1
+  ],
+  "observed_map0_arrival": [
+    592,
+    2527,
+    0
+  ],
+  "native_acknowledgements": 8,
+  "setup": "Fresh original NPC/initgame; converted maps and sparse Usecode patch; native pathfinding to original759 trigger via bounded waypoints; no checkpoint, teleport, quest mutation or desktop window.",
+  "earlier_attempts": "First check stopped at initial player control; subsequent weather-egg walk did not trigger759; next route exceeded32-tile CLI query limit. These are retained local harness failures, not PASS or campaign defects.",
+  "limits": [
+    "No full campaign qualification",
+    "Equipment, timing and storm artwork not independently certified by these four assertions",
+    "Remaining WP5 integration still incomplete"
+  ]
+}

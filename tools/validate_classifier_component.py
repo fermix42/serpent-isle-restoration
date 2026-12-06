@@ -31,7 +31,8 @@ def main():
     def counts(fs):return Counter((int.from_bytes(d[:2],'little'),d[2],op) for f in fs.values() for off,op,d in instructions(f.code,desc) if op in [0x38,0x39])
     before=counts(source);after=counts(output);wanted=before.copy()
     for name in ['get_container','get_map_num']:wanted[(ids[name],1,0x38)]+=report['paired_capture_sites']
-    for sid in report['shared_helper_closure']['mapped_schedule_sites']:
+    schedule_sites=report['shared_helper_closure']['mapped_schedule_sites']+((report.get('runtime_schedules') or {}).get('mapped_schedule_sites',[]))
+    for sid in schedule_sites:
         fid,off=(int(v,16) for v in sid.split(':'));op,data=next((op,d) for pos,op,d in instructions(source[fid].code,desc) if pos==off)
         wanted[(ids['set_new_schedules'],4,op)]-=1;wanted[(ids['set_new_schedules'],6,op)]+=1
     check('original intrinsic calls retained with declared owner captures and schedule arities',after==wanted)

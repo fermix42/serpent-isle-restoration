@@ -133,3 +133,26 @@ DWD native built-ins950/98C. The complete local resource is readback evidence on
 The explicit759:2F1 opening transfer binds Map00 under the already approved shore
 contract; original computedXYZ and guards remain unchanged. Natural opening
 integration is underway; this component remains incomplete and uninstalled.
+
+## Natural opening and remaining authored duty replacements
+
+The fresh converted opening passes four native assertions: original Map01 initial
+staging, original dialogue acknowledgements, genuine Map00 arrival with player
+control, and arrival persistence through save/load. The Avatar starts478,2483,0,
+observably moves398,2483,1, walks through normal pathfinding to the original shore
+trigger416,2527, then original759 transfers to592,2527,0 onMap00. Eight native
+acknowledgements advance the original dialogue. No checkpoint, teleport, forced
+quest state or visible desktop interaction is used. The first harness stopped too
+early; a weather-egg route and an overlong navigation query were corrected in the
+harness. Those attempts remain local failures, not successful qualification.
+See `validation/wp5-natural-opening-execution.json`; this does not certify every
+equipment/timing/artwork detail or full campaign fidelity.
+
+`--include-runtime-schedules` qualifies the four remaining explicitly reviewed
+authored replacement sites403:341,428:179,428:297 and490:160. Every destination in
+these four domains is Map00 under the approved stencil. Original four evaluated
+arguments are preserved; native optional lift0 and destination map0 follow them.
+Two fresh outputs match;16 structural checks pass with all eight shared/authored
+schedule arity changes reconciled. Existing native schedule ABI validation is
+retained; original quest branches remain for campaign qualification. See
+`validation/wp5-runtime-duties-execution.json`.
