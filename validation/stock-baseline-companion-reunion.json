@@ -1,0 +1,50 @@
+{
+  "scope": "CLI-assisted native prototype compatibility; not final official executable acceptance",
+  "host_base": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+  "CLI_only_observations": "e74874694",
+  "run": "stock-baseline-native-handoff-a",
+  "checks": [
+    {
+      "check": "All original initial companions share the opening stage map",
+      "pass": true
+    },
+    {
+      "check": "Natural storm reaches genuine Map00 shoreline",
+      "pass": true
+    },
+    {
+      "check": "Original storm removes Dupre without placing him at a fake landing",
+      "pass": true
+    },
+    {
+      "check": "Shamino storm duty targets the genuine Map00 reunion location",
+      "pass": true
+    },
+    {
+      "check": "Iolo storm placement and authored duty belong on Map00",
+      "pass": true
+    },
+    {
+      "check": "Shamino physically reunites through original dialogue and party logic",
+      "pass": true
+    },
+    {
+      "check": "Shamino remains physically present at owner-reported bow area",
+      "pass": true
+    },
+    {
+      "check": "Reunion party/map/visibility persist through native save load",
+      "pass": true
+    }
+  ],
+  "result": {
+    "assertions": 8,
+    "failures": 0,
+    "result": "PASS",
+    "exit_code": 0
+  },
+  "desktop_control_used": false,
+  "teleport_or_forced_party_workarounds": false,
+  "original_quest_and_dialogue_logic": true,
+  "official_manual_acceptance": "PENDING"
+}

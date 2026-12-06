@@ -32,6 +32,17 @@ candidate. The separate prototype has ordinary schedule/query argument counts,
 Shamino's transfer at his original immediate schedule activation, and preapplied
 native static fixes (three removals and the Silver Seed lever relocation).
 
+Baseline build and requalification now pass: eight assertions in
+`stock-baseline-native-handoff-a`, using the same CLI scenario, no desktop control,
+teleports or forced party membership. The natural opening/storm places Shamino and
+Iolo onMap0, removes Dupre normally, allows physical Shamino reunion through original
+dialogue, and preserves the reunion through bow-area walking and save/load.
+See `validation/stock-baseline-companion-reunion.json`. Host production code is
+unchanged from the pinned baseline; `e74874694` adds CLI-only observations/build
+registration. This is CLI-assisted compatibility evidence, not official acceptance.
+`validation/stock-prototype-native-interface.json` records native argument counts
+and provenance. Remaining scene/dungeon/schedule/environment/identity work is open.
+
 ## First implementation checkpoint
 
 The official Windows 1.12.1-1 installer was obtained through the official download
