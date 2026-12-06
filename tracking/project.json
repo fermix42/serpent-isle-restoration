@@ -95,7 +95,7 @@
         "WP3",
         "WP4"
       ],
-      "implementation_progress": "Focused native checks: save47/47; NPC20/20; owning dungeon11/11; fixups10/10; authored camera13/13; schedules36/36 including actual route arrival and persistence. Ordinary BG8/8 and SI10/10 retained. Original usecode integration and installed candidate validation remain."
+      "implementation_progress": "Focused native checks: save47/47; NPC20/20; owning dungeon11/11; fixups10/10; authored camera13/13; schedules36/36 including actual route arrival and persistence. Ordinary BG8/8 and SI10/10 retained. Original usecode integration and installed candidate validation remain. Movement component257/263 sites;14 structural and8 native mechanism checks PASS; explicit incomplete stage with six helper/return sites outstanding."
     },
     "WP6": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/7",
@@ -131,7 +131,7 @@
     "candidate_commit": "bb74cbd4fb691b22a7e354737d425f8930b40429",
     "remote_push": "PUBLISHED_VERIFIED",
     "tracker": "https://github.com/fermix42/serpent-isle-restoration/issues/10",
-    "branch_head": "9093249e2",
+    "branch_head": "8b66b7583",
     "public_issue": "https://github.com/fermix42/dwd-exult/issues/1"
   },
   "baseline_commit": "93950ba2168a808b4213c4a972203cebdc9b13da",
@@ -714,11 +714,11 @@
   "implementation_approval": "inventory/approved-m1-implementation.json",
   "implementation_execution": {
     "status": "IN_PROGRESS_NOT_INSTALLABLE",
-    "restoration_source": "270592a",
+    "restoration_source": "cebb20f",
     "restoration_receipt": "a5814c2",
     "engine_source": "9093249e2",
-    "engine_receipt": "e59404c49",
-    "stage": "Terrain/IFIX/IREG components and save/NPC/schedule/fixup/camera consumers; WP5 usecode integration remains.",
+    "engine_receipt": "bc1f7d0f5",
+    "stage": "Native prerequisites plus257/263 movement component; six helper/return closure sites and remaining WP5 integration pending.",
     "campaign_fidelity": "NOT_QUALIFIED",
     "WP7": "NOT_STARTED",
     "WP8": "NOT_STARTED"
