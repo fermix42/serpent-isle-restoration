@@ -8,7 +8,18 @@ This audit changes project requirements and the compatibility strategy; it does
 not replace validated resources, weaken fidelity/save protection, alter geography
 or claim a completed portable implementation.
 
-## Evidence and present compatibility status
+## Present status and historical audit
+
+Native candidate I is now generated independently from official1.12.1 headers
+and installed beside an unmodified official1.12.1 runtime. It contains293
+conventional resources, no private metadata and no extra schedule/query arguments.
+Pinned pre-Restoration CLI testing covers the documented native mechanisms; final
+official-executable owner acceptance is pending. See `NATIVE_BUILD_AND_PROFILE.md`
+and `validation/stock-native-candidate-i.json`.
+
+The following initial audit describes the separately preserved DWD candidate,
+not the native package. Its historical failures remain evidence, not current
+native runtime dependencies.
 
 Audited unmodified official upstream source at
 [`2326d68dceb10839f2c63f01493736df2953e840`](https://github.com/exult/exult/commit/2326d68dceb10839f2c63f01493736df2953e840),
@@ -41,10 +52,10 @@ not permission to require or implement it without demonstrated gameplay need.
 | DWD#2: save compatibility | B for implemented conventional mod/save identity and isolated directories. Native IDENTITY allows wildcard/"Open anyway" and is not equivalent to non-overridable partition/ABI validation before extraction. Keep that residual protection gap explicit for owner review; do not silently weaken it or introduce a new engine guard. See `NATIVE_BUILD_AND_PROFILE.md`. |
 | DWD#3: initial NPC maps | B. Generate a conventional Exult-format initial `npc.dat` inside mod `initgame.dat`, with native map fields and semantic identity/inventory reconciliation. Official patch-initgame startup is the ordinary mod path and does not apply original-game map0 forcing. Raw original records cannot simply have their map byte patched: original-only normalization and reserved/extended fields differ. This replaces the reason for `sirnpc.map` and original-byte special detection. It requires deterministic format-aware generation, not a played campaign save used as initial state. |
 | DWD#4: schedules, local/one-map duties | A/B. Initialize the actor on its correct map; use ordinary schedule records and original four/five-argument calls. Explicit native movement at an existing authored transfer can make later ordinary schedules operate on the right map. Remove needless sixth arguments per proven call-site contract. |
-| DWD#4: genuine mixed-map duties, delayed/restored targets | Native activation-boundary implementation remains the target. No original NPC has multiple map destinations within its initial schedule list; initial placement versus active duty mismatches are corrected through ordinary opening Usecode. Native shared captures/returns pass tests without sixth arguments. Delayed/authored contexts still need coverage; do not infer an engine requirement from mapless records alone. |
+| DWD#4: genuine mixed-map duties, delayed/restored targets | Native activation-boundary implementation remains the target. No original NPC has multiple map destinations within its initial schedule list; initial placement versus active duty mismatches are corrected through ordinary opening Usecode. Native shared captures/returns pass tests without sixth arguments. Hawk now selects Map00 at its original428:29E activation, preserving assignment timing and liveXYZ; five boundary/save checks pass. Other deferred fallback contexts still need coverage; do not infer an engine requirement from mapless records alone. |
 | DWD#5: owning-map dungeon/ice/light metadata | Open native loading-context constraint. Inactive-map IFIX diagnostics fail four original dungeon comparisons; active destination-first loading passes. Evaluate native activation ordering/context selection in genuine scenes before classifying an unavoidable requirement. No production engine correction or proposal is authorized. |
 | DWD#5: original hardcoded fixup relocation | B, implemented: preapply four original removals and the Silver Seed lever move in native IREG. Eighteen scoped environment/mechanism assertions pass, including native lever operation and save/load. No Map01 engine registrations or runtime patch-lookup dependency is required for these static fixes. |
-| DWD#6: remote actor/object camera and return | A/B experimental native composition now passes the original Monitor vision's full live cycle, route/animation/timing, quest/control/party preservation, menu interruption and repeat after save/load. It uses an uninterrupted documented map-selection/Avatar-ownership restoration helper and retains original native camera/event behavior. `display_area` was also practically compared, not rejected solely on source internals. Other sites and egg/action boundaries remain pending. See `NATIVE_CAMERA_EXPERIENCE.md`; no engine change or external-assistance recommendation is made. |
+| DWD#6: remote actor/object camera and return | A/B experimental native composition now passes the original Monitor vision's full live cycle, route/animation/timing, quest/control/party preservation, menu interruption and repeat after save/load. It uses an uninterrupted documented map-selection/Avatar-ownership restoration helper and retains original native camera/event behavior. `display_area` was also practically compared, not rejected solely on source internals. An original Map01 mirror now views authored Map00 and returns normally, including random repeat and save/load, after qualifying17 native target creations. Other sites and egg/action boundaries remain pending. See `NATIVE_CAMERA_EXPERIENCE.md`; no engine change or external-assistance recommendation is made. |
 | DWD#6: extra four-element `view_tile` form | Not established as a minimum requirement. Existing authored camera dependencies use native actor/object targets; do not mandate an unused coordinate-view extension or introduce a new engine API. |
 | Fifth `find_nearby` argument in 12 rewritten scene calls | B for calls whose original event/camera context guarantees the scene is the active map: retain ordinary native queries. Genuine foreign-map or unloaded-map searches would be C: a generic explicit context/load contract. The 17 API and 6 synthetic remote-handler checks establish that the extension works, not that every original call needs it. Do not make it an official minimum merely on that evidence. Complete the bounded 72B/7B2 context checks and original-scene tests before retaining a new API. |
 | Type11, coordinate moves, creation, captured/packed returns and classifiers | A/B. Official Exult already supports multimap eggs, `[x,y,z,map]` movement/placement, `get_map_num`, native saved-position maps, ordinary extended Usecode and persisted function statics. Retain the authored mod rewrites and unique world identities; no parallel transport/return/classifier engine subsystem is required. |
@@ -126,9 +137,14 @@ and Exult-native initial-state loading, native Map00/Map01 save/load and Type11,
 map-aware movement/creation, the actually emitted official intrinsic/opcode
 features and native Usecode state persistence. No DWD binary, metadata protocol,
 installer/audio feature or DWD-only intrinsic argument may be silently required.
-Remaining engine corrections must ship in an official upstream release/build
-before that version can be advertised as the minimum. Record exact required
-fix commits/features; set a numerical release floor only after qualification.
+The pinned1.12.1 API audit passes15 source-contract checks, including native
+map-aware placement and camera/event primitives. Six selected intrinsic bodies
+match the CLI host after formatting/unused-warning normalization. Known later
+host differences (gump closure, malformed schedule validation and optional
+creation-frame argument) are documented and are not candidate requirements.
+This source evidence does not replace official executable acceptance; set a
+numerical supported release floor only after that gate. No engine correction
+is currently an approved runtime requirement.
 
 ## Prioritized compatibility strategy
 

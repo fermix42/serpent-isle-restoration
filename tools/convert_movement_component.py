@@ -158,7 +158,7 @@ def main():
     camera=None
     if a.native_camera_context:
         from usecode_native_camera import apply
-        camera=apply(original,ops,ids,patches,helpers)
+        camera=apply(original,ops,ids,patches,helpers,slot,ocean)
     results=[];rewritten=[]
     for f in functions:
         f=original[f.id]

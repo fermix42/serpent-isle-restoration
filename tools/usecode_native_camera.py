@@ -8,7 +8,7 @@ coverage is required before treating this as a general fidelity guarantee.
 from native_usecode import Assembler, Function, array_set, intrinsic, local, pop, push
 
 
-def apply(original, ops, ids, patches, helpers):
+def apply(original, ops, ids, patches, helpers, slot, ocean):
     fid=0xa103
     if fid in original or any(f.id==fid for f in helpers):
         raise ValueError('Native camera helper collision')
@@ -45,6 +45,26 @@ def apply(original, ops, ids, patches, helpers):
             patches[function][off]=b'\xa4'+fid.to_bytes(4,'little')
             sites.append(f'{function:03X}:{off:03X}')
     if len(sites)!=15:raise ValueError('Original camera coverage changed')
+    # Mirrors create their camera actors at17 authored literal points. Creation
+    # otherwise inherits the mirror's active map, which is wrong after relocation.
+    # These destinations all belong to retained Map00 in the approved allocation.
+    creations=[]
+    for off,(op,data) in ops[0x3a6].items():
+        if op!=0x38 or int.from_bytes(data[:2],'little')!=ids['create_new_object2']:
+            continue
+        if data[2]!=2 or off in patches[0x3a6]:raise ValueError('Mirror creation contract changed')
+        prefix=[ops[0x3a6][off-n] for n in (15,12,9,6,3)]
+        if [v[0] for v in prefix]!=[0x1f,0x1f,0x1f,0x1e,0x1f] or prefix[3][1]!=b'\x03\0' or int.from_bytes(prefix[4][1],'little')!=495:
+            raise ValueError('Mirror destination is no longer a literal camera actor')
+        z,y,x=(int.from_bytes(v[1],'little',signed=True) for v in prefix[:3])
+        destination=ocean[y*3072+x]
+        if destination!=0:raise ValueError('Approved mirror target allocation changed')
+        shape,position=slot(0x3a6),slot(0x3a6)
+        patches[0x3a6][off]=(pop(shape)+pop(position)+array_set(position,4,push(destination))
+            +local(position)+local(shape)+bytes([op])+data)
+        creations.append({'site':f'3A6:{off:03X}','xyz':[x,y,z],'map':destination})
+    if len(creations)!=17:raise ValueError('Mirror destination coverage changed')
     return {'experimental':True,'helper':'A103','sites':sites,
+            'mirror_native_creations':creations,
             'uninterrupted_native_composition':True,'original_live_camera_retained':True,
             'transient_Avatar_map_selection':True,'further_site_and_egg_checks_required':True}

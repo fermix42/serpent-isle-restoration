@@ -55,3 +55,18 @@ incompatible saves remain possible. Do not claim the protection guarantees are
 equivalent or silently migrate saves. This residual limitation requires owner
 review at handoff. No new private metadata guard or production engine changes
 are introduced to disguise it.
+
+## Latest isolated candidate
+
+Candidate I includes the native live-camera profile,17 qualified mirror targets
+and Hawk activation-boundary handoff. It has293 resources; onlyUsecode differs
+from G, specifically original functions3A6 and428. The installed review copy is
+`test-output/stock-official-candidate-i` in the local DWD workspace. It preserves
+all earlier candidates and copies no owner saves. The official executable remains
+unlaunched pending owner acceptance; CLI checks use the verified existing host.
+The reproducible commands above remain valid with fresh output names.
+
+Official1.12.1 source API contracts and known differences from the CLI baseline
+are recorded in `validation/stock-official-1.12.1-api-contracts.json`. No claim of
+full source identity or final runtime equivalence follows from those bounded
+checks. The isolated candidate remains a compatibility test build.

@@ -1,5 +1,21 @@
 """Qualify reviewed authored runtime duties, including companion storm/reunion."""
-from native_usecode import intrinsic, local, pop, push
+from native_usecode import Assembler, array_set, intrinsic, local, pop, push
+
+
+def native_activation(ids, actor, position, destination, op, data):
+    """Select the actor's duty map at activation, without an early assignment move."""
+    if int.from_bytes(data[:2], 'little') != ids['run_schedule'] or data[2] != 1:
+        raise ValueError('Expected ordinary native run_schedule')
+    block = Assembler()
+    block.emit(pop(actor)+local(actor)+intrinsic(ids['get_map_num'],1)
+               +push(destination)+b'\x1a')
+    block.jump(0x05,'activate')
+    block.emit(local(actor)+intrinsic(ids['get_object_position'],1)+pop(position))
+    block.emit(array_set(position,4,push(destination))+local(position)+local(actor)
+               +intrinsic(ids['move_object'],2,False))
+    block.label('activate')
+    block.emit(local(actor)+bytes([op])+data)
+    return block.finish()
 
 
 def apply(read, ops, ids, patches, slot, ocean, stock=False):
@@ -43,5 +59,12 @@ def apply(read, ops, ids, patches, slot, ocean, stock=False):
                             + b'\x1e\x04\x00' + local(actor)
                             + intrinsic(ids['move_object'], 2, False)
                             + local(actor) + bytes([op]) + data)
+        # Hawk's other return branch has no original preceding placement. Keep
+        # its future assignment unchanged and select Map00 only when it runs.
+        fid, off = 0x428, 0x29e
+        op, data = ops[fid][off]
+        patches[fid][off] = native_activation(ids, slot(fid), slot(fid), 0, op, data)
     return {'mapped_schedule_sites': [r['site'] for r in applied], 'rows': applied,
-            **({'stock_prototype': True, 'shamino_handoff': '759:28E'} if stock else {})}
+            **({'stock_prototype': True, 'shamino_handoff': '759:28E',
+                'hawk_activation_handoff': '428:29E',
+                'future_assignments_move_actors': False} if stock else {})}

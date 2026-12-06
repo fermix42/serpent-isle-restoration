@@ -1,0 +1,105 @@
+{
+  "scope": "Check required native API contracts in pinned official source; not runtime acceptance.",
+  "official_ref": "exult/exult@cacb4f584901dab59ff288c750d3622d3378435b (v1.12.1)",
+  "source_sha256": {
+    "usecode/intrinsics.cc": "2b2ad8ea592d870cd98ab48006ffaeec31b7b9f07ad698fc99f3227131341a93",
+    "gamewin.cc": "e108d649d17822e132b1f621ce5818179c3930d4ef4ab635bf40a50c17e6fe8d",
+    "actors.cc": "09a59f746233f92c560e6b246ae0a5db6ea76d7054e454a2fb40faccf5191d57",
+    "actorio.cc": "062187e41385d82dd88f38c5fc3dbb3ef6b2653f4565f2fbf8db75ae55aff1f3"
+  },
+  "checks": [
+    {
+      "check": "native move_object reads fourth map element and selects Avatar view map",
+      "pass": true
+    },
+    {
+      "check": "native move_object action clearing and egg testing remain explicit",
+      "pass": true
+    },
+    {
+      "check": "low-level update_last_created places on coordinate element4 map",
+      "pass": true
+    },
+    {
+      "check": "set_last_created removes object before placement",
+      "pass": true
+    },
+    {
+      "check": "native set_camera retains cached scene activation",
+      "pass": true
+    },
+    {
+      "check": "ordinary native run_schedule activates current clock duty",
+      "pass": true
+    },
+    {
+      "check": "ordinary nearby query uses original four arguments",
+      "pass": true
+    },
+    {
+      "check": "native creation delegates coordinate placement including map",
+      "pass": true
+    },
+    {
+      "check": "native actor reader distinguishes original-first-load from Exult map field",
+      "pass": true
+    },
+    {
+      "check": "get_map_num baseline/official behavior body equal excluding formatting/unused warning",
+      "pass": true
+    },
+    {
+      "check": "get_object_position baseline/official behavior body equal excluding formatting/unused warning",
+      "pass": true
+    },
+    {
+      "check": "set_last_created baseline/official behavior body equal excluding formatting/unused warning",
+      "pass": true
+    },
+    {
+      "check": "update_last_created baseline/official behavior body equal excluding formatting/unused warning",
+      "pass": true
+    },
+    {
+      "check": "run_schedule baseline/official behavior body equal excluding formatting/unused warning",
+      "pass": true
+    },
+    {
+      "check": "find_nearby baseline/official behavior body equal excluding formatting/unused warning",
+      "pass": true
+    }
+  ],
+  "normalized_comparisons": [
+    {
+      "intrinsic": "get_map_num",
+      "normalized_body_equal": true
+    },
+    {
+      "intrinsic": "get_object_position",
+      "normalized_body_equal": true
+    },
+    {
+      "intrinsic": "set_last_created",
+      "normalized_body_equal": true
+    },
+    {
+      "intrinsic": "update_last_created",
+      "normalized_body_equal": true
+    },
+    {
+      "intrinsic": "run_schedule",
+      "normalized_body_equal": true
+    },
+    {
+      "intrinsic": "find_nearby",
+      "normalized_body_equal": true
+    }
+  ],
+  "known_host_differences": [
+    "Baseline set_camera additionally closes gumps; tested original scenes already close conversation before camera selection.",
+    "Baseline set_new_schedules adds malformed-input validation; original valid four-argument assignments do not depend on it.",
+    "Baseline create_new_object2 accepts optional frame; generated restoration uses original two-argument form."
+  ],
+  "official_executable_acceptance": "PENDING owner manual gate",
+  "pass": true
+}

@@ -1,0 +1,492 @@
+{
+  "scope": "Original mirror experience plus authored Hawk activation boundary; not full quest or campaign acceptance",
+  "production_engine_changes": false,
+  "desktop_control_used": false,
+  "runs": [
+    {
+      "run": "native-original-mirror-a",
+      "checks": [
+        {
+          "check": "original original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "original native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 10.265
+        },
+        {
+          "check": "original Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "original Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 1,
+          "camera_map": 1,
+          "view_map": 1
+        },
+        {
+          "check": "candidate native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 10.272
+        },
+        {
+          "check": "candidate Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "candidate Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "Native camera repeat after save/load returns normally",
+          "pass": true,
+          "elapsed": 10.547
+        },
+        {
+          "check": "Original quest flag changes match native candidate",
+          "pass": true
+        }
+      ],
+      "errors": null,
+      "original": {
+        "remote_map": 0,
+        "avatar_map": 0,
+        "flag_changes": [],
+        "distinct_captures": 5,
+        "sampled_duration": 10.01
+      },
+      "candidate": {
+        "remote_map": 1,
+        "avatar_map": 1,
+        "flag_changes": [],
+        "distinct_captures": 5,
+        "sampled_duration": 10.003
+      },
+      "destination_ownership": "FAIL found on follow-up: inherited Map01; camera/view agreement and return alone were insufficient"
+    },
+    {
+      "run": "native-original-mirror-b",
+      "checks": [
+        {
+          "check": "original original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "original native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 10.263
+        },
+        {
+          "check": "original Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "original Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 1,
+          "camera_map": 1,
+          "view_map": 1
+        },
+        {
+          "check": "candidate native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 10.262
+        },
+        {
+          "check": "candidate Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "candidate Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "Natural random view returns and preserves Avatar position",
+          "pass": true,
+          "attempt": 0,
+          "remote": {
+            "id": 387,
+            "ok": true,
+            "category": "inspection",
+            "view_map": 1,
+            "avatar_map": 1,
+            "camera_npc": -1,
+            "camera_map": 1,
+            "scroll_x": 1267,
+            "scroll_y": 2228
+          },
+          "origin_map": 1
+        },
+        {
+          "check": "Natural random view returns and preserves Avatar position",
+          "pass": true,
+          "attempt": 1,
+          "remote": {
+            "id": 570,
+            "ok": true,
+            "category": "inspection",
+            "view_map": 1,
+            "avatar_map": 1,
+            "camera_npc": -1,
+            "camera_map": 1,
+            "scroll_x": 564,
+            "scroll_y": 2468
+          },
+          "origin_map": 1
+        },
+        {
+          "check": "Natural random view returns and preserves Avatar position",
+          "pass": true,
+          "attempt": 2,
+          "remote": {
+            "id": 753,
+            "ok": true,
+            "category": "inspection",
+            "view_map": 1,
+            "avatar_map": 1,
+            "camera_npc": -1,
+            "camera_map": 1,
+            "scroll_x": 1458,
+            "scroll_y": 2444
+          },
+          "origin_map": 1
+        },
+        {
+          "check": "Natural random view returns and preserves Avatar position",
+          "pass": true,
+          "attempt": 3,
+          "remote": {
+            "id": 936,
+            "ok": true,
+            "category": "inspection",
+            "view_map": 1,
+            "avatar_map": 1,
+            "camera_npc": -1,
+            "camera_map": 1,
+            "scroll_x": 2298,
+            "scroll_y": 2173
+          },
+          "origin_map": 1
+        },
+        {
+          "check": "Original quest flag changes match native candidate",
+          "pass": true
+        }
+      ],
+      "errors": null,
+      "original": {
+        "remote_map": 0,
+        "avatar_map": 0,
+        "flag_changes": [],
+        "distinct_captures": 4,
+        "sampled_duration": 10.058
+      },
+      "candidate": {
+        "remote_map": 1,
+        "avatar_map": 1,
+        "flag_changes": [],
+        "distinct_captures": 5,
+        "sampled_duration": 10.087
+      },
+      "destination_ownership": "FAIL found on follow-up: inherited Map01; camera/view agreement and return alone were insufficient"
+    },
+    {
+      "run": "native-original-mirror-c",
+      "checks": [
+        {
+          "check": "original original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "original native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 10.264
+        },
+        {
+          "check": "original Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "original Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 1,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "candidate native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 10.271
+        },
+        {
+          "check": "candidate Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "candidate Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "Natural random view returns and preserves Avatar position",
+          "pass": true,
+          "attempt": 0,
+          "remote": {
+            "id": 387,
+            "ok": true,
+            "category": "inspection",
+            "view_map": 0,
+            "avatar_map": 1,
+            "camera_npc": -1,
+            "camera_map": 0,
+            "scroll_x": 444,
+            "scroll_y": 1172
+          },
+          "origin_map": 1
+        },
+        {
+          "check": "Native camera repeat after save/load returns normally",
+          "pass": true,
+          "elapsed": 10.549
+        },
+        {
+          "check": "Original quest flag changes match native candidate",
+          "pass": true
+        }
+      ],
+      "errors": null,
+      "original": {
+        "remote_map": 0,
+        "avatar_map": 0,
+        "flag_changes": [],
+        "distinct_captures": 5,
+        "sampled_duration": 10.026
+      },
+      "candidate": {
+        "remote_map": 0,
+        "avatar_map": 1,
+        "flag_changes": [],
+        "distinct_captures": 2,
+        "sampled_duration": 10.087
+      },
+      "destination_ownership": "PASS asserted against approved Map00"
+    },
+    {
+      "run": "native-hawk-boundary-a",
+      "checks": [],
+      "error": "engine exited 22; inspect engine.log/stderr.log",
+      "result": {
+        "assertions": 0,
+        "failures": 2,
+        "result": "FAIL"
+      },
+      "scope": "Exercise Hawk's original assignment/activation block; not quest progression."
+    },
+    {
+      "run": "native-hawk-boundary-b",
+      "checks": [
+        {
+          "check": "Natural opening fixture has Hawk on Map01",
+          "pass": true
+        }
+      ],
+      "error": "Assignment pause not reached",
+      "result": {
+        "assertions": 1,
+        "failures": 1,
+        "result": "FAIL"
+      },
+      "scope": "Exercise Hawk's original assignment/activation block; not quest progression."
+    },
+    {
+      "run": "native-hawk-boundary-c",
+      "checks": [
+        {
+          "check": "Natural opening fixture has Hawk on Map01",
+          "pass": true
+        },
+        {
+          "check": "Original future assignment preserves current XYZ/map and activity",
+          "pass": true
+        },
+        {
+          "check": "Original native assignment retains ordinary Map00 duty coordinates",
+          "pass": true
+        },
+        {
+          "check": "Original activation reaches Map00 duty at original XYZ",
+          "pass": false
+        },
+        {
+          "check": "Native save/load preserves actual duty map and state",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 5,
+        "failures": 1,
+        "result": "FAIL"
+      },
+      "scope": "Exercise Hawk's original assignment/activation block; not quest progression."
+    },
+    {
+      "run": "native-hawk-boundary-d",
+      "checks": [
+        {
+          "check": "Natural opening fixture has Hawk on Map01",
+          "pass": true
+        },
+        {
+          "check": "Original future assignment preserves current XYZ/map and activity",
+          "pass": true
+        },
+        {
+          "check": "Original native assignment retains ordinary Map00 duty coordinates",
+          "pass": true
+        },
+        {
+          "check": "Original activation reaches Map00 duty at original XYZ",
+          "pass": false
+        },
+        {
+          "check": "Native save/load preserves actual duty map and state",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 5,
+        "failures": 1,
+        "result": "FAIL"
+      },
+      "scope": "Exercise Hawk's original assignment/activation block; not quest progression."
+    },
+    {
+      "run": "native-hawk-boundary-e",
+      "checks": [
+        {
+          "check": "Natural opening fixture has Hawk on Map01",
+          "pass": true
+        },
+        {
+          "check": "Original future assignment preserves current XYZ/map and activity",
+          "pass": true
+        },
+        {
+          "check": "Original native assignment retains ordinary Map00 duty coordinates",
+          "pass": true
+        },
+        {
+          "check": "Original activation reaches Map00 duty at original XYZ",
+          "pass": false
+        },
+        {
+          "check": "Native save/load preserves actual duty map and state",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 5,
+        "failures": 1,
+        "result": "FAIL"
+      },
+      "scope": "Exercise Hawk's original assignment/activation block; not quest progression."
+    },
+    {
+      "run": "native-hawk-boundary-f",
+      "checks": [
+        {
+          "check": "Natural opening fixture has Hawk on Map01",
+          "pass": true
+        },
+        {
+          "check": "Original future assignment preserves current XYZ/map and activity",
+          "pass": true
+        },
+        {
+          "check": "Original native assignment retains ordinary Map00 duty coordinates",
+          "pass": true
+        },
+        {
+          "check": "Original activation reaches Map00 duty at original XYZ",
+          "pass": true
+        },
+        {
+          "check": "Native save/load preserves actual duty map and state",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 5,
+        "failures": 0,
+        "result": "PASS"
+      },
+      "scope": "Exercise Hawk's original assignment/activation block; not quest progression."
+    },
+    {
+      "run": "native-hawk-boundary-g",
+      "checks": [
+        {
+          "check": "Natural opening fixture has Hawk on Map01",
+          "pass": true
+        },
+        {
+          "check": "Original future assignment preserves current XYZ/map and activity",
+          "pass": true
+        },
+        {
+          "check": "Original native assignment retains ordinary Map00 duty coordinates",
+          "pass": true
+        },
+        {
+          "check": "Original activation reaches Map00 duty at original XYZ",
+          "pass": true
+        },
+        {
+          "check": "Native save/load preserves actual duty map and state",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 5,
+        "failures": 0,
+        "result": "PASS"
+      },
+      "scope": "Exercise Hawk's original assignment/activation block; not quest progression."
+    }
+  ],
+  "retained_attempts": {
+    "hawk_a": "Fixture omitted helper functions referenced by saved native statics; process failed on resume. Save input preserved.",
+    "hawk_b": "Sparse patch override did not append the new test handler; acknowledgement was never reached.",
+    "hawk_c": "Real activation-boundary map defect reproduced.",
+    "hawk_d_e": "Prospective test recipe used wrong comparison polarity; retained as FAIL. e also records a failed shell edit.",
+    "hawk_f": "Correct native prototype passes.",
+    "hawk_g": "Shared production emitter passes."
+  }
+}

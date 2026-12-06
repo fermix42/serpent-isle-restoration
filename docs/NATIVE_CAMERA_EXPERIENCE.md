@@ -72,6 +72,33 @@ the accepted DWD candidate and its ordinary generated Usecode remain unchanged.
 
 ## Development status
 
+### Original mirror follow-up and correction
+
+The first actual shape934 mirror runs passed timing/control/return checks but
+revealed a separate destination ownership defect: original3A6 creates its temporary
+camera actor without a map argument. A relocated mirror inherited Map01 even for
+an authentic overworld destination. Camera/view agreement alone did not catch
+this. Those earlier results remain retained with the geographic failure explicit.
+
+The native camera profile now qualifies all17 literal mirror creation sites with
+four-element native coordinates. Each original destination is Map00 under the
+already approved allocation; generation validates its exact original push/array
+prefix and allocation. Original random draws, branches, actor shapes/flags, fade
+and delayed callbacks remain intact. No geographic decision has been reopened.
+
+`native-original-mirror-c` tests an actual original mirror at2364,168,1 on Map01.
+The source and candidate return naturally in10.26/10.27 seconds. Candidate remote
+view/actor are on the required Map00 while visible Avatar remains on Map01.
+Another naturally selected random target and repeat after native save/load also
+return correctly. Quest-flag changes match (none); companion membership/maps and
+Avatar control flags survive. Random destinations differ between runs as in the
+original; this is not a claim that RNG sequences are synchronized. The original
+Monitor evidence remains valid: its helper function body is unchanged.
+
+See `validation/stock-native-mirror-and-schedule-boundaries.json`. Candidate I
+changes only functions3A6 and428 relative to G; all292 other resources and A103
+are byte-identical. The preserved DWD candidate is unchanged.
+
 `native-camera-context-boundaries-a` adds26 passing synthetic assertions: forward
 and reverse map direction, target/origin elevation6, equalXYZ on different maps,
 non-actor camera target, preserved original flags and ordinary saves on both maps.

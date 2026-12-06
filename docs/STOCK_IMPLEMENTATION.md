@@ -196,3 +196,25 @@ retain that difference for owner review. No demonstrated unavoidable stock block
 has been established. Full campaigns, coastline refinement and sailing remain
 outside this implementation scope. Official executable acceptance remains a
 separate owner gate after CLI-assisted development.
+
+## Hawk's authored activation boundary
+
+A focused execution of the original428:285..2A2 assignment/activation block,
+using Hawk's naturally initialized Map01 state, demonstrated a stock-only defect.
+The ordinary four-argument assignment correctly leaves current XYZ/map and duty
+unchanged. Its later29E run_schedule reached1283,2247,0 onMap01 instead ofMap00.
+This branch has no preceding original placement (the other Hawk branch does).
+
+The native profile now selects the actor's Map00 at428:29E, preserving liveXYZ,
+immediately before the original run_schedule. It skips the move if already on
+the target map. It does not move at assignment or alter story guards/duty timing.
+The production emitter passes five focused boundary/save assertions. The fixture
+executes the original block with an authored acknowledgement between assignment
+and activation for observation; it does not claim the full Hawk quest was played
+or force original quest flags. Failed fixture/prototype attempts and the actual
+unfixed failure are retained separately.
+
+Candidate I includes this correction plus17 native mirror target placements.
+OnlyUsecode changes; official generation/installation and API source receipts are
+in `validation/stock-native-candidate-i.json` and
+`validation/stock-official-1.12.1-api-contracts.json`.

@@ -1,0 +1,180 @@
+{
+  "scope": "Native candidate I generated from official headers, isolated official runtime installed but not launched",
+  "official_source_ref": "exult/exult@v1.12.1",
+  "candidate_patch_sha256": "67d06b717e0eabd0d366d7318c412efb1b80646ada72bedd366bd72fa2f73e72",
+  "resource_count": 293,
+  "changed_resources_since_G": [
+    "usecode"
+  ],
+  "changed_functions_since_G": [
+    "3A6",
+    "428"
+  ],
+  "unchanged_camera_helper_A103": true,
+  "native_metadata": false,
+  "fork_intrinsic_arguments": false,
+  "hawk_activation_handoff": "428:29E",
+  "mirror_native_creations": [
+    {
+      "site": "3A6:029",
+      "xyz": [
+        601,
+        597,
+        0
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:064",
+      "xyz": [
+        2070,
+        1327,
+        0
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:084",
+      "xyz": [
+        600,
+        597,
+        14
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:0A4",
+      "xyz": [
+        701,
+        1671,
+        0
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:0C4",
+      "xyz": [
+        2198,
+        1357,
+        14
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:0E4",
+      "xyz": [
+        731,
+        1364,
+        0
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:104",
+      "xyz": [
+        432,
+        109,
+        14
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:124",
+      "xyz": [
+        1049,
+        1670,
+        0
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:144",
+      "xyz": [
+        2345,
+        1989,
+        0
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:167",
+      "xyz": [
+        1287,
+        2240,
+        0
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:187",
+      "xyz": [
+        2198,
+        1357,
+        14
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:1A7",
+      "xyz": [
+        1478,
+        2456,
+        2
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:1C7",
+      "xyz": [
+        960,
+        2588,
+        14
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:1E7",
+      "xyz": [
+        2405,
+        1184,
+        14
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:207",
+      "xyz": [
+        2318,
+        2185,
+        0
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:227",
+      "xyz": [
+        584,
+        2480,
+        14
+      ],
+      "map": 0
+    },
+    {
+      "site": "3A6:247",
+      "xyz": [
+        464,
+        1184,
+        14
+      ],
+      "map": 0
+    }
+  ],
+  "source_api_checks": "stock-official-1.12.1-api-contracts.json",
+  "official_runtime_acceptance": "PENDING owner manual gate",
+  "preserved_DWD_executable_sha256": "6ceafea14ed70fed6d422416f8ce22ee55729833d507b046fe2ca7e6bdfbc284",
+  "remaining": [
+    "72B callbacks and deferred fallback contexts",
+    "Additional original camera/control boundaries",
+    "Save protection residual owner review"
+  ]
+}
