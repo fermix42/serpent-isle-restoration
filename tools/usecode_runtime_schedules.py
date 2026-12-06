@@ -2,7 +2,7 @@
 from native_usecode import intrinsic, local, pop, push
 
 
-def apply(read, ops, ids, patches, slot, ocean):
+def apply(read, ops, ids, patches, slot, ocean, stock=False):
     applied = []
     for row in read('inventory/owner-directed-runtime-replacements.json')['rows']:
         fid, off = (int(v, 16) for v in row['site'].split(':'))
@@ -14,8 +14,14 @@ def apply(read, ops, ids, patches, slot, ocean):
             raise ValueError('Runtime duty domain differs from approved geography')
         if off in patches[fid]:
             raise ValueError('Runtime schedule site claimed twice')
-        args = [slot(fid) for _ in range(4)]
         destination = maps.pop()
+        if stock:
+            # Ordinary native schedules use the actor's map when activated,
+            # rather than capturing an optional fork map at assignment.
+            applied.append({'site': row['site'], 'map': destination,
+                            'duties': len(row['duties']), 'native_arguments': 4})
+            continue
+        args = [slot(fid) for _ in range(4)]
         # Native optional fifth argument is lift, sixth is destination map.
         # Original four evaluated arguments are retained in their original order.
         patches[fid][off] = (b''.join(pop(s) for s in args) + push(destination) + push(0)
@@ -25,4 +31,17 @@ def apply(read, ops, ids, patches, slot, ocean):
     if {r['site'] for r in applied} != {'403:341','428:179','428:297','490:160',
                                       '759:287','759:2A4','401:22E','402:290'}:
         raise ValueError('Reviewed runtime replacement coverage changed')
-    return {'mapped_schedule_sites': [r['site'] for r in applied], 'rows': applied}
+    if stock:
+        # Shamino's first post-storm placement belongs at the original immediate
+        # run_schedule boundary. Later tavern assignments must not move him.
+        fid, off = 0x759, 0x28e
+        op, data = ops[fid][off]
+        if int.from_bytes(data[:2], 'little') != ids['run_schedule'] or data[2] != 1:
+            raise ValueError('Original Shamino schedule activation changed')
+        actor = slot(fid)
+        patches[fid][off] = (pop(actor) + push(0) + push(0) + push(2611) + push(607)
+                            + b'\x1e\x04\x00' + local(actor)
+                            + intrinsic(ids['move_object'], 2, False)
+                            + local(actor) + bytes([op]) + data)
+    return {'mapped_schedule_sites': [r['site'] for r in applied], 'rows': applied,
+            **({'stock_prototype': True, 'shamino_handoff': '759:28E'} if stock else {})}

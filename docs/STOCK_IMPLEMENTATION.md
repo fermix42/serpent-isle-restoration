@@ -4,6 +4,34 @@ Owner authorization December6 changes the target to zero required engine changes
 No additional production engine changes or upstream proposals are authorized.
 The corrected DWD candidate and owner saves remain separate and preserved.
 
+## Owner clarification: compatibility testing host
+
+Use the existing automated CLI in a separate worktree based on
+`dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62`. This revision contains the existing
+CLI and precedes Restoration production changes. The baseline tree has no
+`mod_partition`, `mod_actor_maps` or `mod_schedule` production files; subsequent
+history introduces the map/dungeon fix, owner-specific fixups, camera changes,
+map-aware schedules and extra query argument. Retain the ordinary build workflow
+with separate baseline outputs to preserve the working executable.
+
+Newer CLI-only observations are permitted. They must report native state without
+adding restoration behavior; stock mapless schedule fields must remain mapless.
+Do not use desktop gameplay control or build another testing framework. Check
+intrinsics, formats and behavior against official source and exclude unrelated
+DWD enhancements from requirements. CLI-assisted compatibility testing is the
+development gate; final verification on an official executable remains a distinct
+owner manual acceptance gate. The downloaded official binary is retained locally
+for that later gate, not a prerequisite for automated development.
+
+The first native-data prototype passed four actor-readback assertions and eight
+natural opening/reunion/save assertions in the *current* auxiliary DWD host with
+private metadata removed. These are preliminary auxiliary receipts, not results
+from the clarified baseline. Requalify relevant behavior against the baseline.
+Its ordinary generated DWD Usecode remains byte-identical to the preserved
+candidate. The separate prototype has ordinary schedule/query argument counts,
+Shamino's transfer at his original immediate schedule activation, and preapplied
+native static fixes (three removals and the Silver Seed lever relocation).
+
 ## First implementation checkpoint
 
 The official Windows 1.12.1-1 installer was obtained through the official download

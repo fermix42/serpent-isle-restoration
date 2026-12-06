@@ -19,6 +19,14 @@
   "official_stable_reference": "v1.12.1",
   "supported_official_minimum_release": null,
   "official_runtime_validation": "NOT_TESTED",
+  "compatibility_development_host": {
+    "baseline": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "isolation": "Separate worktree and ordinary build outputs; preserve working branches, executable, candidate and saves",
+    "automation": "Existing unified CLI; newer CLI-only diagnostics allowed without restoration runtime behavior",
+    "desktop_gameplay_control": "FORBIDDEN",
+    "unrelated_DWD_runtime_dependencies": "FORBIDDEN",
+    "final_official_acceptance": "Separate owner manual verification on official executable"
+  },
   "acceptance_gate": "Successful fidelity validation on a published official binary or exact unmodified upstream build; DWD/CLI-patched results cannot substitute.",
   "forbidden_shortcuts": [
     "Advertising the current private intrinsic/metadata ABI as official-compatible",

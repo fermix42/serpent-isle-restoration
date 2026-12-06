@@ -56,6 +56,7 @@ def main():
     p.add_argument('--include-classifiers',action='store_true')
     p.add_argument('--include-runtime-schedules',action='store_true')
     p.add_argument('--include-scene-queries',action='store_true')
+    p.add_argument('--stock-prototype',action='store_true',help='Native argument prototype; incomplete fidelity validation')
     a=p.parse_args();output=a.output.resolve();workspace=ROOT.parents[1]
     if not output.is_relative_to(workspace/'test-output') or output.exists():
         raise ValueError('Use a fresh private workspace test-output directory')
@@ -130,16 +131,16 @@ def main():
         rows.append(detail)
     if a.include_shared_helpers:
         from usecode_shared_helpers import apply
-        shared=apply(read,original,ops,desc,ids,patches,capture_maps,capture_tails,entry_prefixes,helpers,rows,slot,point_lookup)
+        shared=apply(read,original,ops,desc,ids,patches,capture_maps,capture_tails,entry_prefixes,helpers,rows,slot,point_lookup,stock=a.stock_prototype)
     if a.include_classifiers:
         from usecode_classifier import apply
         classifier=apply(read,original,ops,desc,ids,patches,capture_maps,entry_prefixes,helpers,rows,slot,ocean,shared)
     if a.include_runtime_schedules:
         from usecode_runtime_schedules import apply
-        runtime_schedules=apply(read,ops,ids,patches,slot,ocean)
+        runtime_schedules=apply(read,ops,ids,patches,slot,ocean,stock=a.stock_prototype)
     if a.include_scene_queries:
         from usecode_scene_queries import apply
-        scene_queries=apply(read,ops,ids,patches,capture_maps,entry_prefixes,slot)
+        scene_queries=apply(read,ops,ids,patches,capture_maps,entry_prefixes,slot,stock=a.stock_prototype)
     for (fid,off),map_slots in capture_maps.items():
         op,data=ops[fid][off]
         if op!=0x38 or int.from_bytes(data[:2],'little')!=ids['get_object_position'] or data[2]!=1:
@@ -169,6 +170,7 @@ def main():
     (output/'usecode').write_bytes(result)
     (output/'usecode-patch').write_bytes(patch_resource)
     report={'schema_version':1,'stage':'MOVEMENT_COMPONENT_ONLY','installable_candidate':False,
+            'stock_prototype':a.stock_prototype,
             'input_sha256':digest(raw),'output_sha256':digest(result),'original_functions':len(functions),
             'patch_sha256':digest(patch_resource),'patch_functions':len(patch_functions),
             'native_builtin_overrides_preserved':[f'{fid:03X}' for fid in sorted(builtin_ids)],

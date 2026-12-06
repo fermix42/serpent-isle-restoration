@@ -7,7 +7,7 @@ from collections import defaultdict
 from native_usecode import Assembler,Function,array_set,instructions,intrinsic,local,pop,push
 
 
-def apply(read,original,ops,desc,ids,patches,capture_maps,capture_tails,entry_prefixes,helpers,rows,slot,point_lookup):
+def apply(read,original,ops,desc,ids,patches,capture_maps,capture_tails,entry_prefixes,helpers,rows,slot,point_lookup,stock=False):
     interfaces=[]
     def mark(sid,strategy,status='APPLIED_NATIVE_ARRAY_MAP_WITHOUT_GUARD_CHANGE'):
         row=next(r for r in rows if r['id']==sid);row.update(strategy=strategy,status=status)
@@ -17,6 +17,7 @@ def apply(read,original,ops,desc,ids,patches,capture_maps,capture_tails,entry_pr
     def schedules(fid,off,expression):
         op,data=ops[fid][off]
         if int.from_bytes(data[:2],'little')!=ids['set_new_schedules'] or data[2]!=4:raise ValueError('Shared schedule call changed')
+        if stock:return
         args=[slot(fid) for _ in range(4)]
         patches[fid][off]=b''.join(pop(s) for s in args)+expression+push(0)+b''.join(local(s) for s in reversed(args))+intrinsic(ids['set_new_schedules'],6,op==0x38)
 

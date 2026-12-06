@@ -2,7 +2,7 @@
 from native_usecode import Assembler, array_set, intrinsic, local, pop, push
 
 
-def apply(read, ops, ids, patches, capture_maps, entry_prefixes, slot):
+def apply(read, ops, ids, patches, capture_maps, entry_prefixes, slot, stock=False):
     scene_map = slot(0x72b)
     ref, owner = slot(0x72b), slot(0x72b)
     entry = Assembler(); entry.emit(b'\x3e' + pop(ref)); entry.label('owner')
@@ -23,6 +23,9 @@ def apply(read, ops, ids, patches, capture_maps, entry_prefixes, slot):
             op, data = ops[fid][off]
             if int.from_bytes(data[:2], 'little') != ids['find_nearby'] or data[2] != 4 or off in patches[fid]:
                 raise ValueError('Reviewed scene search changed')
+            if stock:
+                queries.append(row['id'])
+                continue
             args = [slot(fid) for _ in range(4)]
             m = scene_map if fid == 0x72b else helper_map
             patches[fid][off] = (b''.join(pop(s) for s in args) + local(m)

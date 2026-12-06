@@ -155,6 +155,18 @@ fix commits/features; set a numerical release floor only after qualification.
    separate from the mod. No default-branch merge, upstream submission or release
    is performed by this audit.
 
+## Automated compatibility development — owner clarification
+
+Use the existing unified CLI in a separate worktree based on
+`dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62`, before Restoration production
+engine modifications. CLI-only observations may be incorporated without adding
+Restoration runtime behavior. Preserve the working executable/candidate/saves;
+use the ordinary build workflow with isolated outputs. Verify all mod requirements
+against official source and exclude unrelated DWD enhancements as dependencies.
+Do not control the owner's desktop or create another testing framework.
+This is the development/testing host. It does not claim to be an official binary;
+the following final gate can be performed manually by the owner when ready.
+
 ## Mandatory future unmodified-upstream acceptance gate
 
 This is a permanent acceptance gate, **NOT TESTED** in this audit:

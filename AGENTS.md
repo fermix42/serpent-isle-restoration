@@ -16,9 +16,16 @@ Preserve the working DWD candidate while compatibility work proceeds separately.
 Do not revert validated functionality, alter accepted geography or restart M1.
 The current candidate is not certified for stock Exult. A future acceptance gate
 requires an actual published official binary or unmodified upstream build with
-recorded provenance; a DWD/CLI-patched build is not that evidence. Use upstream
-facilities or explicitly authorized native/manual verification when stock Exult
-has no automation adapter. Do not create automation-specific engine variants.
+recorded provenance; CLI-assisted compatibility evidence is distinct from final
+official-executable acceptance, which the owner may perform manually.
+Use the existing unified CLI in the owner-authorized separate baseline worktree
+at `dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62`, preceding Restoration production
+changes. Verify that provenance and absence of those changes. CLI-only diagnostics
+may be incorporated without adding Restoration runtime behavior. Preserve existing
+branches, executable, candidate and saves; build the baseline normally with isolated
+outputs. Check required functionality against official source and exclude unrelated
+DWD enhancements as dependencies. Do not control the owner's desktop for gameplay
+tests or create another testing framework.
 See docs/OFFICIAL_EXULT_COMPATIBILITY.md and
 inventory/official-exult-compatibility-policy.json for the dependency audit,
 minimum-feature strategy and mandatory unmodified-upstream acceptance gate.
