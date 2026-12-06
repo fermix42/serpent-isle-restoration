@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "shapes": [],
+  "scope": "All syntactic original set_camera target origins; not final map or branch certification",
+  "counts": {
+    "CAMERA_TARGET": 15
+  },
+  "functions_with_diagnostics": {
+    "410": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 410"
+    ],
+    "440": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 440"
+    ]
+  },
+  "review_candidates": [
+    {
+      "id": "13D:25A",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-356"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "13E:654",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-356"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "1EF:16E",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-356"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "2AF:0A3",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-356"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "3A6:2AC",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "CONSTANT",
+        "INTRINSIC_RETURN:3A6:029:create_new_object2",
+        "INTRINSIC_RETURN:3A6:064:create_new_object2",
+        "INTRINSIC_RETURN:3A6:084:create_new_object2",
+        "INTRINSIC_RETURN:3A6:0A4:create_new_object2",
+        "INTRINSIC_RETURN:3A6:0C4:create_new_object2",
+        "INTRINSIC_RETURN:3A6:0E4:create_new_object2",
+        "INTRINSIC_RETURN:3A6:104:create_new_object2",
+        "INTRINSIC_RETURN:3A6:124:create_new_object2",
+        "INTRINSIC_RETURN:3A6:144:create_new_object2",
+        "INTRINSIC_RETURN:3A6:167:create_new_object2",
+        "INTRINSIC_RETURN:3A6:187:create_new_object2",
+        "INTRINSIC_RETURN:3A6:1A7:create_new_object2",
+        "INTRINSIC_RETURN:3A6:1C7:create_new_object2",
+        "INTRINSIC_RETURN:3A6:1E7:create_new_object2",
+        "INTRINSIC_RETURN:3A6:207:create_new_object2",
+        "INTRINSIC_RETURN:3A6:227:create_new_object2",
+        "INTRINSIC_RETURN:3A6:247:create_new_object2"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "3A6:313",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-356"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "410:3AC",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-37"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 410"
+      ]
+    },
+    {
+      "id": "425:029",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-356"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "440:147",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-356"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 440"
+      ]
+    },
+    {
+      "id": "637:00B",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-356"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "7F7:170",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "LITERAL:-356"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "7FD:075",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "ITEM_REFERENCE"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "7FF:153",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "OBJECT_QUERY:7FF:14F:get_npc_object"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "931:3FC",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "OBJECT_QUERY:931:3F8:get_npc_object"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "9B6:0ED",
+      "intrinsic": "set_camera",
+      "target_origin_atoms": [
+        "ARGUMENT:1",
+        "INTRINSIC_RETURN:9B6:06A:create_new_object2",
+        "INTRINSIC_RETURN:9B6:09C:create_new_object2"
+      ],
+      "status": "TARGET_PROVENANCE_ONLY; MAP_AND_BRANCH_REVIEW_REQUIRED",
+      "function_diagnostics": []
+    }
+  ]
+}

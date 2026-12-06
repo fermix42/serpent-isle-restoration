@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "approval": "PENDING",
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "origin_index_semantic_sha256": "37ad0ab26640e6d26b2f861b1b1504d40940d07aad0979340f4dd6fa49133804",
+  "scope": "All15 original camera call target-map domains, not exhaustive scene/state certification",
+  "native_limitation": "set_camera_actor/center_view set scrolling without selecting target map; set_scrolls reads Game_window::map and derives roof/dungeon metadata there. Cached activation also needs the intended map.",
+  "source_reviews": {
+    "7FF:153": "get_npc_object(-356) at7FF:14F",
+    "931:3FC": "get_npc_object(-356) at931:3F8",
+    "410:3AC": "immediate push(-37) at410:3A9 despite whole-function diagnostic",
+    "440:147": "immediate push(-356) at440:144 despite whole-function diagnostic"
+  },
+  "calls": [
+    {
+      "id": "13D:25A",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "13E:654",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "1EF:16E",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "2AF:0A3",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "3A6:2AC",
+      "target_map_domain": "CREATED_SCENE_ACTOR_VIEW",
+      "required_treatment": "Follow selected created actor local1 actual map after original staging; preserve creation selection, flags, fade timing and subsequent Avatar-camera return3A6:313.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "3A6:313",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "410:3AC",
+      "target_map_domain": "GLOBAL_NPC37_VIEW",
+      "required_treatment": "Follow unique NPC37 actual map at view time, not its initial Map0 assignment. Preserve caller conversation/control and diagnostic; local source push(-37) verified.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 410"
+      ],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "425:029",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "440:147",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 440"
+      ],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "637:00B",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "7F7:170",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "7FD:075",
+      "target_map_domain": "SCRIPT_ITEM_VIEW",
+      "required_treatment": "Follow original item reference actual world-owner map, preserving cached activation and original quest guards. Do not substitute Avatar or a same-XYZ object.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "7FF:153",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "931:3FC",
+      "target_map_domain": "AVATAR_VIEW",
+      "required_treatment": "Return camera to the live Avatar map/view without moving the Avatar. Preserve original gump closure and cached activation semantics.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    },
+    {
+      "id": "9B6:0ED",
+      "target_map_domain": "SELECTED_OR_CREATED_ACTOR_VIEW",
+      "required_treatment": "Follow selected/created actor local1 after9B6:0B6 placement and replacement schedule setup. Six source-reviewed destination records span Map0/Map1; preserve coupled caller selectors and original Avatar position.",
+      "implementation": "WP5 restoration camera domain checks; use native same-map behavior, require explicit map-aware view contract for differing target map",
+      "validation": "Target and Avatar on same/different maps including equal XYZ; correct scene/cached eggs; return to Avatar; interruption and save/load; no fabricated Avatar transfer",
+      "function_diagnostics": [],
+      "status": "TARGET_MAP_ORIGIN_SPECIFIED; BRANCH_AND_REMOTE_VIEW_IMPLEMENTATION_NOT_CERTIFIED"
+    }
+  ]
+}

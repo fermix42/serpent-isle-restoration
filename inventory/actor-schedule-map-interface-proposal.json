@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_OPT_IN_INTERFACE; NOT_IMPLEMENTED",
+  "activation": "Active restoration mod plus validated partition manifest; absent opt-in preserves native behavior",
+  "initial_actor_manifest": {
+    "path": "<PATCH>/sirnpc.map",
+    "format": "Versioned bounded UTF-8 JSON with format_version, partition_sha256, source_initgame_sha256, npc_record_count and npc_maps keyed by original NPC ID; duplicate keys rejected",
+    "coverage": "Exactly the original356 IDs for this installed source; include unused IDs for provenance without reactivating or placing them",
+    "load_order": "Validate before read_npcs/Actor::read placement. In Actor::read new-game map selection replace forced0 with the validated entry before obtaining npcmap, reading actor inventory or moving/restore_schedule",
+    "save_behavior": "Only new-game original actor placement uses this manifest. Existing restoration saves retain their saved actor maps after partition preflight; do not reset actors from initial manifest on load",
+    "created_actors": "Script-created actors are not duplicate initial records; use their explicit creation/placement destination map and preserve unique identity"
+  },
+  "original_schedule_manifest": {
+    "path": "<PATCH>/sirsch.map",
+    "format": "Versioned bounded UTF-8 JSON with partition_sha256, source_schedule_sha256, schedule_row_count and row_maps keyed by original row index; also verify NPC ID association",
+    "coverage": "Exactly581 original rows; active523 and unused58 remain distinct",
+    "load_revert": "Attach maps when original schedules are read or reverted. Restore original row maps together with schedule.dat duties; do not retain replacement-map metadata after revert"
+  },
+  "runtime_schedule_interface": {
+    "set_new_schedules": "Propose optional sixth argument destination_maps after existing fifth have_3d_positions flag, enabled only for restoration opt-in; scalar time accepts one map and array time accepts exactly one map per duty. Atomic list/map update, fail without mutation on bad count/type/map. Existing four/five-argument legacy semantics remain unchanged; no intrinsic ID reassignment. Compiler Uc_intrinsic_symbol::gen_call emits the actual parameter count in one byte, so six arguments are representable; candidate compilation/runtime behavior still requires WP5 validation.",
+    "modify_schedule": "Propose restoration-only explicit fourth coordinate in [x,y,z,map] for its location argument; native first three retainXYZ meaning. Update duty/location/map atomically, preserve original time selection/type. Legacy callers outside opt-in retain native behavior.",
+    "run_schedule": "No new argument: consume map metadata attached to the selected live duty. Preserve current Wait, combat, party, dead and story/control eligibility.",
+    "set_schedule_type": "Type-only changes must not fabricate or overwrite destination maps. Preserve previous/restored target metadata where native state retains those targets.",
+    "revert_schedule": "No new argument: restore original duties and validated original row maps as one operation.",
+    "missing_runtime_map": "New restoration-authored cross-map callers must supply explicit destination maps; dynamic capture callers use captured destination-base map. Do not infer from Avatar map or globally reinterpret all coordinates."
+  },
+  "execution_state": {
+    "target": "Duty destination is map plusXYZ; same-duty and busy/old/restored comparisons include map",
+    "cross_map_transport": "Requires approved continuous-cut/nonparty transport contract. A map field or party portal is not pathfinding or pursuit support.",
+    "persistence": "Propose restoration-owned sirsched.dat archive state containing version/partition identity and per-actor live duty map metadata, pending target maps and any old/restored map state needed by native comparisons. Persist atomically with native actor/schedule state in existing FLEX/ZIP paths; runtime XYZ stays in native records where already serialized.",
+    "validation": "Validate sidecar shape/count/actor associations and partition ABI before applying loaded state; no silent reset to initial metadata on missing/corrupt runtime state."
+  },
+  "validation": [
+    "One global actor registry; original356 records and89 unused preserved; source/digest/count mismatch rejects before placement",
+    "Map applied before native placement and schedule restoration; normal SI/BG/mod loading unchanged without opt-in",
+    "Original/replaced/reverted duties preserve map metadata, including Bwundiai originalMap0 versus replacementMap1",
+    "SameXYZ/differentMap, busy/currentWait/combat/party/dead/story cases and inactive-map execution",
+    "Save/load mid-route and after override/revert across FLEX/ZIP compression modes; actual target arrival and subsequent duty execution",
+    "Cross-map transport/callback semantics tested against approved cut contract, not dispatch-only success"
+  ],
+  "evidence": [
+    "actorio.cc:Actor::read forces new-game map0 before npcmap lookup/inventory/placement",
+    "readnpcs.cc:Game_window::read_npcs restores schedules after actor read",
+    "usecode/intrinsics.cc:set_new_schedules has existing optional3D flag, no map",
+    "usecode/intrinsics.cc:modify_schedule readsXYZ only; revert_schedule reloads native schedule.dat",
+    "docs/NPC_SCHEDULE_MAP_DESIGN.md source-confirmed native equality, Wait and inactive-map behavior",
+    "tools/compiler/ucsym.cc:Uc_intrinsic_symbol::gen_call emits actual parmcnt after intrinsic ID; no fixed four-argument ABI encoding"
+  ]
+}

@@ -376,7 +376,9 @@
     "root_ownership_scope": "Proposed numeric owners only; context/eligibility/allocation completeness gates remain. Contact-free stored-roof rule corrects earlier64 teleporter discrepancies.",
     "classifier_direct_calls": 94,
     "classifier_caller_functions": 56,
-    "classifier_map_origin_dispositions": 94
+    "classifier_map_origin_dispositions": 94,
+    "camera_target_map_dispositions": 15,
+    "actor_schedule_interface": "inventory/actor-schedule-map-interface-proposal.json"
   },
   "engine_design_dependencies": [
     {

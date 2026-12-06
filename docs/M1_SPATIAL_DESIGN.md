@@ -366,3 +366,30 @@ save/load. This is source/map-origin closure, not final classifier implementatio
 The [single consolidated decision package](M1_DECISION_PACKAGE.md) now separates
 consequential choices and recommendations from independent technical closure. It is
 a preparation draft, not an approval request or a claim that M1 is ready.
+
+
+## Camera target-map disposition
+
+The [camera origin audit](../inventory/camera-target-origins.json) and
+[15-site disposition matrix](../inventory/camera-dispositions-proposal.json) identify
+11 Avatar views and four other target domains:3A6:2AC selected created scene actor,
+410:3AC NPC37,7FD:075 original script item,9B6:0ED selected/created actor after its
+placement/schedule setup.7FF:153 and931:3FC are Avatar views through get_npc_object,
+not unknown NPC selections. Immediate native operands verify410/440 targets despite
+their retained whole-function diagnostics. No diagnostic is silently cleared.
+
+Native set_camera closes gumps and centers an actor/object, but set_scrolls still
+reads Game_window::map and computes roof/dungeon state from it. Therefore a remote
+actor on another map cannot be certified by XYZ-only camera movement. Same-map
+calls retain native behavior. A cross-map view requires an explicit view-map/loading/
+cache-activation contract that preserves the Avatar's actual map, original scene
+identity, controls and later return to Avatar. Do not teleport the Avatar merely to
+make a remote scene visible or let view changes silently retarget world queries.
+
+9B6 is concrete mixed-map staging: its six reviewed authored destination records
+include three Map0 and three Map1 entries. Qualify the view from the actor after
+placement, retaining coupled caller selectors. This does not prove all source-map
+combinations execute or approve a broad camera redesign. Native candidate checks
+must cover same/different maps, equal XYZ, cached scene eggs, return, interruption
+and save/load. The existing scenery-query census reproduces unchanged after adding
+the camera audit mode; no engine/rendering implementation was changed.

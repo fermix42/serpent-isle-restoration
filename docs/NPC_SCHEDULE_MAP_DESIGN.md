@@ -163,3 +163,35 @@ reversion to original-row metadata; neither one fixed NPC map nor a static initi
 schedule sidecar can represent both states. All proposals remain pending final cuts.
 The entry audit reproduces each literal push/array block and receiver pairing;
 control-flow/branch eligibility is expressly outside that operand proof.
+
+
+## Proposed load and runtime interfaces
+
+The [opt-in interface proposal](../inventory/actor-schedule-map-interface-proposal.json)
+specifies restoration-owned `sirnpc.map` and `sirsch.map` patch manifests. The first
+binds validated original NPC IDs to initial maps before Actor::read chooses npcmap,
+reads inventory or places actors; it is not reapplied to saved actor locations.
+The second binds validated original schedule row indices/NPC associations to maps,
+including original reversion. Both carry partition/source identity and preserve
+unused status; created actors remain creation events rather than duplicated records.
+
+For runtime replacement, propose an optional sixth destination-map argument after
+the existing fifth3D-position flag. Update duty vectors and maps atomically and reject
+bad cardinality/type/map without partial mutation. Existing four/five-argument calls
+and intrinsic IDs remain native outside restoration opt-in. Compiler source emits
+the actual argument count as one byte, so this is representable without a new opcode.
+For modify_schedule, propose an opt-in explicit fourth location element `[x,y,z,map]`;
+native XYZ meaning and original time selection remain unchanged. This does not alter
+the unsupported four-element path_run_usecode contract.
+
+Run consumes the selected duty's metadata; revert restores source duties and maps
+together. Type-only schedule changes do not fabricate maps. Pending/old/restored
+destination comparisons include map as well as native fields. Propose versioned
+`sirsched.dat` state in existing save archives for live duty maps and pending/restored
+map metadata; the partition stamp alone cannot preserve these. New-game initialization
+and saved-world restoration are separate lifecycle paths and must be tested as such.
+
+A target map field does not supply transport. Cross-map nonparty travel remains
+subject to the approved continuous-cut contract, including callbacks, eligibility,
+inactive-map execution and visible behavior. These are interface requirements only;
+no manifest consumer, schedule engine change or new save member is implemented.

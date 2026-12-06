@@ -661,3 +661,23 @@ special-scene, context-state and pre-ocean exterior choices/recommendations. Kep
 independent interface/geometry/classifier/dependency work explicit; not presented as
 an approval request and not treated as M1 readiness. Existing scope/retention/save
 constraints remain fixed rather than repeatedly reopened.
+
+## Camera target-map origins
+
+All15 set_camera sites now have target-map domain contracts:11 Avatar views plus
+created-scene actor, NPC37, itemref and9B6 selected actor. Verified two apparent
+get_npc_object targets are Avatar; local operands preserve410/440 provenance despite
+two whole-function diagnostics. Native set_scrolls reads current map without target
+map selection, so differing-map remote scenes require an explicit view/cache/query
+contract.9B6 destinations split3Map0/3Map1; branch feasibility remains bounded.
+Default795-site context-query report reproduces unchanged. No camera implementation.
+
+## Actor/schedule concrete interface specification
+
+Specified new-game-only sirnpc.map before native map lookup/inventory/placement and
+source-indexed sirsch.map for original schedules/reversion. Defined opt-in schedule
+replacement map argument, modify-location map element, atomic validation and versioned
+sirsched.dat runtime state. Compiler source verifies actual argument-count encoding
+can represent the proposed six-argument call without a new opcode/intrinsic ID.
+Preserve existing callers, unused actors, saved current maps and pending target state;
+transport remains separate from destination metadata. No implementation changes.
