@@ -552,3 +552,40 @@ allocation. Audit:226 roots,0 descendants,0 perimeter-crossing raw-TFA footprint
 21 eggs and lifts0..11. Type5 call dependencies726/72B/72C/7B2 remain explicit.
 Bounds exclude conditional tower fragments below y128. The existing725:1DB authored
 arrival agrees with proposed Map1; no approval or quest completion is claimed.
+
+## Detached-scene selected script dispositions
+
+Reviewed30 intrinsic sites across6D7/726/72B/72C/7B2. Six726 Avatar inventory searches
+need no world-map qualification under native find_object semantics. Four outbound
+authored moves retain proposed Map0, and6D7's following Avatar callback path remains
+a normal three-element path after the transfer.72B replacement must capture source
+map before removal; shared7B2 follows its source item rather than hard-coded Map1.
+Full branch/transitive/delayed behavior remains separate; no runtime PASS added.
+
+## M1 deliverable reconciliation
+
+Re-read the complete goal and work-package acceptance scope. Updated the existing
+spatial specification to distinguish remaining implementation-specification gaps
+from later converted-candidate tests, and synchronized tracking/project.json with
+current numeric closure,10 mixed actors,7 conditional transitions and2 exact detached
+selectors. Corrected stale seven-actor text in engine contracts. The full goal remains
+active; final whole-world selectors, contextual state handling and dependency/interface
+specification remain incomplete, independent of later campaign certification.
+
+## Save partition guard contract
+
+Native archive/source inspection establishes that IDENTITY mismatch can be bypassed
+and working gamedat is deleted before restore extraction. Specified opt-in sirpart.dat
+member with exact partition/input/rules/ABI matching and pre-extraction rejection in
+existing FLEX/ZIP paths, plus working-gamedat and initgame checks. Explicit archive
+inclusion is required; a loose sidecar is insufficient. No save implementation or
+compatibility PASS claimed; runtime spatial state remains separate.
+
+## Conversion output and identity specification
+
+Confirmed native shared u7chunks, per-map u7map/IFIX naming and nested map FLEX saves.
+Specified deterministic shared-template variation, original byte/order preservation,
+whole inventory/special closure and exactly-once barge serialization despite separate
+world-root identities. Defined hard failure/precedence/readback constraints and kept
+vacated/exterior terrain treatment explicit rather than inventing water/void resources.
+No converter or game resources were generated.

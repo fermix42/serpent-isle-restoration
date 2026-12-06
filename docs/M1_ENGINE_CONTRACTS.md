@@ -188,6 +188,6 @@ specific. Existing stair tests remain valid and are not reopened by this finding
 
 
 The [actor/schedule map design](NPC_SCHEDULE_MAP_DESIGN.md) adds the full map-only
-initial/schedule census, seven active mixed-domain candidates and source-confirmed
+initial/schedule census, ten active mixed-domain candidates and source-confirmed
 current-Wait, equality/busy and inactive-map execution requirements. It specifies
 proposed metadata/persistence contracts without implementing them.

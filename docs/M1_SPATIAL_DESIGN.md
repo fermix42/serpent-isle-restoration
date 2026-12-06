@@ -8,7 +8,9 @@ must reference the exact region specification rather than review boxes.
 The [Monitor sector proposals](MONITOR_SECTOR_BOUNDARIES.md) now instantiate two
 entrance planes and lower-layer root recipes, with original native collar checks.
 They are concrete examples for the remaining sectors; roof/terrain closure and
-the full322-transition/205-binding reconciliation are still required.
+full-world structural closure remains required. All322 transitions now have
+proposed treatments and the reviewed numeric movement domains have point maps;
+these assignments do not establish complete migration volumes.
 
 ## Spatial references
 
@@ -184,3 +186,151 @@ lava box; no computed numeric-domain destinations or84E placements occur in the
 starfield box. This bounded anchor cross-check is not dynamic target closure.
 Owner acceptance, mutable identity preservation and converted-candidate behavior
 remain pending. Keep original coordinates and all layers; no maps were generated.
+
+
+## Detached-scene script contracts
+
+The [selected site contracts](../inventory/detached-scene-script-contracts.json)
+cover30 original intrinsic sites. Six726 find_object calls use the Avatar object
+returned at726:08A. Native object-receiver lookup searches that owner's inventory;
+retain these container/identity operations rather than turning them into Map1 world
+queries. This avoids unnecessary changes to item searches after a scene transfer.
+
+The four reviewed outbound moves resolve Map0:6D7 party return1288,1583,0;
+726 Avatar1668,123,0;72B/72C Avatar1671,114,0. Preserve party-versus-Avatar semantics.
+6D7 then dispatches an ordinary Avatar path to1288,1590,0 with callback6D7/event10.
+Qualify the preceding party return; retain the path's original three-element array
+and ordering. No intermap path-array extension is implied by this sequence.
+
+72B and shared7B2 require scene/item-map-aware nearby searches and object placement.
+In72B:05E5 capture the source position and map before72B:05EF removes it, then use
+both for72B:05F9 replacement placement. Preserve original empty-query behavior;
+this contract does not invent a destination when the original loop captured none.
+7B2 also has callers outside this scene, so carry its source-item map rather than
+hard-code Map1 throughout the handler. Delayed effects/scripts retain their original
+identity and timing. These bounded source contracts do not close all branches,
+transitive helpers, cached activation or converted-candidate behavior.
+
+
+## Current design closure versus later candidate validation
+
+The numerical assignment inventories and mechanism contracts above are research
+evidence. A generated-candidate test is deliberately deferred until WP4/WP5; its
+absence does not require replaying original quests or researching every branch.
+The remaining research work must change an implementer's specification, rather
+than merely increase original-game runtime coverage.
+
+| Deliverable | Current authoritative evidence | Remaining design work |
+| --- | --- | --- |
+| Region ownership |1391 larger-component proposals,197 residual dispositions and native roof crosswalk; actual-site retention policy|Complete whole-world terrain/root selectors for non-stencil allocations and explicit roof/context state treatment. Component-floor membership alone is not a full3D selection.|
+| Exact boundaries |Monitor entrance planes/collars and two detached scene chunk/root selectors|Finish equivalent selectors for remaining allocation classes; expose genuine continuous-cut and northern detached-eligibility choices together.|
+| Transition matrix |All322 directed records,83 intermap-coordinate candidates,226 same-Map1,3 same-Map0,8 markers,2 unmatched no-ops|Rebind affected entries only when final structural choices change; preserve marker dynamic domains and conditional nested endpoints. No need to rerun every original stair.|
+| Scripted movement |All263 correction-domain records;158 literal bindings;47 computed authored/caller domain reviews including468 numeric records|Link runtime/captured destinations to final owner rules; retain explicit bounded dynamic contracts. Do not treat a dynamic live value as an unresolved numerical coordinate to be guessed.|
+| Spatial dependencies |Intrinsic mechanism contracts, classifier/caller index, quality/marker reviews and selected per-site supplements|Complete actionable category/site-to-region dispositions where final ownership changes behavior, particularly classifier caller intent, remote world queries, camera and delayed scene work. Index inclusion alone is not a defect.|
+| NPC/schedules |356 initial records,581 schedule rows,10 active mixed candidates, unique registry and replacement/revert contracts|Specify required nonparty transit at new cuts and concrete engine interfaces/metadata ordering. Retain unused status and original control state.|
+| Saves |New restoration namespace, schema/partition identity, map-qualified returns/pending duties|Specify opt-in schema storage/rejection location using existing save facilities; no automatic old-save conversion.|
+| Conversion/order |WP4/WP5 sequence above; immutable-source and root/container/barge constraints|Finish binary output/layout and ownership precedence sufficiently to reject conflicting/unassigned selected roots deterministically.|
+
+Converted-world collision, multi-map saves, quest fidelity, party/NPC transit and
+campaign acceptance remain future validation gates. They are not original-world
+research PASS claims, and they do not authorize implementation before design review.
+WP2/WP3 remain open because the design items in the right column are incomplete.
+
+
+## Opt-in save partition compatibility interface
+
+The [save contract](../inventory/restoration-save-partition-contract.json) specifies
+restoration-owned `sirpart.dat`, an8.3 archive member compatible with existing FLEX
+entry naming and ZIP saves. Its bounded canonical JSON carries project/format,
+partition/input/conversion-rule SHA256 identities and a spatial-state usecode ABI.
+The initial candidate requires exact equality with the active restoration manifest;
+no implicit save migration, schema upgrade or downgrade is proposed.
+
+Native IDENTITY is a separate game-family check. `restore_gamedat` permits the user
+to override a mismatch (and accepts a legacy wildcard); both FLEX and ZIP restoration
+then delete working state before extraction. Therefore IDENTITY alone cannot enforce
+the proposed partition rejection guarantee. Do not overload it with project hashes.
+For the opt-in restoration, inspect the partition member before either destructive
+restore path. Missing/duplicate/malformed/oversized/incompatible metadata rejects
+without a load-anyway bypass and without changing working gamedat. Check working-
+gamedat resume and new-game initgame against the same expected manifest.
+
+Saving must explicitly include the member in existing archive lists/counts and all
+ZIP compression paths; adding a loose gamedat file alone does not persist it.
+Keep native multimap chunk serialization and one global NPC registry. Captured return
+maps and pending/restored schedule maps still require separately versioned runtime
+state; this static manifest does not substitute for that persistence. Mod-disabled
+behavior remains native. This is a demonstrated, narrowly scoped engine interface
+requirement, not an implemented rejection facility or a new standalone save format.
+
+
+## Deterministic conversion serialization contract
+
+WP4 must use the existing engine resource layout. Native `Game_map::init_chunks`
+opens one shared `<PATCH>/u7chunks`; `u7map` and IFIX/IREG names are map-qualified
+through `Get_mapped_name`. Proposed Map1 therefore uses `map01/u7map` and
+`map01/u7ifixXX` in the patch tree, not a second independent chunk dictionary.
+Initial mutable state belongs inside generated initgame, with Map0 IREG members
+and the existing native nested `map01` FLEX representation. Preserve all144
+superchunk names and256 IFIX chunk entries per superchunk. Final member encoding
+must be read back by the ordinary engine archive readers before qualification.
+
+The generator plan must enforce these rules before producing candidate resources:
+
+1. Validate every original input against the immutable fingerprint manifest and
+   approved selector/rule versions. Reject unsupported headers, extended formats,
+   truncated records, duplicate archive members and out-of-range chunk pointers.
+   Existing research readers establish original-format parsing; they are not yet
+   a lossless writer or proof that semantic decoding preserves every source byte.
+2. Resolve original identities by source member and original byte offset. Terrain
+   identity is world tile instance, not shared template offset. Build a private
+   ownership plan first. Each original mutable root has exactly one owner; carry
+   true inventory/readied contents and attached special records/terminators intact.
+   Check conflicting or unresolved positive selection before writing anything.
+3. Apply exact approved root exceptions first, actual-site retention/eligibility
+   next, explicit scene volumes and collar/context rules next, then approved
+   component/layer rules. A lower-priority rule cannot silently override a higher
+   rule. Equal-priority contradictions are errors. A root extending through a lift
+   boundary remains whole; a container child's gump position is never a world tile.
+4. Preserve original IFIX records and IREG byte spans/order wherever no approved
+   transformation applies. When rebuilding a stream, retain chunk/list delimiters,
+   readied indices and attached scheduled-script/special data. The ordering ledger
+   must distinguish original ordering from deterministic inserted records.
+5. Barge-list objects are independent world roots but share an assembly ownership
+   constraint. Their original serialized occurrence may be nested in the barge
+   stream: emit that occurrence once, not again as an ordinary top-level root.
+   Container descendants of barge members remain contents of their actual owner.
+6. Never edit an original shared512-byte terrain template in place. Keep original
+   indices/bytes, construct required per-instance256-cell variants, append unique
+   new templates in deterministic first-use order (map number, superchunk, local
+   chunk), and rewrite only the affected map pointers. Equal variant bytes share
+   one appended index. Reject overflow of the native16-bit template index instead
+   of wrapping or renumbering original templates unpredictably.
+7. Explicitly distinguish source-record relocation, approved scenery/context copy,
+   and terrain-instance variation. Context copies must have an approved mutation/
+   query/collision disposition; IFIX origin does not establish immutability. No
+   duplicate NPC/container/door/egg identity is permitted as a scenery shortcut.
+8. Apply type7/type11 transformations from the directed transition matrix, retaining
+   original activation/high data bits and lifts. Keep same-map Silver Seed type7
+   workaround semantics, dynamic marker lookup and the two original unmatched
+   no-ops. Insert only approved new-cut eggs in declared deterministic order.
+9. Keep NPC records globally unique. Apply the initial-map manifest before native
+   placement/restoration, schedule row maps by validated source identity/index and
+   runtime overrides by their own state. Do not duplicate npc.dat for the second
+   map or infer NPC maps from terrain pointers at load time.
+10. Emit candidate files only into a fresh local staging tree. The output manifest
+    lists every path, source digest, transformation rule, owner and output digest.
+    Reject source/game/save/config paths and overlapping staging/input trees.
+    Repeated generation from identical inputs/rules must produce identical bytes.
+    Read back output and reconcile every original record/assembly/descendant,
+    transition, native patch, actor and schedule against its declared treatment.
+
+Exact vacated-Map0 and Map1-exterior terrain treatment remains an approval/specification
+gate. It must not be filled by a guessed water/void tile or by treating every remaining
+copy of the original world as accessible. WP4 may not implement the later coastline
+or sailing design. Once the noninteractive candidate treatment is selected, its exact
+cell/template recipe must join the approved manifest and the same readback checks.
+
+These are implementation constraints, not a claim that a converter, template variants
+or separated initgame have been produced. Whole-world selectors and the unresolved
+context/terrain choices must be finished before this serialization plan can run.

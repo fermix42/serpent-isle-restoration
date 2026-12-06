@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "scope": "Selected original source-reviewed detached-scene dependency contracts; not full transitive/branch closure or runtime certification",
+  "native_contract_sources": [
+    "usecode/intrinsics.cc:find_object",
+    "usecode/intrinsics.cc:path_run_usecode",
+    "usecode/ucinternal.cc:UC_ARRC"
+  ],
+  "groups": [
+    {
+      "id": "AVATAR_INVENTORY_SEARCHES",
+      "sites": [
+        {
+          "id": "726:09D",
+          "intrinsic": "find_object"
+        },
+        {
+          "id": "726:0B0",
+          "intrinsic": "find_object"
+        },
+        {
+          "id": "726:0C3",
+          "intrinsic": "find_object"
+        },
+        {
+          "id": "726:0D6",
+          "intrinsic": "find_object"
+        },
+        {
+          "id": "726:0E9",
+          "intrinsic": "find_object"
+        },
+        {
+          "id": "726:0FC",
+          "intrinsic": "find_object"
+        }
+      ],
+      "contract": "The receiver is local1 from726:08A get_npc_object(-356), the Avatar. Native find_object with an object receiver calls find_item on that owner, preserving shape/quality/frame and inventory nesting. Retain this identity/container operation; do not replace it with a map query.",
+      "status": "NO_WORLD_MAP_QUALIFICATION_REQUIRED_FOR_REVIEWED_RECEIVER"
+    },
+    {
+      "id": "AUTHORED_OUTBOUND_MOVES",
+      "sites": [
+        {
+          "id": "6D7:152",
+          "intrinsic": "move_object"
+        },
+        {
+          "id": "726:040",
+          "intrinsic": "move_object"
+        },
+        {
+          "id": "72B:3BC",
+          "intrinsic": "move_object"
+        },
+        {
+          "id": "72C:08B",
+          "intrinsic": "move_object"
+        }
+      ],
+      "contract": "Use existing literal destination bindings:6D7 party return1288,1583,0 Map0;726 Avatar1668,123,0 Map0;72B/72C Avatar1671,114,0 Map0. Preserve original actor/party distinction and guards. These are outbound destinations, not evidence any branch completed.",
+      "status": "WP5_AUTHORED_DESTINATION_MAP_REQUIRED"
+    },
+    {
+      "id": "LAVA_PARTY_INBOUND",
+      "sites": [
+        {
+          "id": "6D7:0FF",
+          "intrinsic": "move_object"
+        }
+      ],
+      "contract": "Preserve original party movement into reviewed2598,26,0 Map1, quality/state branches, created opponent and effects. Do not replace the later Avatar path/callback with party movement.",
+      "status": "WP5_AUTHORED_DESTINATION_MAP_REQUIRED"
+    },
+    {
+      "id": "LAVA_OUTBOUND_PATH",
+      "sites": [
+        {
+          "id": "6D7:171",
+          "intrinsic": "path_run_usecode"
+        }
+      ],
+      "contract": "After the authored Map0 party return, path the Avatar to1288,1590,0 with original callback6D7/event10. Keep ordinary three-element path coordinates and original callback semantics; do not append an unsupported map element. Preserve the preceding transfer before path dispatch.",
+      "status": "WP5_ORDER_AND_CALLBACK_MAP_CONTRACT"
+    },
+    {
+      "id": "72B_SCENE_QUERY_CREATION",
+      "sites": [
+        {
+          "id": "72B:026",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:037",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:048",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:19E",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:239",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:24D",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:4CF",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:4E0",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:4F1",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:5A4",
+          "intrinsic": "create_new_object"
+        },
+        {
+          "id": "72B:5CF",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "72B:5F9",
+          "intrinsic": "update_last_created"
+        }
+      ],
+      "contract": "Qualify world searches/placement with source scene item map and captured destination-base map, retaining radius/mask/frame/quality, ordering, original random draws and delayed state.7B2 is shared: do not hard-code Map1 globally. In72B:05E5 capture the replacement position/map before72B:05EF removes the source; use both for72B:05F9 update_last_created. Preserve empty-query/uninitialized-value behavior pending explicit review; do not invent a replacement landing.",
+      "status": "WP5_SOURCE_AND_DESTINATION_MAP_REQUIRED; BRANCH_REVIEW_PENDING"
+    },
+    {
+      "id": "7B2_SCENE_QUERY_CREATION",
+      "sites": [
+        {
+          "id": "7B2:072",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "7B2:096",
+          "intrinsic": "create_new_object"
+        },
+        {
+          "id": "7B2:0A6",
+          "intrinsic": "update_last_created"
+        },
+        {
+          "id": "7B2:11B",
+          "intrinsic": "find_nearby"
+        },
+        {
+          "id": "7B2:13F",
+          "intrinsic": "create_new_object"
+        },
+        {
+          "id": "7B2:14F",
+          "intrinsic": "update_last_created"
+        }
+      ],
+      "contract": "Qualify world searches/placement with source scene item map and captured destination-base map, retaining radius/mask/frame/quality, ordering, original random draws and delayed state.7B2 is shared: do not hard-code Map1 globally. In72B:05E5 capture the replacement position/map before72B:05EF removes the source; use both for72B:05F9 update_last_created. Preserve empty-query/uninitialized-value behavior pending explicit review; do not invent a replacement landing.",
+      "status": "WP5_SOURCE_AND_DESTINATION_MAP_REQUIRED; BRANCH_REVIEW_PENDING"
+    }
+  ]
+}

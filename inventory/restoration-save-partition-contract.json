@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_INTERFACE; NOT_IMPLEMENTED",
+  "opt_in": "Only an active restoration mod with its approved partition manifest enables this contract; ordinary SI/BG/mod save behavior remains native",
+  "archive_member": "sirpart.dat",
+  "expected_manifest": "Restoration-owned patch manifest paired with generated initgame and usecode compatibility metadata",
+  "encoding": "UTF-8 JSON, sorted keys, compact separators, one LF; no BOM; maximum4096 bytes; duplicate keys rejected",
+  "fields": {
+    "format_version": "integer1",
+    "project": "literal serpent-isle-restoration",
+    "partition_sha256": "64 lowercase hexadecimal characters; approved complete ownership/terrain/transition rule manifest digest",
+    "inputs_sha256": "64 lowercase hexadecimal characters; canonical immutable input fingerprint manifest digest",
+    "generator_rules_sha256": "64 lowercase hexadecimal characters; canonical conversion rule digest",
+    "usecode_abi": "positive integer spatial-state compatibility version"
+  },
+  "compatibility": "Require exact equality with active restoration expected manifest for first candidate; no automatic upgrade or downgrade",
+  "load_preflight": [
+    "Read and validate member without extraction for FLEX, ZIP and nested ZIP compression paths",
+    "Reject missing/duplicate/malformed/oversized member, unsupported format, wrong project or any compatibility mismatch",
+    "Reject before deleting/replacing gamedat or loading actors/scripts; diagnostic has no load-anyway bypass",
+    "Do not accept legacy identity wildcard or user override as partition compatibility",
+    "Apply same expected identity check to resumed working gamedat before world initialization",
+    "New-game initgame must contain the expected manifest; never infer compatible old-save ownership"
+  ],
+  "save_contract": [
+    "Include member explicitly in existing save file lists/archive count calculations for restoration opt-in only",
+    "Persist member in both FLEX and ZIP compression modes; keep normal native multimap chunk serialization",
+    "Keep native IDENTITY behavior as a separate game-family check; do not replace it with a long project token",
+    "Do not silently synthesize missing metadata when saving a loaded incompatible or unmarked world",
+    "Runtime saved returns and schedule metadata require their own versioned state serialization; manifest alone does not persist them"
+  ],
+  "validation": [
+    "Matching manifest loads and preserves multi-map state in all supported archive compression modes",
+    "Original SI/SI Fixes, missing, corrupt, duplicate, incompatible schema/partition/input/rules/ABI manifests reject before any gamedat file/directory changes",
+    "Existing mod-disabled loads retain native identity behavior",
+    "Working-gamedat resume and new-game initgame use same opt-in compatibility contract",
+    "Rejection preserves source save bytes and destination config/save/gamedat files and directories"
+  ],
+  "native_evidence": [
+    "gamedat.cc:Game_window::restore_gamedat identity prompt and deletion before restore_flex_files",
+    "gamedat.cc:Game_window::restore_gamedat_zip working-file deletion before ZIP extraction",
+    "gamedat.cc:Game_window::save_gamedat explicit savefiles and IDENTITY member",
+    "gamedat.cc:Game_window::save_gamedat_zip explicit compression-mode file lists",
+    "gamewin.cc:Game_window::init_gamedat working-directory identity check",
+    "gamemgr/modmgr.cc:get_game_identity first-line identity parsing"
+  ]
+}

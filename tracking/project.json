@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "All1391 larger-component scope recommendations are explicit;58 upper-layer exceptions have grouped treatments, including actual-site upper architecture retained Map0. Barge reader corrected for27 world members. Native coverage crosswalk, roof/context state policy,322-transition matrix and205 authored/caller bindings remain.",
+  "snapshot": "All1391 larger components and197 residuals have proposed ownership;34 off-envelope links and322 transitions have explicit proposed treatments. Numeric point maps cover158 literal sites,468 computed-domain records,356 actors and581 schedule rows without numeric gaps. Two detached scenes have exact proposed whole-root/chunk selectors. Final whole-world structural selectors, roof/context state handling, continuous-cut behavior and consolidated owner approval remain; no WP4/WP5 implementation.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -351,5 +351,20 @@
     "exact_cell_set_match": true,
     "native_geometry_equivalence": false,
     "implementation": "NOT_STARTED"
+  },
+  "m1_research_checkpoint": {
+    "published_reference": "e14d940295c1b83104469b51f72a0a0c347225c2",
+    "reference_scope": "Published scene/eligibility checkpoint; subsequent documented script dispositions may be newer",
+    "proposed_transition_records": 322,
+    "literal_movement_sites": 158,
+    "computed_domain_records": 468,
+    "initial_actor_records": 356,
+    "schedule_rows": 581,
+    "numeric_point_map_gaps": 0,
+    "active_mixed_actor_domains": 10,
+    "conditional_northern_transition_records": 7,
+    "exact_detached_scene_selectors": 2,
+    "converted_world_validation": "NOT_TESTED; WP4/WP5 not started",
+    "acceptance": "PENDING; no owner boundary approval inferred"
   }
 }
