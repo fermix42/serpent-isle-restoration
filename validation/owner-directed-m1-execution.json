@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "tested_commit": "6c897a71ea179f32dbfc7c51d39475bd8cb70a05",
-  "tested_tree": "350a3abcaff61fe16b20c7c82eb30bb750135349",
-  "tested_at_utc": "2026-12-06T14:20:22.667619+00:00",
+  "tested_commit": "577c25465147ac19187a5255a60e4deea30780fe",
+  "tested_tree": "c271bf5fe7759e4d8f4c0bed53a8a75bd817cb6e",
+  "tested_at_utc": "2026-12-06T14:35:54.482522+00:00",
   "scope": "Executed structural/provenance and private-selector design validation only; no converted resources, native candidate runtime or owner acceptance",
   "worktree_clean_before_and_after": true,
   "pass": true,
-  "checks_total": 221,
-  "checks_passed": 221,
-  "partition_semantic_sha256": "ef48309cc59c7ca0c264957755a40132dbdc7bb3a9ac09b5fc043d2daafe3c9b",
+  "checks_total": 235,
+  "checks_passed": 235,
+  "partition_semantic_sha256": "a6ae3159da204c194f5f4f8215bfef8787a4304f4ceffbbb4fa81c8aa1ee5195",
   "private_input_fingerprints": {
     "inventory-v2.json": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
     "m1-world-records-barge-aware.json": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
@@ -20,7 +20,7 @@
       "validator": "tools/validate_project.py",
       "returncode": 0,
       "pass": true,
-      "stdout_sha256": "3c539049d98a4e30cce4afbcfb791711bd64e801e051644291dba95e53a0a138",
+      "stdout_sha256": "d0764624e8633bae431c4f1ea4d8b3581cab06d65d7b2b3efeaf8ef4b94b217e",
       "checks": [
         {
           "check": "regions count",
@@ -636,7 +636,7 @@
       "validator": "tools/validate_owner_partition_design.py",
       "returncode": 0,
       "pass": true,
-      "stdout_sha256": "c7b6c43d74c5402e02c0b1c474f28cb74a9610529a124d34455924a3c0182d03",
+      "stdout_sha256": "9674aa7cc438c17ee8f1be42c2a64a347dfafe88b73044a15ae040db89ef1460",
       "checks": [
         {
           "check": "all292817 canonical world roots exactly once",
@@ -711,7 +711,7 @@
           "pass": true
         },
         {
-          "check": "no Map1 footprint on protected authentic surface",
+          "check": "no canonical Map1 core footprint on protected authentic surface",
           "pass": true
         },
         {
@@ -876,6 +876,62 @@
         },
         {
           "check": "no future ocean fill authorized",
+          "pass": true
+        },
+        {
+          "check": "all visible-context masks have full binary world dimensions",
+          "pass": true
+        },
+        {
+          "check": "original content core fingerprint retained",
+          "pass": true
+        },
+        {
+          "check": "visible background fingerprint",
+          "pass": true
+        },
+        {
+          "check": "required visible envelope fingerprint",
+          "pass": true
+        },
+        {
+          "check": "retained-context overlap fingerprint",
+          "pass": true
+        },
+        {
+          "check": "every required context cell preserved except explicit corner cleanup",
+          "pass": true
+        },
+        {
+          "check": "preservation is exactly content core plus original visible background",
+          "pass": true
+        },
+        {
+          "check": "all connected Map1 selections receive context rule",
+          "pass": true
+        },
+        {
+          "check": "canonical roots unchanged from owner-correction checkpoint",
+          "pass": true
+        },
+        {
+          "check": "independent scenery copies are only whole original native surf/waves",
+          "pass": true
+        },
+        {
+          "check": "terrain dry run accounts for independent scenery copies",
+          "pass": true
+        },
+        {
+          "check": "independent native-coordinate context and wrap samples",
+          "pass": true
+        },
+        {
+          "check": "both opening shores have original ocean surroundings in Map1 mask",
+          "pass": true
+        },
+        {
+          "check": "context work does not claim converted runtime fidelity",
           "pass": true
         },
         {
