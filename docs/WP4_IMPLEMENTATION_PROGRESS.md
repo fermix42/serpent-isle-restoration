@@ -40,3 +40,31 @@ campaign fidelity. The next converter component partitions complete IREG subtree
 barge assemblies and authored eggs and generates native initgame/opt-in metadata.
 Engine save/NPC/schedule/camera prerequisites and WP5 integration continue under
 their existing issues. No WP7 detailed coast refinement or WP8 sailing work begins.
+
+## Initial-world IREG component
+
+`convert_initial_world.py` extends the same guarded stage with native nested-map
+initgame archives. Each complete IREG root/subtree retains its original bytes,
+ordering, contained objects and metadata; nested barge attachments serialize once
+with their owning assembly. All36400 records (33069 world roots including27 barge
+attachments,3331 contained records) have one source identity and one owner.
+Map00 holds24860 records and Map01 holds11540. Native-format readback verifies
+shape/frame/XYZ, contained coordinates and parent/barge relationships.
+
+The88 approved coordinate transitions change only the original egg type nibble
+and destination-map byte, retaining XYZ. The other234 coordinate/marker records
+remain byte-preserved. Original global NPC and schedule resources remain single,
+opaque and unchanged. Separate versioned `sirnpc.map` and `sirsch.map` tables
+provide356 actor assignments and581 duty assignments, bound to `sirpart.dat`.
+The marker records source, partition, generator and Usecode ABI identities.
+
+Two fresh runs produced295 byte-identical native/metadata outputs. The independent
+validator has20 passing structural checks. This stage remains marked incomplete:
+it lacks the integrated engine/usecode prerequisites and must not be launched as
+an installable restoration candidate. Neither this check nor unchanged original
+NPC/schedule bytes establishes runtime actor/schedule behavior.
+
+```text
+python tools/convert_initial_world.py --static ORIGINAL_STATIC --private-selectors PRIVATE_SELECTORS --fixtures PRIVATE_FIXTURES --output FRESH_WORKSPACE_TEST_OUTPUT
+python tools/validate_initial_world.py --static ORIGINAL_STATIC --private-selectors PRIVATE_SELECTORS --fixtures PRIVATE_FIXTURES --first FIRST_FRESH_STAGE --second SECOND_FRESH_STAGE
+```

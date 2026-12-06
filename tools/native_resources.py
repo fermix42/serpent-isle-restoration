@@ -114,3 +114,76 @@ def partition_ifix(data, source_name, owners):
             outputs[owner][chunk].extend(member[position:position+4])
             counts[owner] += 1
     return [write_flex([bytes(x) for x in row],data[:128]) for row in outputs], counts
+
+
+def partition_ireg(data, records, owners, transitions):
+    """Select complete native top-level subtrees without flattening containers.
+
+    Barge world attachments can be nested in the source byte range while still
+    being canonical world roots. Serialize their enclosing assembly once and
+    preserve each child's source-relative offset and original order.
+    """
+    roots = sorted((r for r in records if r['parent_id'] is None), key=lambda r:r['record_offset'])
+    intervals = []
+    for root in roots:
+        start,end = root['record_offset'],root['subtree_end']
+        if not 0 <= start < end <= len(data):
+            raise ValueError('Invalid native IREG source subtree')
+        if intervals and start < intervals[-1][1]:
+            prior_start,prior_end,prior = intervals[-1]
+            if end > prior_end or owners[root['id']] != owners[prior['id']]:
+                raise ValueError('Split/overlapping native barge assembly')
+            continue
+        intervals.append((start,end,root))
+    output = [bytearray(),bytearray()]
+    provenance = []
+    position = 0
+    converted = 0
+    for start,end,root in intervals:
+        gap = data[position:start]
+        # Native top-level chunk separators and special-list end markers carry
+        # no canonical object. Reject any unknown nonobject payload, never drop it.
+        stripped = gap.replace(b'\xff\x02',b'')
+        if any(b not in (0,1) for b in stripped):
+            raise ValueError(f'Unassigned native IREG metadata at {position:06X}')
+        for row in output:
+            row.extend(gap)
+        owner = owners[root['id']]
+        if owner not in (0,1):
+            raise ValueError('Invalid IREG canonical owner')
+        subtree = bytearray(data[start:end])
+        offset = len(output[owner])
+        for record in records:
+            if not start <= record['record_offset'] < end:
+                continue
+            if owners[record['root_id']] != owner:
+                raise ValueError('Contained object or barge attachment split across maps')
+            local = record['record_offset'] - start
+            provenance.append({'source_id':record['id'],'map':owner,'offset':offset+local})
+            link = transitions.get(record['id'])
+            if link and link['treatment'] == 'NATIVE_TYPE11':
+                if record.get('egg_type') != 7 or record['encoded_length'] not in (12,14):
+                    raise ValueError('Intermap conversion requires original native coordinate egg')
+                x,y,z = link['destination_xyz']
+                original_d1 = record['data1']
+                original_d2 = record['data2']
+                original_d3 = record['data3']
+                decoded = [(original_d1>>8)%12*256+(original_d2&255),
+                           (original_d1>>8)//12*256+(original_d2>>8),original_d3&255]
+                if decoded != [x,y,z] or original_d1&255 != 255:
+                    raise ValueError('Native egg destination differs from approved original selector')
+                # Keep encoded size, source fields, XYZ/lift, frame, activation,
+                # probability, reset flags and destination coordinate bytes.
+                subtree[local+5] = (subtree[local+5]&0xf0)|11
+                subtree[local+8] = link['destination_map']
+                converted += 1
+        output[owner].extend(subtree)
+        position=end
+    tail=data[position:]
+    if any(b not in (0,1) for b in tail.replace(b'\xff\x02',b'')):
+        raise ValueError('Unassigned native IREG tail metadata')
+    for row in output:
+        row.extend(tail)
+    if len(provenance) != len(records):
+        raise ValueError('Native IREG record omitted or serialized twice')
+    return [bytes(x) for x in output], provenance, converted
