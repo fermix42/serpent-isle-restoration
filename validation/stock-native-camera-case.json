@@ -1,0 +1,94 @@
+{
+  "scope": "Actual original crystal-ball cross-map path plus isolated native viewer alternative; remaining fidelity failure",
+  "host_base": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+  "CLI_only_observations": "e74874694",
+  "runs": [
+    {
+      "run": "stock-camera-original-ball-e",
+      "checks": [
+        {
+          "check": "original original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "candidate original crystal-ball view follows actual target map",
+          "pass": false,
+          "avatar_map": 0,
+          "camera_map": 1,
+          "view_map": 0
+        }
+      ],
+      "results": {
+        "original": {
+          "assertions": 1,
+          "failures": 0,
+          "result": "PASS",
+          "exit_code": 0
+        },
+        "candidate": {
+          "assertions": 1,
+          "failures": 1,
+          "result": "FAIL",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "run": "stock-camera-native-viewer-c",
+      "checks": [
+        {
+          "check": "original original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "candidate original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 1,
+          "view_map": 1
+        },
+        {
+          "check": "native viewer preserves original live target view after modal close",
+          "pass": false,
+          "view_map": 0,
+          "camera_map": 1
+        }
+      ],
+      "results": {
+        "original": {
+          "assertions": 1,
+          "failures": 0,
+          "result": "PASS",
+          "exit_code": 0
+        },
+        "candidate": {
+          "assertions": 2,
+          "failures": 1,
+          "result": "FAIL",
+          "exit_code": 0
+        }
+      },
+      "after_native_viewer_escape": {
+        "id": 76,
+        "ok": true,
+        "category": "inspection",
+        "view_map": 0,
+        "avatar_map": 0,
+        "camera_npc": -1,
+        "camera_map": 1,
+        "scroll_x": 832,
+        "scroll_y": 2681
+      }
+    }
+  ],
+  "desktop_control_used": false,
+  "production_engine_changes": false,
+  "native_alternatives_exhausted": false,
+  "detail": "docs/NATIVE_CAMERA_REMAINING_CASE.md"
+}

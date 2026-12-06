@@ -114,6 +114,20 @@ their own tests and native alternatives. Do not hide the inactive-loading failur
 or conclude active-map tests establish all remote scenes.
 See `validation/stock-native-environment.json` for both passing and failing scopes.
 
+## Actual original camera path and native viewer alternative
+
+Original Monitor crystal-ball use now reproduces a genuine cross-map failure:
+the original script creates its Map1 target while the native camera continues
+viewingMap0 with Avatar unchanged. A separate `display_area` prototype can select
+Map1 without moving Avatar, but restoresMap0 at modal dismissal and does not yet
+preserve original live scene behavior. It is not integrated into PrototypeD.
+See `docs/NATIVE_CAMERA_REMAINING_CASE.md` and
+`validation/stock-native-camera-case.json` for exact scope and failed assertions.
+`tools/prototype_native_viewer.py` reproduces the isolated native alternative.
+This is not a production-engine proposal or a claim all native alternatives are
+exhausted. Continue independent compatibility implementation; do not move Avatar
+or duplicate the canonical scene to silently weaken fidelity.
+
 ## First implementation checkpoint
 
 The official Windows 1.12.1-1 installer was obtained through the official download
