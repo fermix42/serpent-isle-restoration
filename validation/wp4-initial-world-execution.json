@@ -1,0 +1,100 @@
+{
+  "pass": true,
+  "scope": "Native-format initial world readback/identity/repeatability; no engine gameplay or campaign certification",
+  "checks": [
+    {
+      "check": "two fresh initial-world stage manifests identical",
+      "pass": true
+    },
+    {
+      "check": "all295 native/metadata outputs byte-identical",
+      "pass": true
+    },
+    {
+      "check": "private provenance is deterministic",
+      "pass": true
+    },
+    {
+      "check": "all36400 IREG source identities represented exactly once",
+      "pass": true
+    },
+    {
+      "check": "every IREG descendant and world root follows canonical ownership",
+      "pass": true
+    },
+    {
+      "check": "Map0 native IREG counts match original ownership",
+      "pass": true
+    },
+    {
+      "check": "Map0 native shape/frame/XYZ and contained coordinates preserved",
+      "pass": true
+    },
+    {
+      "check": "Map0 root/contained/barge record cardinalities preserved",
+      "pass": true
+    },
+    {
+      "check": "Map1 native IREG counts match original ownership",
+      "pass": true
+    },
+    {
+      "check": "Map1 native shape/frame/XYZ and contained coordinates preserved",
+      "pass": true
+    },
+    {
+      "check": "Map1 root/contained/barge record cardinalities preserved",
+      "pass": true
+    },
+    {
+      "check": "one original global NPC resource unchanged",
+      "pass": true
+    },
+    {
+      "check": "one original global schedule resource unchanged",
+      "pass": true
+    },
+    {
+      "check": "all opaque original initgame resources byte-preserved",
+      "pass": true
+    },
+    {
+      "check": "archive and patch partition marker identical",
+      "pass": true
+    },
+    {
+      "check": "initial actor and schedule metadata bind same partition",
+      "pass": true
+    },
+    {
+      "check": "all356 actors and581 duties represented once",
+      "pass": true
+    },
+    {
+      "check": "native88 egg conversions accounted with234 unchanged links",
+      "pass": true
+    },
+    {
+      "check": "stage remains explicitly incomplete and not installed",
+      "pass": true
+    }
+  ],
+  "ireg_records": 36400,
+  "ireg_maps": {
+    "0": 24860,
+    "1": 11540
+  },
+  "canonical_world_ireg_roots": 33069,
+  "contained_records": 3331,
+  "barge_world_attachments": 27,
+  "output_fingerprints": {
+    "initgame.dat": "dbb8a6a788163d5ddafb554cc3ef67ce37a10a12998530428c6efce06d7960f5",
+    "sirpart.dat": "c2eed1212017e1676f4807870e750f9c65565dc9eccc1465c9f92053bca9d60e",
+    "sirnpc.map": "4a8b7ab92636259523428e8d77a2bd7d4a92bff9bb4af93436c2a80078ca9eb5",
+    "sirsch.map": "0e04a190b74575cb26a8ed97c7c1f10c6c7f0fa46a4eab44cdacc8a44b179ea4"
+  },
+  "tested_source_commit": "270592a59624022f5c45eccbf4a1ef3d87966624",
+  "tested_source_tree": "826d91a75081333639b1eaca877fcd18939016b0",
+  "checks_passed": 19,
+  "result": "PASS"
+}

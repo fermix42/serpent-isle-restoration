@@ -59,7 +59,7 @@ provide356 actor assignments and581 duty assignments, bound to `sirpart.dat`.
 The marker records source, partition, generator and Usecode ABI identities.
 
 Two fresh runs produced295 byte-identical native/metadata outputs. The independent
-validator has20 passing structural checks. This stage remains marked incomplete:
+validator has19 passing structural checks. This stage remains marked incomplete:
 it lacks the integrated engine/usecode prerequisites and must not be launched as
 an installable restoration candidate. Neither this check nor unchanged original
 NPC/schedule bytes establishes runtime actor/schedule behavior.
