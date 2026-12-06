@@ -35,13 +35,13 @@ def main():
     for n,sha in d['inputs'].items():check('retained input '+n,hashlib.sha256((a.fixtures/n).read_bytes()).hexdigest()==sha)
     retention=Retention(ROOT,original,records,(a.static/'tfa.dat').read_bytes())
     check('complete2357-root Monitor context stays0',len(retention.roots)==2357 and all(rmap[rid]==0 for rid in retention.roots))
-    mask=(a.private/'map1-preservation-mask.bin').read_bytes();surface=(a.private/'authentic-surface-retention-guard.bin').read_bytes()
+    mask=(a.private/'map1-preservation-mask.bin').read_bytes();core=(a.private/'map1-core-preservation-mask.bin').read_bytes();surface=(a.private/'authentic-surface-retention-guard.bin').read_bytes()
     check('preservation mask exact length and binary',len(mask)==3072**2 and not set(mask)-{0,1})
     check('preservation mask fingerprint',hashlib.sha256(mask).hexdigest()==d['map1_preservation_mask_sha256'])
     check('preservation mask count',sum(mask)==d['map1_preserved_tiles'])
     check('effective native surface guard fingerprint',hashlib.sha256(surface).hexdigest()==d['authentic_surface_protection']['effective_retention_guard_sha256'])
-    check('Monitor terrain not selected for Map1',not any(mask[y*3072+x] for x,y in retention.xy))
-    check('no Map1 footprint on protected authentic surface',not any(x and y for x,y in zip(mask,surface)))
+    check('Monitor terrain not selected for Map1',not any(core[y*3072+x] for x,y in retention.xy))
+    check('no canonical Map1 core footprint on protected authentic surface',not any(x and y for x,y in zip(core,surface)))
     c=read('owner-directed-components.json')['rows'];cm={r['id']:r['map'] for r in c}
     check('all9285 modeled components covered exactly once',len(cm)==len(c)==len(original['chambers'])==9285)
     check('complete selected floor components preserved',all(not cm[r['id']] or all(mask[y*3072+x] for y,lo,hi in r['floor_spans'] for x in range(lo,hi+1)) for r in original['chambers']))
@@ -95,6 +95,34 @@ def main():
     check('future recovery proposal fingerprint',hashlib.sha256(recovery).hexdigest()==d['future_ocean_recovery_candidate_sha256'])
     check('future recovery excludes authentic surface and O1',not any(x and y and not z for x,y,z in zip(recovery,surface,(a.private/'corner-ocean-cleanup-mask.bin').read_bytes())) and not any(recovery[y*3072+x] for x,y in retention.xy))
     check('no future ocean fill authorized',not d['future_ocean_fill_authorized'] and not d['terrain_template_dry_run']['fill_authorized'])
+    v=read('owner-directed-visible-surroundings.json')
+    halo=(a.private/'map1-visible-background-mask.bin').read_bytes()
+    needed=(a.private/'map1-visible-required-mask.bin').read_bytes()
+    conflict=(a.private/'map1-visible-conflict-mask.bin').read_bytes()
+    copies=load(a.private/'map1-background-scenery-copies.json')
+    check('all visible-context masks have full binary world dimensions',all(len(m)==3072**2 and not set(m)-{0,1} for m in (core,halo,needed,conflict)))
+    check('original content core fingerprint retained',hashlib.sha256(core).hexdigest()==v['core_mask_sha256'])
+    check('visible background fingerprint',hashlib.sha256(halo).hexdigest()==v['added_background_mask_sha256'])
+    check('required visible envelope fingerprint',hashlib.sha256(needed).hexdigest()==v['required_envelope_sha256'])
+    check('retained-context overlap fingerprint',hashlib.sha256(conflict).hexdigest()==v['conflict_mask_sha256'])
+    check('every required context cell preserved except explicit corner cleanup',all((not n) or m or c for n,m,c in zip(needed,mask,cleanup)))
+    check('preservation is exactly content core plus original visible background',all(m==bool(c or h) for m,c,h in zip(mask,core,halo)))
+    check('all connected Map1 selections receive context rule',sum(r['core_tiles'] for r in v['allocations'])==sum(core) and all(core[r['seed_world_xy'][1]*3072+r['seed_world_xy'][0]] for r in v['allocations']))
+    check('canonical roots unchanged from owner-correction checkpoint',d['canonical_root_selection_sha256']=='af0a5800461951e89466889c9a8d57daea3112859cb8a5d8bcba9a90c828f9fc')
+    check('independent scenery copies are only whole original native surf/waves',len(copies)==v['independent_decorative_terrain_copies'] and all(source[c['source_root_id']]['kind']=='TERRAIN_RLE' and source[c['source_root_id']]['name'] in ('surf','waves') and rmap[c['source_root_id']]==0 for c in copies))
+    check('terrain dry run accounts for independent scenery copies',d['terrain_template_dry_run']['counts'].get('independent_Map1_background_scenery_instances',0)==len(copies))
+    # Independent samples test dilation across wrap and each side of source runs.
+    from owner_visible_surroundings import RADIUS
+    def nearby(x,y):
+        for yy in range(y-RADIUS,y+RADIUS+1):
+            row=core[(yy%3072)*3072:(yy%3072+1)*3072]
+            for xx in range(x-RADIUS,x+RADIUS+1):
+                if row[xx%3072]:return True
+        return False
+    probes=[(0,0),(3071,3071),(320,2500),(400,2368),(544,2720),(2086,2454),(64,128),(1536,1536)]
+    check('independent native-coordinate context and wrap samples',all(bool(needed[y*3072+x])==nearby(x,y) for x,y in probes))
+    check('both opening shores have original ocean surroundings in Map1 mask',all(mask[y*3072+x] for x,y in [(352,2500),(400,2400),(480,2680),(544,2500)]))
+    check('context work does not claim converted runtime fidelity',v['runtime_fidelity']=='NOT_TESTED' and not v['conversion_authorized'])
     manifest=read('owner-directed-design-manifest.json')
     check('all current matrix fingerprints match manifest',all(hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()==r['sha256'] for r in manifest['matrix_files'].values()))
     current=[load(ROOT/r['path']) for r in manifest['matrix_files'].values()]

@@ -17,6 +17,7 @@ from owner_surface_protection import retained_surface
 from analyze_owner_terrain import analyze as analyze_terrain
 from read_world_records import flex_entries
 from owner_geographic_corrections import derive, UPPER_LEFT, spans as correction_spans
+from owner_visible_surroundings import build as visible_surroundings
 
 ROOT=Path(__file__).resolve().parents[1]
 N=3072
@@ -267,7 +268,13 @@ def main():
     save(private/'mandatory-map1-authored-points.json',mandatory)
     component_rows=[{'id':cid,'map':owners[cid],'basis':'AUTHENTIC_MAINLAND_CONTEXT_OVERRIDES_APPROXIMATE_PAINT' if cid in surface_components else 'EXACT_DREAM_WHOLE_ENVIRONMENT_EXTENSION' if cid in extensions else 'OWNER_APPROVED_MONITOR' if cid in retention.components else 'OWNER_SELECTED_WHOLE_COMPONENT' if owners[cid] else 'OWNER_UNPAINTED_RETENTION','floor_tiles':c['floor_tiles']} for cid,c in chamber.items()]
     save(private/'canonical-root-selectors.json',root_plan);save(private/'contained-selectors.json',descendants)
-    (private/'map1-preservation-mask.bin').write_bytes(mask)
+    core_mask=bytearray(mask)
+    mask,visible_halo,visible_needed,visible_conflicts,scenery_copies,retained_context_contacts,visible_summary=visible_surroundings(a.static,core_mask,records,root_owners,floor,floor_maps,surface,cleanup_mask,native_footprint)
+    for name,value in [('map1-core-preservation-mask',core_mask),('map1-preservation-mask',mask),('map1-visible-background-mask',visible_halo),('map1-visible-required-mask',visible_needed),('map1-visible-conflict-mask',visible_conflicts)]:
+        (private/(name+'.bin')).write_bytes(value)
+    save(private/'map1-background-scenery-copies.json',scenery_copies)
+    save(private/'map1-retained-visible-context-contacts.json',retained_context_contacts)
+    save(ROOT/'inventory/owner-directed-visible-surroundings.json',visible_summary)
     def outside_spans(c):
         result=[]
         for y,lo,hi in c['floor_spans']:
@@ -287,13 +294,13 @@ def main():
     for y in range(N):
         start=None
         for x in range(N+1):
-            occupied=x<N and mask[y*N+x]
+            occupied=x<N and core_mask[y*N+x]
             if occupied and start is None:start=x
             if not occupied and start is not None:spans.append([y,start,x-1]);start=None
     save(private/'visual-selectors.json',{'migration':spans,'extensions':[s for r in extension_spans for s in r['spans']],
                                          'monitor':[s for cid in sorted(retention.components) for s in chamber[cid]['floor_spans']],
-                                         'amber':amber,'opening':opening,'cleanup':correction_spans(cleanup_mask)})
-    terrain_audit=analyze_terrain(a.static,records,root_owners,mask)
+                                         'amber':amber,'opening':opening,'cleanup':correction_spans(cleanup_mask),'background':correction_spans(visible_halo),'context_conflicts':correction_spans(visible_conflicts)})
+    terrain_audit=analyze_terrain(a.static,records,root_owners,mask,{r['source_root_id'] for r in scenery_copies})
     if not terrain_audit['fits_original_unsigned16_template_indices']:raise ValueError('Native terrain template capacity exceeded')
     root_extensions=[]
     for rid,r in roots.items():
@@ -304,7 +311,7 @@ def main():
     save(private/'whole-root-extension-ids.json',root_extensions)
     # Future ocean candidates are a negative-space recovery proposal, not fill.
     # Retained roots, retained modeled floors and authentic surface dominate it.
-    recovery=bytearray(mask)
+    recovery=bytearray(core_mask) # Visible background copies never authorize Map0 ocean edits
     for (cx,cy),rid in cells.items():
         if regions[rid]['category']=='migration':
             for yy in range(cy*16,cy*16+16):recovery[yy*N+cx*16:yy*N+cx*16+16]=b'\1'*16
@@ -328,7 +335,7 @@ def main():
         if name.lower() in ('npc.dat','schedule.dat'):
             opaque.append({'member':name,'payload_sha256':hashlib.sha256(member[13:]).hexdigest(),
                            'treatment':'Preserve original global resource once; NPC inventories inherit their unique actor, unchanged bytes; map assignments supplied separately'})
-    summary={'schema_version':1,'status':'OWNER_REVIEW_PROPOSAL; NO_CONVERSION','source_datasetId':manifest['datasetId'],'selection_file_sha256':hashlib.sha256(a.selection.read_bytes()).hexdigest(),'inputs':{n:hashlib.sha256((a.fixtures/n).read_bytes()).hexdigest() for n in ['inventory-v2.json','m1-world-records-barge-aware.json','global-partition-root-contacts-approved-monitor-A.json']},
+    summary={'schema_version':1,'visible_surroundings':{k:v for k,v in visible_summary.items() if k!='allocations'},'status':'OWNER_REVIEW_PROPOSAL; NO_CONVERSION','source_datasetId':manifest['datasetId'],'selection_file_sha256':hashlib.sha256(a.selection.read_bytes()).hexdigest(),'inputs':{n:hashlib.sha256((a.fixtures/n).read_bytes()).hexdigest() for n in ['inventory-v2.json','m1-world-records-barge-aware.json','global-partition-root-contacts-approved-monitor-A.json']},
              'component_maps':dict(Counter(str(r['map']) for r in component_rows)),'canonical_root_maps':dict(Counter(str(v) for v in root_owners.values())),'contained_maps':dict(Counter(str(r['map']) for r in descendants)),
              'canonical_root_selection_sha256':digest(root_plan),'contained_selection_sha256':digest(descendants),'map1_preserved_tiles':sum(mask),'map1_preservation_mask_sha256':hashlib.sha256(mask).hexdigest(),
              'opaque_native_actor_resources':opaque,'identity_count_scope':'Canonical world IFIX/IREG/terrain roots and their IREG contents; original NPC.DAT inventories are additionally preserved unchanged once, not counted as those3331 IREG descendants',

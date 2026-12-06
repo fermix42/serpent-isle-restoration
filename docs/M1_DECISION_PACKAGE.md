@@ -16,3 +16,5 @@ original inventories. Their old numeric totals are not current migration rules.
 M1 acceptance and implementation authorization are pending. No conversion,
 production engine integration, usecode migration, ocean restoration or sailing has
 begun. Copyrighted review images and full selectors remain local.
+
+Map1 masks now include original visible surroundings separately from canonical content ownership. The current visible-surroundings inventory and owner review identify background scenery, potential retained-context conflicts and supported-view/camera fidelity gates; no converted rendering or acceptance is claimed.

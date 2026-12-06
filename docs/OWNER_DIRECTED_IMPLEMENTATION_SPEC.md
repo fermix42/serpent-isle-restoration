@@ -69,6 +69,16 @@ Use `tools/owner_geographic_corrections.py` with original instance terrain and c
 
 Three extreme corner source frames identify only original natural flats and whole surf footprints, not every cell in their boxes. The exact1,920-cell cleanup mask and21 surf-root identities bind future WP7 removal/ocean replacement. No Map1 copy is made. Keep the original Map0 fidelity stage until WP7; do not implement cleanup or ocean fill during design. Native saved state and original resources are never rewritten here. Fawn and approved Monitor retain absolute protection.
 
+## Full visible surroundings preservation
+
+`owner-directed-visible-surroundings.json` binds the source-backed rule for all404 connected original Map1 content-core allocations. Reproduce private `map1-core-preservation-mask.bin`, `map1-visible-required-mask.bin`, `map1-visible-background-mask.bin`, `map1-visible-conflict-mask.bin`, the final preservation union, background-scenery list and retained-context root contacts. Original core membership and canonical owners are unchanged. The separate background mask must never feed geographic ownership, transition/NPC/schedule routing or future Map0 ocean cleanup.
+
+The current review envelope is the exact toroidal64-tile Chebyshev dilation of every core cell, excluding the owner-discarded corner shore cells. Native `Game_window::get_win_tile_rect` uses logical game pixels/c_tilesize; `gamerend.cc` expands chunk drawing for scrolling and projects lift by c_tilesize/2. A640x480 logical view spans80x60 tiles; the envelope adds24 tiles beyond its40-tile half-width. This is a bounded design/test profile, not an engine guarantee or new resolution limit. Before candidate fidelity validation, cover the actual supported logical viewport, scrolling, camera centers, shape art overhang and roofs. Enlarge the preservation context if needed; never claim runtime equivalence solely from dilation.
+
+Preserve all original non-RLE background instances in that envelope (water, void, snow, scene terrain and shoreline), not just the floor mask. Independent native surf/wave copies use whole original footprints and exact original shape/frame values; Map0 canonical sources remain untouched. Other retained foreground/roof contacts are explicit unresolved visibility/collision requirements. They do not authorize moving Fawn or Monitor, making interactive duplicates, adding engine projections or silently leaving visible gaps. The union includes required source terrain in those contacts, but a converted candidate must prove the full rendered view and reachable context before acceptance. The174,537-cell potential conflict mask includes1,920 explicit corner exclusions; do not interpret all contacts as visible defects. Preserve native occlusion and collision; background copying is not permission to create new playable access to an unrelated area.
+
+The opening stages must show original ocean on every supported view throughout arrival, animation, party placement and scripted transition. Roofed/roofless context must match each applicable original scene. Moon's Eye and other scripted camera targets require the same coverage at their owning map without Avatar movement. Those are targeted candidate checks, not a request for exhaustive campaign replay.
+
 ## Terrain and record serialization
 
 Original terrain templates are shared by world instances and maps. Never edit an
@@ -82,9 +92,14 @@ For a future approved converter:
   RLE instances owned byMap0 keep their exact shape/frame references; those owned
   byMap1 are replaced with the existing native ethereal-void flat, shape48/frame0.
   This temporary vacated storage is not claimed as restored ocean.
-- Map1 keeps original non-RLE flats under the exact preservation union, and only
-  canonical Map1 RLE instances. Use native void elsewhere. Never blindly copy a
-  whole source chunk containing Map0-owned RLE scenery intoMap1.
+- Map1 keeps original non-RLE shape/frame instance values under the complete
+  visible-surroundings preservation union, plus canonical Map1 RLE instances and
+  the explicitly enumerated independent native surf/wave scenery copies. Derive
+  separate IDs such as `(background, source root ID, Map1)` for these475 scenery
+  instances; never count them as migrated canonical roots or shared mutable
+  projections. No NPC/egg/door/container/quest object or roof duplication is
+  implied. Outside the verified visible envelope native void is permitted; its
+  edge must not become visible during supported gameplay/camera views.
 - Include full selected component floors, complete native root/roof footprints,
   both complete opening contexts and reviewed Map1 authored points except the explicit corner terrain exclusions in
   that union. The terrain under a coordinate is preserved even when the recovered

@@ -74,3 +74,5 @@ Latest WP2 progress: both remaining forest sources passed native arrival checks;
 Public engine dependency: [DWD issue](https://github.com/fermix42/dwd-exult/issues/1) and [published development branch](https://github.com/fermix42/dwd-exult/tree/codex/si-restoration-cli). Publication tracker[#10](https://github.com/fermix42/serpent-isle-restoration/issues/10) is complete; no release or campaign acceptance is implied.
 
 Current owner corrections: upper-left void/island and amber structure migrateMap1; extreme upper-left, upper-right and lower-right shore fragments become ocean during WP7 without Map1 copies. Fawn and Monitor stayMap0. No conversion is authorized. See the consolidated M1 owner review for exact selectors.
+
+Map1 preservation now includes original visible surroundings, separately from migration ownership. See `inventory/owner-directed-visible-surroundings.json` and the M1 review for context masks, ocean around the opening shores, independent surf/wave scenery and explicit retained-context visibility/collision gates. No converted rendering or M1 acceptance is claimed.

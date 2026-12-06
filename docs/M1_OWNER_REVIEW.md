@@ -48,6 +48,16 @@ The amber allocation transfers all323 canonical roots (322 terrain instances and
 
 Three corner shore selectors cover1,920 exact natural-flat/whole-surf footprint cells and21 original surf roots (seven per corner). They remain in the Map0 fidelity baseline until ocean work, then become full ocean with those surf instances removed. There is no Map1 copy or preservation requirement. This is explicit owner-approved ocean scope; other vacated coastlines remain uncertain. Original assets remain immutable and no resource conversion is authorized now.
 
+## Original visible surroundings — revised preservation contract
+
+Preservation is not limited to the content floor/object cutout. Every one of the404 connected Map1 content allocations now has a source-derived visible-context rule. The1,523,400-cell content core is unchanged; the full preservation mask is3,718,243 cells, including2,194,843 additional original background cells. The two opening shores retain their surrounding original ocean; upper-left black/ethereal context, snow and authored scene terrain likewise follow the source imagery.
+
+The review envelope extends64 world tiles around every selected cell, with native world wrap. This is a conservative planning envelope for a640x480 logical viewport at8 pixels/tile, allowing24 extra tiles beyond its half-width for lift/art/scroll review. It is not a new player resolution restriction or proof for arbitrary viewport sizes/camera offsets. Candidate generation must recompute or verify coverage for its actual supported logical views and scripted cameras; runtime rendering is NOT TESTED.
+
+Blue on the refreshed maps is additional original background, pink is the unchanged content core. Background copying does not move Fawn, Monitor or any canonical root. Preserve original shape/frame instance values; never fill the outside of a playable floor directly with void if it is visible from that allocation. Native surf/wave scenery may need independent Map1 instances:475 whole native terrain scenery copies are explicitly accounted for separately from original canonical identities. No NPC, egg, door, container, roof or quest-object copy is authorized by this background rule. These copies do not require shared mutable projection machinery.
+
+The context envelope flags174,537 cells touching retained context or the explicit corner exclusions, in orange. This is a conservative potential-overlap worklist, not174,537 demonstrated visible defects or new migration requests. Required original non-RLE terrain remains in the preservation mask even where flagged; retained foreground is not silently moved or replaced with void and declared equivalent. Resolve actual visible retained-object/roof and collision effects through targeted candidate views before fidelity sign-off. All1,920 corner-cleanup cells remain excluded from Map1, as directed. The images are overlays on original native exports, not proof of a converted render.
+
 ## Exact extensions beyond the paint
 
 The proposal includes 3,870 additional modeled floor tiles: 3,358 in Dream World
@@ -110,7 +120,7 @@ with a converted or accepted candidate.
 | Initial actor records Map0 / Map1 | 218 / 138 | 249 / 107 |
 | Original schedule rows Map0 / Map1 | 490 / 91 | 504 / 77 |
 | Proposed mutable roof/object projections | 26,352 conditional candidates | 0 |
-| Map1 exact terrain preservation union | 1,717,637 tiles | 1,523,400 tiles |
+| Map1 exact terrain preservation union | 1,717,637 tiles | 3,718,243 tiles |
 
 The modeled-floor inventory covers all9,285 components (including tiny fragments):
 3,788 retained and5,497 proposed migrated. All292,817 canonical world roots and
@@ -123,8 +133,8 @@ original control/Wait/story conditions. This is not24 automatic crossings.
 Script-created actors retain native creation
 identity and their revised scene destinations.
 
-The terrain dry run requires1,070 extra unique templates beyond the original3,072,
-giving4,142: safely within native16-bit template indices. It emits fingerprints,
+The terrain dry run requires1,178 extra unique templates beyond the original3,072,
+giving4,250: safely within native16-bit template indices. It emits fingerprints,
 not converted resources. Future ocean recovery has3,000,606 candidate tiles after
 retained objects/floors and authentic geography are excluded. That is a later
 review scope, **not an ocean-fill mask or an established reconstructed coastline**.
@@ -179,7 +189,7 @@ The local gallery contains full-world roofed/roofless6144-pixel PNGs and ten
 paired detailed native map comparisons, generally at8 pixels per world tile.
 They show the original graphics with exact translucent data-derived overlays,
 not invented replacement geography. Map1 preservation context is not synonymous
-with a future Map0 ocean edit. Cyan marks exact future corner ocean cleanup without Map1 copies. Gold marks exact additional floor cells; unshaded
+with a future Map0 ocean edit. Cyan marks exact future corner ocean cleanup without Map1 copies. Gold marks exact additional floor cells; blue marks original surrounding background; orange marks potential retained-context conflicts. Unshaded
 geography remains Map0. The gallery and copyrighted images stay local.
 
 Validation comprises the existing structural/provenance suite plus the new

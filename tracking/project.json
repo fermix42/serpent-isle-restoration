@@ -272,7 +272,45 @@
       "amber_map": 1,
       "purpose_unverified": true,
       "conversion_authorized": false
-    }
+    },
+    "visible_surroundings": {
+      "schema_version": 1,
+      "scope": "Original visible background preservation design, separate from canonical migration ownership; no conversion",
+      "logical_viewport_review_pixels": [
+        640,
+        480
+      ],
+      "tile_pixels": 8,
+      "surround_radius_tiles": 64,
+      "viewport_half_width_tiles": 40,
+      "extra_lift_art_scroll_allowance_tiles": 24,
+      "source_basis": [
+        "gamewin.h:get_win_tile_rect uses game width/height divided by c_tilesize",
+        "gamerend.cc:paint_map uses lift*c_tilesize/2 and wraparound",
+        "Original static/u7map and u7chunks instance bytes"
+      ],
+      "limit": "Conservative source-supported envelope, not pixel occlusion or runtime fidelity certification. Larger logical views, free camera outside selected contexts and opaque roof clipping require later candidate checks; do not infer infinite coverage.",
+      "core_tiles": 1523400,
+      "required_view_envelope_tiles": 3720163,
+      "added_original_background_tiles": 2194843,
+      "retained_context_or_corner_conflict_tiles": 174537,
+      "core_mask_sha256": "ad414c33ac97b8a822233a31a4b032138ec4c003b17d6e64e64c4be5d5f4bceb",
+      "required_envelope_sha256": "76ee622424e3287d24ecd68c0162a32433ee0fcbf4f1d01531b5f34924c717a7",
+      "added_background_mask_sha256": "0b8f8e6abaa6547055d816db9c167fd675fc18eb2dab0ebdfd748227b9da20b2",
+      "conflict_mask_sha256": "396deec24854e6557663be6218aad2f6c4b0f03ecff1523e1e8412aff8137353",
+      "original_background_instance_values_sha256": "f6c4bf2003bb36d1d1039a26ef10b4e762876d2dd9fff23dde0c9018538cf17c",
+      "preservation_mask_sha256": "e2e4d5d7c6956734c807161161b83a477f74bba4e92e015d55db98f2c43029c1",
+      "retained_root_contact_count": 5518,
+      "retained_root_contact_ids_sha256": "5acc31d214b5a94868b6ad26cdb4b279d5825a16bc9ab71dad9baa8702a8d965",
+      "canonical_root_ownership_changed": false,
+      "independent_decorative_terrain_copies": 475,
+      "decorative_copy_rule": "Only original TERRAIN_RLE surf/waves, whole footprint, no corner fragments; native independent scenery, never NPCs/eggs/containers/doors or shared mutable projections",
+      "every_core_connected_allocation_has_context_rule": true,
+      "conflict_rule": "Mask includes required original nonRLE terrain, but does not authorize moving retained foreground or changing collision. Keep Fawn/Monitor and all canonical retained content onMap0. Do not copy unrelated retained content or substitute void and claim fidelity. Exact private conflict mask is an unresolved visibility/occlusion and context-disposition worklist for targeted candidate checks, not migration authority.",
+      "runtime_fidelity": "NOT_TESTED",
+      "conversion_authorized": false
+    },
+    "map1_preserved_tiles": 3718243
   },
   "research_artifacts": {
     "world_record_ownership": "docs/WORLD_RECORD_OWNERSHIP.md",
@@ -287,7 +325,7 @@
     "scope": "Current proposed variant; historical model retained under historical_m1_research_checkpoint",
     "owner_review_package": "docs/M1_OWNER_REVIEW.md",
     "independent_design_work": "COMPLETE_FOR_PROPOSED_VARIANT",
-    "remaining": "R1-R4 owner judgments; candidate runtime remains later NOT_TESTED"
+    "remaining": "R1-R4 owner judgments; retained foreground/roof/context contacts, actual supported viewport/camera coverage and converted fidelity require targeted candidate checks, NOT_TESTED"
   },
   "engine_design_dependencies": [
     {

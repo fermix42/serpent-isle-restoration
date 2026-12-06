@@ -6,73 +6,73 @@
       "name": "Amber-ocean-structure-migrate.png",
       "width": 5120,
       "height": 2158,
-      "sha256": "c7d6d424690913e91b7c95744db7cf5e0a0601fc04f7ac4e2875b3fa8edd1a3c"
+      "sha256": "d2df786d6bf36f38701853299a889e41ba9f570d9d8e9ffc9d2b590757afd791"
     },
     {
       "name": "Claw-complete-detached-allocation.png",
       "width": 4864,
       "height": 3182,
-      "sha256": "01ccde9a8155d34046f15baebec86e2c5896f487ed9c7d0632cbfa59d5030789"
+      "sha256": "b0baa608aee6241a7f22d87a4246d069554d1acbc7bba961d9d749bc9b883a87"
     },
     {
       "name": "Crypt-storage-edge-extension.png",
       "width": 4608,
       "height": 3246,
-      "sha256": "e7d289118a7f4d4edc0fa362d73610d4952be98e2281d467878d7ba7590d48a3"
+      "sha256": "9badcd742271b6fecf3412ebf42ba53796f18d852cac6902c66f3e7552d0ac8e"
     },
     {
       "name": "Dream-whole-building-extension.png",
       "width": 4608,
       "height": 2670,
-      "sha256": "5641fe99a743e0e943e0f6f0419e8cb5dd5fd0e26f07ae89c58643920e79bcbd"
+      "sha256": "d0f647a7b4cd41a798d1a2fd45b39e81dbc6d21eb124125bd343e01a3be05df7"
     },
     {
       "name": "Fawn-city-retained-north-pods-migrate.png",
       "width": 5632,
       "height": 3694,
-      "sha256": "135f59577c3ddaad3f7adb4c7137a4e7b3ed2eb6c6828dbe7cad2f47f988ac8c"
+      "sha256": "66c6bfc1e89ff065a1a0bf4fed2a0a14acb51b55ea18a30bd74cb295a07d0735"
     },
     {
       "name": "Lower-right-corner-ocean-cleanup.png",
       "width": 1536,
       "height": 878,
-      "sha256": "c6bf0aee7b4256a555e5064cef2ee08cabf65ebdbc6252594280da119963fbb2"
+      "sha256": "22f4be5d6d4393b1fd294549fc14cdbdd47738ee08a040530fc87096e4c137f4"
     },
     {
       "name": "North-Sunrise-Balance-and-detached-forest.png",
       "width": 8704,
       "height": 1838,
-      "sha256": "c5038a09ba1197af5c48223ade2966c671c145dbd3954b3e981d6832774873de"
+      "sha256": "d059c7fe85db203e413df97edcb98f54e792a296c7c61a0df5c77295c3389ea3"
     },
     {
       "name": "Opening-two-stages-and-real-shore.png",
       "width": 5632,
       "height": 2670,
-      "sha256": "a0290817992c23b1ab3eaed59ed2996d75aa5fd9697561c786492bc4bbba1491"
+      "sha256": "5357eb40b739be113e135f2a8fd44e1d9e27f64f5b3d8958c8b3151a11ce1df2"
     },
     {
       "name": "Upper-left-void-island-and-corner-cleanup.png",
       "width": 4608,
       "height": 2158,
-      "sha256": "34fb703c9714081b36225e228b9034514248e5f55dcdb3aad836cf2b72451b5d"
+      "sha256": "9c050fee9a519267971060a836c57309ce3c2b2570c32d807bcef88572a16007"
     },
     {
       "name": "Upper-right-corner-ocean-cleanup.png",
       "width": 1536,
       "height": 878,
-      "sha256": "e70ae2905206c1f4e48ab2bb94b5beb531291ae783cb61bd83c161ab079710cb"
+      "sha256": "e7cd31223dc25496ad4934ad1d03d9f09236ddfaa6b46989dacde2548e59e7b2"
     },
     {
       "name": "World-roofed.png",
       "width": 6144,
       "height": 6254,
-      "sha256": "7f30007b4f7df4fda62f1d0424124e1bc9368423119c2b6b3a1bc65b95c0834c"
+      "sha256": "9850ff196e3c954faf435e35fe63ad2d3e701691da8a59d85755b0bb6f7bde38"
     },
     {
       "name": "World-roofless.png",
       "width": 6144,
       "height": 6254,
-      "sha256": "d3b0948020cd93f488ecf890da46d40ff721de94047cabc0cf5b93e5dcf3486d"
+      "sha256": "bad365b2573ac53e76dea7eef79c1af3afac993941255c4020ac6d7fd0cf87b8"
     }
   ],
   "native_roofed_sections": 144,
@@ -85,15 +85,16 @@
   "full_world_render_pixels_per_tile": 2,
   "default_detail_pixels_per_tile": 8,
   "large_northern_detail_pixels_per_tile": 4,
-  "actual_renderer_input_sha256": "5daaaa128e108ff12aafca59742d876f4165acef7f6c4c6be210ddb8c5676889",
-  "selector_geometry_semantic_sha256": "faa7e849cb5f0efbb5cf60efa79458eb76a6bd9dc1af2278122cff9409ebc446",
+  "actual_renderer_input_sha256": "192c5ee9fb44b3e3bb2cb8fdaf1fa5024102a706c976735763c2c160a703bfa6",
+  "selector_geometry_semantic_sha256": "2da192b92fb95469acd949f19bc85f15983c600664f1870335851871ef70a7fe",
   "current_selector_geometry_equivalent": true,
   "serialization_note": "Exact current selector file rendered; normalized list geometry separately fingerprinted.",
   "source_atlas_manifest": "validation/native-atlas-20261205.json",
   "renderer": "tools/render_owner_partition_review.ps1",
-  "renderer_sha256": "68ec0f06f17f3eea538fbb5b2e9126a3c3f1f44b7bdfa8ee12ff2a32faa1dc69",
+  "renderer_sha256": "d82b1578663db8a94891529a3d6f14deedef9b5ef68789b72dba6bf0f2040a25",
   "rendered_worlds": "Original Map0 roofed/roofless; proposed overlays, not converted-map rendering",
   "future_coastline_or_ocean_fill_depicted": false,
   "gallery": "Local index.html; no imagery uploads",
-  "corner_cleanup_depicted_as_overlay_only": true
+  "corner_cleanup_depicted_as_overlay_only": true,
+  "visible_background_overlay": "Blue: original background preservation; pink: canonical content core; orange: potential retained-context conflicts, not approved migration"
 }

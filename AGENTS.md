@@ -88,3 +88,7 @@ or production engine integration until the applicable M1/work-package approval.
 ## Subsequent explicit owner corrections — December6
 
 Upper-left void/island allocation and whole amber structure migrateMap1. Amber purpose remains unverified; owner geography overrides prior provisional retention. Three extreme upper-left, upper-right and lower-right shore fragments become full ocean during later ocean work, without Map1 preservation copies. Apply exact native flat/whole-root selectors, not bounding-box cuts. Fawn and Monitor remainMap0. These instructions do not authorize conversion or M1 acceptance.
+
+## Original visible surroundings preservation
+
+Map1 selections include original visible surroundings, including ocean around both opening shores. Content ownership and copied background context are distinct. Preserve native surrounding terrain/shore/snow/void and account for necessary whole native surf/wave scenery separately; never duplicate NPCs/eggs/doors/containers/quest objects or silently move retained Fawn/Monitor. Context envelopes must cover actual supported views/cameras; flag retained foreground/roof/collision conflicts and verify them before fidelity acceptance. Context copies never authorize Map0 ocean edits or conversion. Three owner-discarded corner shore fragments remain excluded fromMap1.

@@ -18,3 +18,5 @@ The exact-source execution receipt is
 All later candidate gameplay/visual validation remains NOT TESTED. No game resources,
 normal configurations or saves were changed; no map conversion or implementation
 has started. Earlier readiness reports are preserved in Git history.
+
+Visible-surroundings masks now cover every Map1 content allocation. Required original background is retained beyond floor/object cutouts; conservative overlaps with retained foreground and larger viewport/camera coverage are explicit candidate fidelity gates. This review readiness is not geometric/rendering equivalence or conversion authority.

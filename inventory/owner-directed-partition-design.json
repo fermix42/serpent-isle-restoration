@@ -1,5 +1,42 @@
 {
   "schema_version": 1,
+  "visible_surroundings": {
+    "schema_version": 1,
+    "scope": "Original visible background preservation design, separate from canonical migration ownership; no conversion",
+    "logical_viewport_review_pixels": [
+      640,
+      480
+    ],
+    "tile_pixels": 8,
+    "surround_radius_tiles": 64,
+    "viewport_half_width_tiles": 40,
+    "extra_lift_art_scroll_allowance_tiles": 24,
+    "source_basis": [
+      "gamewin.h:get_win_tile_rect uses game width/height divided by c_tilesize",
+      "gamerend.cc:paint_map uses lift*c_tilesize/2 and wraparound",
+      "Original static/u7map and u7chunks instance bytes"
+    ],
+    "limit": "Conservative source-supported envelope, not pixel occlusion or runtime fidelity certification. Larger logical views, free camera outside selected contexts and opaque roof clipping require later candidate checks; do not infer infinite coverage.",
+    "core_tiles": 1523400,
+    "required_view_envelope_tiles": 3720163,
+    "added_original_background_tiles": 2194843,
+    "retained_context_or_corner_conflict_tiles": 174537,
+    "core_mask_sha256": "ad414c33ac97b8a822233a31a4b032138ec4c003b17d6e64e64c4be5d5f4bceb",
+    "required_envelope_sha256": "76ee622424e3287d24ecd68c0162a32433ee0fcbf4f1d01531b5f34924c717a7",
+    "added_background_mask_sha256": "0b8f8e6abaa6547055d816db9c167fd675fc18eb2dab0ebdfd748227b9da20b2",
+    "conflict_mask_sha256": "396deec24854e6557663be6218aad2f6c4b0f03ecff1523e1e8412aff8137353",
+    "original_background_instance_values_sha256": "f6c4bf2003bb36d1d1039a26ef10b4e762876d2dd9fff23dde0c9018538cf17c",
+    "preservation_mask_sha256": "e2e4d5d7c6956734c807161161b83a477f74bba4e92e015d55db98f2c43029c1",
+    "retained_root_contact_count": 5518,
+    "retained_root_contact_ids_sha256": "5acc31d214b5a94868b6ad26cdb4b279d5825a16bc9ab71dad9baa8702a8d965",
+    "canonical_root_ownership_changed": false,
+    "independent_decorative_terrain_copies": 475,
+    "decorative_copy_rule": "Only original TERRAIN_RLE surf/waves, whole footprint, no corner fragments; native independent scenery, never NPCs/eggs/containers/doors or shared mutable projections",
+    "every_core_connected_allocation_has_context_rule": true,
+    "conflict_rule": "Mask includes required original nonRLE terrain, but does not authorize moving retained foreground or changing collision. Keep Fawn/Monitor and all canonical retained content onMap0. Do not copy unrelated retained content or substitute void and claim fidelity. Exact private conflict mask is an unresolved visibility/occlusion and context-disposition worklist for targeted candidate checks, not migration authority.",
+    "runtime_fidelity": "NOT_TESTED",
+    "conversion_authorized": false
+  },
   "status": "OWNER_REVIEW_PROPOSAL; NO_CONVERSION",
   "source_datasetId": "58ce671144c7d50d69b3f7673a2332c09562b85f460a12d346204a7bd9840626",
   "selection_file_sha256": "56046b85b7eb3027505ebb6ded99c4fa31405c85832b87efed482892e1d27913",
@@ -22,8 +59,8 @@
   },
   "canonical_root_selection_sha256": "af0a5800461951e89466889c9a8d57daea3112859cb8a5d8bcba9a90c828f9fc",
   "contained_selection_sha256": "233a6acca2b532daf20521422ae127ec11a9d739d501bff173014251168a7aec",
-  "map1_preserved_tiles": 1523400,
-  "map1_preservation_mask_sha256": "ad414c33ac97b8a822233a31a4b032138ec4c003b17d6e64e64c4be5d5f4bceb",
+  "map1_preserved_tiles": 3718243,
+  "map1_preservation_mask_sha256": "e2e4d5d7c6956734c807161161b83a477f74bba4e92e015d55db98f2c43029c1",
   "opaque_native_actor_resources": [
     {
       "member": "npc.dat",
@@ -43,23 +80,24 @@
   "future_ocean_recovery_candidate_sha256": "14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd",
   "future_ocean_fill_authorized": false,
   "map0_flat_policy": "Keep original nonRLE flats; retain canonical Map0 RLE cells; replace migrated RLE cells with native void pending separately approved ocean recovery",
-  "map1_flat_policy": "Keep original nonRLE flats only under preservation union; keep canonical Map1 RLE cells; native void elsewhere; no duplicate original RLE object",
+  "map1_flat_policy": "Keep original nonRLE flats only under preservation union; keep canonical Map1 RLE cells plus explicitly listed independent native surf/wave background copies; native void outside complete context; no duplicate canonical gameplay object",
   "terrain_template_dry_run": {
     "scope": "Dry-run instance template fingerprints only; no u7map/u7chunks/IFIX/IREG resources emitted",
     "original_template_count": 3072,
-    "additional_unique_templates": 1070,
-    "proposed_template_pool_upper_bound": 4142,
+    "additional_unique_templates": 1178,
+    "proposed_template_pool_upper_bound": 4250,
     "fits_original_unsigned16_template_indices": true,
-    "template_assignment_fingerprint_sha256": "8aef053776babd633e7e3b413e143a9a94a9f42aa4c94850a2540900b087c1a3",
+    "template_assignment_fingerprint_sha256": "f77d5c0d4b5c6db423d75ee63cb43170fa11405414c3a5f4feae36cbd186cf75",
     "counts": {
       "RLE_map0": 128351,
-      "changed_map1_chunk_instances": 31226,
-      "Map1_original_nonRLE_flat_instances": 1463976,
+      "changed_map1_chunk_instances": 22988,
+      "Map1_original_nonRLE_flat_instances": 3653865,
       "RLE_map1": 59411,
-      "changed_map0_chunk_instances": 4558
+      "changed_map0_chunk_instances": 4558,
+      "independent_Map1_background_scenery_instances": 475
     },
     "Map0_rule": "Keep original nonRLE flats; retain canonical Map0 RLE cells; replace migrated RLE cells with native void pending separately approved ocean recovery",
-    "Map1_rule": "Keep original nonRLE flats only under preservation union; keep canonical Map1 RLE cells; native void elsewhere; no duplicate original RLE object",
+    "Map1_rule": "Keep original nonRLE flats only under preservation union; keep canonical Map1 RLE cells plus explicitly listed independent native surf/wave background copies; native void outside complete context; no duplicate canonical gameplay object",
     "shared_template_rule": "Original pool indices remain stable; hash-deduplicate complete512-byte derived chunks and append in deterministic map/instance order, then rewrite only owned map-instance references",
     "fill_authorized": false
   },

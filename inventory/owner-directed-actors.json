@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "PROPOSED_DESIGN_ONLY",
-  "partition_sha256": "ef48309cc59c7ca0c264957755a40132dbdc7bb3a9ac09b5fc043d2daafe3c9b",
+  "partition_sha256": "a6ae3159da204c194f5f4f8215bfef8787a4304f4ceffbbb4fa81c8aa1ee5195",
   "rows": [
     {
       "npc": 0,

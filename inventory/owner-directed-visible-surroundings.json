@@ -1,0 +1,6099 @@
+{
+  "schema_version": 1,
+  "scope": "Original visible background preservation design, separate from canonical migration ownership; no conversion",
+  "logical_viewport_review_pixels": [
+    640,
+    480
+  ],
+  "tile_pixels": 8,
+  "surround_radius_tiles": 64,
+  "viewport_half_width_tiles": 40,
+  "extra_lift_art_scroll_allowance_tiles": 24,
+  "source_basis": [
+    "gamewin.h:get_win_tile_rect uses game width/height divided by c_tilesize",
+    "gamerend.cc:paint_map uses lift*c_tilesize/2 and wraparound",
+    "Original static/u7map and u7chunks instance bytes"
+  ],
+  "limit": "Conservative source-supported envelope, not pixel occlusion or runtime fidelity certification. Larger logical views, free camera outside selected contexts and opaque roof clipping require later candidate checks; do not infer infinite coverage.",
+  "core_tiles": 1523400,
+  "required_view_envelope_tiles": 3720163,
+  "added_original_background_tiles": 2194843,
+  "retained_context_or_corner_conflict_tiles": 174537,
+  "core_mask_sha256": "ad414c33ac97b8a822233a31a4b032138ec4c003b17d6e64e64c4be5d5f4bceb",
+  "required_envelope_sha256": "76ee622424e3287d24ecd68c0162a32433ee0fcbf4f1d01531b5f34924c717a7",
+  "added_background_mask_sha256": "0b8f8e6abaa6547055d816db9c167fd675fc18eb2dab0ebdfd748227b9da20b2",
+  "conflict_mask_sha256": "396deec24854e6557663be6218aad2f6c4b0f03ecff1523e1e8412aff8137353",
+  "original_background_instance_values_sha256": "f6c4bf2003bb36d1d1039a26ef10b4e762876d2dd9fff23dde0c9018538cf17c",
+  "preservation_mask_sha256": "e2e4d5d7c6956734c807161161b83a477f74bba4e92e015d55db98f2c43029c1",
+  "retained_root_contact_count": 5518,
+  "retained_root_contact_ids_sha256": "5acc31d214b5a94868b6ad26cdb4b279d5825a16bc9ab71dad9baa8702a8d965",
+  "canonical_root_ownership_changed": false,
+  "independent_decorative_terrain_copies": 475,
+  "decorative_copy_rule": "Only original TERRAIN_RLE surf/waves, whole footprint, no corner fragments; native independent scenery, never NPCs/eggs/containers/doors or shared mutable projections",
+  "every_core_connected_allocation_has_context_rule": true,
+  "allocations": [
+    {
+      "id": "VC-48",
+      "seed_world_xy": [
+        48,
+        0
+      ],
+      "core_tiles": 16640,
+      "reporting_bounds_only": [
+        48,
+        0,
+        255,
+        95
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-1568",
+      "seed_world_xy": [
+        1568,
+        0
+      ],
+      "core_tiles": 272896,
+      "reporting_bounds_only": [
+        1296,
+        0,
+        2031,
+        415
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2560",
+      "seed_world_xy": [
+        2560,
+        0
+      ],
+      "core_tiles": 5839,
+      "reporting_bounds_only": [
+        2560,
+        0,
+        2639,
+        79
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-18344",
+      "seed_world_xy": [
+        2984,
+        5
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2984,
+        5,
+        2985,
+        6
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-30628",
+      "seed_world_xy": [
+        2980,
+        9
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2980,
+        9,
+        2981,
+        10
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-33673",
+      "seed_world_xy": [
+        2953,
+        10
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2953,
+        10,
+        2954,
+        11
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-36778",
+      "seed_world_xy": [
+        2986,
+        11
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2986,
+        11,
+        2986,
+        11
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-42904",
+      "seed_world_xy": [
+        2968,
+        13
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2968,
+        13,
+        2968,
+        13
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-45971",
+      "seed_world_xy": [
+        2963,
+        14
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2963,
+        14,
+        2963,
+        14
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-51232",
+      "seed_world_xy": [
+        2080,
+        16
+      ],
+      "core_tiles": 30272,
+      "reporting_bounds_only": [
+        2064,
+        16,
+        2303,
+        191
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-51936",
+      "seed_world_xy": [
+        2784,
+        16
+      ],
+      "core_tiles": 153,
+      "reporting_bounds_only": [
+        2784,
+        16,
+        2815,
+        47
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-55187",
+      "seed_world_xy": [
+        2963,
+        17
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2963,
+        17,
+        2964,
+        18
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-55199",
+      "seed_world_xy": [
+        2975,
+        17
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2975,
+        17,
+        2975,
+        17
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-64388",
+      "seed_world_xy": [
+        2948,
+        20
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2948,
+        20,
+        2948,
+        20
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-64402",
+      "seed_world_xy": [
+        2962,
+        20
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2962,
+        20,
+        2962,
+        20
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-67318",
+      "seed_world_xy": [
+        2806,
+        21
+      ],
+      "core_tiles": 16,
+      "reporting_bounds_only": [
+        2806,
+        21,
+        2809,
+        24
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-70546",
+      "seed_world_xy": [
+        2962,
+        22
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2962,
+        22,
+        2963,
+        23
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-73632",
+      "seed_world_xy": [
+        2976,
+        23
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2976,
+        23,
+        2976,
+        23
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-73635",
+      "seed_world_xy": [
+        2979,
+        23
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2979,
+        23,
+        2980,
+        24
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-76080",
+      "seed_world_xy": [
+        2352,
+        24
+      ],
+      "core_tiles": 481,
+      "reporting_bounds_only": [
+        2352,
+        24,
+        2378,
+        45
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-76168",
+      "seed_world_xy": [
+        2440,
+        24
+      ],
+      "core_tiles": 10902,
+      "reporting_bounds_only": [
+        2440,
+        24,
+        2535,
+        143
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-79769",
+      "seed_world_xy": [
+        2969,
+        25
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2969,
+        25,
+        2969,
+        25
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-88975",
+      "seed_world_xy": [
+        2959,
+        28
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2959,
+        28,
+        2959,
+        28
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-88994",
+      "seed_world_xy": [
+        2978,
+        28
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2978,
+        28,
+        2978,
+        28
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-92029",
+      "seed_world_xy": [
+        2941,
+        29
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2941,
+        29,
+        2942,
+        30
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-92052",
+      "seed_world_xy": [
+        2964,
+        29
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2964,
+        29,
+        2964,
+        29
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-98205",
+      "seed_world_xy": [
+        2973,
+        31
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2973,
+        31,
+        2973,
+        31
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-101271",
+      "seed_world_xy": [
+        2967,
+        32
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2967,
+        32,
+        2967,
+        32
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-101273",
+      "seed_world_xy": [
+        2969,
+        32
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2969,
+        32,
+        2969,
+        32
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-104315",
+      "seed_world_xy": [
+        2939,
+        33
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2939,
+        33,
+        2940,
+        34
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-104331",
+      "seed_world_xy": [
+        2955,
+        33
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2955,
+        33,
+        2956,
+        34
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-119529",
+      "seed_world_xy": [
+        2793,
+        38
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2793,
+        38,
+        2793,
+        38
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-128304",
+      "seed_world_xy": [
+        2352,
+        41
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2352,
+        41,
+        2353,
+        42
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-128922",
+      "seed_world_xy": [
+        2970,
+        41
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2970,
+        41,
+        2970,
+        41
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-134452",
+      "seed_world_xy": [
+        2356,
+        43
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2356,
+        43,
+        2357,
+        44
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-134466",
+      "seed_world_xy": [
+        2370,
+        43
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2370,
+        43,
+        2371,
+        44
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-146740",
+      "seed_world_xy": [
+        2356,
+        47
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2356,
+        47,
+        2356,
+        47
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-146757",
+      "seed_world_xy": [
+        2373,
+        47
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2373,
+        47,
+        2373,
+        47
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-152880",
+      "seed_world_xy": [
+        2352,
+        49
+      ],
+      "core_tiles": 14,
+      "reporting_bounds_only": [
+        2352,
+        49,
+        2355,
+        54
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-152905",
+      "seed_world_xy": [
+        2377,
+        49
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2377,
+        49,
+        2378,
+        50
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-159051",
+      "seed_world_xy": [
+        2379,
+        51
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2379,
+        51,
+        2380,
+        52
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-159272",
+      "seed_world_xy": [
+        2600,
+        51
+      ],
+      "core_tiles": 12,
+      "reporting_bounds_only": [
+        2600,
+        51,
+        2602,
+        54
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-165192",
+      "seed_world_xy": [
+        2376,
+        53
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2376,
+        53,
+        2377,
+        54
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-168245",
+      "seed_world_xy": [
+        2357,
+        54
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2357,
+        54,
+        2357,
+        54
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-168261",
+      "seed_world_xy": [
+        2373,
+        54
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2373,
+        54,
+        2373,
+        54
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-177456",
+      "seed_world_xy": [
+        2352,
+        57
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2352,
+        57,
+        2353,
+        58
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-177481",
+      "seed_world_xy": [
+        2377,
+        57
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2377,
+        57,
+        2378,
+        58
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-183602",
+      "seed_world_xy": [
+        2354,
+        59
+      ],
+      "core_tiles": 8,
+      "reporting_bounds_only": [
+        2353,
+        59,
+        2355,
+        62
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-183627",
+      "seed_world_xy": [
+        2379,
+        59
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2379,
+        59,
+        2380,
+        60
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-189749",
+      "seed_world_xy": [
+        2357,
+        61
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2357,
+        61,
+        2357,
+        61
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-189765",
+      "seed_world_xy": [
+        2373,
+        61
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2373,
+        61,
+        2373,
+        61
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-189768",
+      "seed_world_xy": [
+        2376,
+        61
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2376,
+        61,
+        2377,
+        62
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-193102",
+      "seed_world_xy": [
+        2638,
+        62
+      ],
+      "core_tiles": 3,
+      "reporting_bounds_only": [
+        2638,
+        62,
+        2639,
+        63
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-199600",
+      "seed_world_xy": [
+        2992,
+        64
+      ],
+      "core_tiles": 12544,
+      "reporting_bounds_only": [
+        2960,
+        64,
+        3055,
+        239
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-202032",
+      "seed_world_xy": [
+        2352,
+        65
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2352,
+        65,
+        2353,
+        66
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-202057",
+      "seed_world_xy": [
+        2377,
+        65
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2377,
+        65,
+        2378,
+        66
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-208178",
+      "seed_world_xy": [
+        2354,
+        67
+      ],
+      "core_tiles": 8,
+      "reporting_bounds_only": [
+        2353,
+        67,
+        2355,
+        70
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-208203",
+      "seed_world_xy": [
+        2379,
+        67
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2379,
+        67,
+        2380,
+        68
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-211258",
+      "seed_world_xy": [
+        2362,
+        68
+      ],
+      "core_tiles": 36,
+      "reporting_bounds_only": [
+        2362,
+        68,
+        2367,
+        73
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-214325",
+      "seed_world_xy": [
+        2357,
+        69
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2357,
+        69,
+        2357,
+        69
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-214341",
+      "seed_world_xy": [
+        2373,
+        69
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        2373,
+        69,
+        2373,
+        70
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-214344",
+      "seed_world_xy": [
+        2376,
+        69
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2376,
+        69,
+        2377,
+        70
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-226608",
+      "seed_world_xy": [
+        2352,
+        73
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2352,
+        73,
+        2353,
+        74
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-226633",
+      "seed_world_xy": [
+        2377,
+        73
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2377,
+        73,
+        2378,
+        74
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-232754",
+      "seed_world_xy": [
+        2354,
+        75
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2354,
+        75,
+        2355,
+        76
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-232779",
+      "seed_world_xy": [
+        2379,
+        75
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2379,
+        75,
+        2380,
+        76
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-238901",
+      "seed_world_xy": [
+        2357,
+        77
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2357,
+        77,
+        2357,
+        77
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-238917",
+      "seed_world_xy": [
+        2373,
+        77
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2373,
+        77,
+        2373,
+        77
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-248496",
+      "seed_world_xy": [
+        2736,
+        80
+      ],
+      "core_tiles": 4792,
+      "reporting_bounds_only": [
+        2704,
+        80,
+        2799,
+        175
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-248576",
+      "seed_world_xy": [
+        2816,
+        80
+      ],
+      "core_tiles": 3542,
+      "reporting_bounds_only": [
+        2816,
+        80,
+        2863,
+        167
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-248640",
+      "seed_world_xy": [
+        2880,
+        80
+      ],
+      "core_tiles": 3527,
+      "reporting_bounds_only": [
+        2880,
+        80,
+        2927,
+        167
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-248704",
+      "seed_world_xy": [
+        2944,
+        80
+      ],
+      "core_tiles": 1374,
+      "reporting_bounds_only": [
+        2944,
+        80,
+        2967,
+        143
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-251184",
+      "seed_world_xy": [
+        2352,
+        81
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2352,
+        81,
+        2353,
+        82
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-251209",
+      "seed_world_xy": [
+        2377,
+        81
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2377,
+        81,
+        2378,
+        82
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-254264",
+      "seed_world_xy": [
+        2360,
+        82
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2360,
+        82,
+        2360,
+        82
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-254274",
+      "seed_world_xy": [
+        2370,
+        82
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2370,
+        82,
+        2370,
+        82
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-257330",
+      "seed_world_xy": [
+        2354,
+        83
+      ],
+      "core_tiles": 5,
+      "reporting_bounds_only": [
+        2354,
+        83,
+        2355,
+        85
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-257355",
+      "seed_world_xy": [
+        2379,
+        83
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2379,
+        83,
+        2380,
+        84
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-263496",
+      "seed_world_xy": [
+        2376,
+        85
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2376,
+        85,
+        2376,
+        85
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-266550",
+      "seed_world_xy": [
+        2358,
+        86
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2358,
+        86,
+        2359,
+        87
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-266562",
+      "seed_world_xy": [
+        2370,
+        86
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2370,
+        86,
+        2371,
+        87
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-267346",
+      "seed_world_xy": [
+        82,
+        87
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        82,
+        87,
+        82,
+        87
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-272696",
+      "seed_world_xy": [
+        2360,
+        88
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2360,
+        88,
+        2361,
+        89
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-272708",
+      "seed_world_xy": [
+        2372,
+        88
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2372,
+        88,
+        2373,
+        89
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-297488",
+      "seed_world_xy": [
+        2576,
+        96
+      ],
+      "core_tiles": 339,
+      "reporting_bounds_only": [
+        2576,
+        96,
+        2624,
+        128
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-303639",
+      "seed_world_xy": [
+        2583,
+        98
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2583,
+        98,
+        2583,
+        98
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-303641",
+      "seed_world_xy": [
+        2585,
+        98
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2585,
+        98,
+        2585,
+        98
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-303650",
+      "seed_world_xy": [
+        2594,
+        98
+      ],
+      "core_tiles": 15,
+      "reporting_bounds_only": [
+        2594,
+        98,
+        2598,
+        100
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-303658",
+      "seed_world_xy": [
+        2602,
+        98
+      ],
+      "core_tiles": 15,
+      "reporting_bounds_only": [
+        2602,
+        98,
+        2606,
+        100
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-303665",
+      "seed_world_xy": [
+        2609,
+        98
+      ],
+      "core_tiles": 15,
+      "reporting_bounds_only": [
+        2609,
+        98,
+        2613,
+        100
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-303672",
+      "seed_world_xy": [
+        2616,
+        98
+      ],
+      "core_tiles": 15,
+      "reporting_bounds_only": [
+        2616,
+        98,
+        2620,
+        100
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-319019",
+      "seed_world_xy": [
+        2603,
+        103
+      ],
+      "core_tiles": 15,
+      "reporting_bounds_only": [
+        2603,
+        103,
+        2607,
+        105
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-319031",
+      "seed_world_xy": [
+        2615,
+        103
+      ],
+      "core_tiles": 15,
+      "reporting_bounds_only": [
+        2615,
+        103,
+        2619,
+        105
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-322086",
+      "seed_world_xy": [
+        2598,
+        104
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2598,
+        104,
+        2599,
+        105
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-337451",
+      "seed_world_xy": [
+        2603,
+        109
+      ],
+      "core_tiles": 15,
+      "reporting_bounds_only": [
+        2603,
+        109,
+        2607,
+        111
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-337463",
+      "seed_world_xy": [
+        2615,
+        109
+      ],
+      "core_tiles": 15,
+      "reporting_bounds_only": [
+        2615,
+        109,
+        2619,
+        111
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-340518",
+      "seed_world_xy": [
+        2598,
+        110
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2598,
+        110,
+        2599,
+        111
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-344208",
+      "seed_world_xy": [
+        144,
+        112
+      ],
+      "core_tiles": 8192,
+      "reporting_bounds_only": [
+        144,
+        112,
+        239,
+        207
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-349724",
+      "seed_world_xy": [
+        2588,
+        113
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        2588,
+        113,
+        2589,
+        113
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-365084",
+      "seed_world_xy": [
+        2588,
+        118
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        2588,
+        118,
+        2589,
+        118
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-377379",
+      "seed_world_xy": [
+        2595,
+        122
+      ],
+      "core_tiles": 22,
+      "reporting_bounds_only": [
+        2595,
+        122,
+        2603,
+        125
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-377393",
+      "seed_world_xy": [
+        2609,
+        122
+      ],
+      "core_tiles": 24,
+      "reporting_bounds_only": [
+        2609,
+        122,
+        2618,
+        125
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-380444",
+      "seed_world_xy": [
+        2588,
+        123
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        2588,
+        123,
+        2589,
+        123
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-383512",
+      "seed_world_xy": [
+        2584,
+        124
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2584,
+        124,
+        2585,
+        125
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-383518",
+      "seed_world_xy": [
+        2590,
+        124
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        2590,
+        124,
+        2591,
+        125
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-444704",
+      "seed_world_xy": [
+        2336,
+        144
+      ],
+      "core_tiles": 5744,
+      "reporting_bounds_only": [
+        2336,
+        144,
+        2399,
+        239
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-445008",
+      "seed_world_xy": [
+        2640,
+        144
+      ],
+      "core_tiles": 3136,
+      "reporting_bounds_only": [
+        2600,
+        144,
+        2671,
+        191
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-493928",
+      "seed_world_xy": [
+        2408,
+        160
+      ],
+      "core_tiles": 3584,
+      "reporting_bounds_only": [
+        2408,
+        160,
+        2471,
+        247
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-494024",
+      "seed_world_xy": [
+        2504,
+        160
+      ],
+      "core_tiles": 1152,
+      "reporting_bounds_only": [
+        2504,
+        160,
+        2551,
+        183
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-506164",
+      "seed_world_xy": [
+        2356,
+        164
+      ],
+      "core_tiles": 128,
+      "reporting_bounds_only": [
+        2356,
+        164,
+        2371,
+        171
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-512329",
+      "seed_world_xy": [
+        2377,
+        166
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2377,
+        166,
+        2377,
+        166
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-530764",
+      "seed_world_xy": [
+        2380,
+        172
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2380,
+        172,
+        2380,
+        172
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-543520",
+      "seed_world_xy": [
+        2848,
+        176
+      ],
+      "core_tiles": 1020,
+      "reporting_bounds_only": [
+        2848,
+        176,
+        2879,
+        215
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-592528",
+      "seed_world_xy": [
+        2704,
+        192
+      ],
+      "core_tiles": 137,
+      "reporting_bounds_only": [
+        2704,
+        192,
+        2735,
+        208
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-592576",
+      "seed_world_xy": [
+        2752,
+        192
+      ],
+      "core_tiles": 1020,
+      "reporting_bounds_only": [
+        2752,
+        192,
+        2783,
+        231
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-592624",
+      "seed_world_xy": [
+        2800,
+        192
+      ],
+      "core_tiles": 1020,
+      "reporting_bounds_only": [
+        2800,
+        192,
+        2831,
+        231
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-641872",
+      "seed_world_xy": [
+        2896,
+        208
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        2896,
+        208,
+        2927,
+        239
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-678902",
+      "seed_world_xy": [
+        3062,
+        220
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3062,
+        220,
+        3062,
+        220
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-724982",
+      "seed_world_xy": [
+        3062,
+        235
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3062,
+        235,
+        3062,
+        235
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-1133168",
+      "seed_world_xy": [
+        2672,
+        368
+      ],
+      "core_tiles": 73984,
+      "reporting_bounds_only": [
+        2672,
+        368,
+        2943,
+        639
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-1289203",
+      "seed_world_xy": [
+        2035,
+        419
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2035,
+        419,
+        2042,
+        426
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-1341409",
+      "seed_world_xy": [
+        2017,
+        436
+      ],
+      "core_tiles": 128,
+      "reporting_bounds_only": [
+        2017,
+        436,
+        2028,
+        447
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2067344",
+      "seed_world_xy": [
+        2960,
+        672
+      ],
+      "core_tiles": 5698,
+      "reporting_bounds_only": [
+        2960,
+        672,
+        3047,
+        751
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2134954",
+      "seed_world_xy": [
+        2986,
+        694
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2986,
+        694,
+        2986,
+        694
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2134957",
+      "seed_world_xy": [
+        2989,
+        694
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2989,
+        694,
+        2989,
+        694
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2134980",
+      "seed_world_xy": [
+        3012,
+        694
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3012,
+        694,
+        3012,
+        694
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2138054",
+      "seed_world_xy": [
+        3014,
+        695
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3014,
+        695,
+        3014,
+        695
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2141127",
+      "seed_world_xy": [
+        3015,
+        696
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3015,
+        696,
+        3015,
+        696
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2147240",
+      "seed_world_xy": [
+        2984,
+        698
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        2984,
+        698,
+        2985,
+        698
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2159526",
+      "seed_world_xy": [
+        2982,
+        702
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2982,
+        702,
+        2982,
+        702
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2162626",
+      "seed_world_xy": [
+        3010,
+        703
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3010,
+        703,
+        3010,
+        703
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2162848",
+      "seed_world_xy": [
+        160,
+        704
+      ],
+      "core_tiles": 6411,
+      "reporting_bounds_only": [
+        144,
+        704,
+        247,
+        775
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2168750",
+      "seed_world_xy": [
+        2990,
+        705
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2990,
+        705,
+        2990,
+        705
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2168759",
+      "seed_world_xy": [
+        2999,
+        705
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2999,
+        705,
+        2999,
+        705
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2168769",
+      "seed_world_xy": [
+        3009,
+        705
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3009,
+        705,
+        3009,
+        705
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2171826",
+      "seed_world_xy": [
+        2994,
+        706
+      ],
+      "core_tiles": 11,
+      "reporting_bounds_only": [
+        2992,
+        706,
+        2996,
+        708
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2174889",
+      "seed_world_xy": [
+        2985,
+        707
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2985,
+        707,
+        2985,
+        707
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2174907",
+      "seed_world_xy": [
+        3003,
+        707
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        3003,
+        707,
+        3004,
+        708
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2177484",
+      "seed_world_xy": [
+        2508,
+        708
+      ],
+      "core_tiles": 304,
+      "reporting_bounds_only": [
+        2496,
+        708,
+        2519,
+        735
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2181044",
+      "seed_world_xy": [
+        2996,
+        709
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2996,
+        709,
+        2996,
+        709
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2181058",
+      "seed_world_xy": [
+        3010,
+        709
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3010,
+        709,
+        3010,
+        709
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2184119",
+      "seed_world_xy": [
+        2999,
+        710
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2999,
+        710,
+        2999,
+        710
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2189784",
+      "seed_world_xy": [
+        2520,
+        712
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2520,
+        712,
+        2527,
+        719
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2190262",
+      "seed_world_xy": [
+        2998,
+        712
+      ],
+      "core_tiles": 36,
+      "reporting_bounds_only": [
+        2993,
+        712,
+        3001,
+        717
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2193340",
+      "seed_world_xy": [
+        3004,
+        713
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        3004,
+        713,
+        3005,
+        714
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2202566",
+      "seed_world_xy": [
+        3014,
+        716
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3014,
+        716,
+        3014,
+        716
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2205625",
+      "seed_world_xy": [
+        3001,
+        717
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3001,
+        717,
+        3001,
+        717
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2208680",
+      "seed_world_xy": [
+        2984,
+        718
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2984,
+        718,
+        2984,
+        718
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2208711",
+      "seed_world_xy": [
+        3015,
+        718
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3015,
+        718,
+        3015,
+        718
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2211786",
+      "seed_world_xy": [
+        3018,
+        719
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3018,
+        719,
+        3018,
+        719
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2211872",
+      "seed_world_xy": [
+        32,
+        720
+      ],
+      "core_tiles": 10944,
+      "reporting_bounds_only": [
+        24,
+        720,
+        135,
+        871
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2217894",
+      "seed_world_xy": [
+        2982,
+        721
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2982,
+        721,
+        2982,
+        721
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2220980",
+      "seed_world_xy": [
+        2996,
+        722
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2996,
+        722,
+        2996,
+        722
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2220996",
+      "seed_world_xy": [
+        3012,
+        722
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3012,
+        722,
+        3012,
+        722
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2224067",
+      "seed_world_xy": [
+        3011,
+        723
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3011,
+        723,
+        3011,
+        723
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2230215",
+      "seed_world_xy": [
+        3015,
+        725
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3015,
+        725,
+        3015,
+        725
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2230217",
+      "seed_world_xy": [
+        3017,
+        725
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3017,
+        725,
+        3017,
+        725
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2233254",
+      "seed_world_xy": [
+        2982,
+        726
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2982,
+        726,
+        2982,
+        726
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2233256",
+      "seed_world_xy": [
+        2984,
+        726
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        2984,
+        726,
+        2984,
+        727
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2233271",
+      "seed_world_xy": [
+        2999,
+        726
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2999,
+        726,
+        2999,
+        726
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2233278",
+      "seed_world_xy": [
+        3006,
+        726
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3006,
+        726,
+        3006,
+        726
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2236358",
+      "seed_world_xy": [
+        3014,
+        727
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        3014,
+        727,
+        3014,
+        727
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2242481",
+      "seed_world_xy": [
+        2993,
+        729
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2993,
+        729,
+        2993,
+        729
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2242501",
+      "seed_world_xy": [
+        3013,
+        729
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        3013,
+        729,
+        3013,
+        730
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2245548",
+      "seed_world_xy": [
+        2988,
+        730
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2988,
+        730,
+        2988,
+        730
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2361732",
+      "seed_world_xy": [
+        2436,
+        768
+      ],
+      "core_tiles": 192,
+      "reporting_bounds_only": [
+        2432,
+        768,
+        2447,
+        783
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2361824",
+      "seed_world_xy": [
+        2528,
+        768
+      ],
+      "core_tiles": 4864,
+      "reporting_bounds_only": [
+        2464,
+        768,
+        2559,
+        895
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2411088",
+      "seed_world_xy": [
+        2640,
+        784
+      ],
+      "core_tiles": 5120,
+      "reporting_bounds_only": [
+        2592,
+        784,
+        2815,
+        831
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2605784",
+      "seed_world_xy": [
+        728,
+        848
+      ],
+      "core_tiles": 3776,
+      "reporting_bounds_only": [
+        704,
+        848,
+        799,
+        895
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2614867",
+      "seed_world_xy": [
+        595,
+        851
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        595,
+        851,
+        602,
+        858
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2654848",
+      "seed_world_xy": [
+        640,
+        864
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        640,
+        864,
+        663,
+        887
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2654880",
+      "seed_world_xy": [
+        672,
+        864
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        672,
+        864,
+        695,
+        887
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2656848",
+      "seed_world_xy": [
+        2640,
+        864
+      ],
+      "core_tiles": 149,
+      "reporting_bounds_only": [
+        2640,
+        864,
+        2671,
+        895
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2664019",
+      "seed_world_xy": [
+        595,
+        867
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        595,
+        867,
+        602,
+        874
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2703392",
+      "seed_world_xy": [
+        32,
+        880
+      ],
+      "core_tiles": 258800,
+      "reporting_bounds_only": [
+        0,
+        880,
+        3071,
+        1551
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2705952",
+      "seed_world_xy": [
+        2592,
+        880
+      ],
+      "core_tiles": 289,
+      "reporting_bounds_only": [
+        2592,
+        880,
+        2608,
+        896
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2706096",
+      "seed_world_xy": [
+        2736,
+        880
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        2736,
+        880,
+        2767,
+        911
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2753168",
+      "seed_world_xy": [
+        656,
+        896
+      ],
+      "core_tiles": 3812,
+      "reporting_bounds_only": [
+        611,
+        896,
+        711,
+        951
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2802384",
+      "seed_world_xy": [
+        720,
+        912
+      ],
+      "core_tiles": 20871,
+      "reporting_bounds_only": [
+        608,
+        912,
+        799,
+        1135
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2851636",
+      "seed_world_xy": [
+        820,
+        928
+      ],
+      "core_tiles": 192,
+      "reporting_bounds_only": [
+        816,
+        928,
+        831,
+        943
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-2853472",
+      "seed_world_xy": [
+        2656,
+        928
+      ],
+      "core_tiles": 6400,
+      "reporting_bounds_only": [
+        2592,
+        928,
+        2735,
+        1007
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-3148368",
+      "seed_world_xy": [
+        2640,
+        1024
+      ],
+      "core_tiles": 17920,
+      "reporting_bounds_only": [
+        2608,
+        1024,
+        2815,
+        1231
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-3155763",
+      "seed_world_xy": [
+        819,
+        1027
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        819,
+        1027,
+        826,
+        1034
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-3182836",
+      "seed_world_xy": [
+        244,
+        1036
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        244,
+        1036,
+        251,
+        1043
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-3197488",
+      "seed_world_xy": [
+        2608,
+        1040
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        2608,
+        1040,
+        2655,
+        1071
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-3354936",
+      "seed_world_xy": [
+        312,
+        1092
+      ],
+      "core_tiles": 96,
+      "reporting_bounds_only": [
+        304,
+        1092,
+        315,
+        1103
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-3689184",
+      "seed_world_xy": [
+        2784,
+        1200
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        2784,
+        1200,
+        2815,
+        1231
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4178256",
+      "seed_world_xy": [
+        336,
+        1360
+      ],
+      "core_tiles": 2816,
+      "reporting_bounds_only": [
+        336,
+        1360,
+        399,
+        1407
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4374816",
+      "seed_world_xy": [
+        288,
+        1424
+      ],
+      "core_tiles": 2752,
+      "reporting_bounds_only": [
+        272,
+        1424,
+        327,
+        1511
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4380416",
+      "seed_world_xy": [
+        2816,
+        1425
+      ],
+      "core_tiles": 128,
+      "reporting_bounds_only": [
+        2816,
+        1425,
+        2827,
+        1436
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4546263",
+      "seed_world_xy": [
+        2775,
+        1479
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2775,
+        1479,
+        2775,
+        1479
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4583128",
+      "seed_world_xy": [
+        2776,
+        1491
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2776,
+        1491,
+        2776,
+        1491
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4592361",
+      "seed_world_xy": [
+        2793,
+        1494
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2793,
+        1494,
+        2793,
+        1494
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4601572",
+      "seed_world_xy": [
+        2788,
+        1497
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2788,
+        1497,
+        2788,
+        1497
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4669824",
+      "seed_world_xy": [
+        384,
+        1520
+      ],
+      "core_tiles": 33280,
+      "reporting_bounds_only": [
+        96,
+        1520,
+        447,
+        1791
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4719648",
+      "seed_world_xy": [
+        1056,
+        1536
+      ],
+      "core_tiles": 2304,
+      "reporting_bounds_only": [
+        1056,
+        1536,
+        1103,
+        1583
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4719712",
+      "seed_world_xy": [
+        1120,
+        1536
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        1120,
+        1536,
+        1151,
+        1583
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4768720",
+      "seed_world_xy": [
+        976,
+        1552
+      ],
+      "core_tiles": 1536,
+      "reporting_bounds_only": [
+        976,
+        1552,
+        1023,
+        1583
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4817040",
+      "seed_world_xy": [
+        144,
+        1568
+      ],
+      "core_tiles": 6824,
+      "reporting_bounds_only": [
+        16,
+        1568,
+        176,
+        1663
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4819760",
+      "seed_world_xy": [
+        2864,
+        1568
+      ],
+      "core_tiles": 8704,
+      "reporting_bounds_only": [
+        2832,
+        1568,
+        2943,
+        1663
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4866976",
+      "seed_world_xy": [
+        928,
+        1584
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        928,
+        1584,
+        959,
+        1615
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4967328",
+      "seed_world_xy": [
+        2976,
+        1616
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1616,
+        2999,
+        1639
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4967360",
+      "seed_world_xy": [
+        3008,
+        1616
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1616,
+        3031,
+        1639
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-4967392",
+      "seed_world_xy": [
+        3040,
+        1616
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1616,
+        3063,
+        1639
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5013968",
+      "seed_world_xy": [
+        464,
+        1632
+      ],
+      "core_tiles": 1600,
+      "reporting_bounds_only": [
+        464,
+        1632,
+        503,
+        1671
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5065632",
+      "seed_world_xy": [
+        2976,
+        1648
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1648,
+        2999,
+        1671
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5065664",
+      "seed_world_xy": [
+        3008,
+        1648
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1648,
+        3031,
+        1671
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5065696",
+      "seed_world_xy": [
+        3040,
+        1648
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1648,
+        3063,
+        1671
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5161408",
+      "seed_world_xy": [
+        448,
+        1680
+      ],
+      "core_tiles": 35648,
+      "reporting_bounds_only": [
+        384,
+        1680,
+        567,
+        2055
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5163936",
+      "seed_world_xy": [
+        2976,
+        1680
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1680,
+        2999,
+        1703
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5163968",
+      "seed_world_xy": [
+        3008,
+        1680
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1680,
+        3031,
+        1703
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5164000",
+      "seed_world_xy": [
+        3040,
+        1680
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1680,
+        3063,
+        1703
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5210512",
+      "seed_world_xy": [
+        400,
+        1696
+      ],
+      "core_tiles": 256,
+      "reporting_bounds_only": [
+        400,
+        1696,
+        415,
+        1711
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5259296",
+      "seed_world_xy": [
+        32,
+        1712
+      ],
+      "core_tiles": 1280,
+      "reporting_bounds_only": [
+        32,
+        1712,
+        63,
+        1751
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5262240",
+      "seed_world_xy": [
+        2976,
+        1712
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1712,
+        2999,
+        1735
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5262272",
+      "seed_world_xy": [
+        3008,
+        1712
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1712,
+        3031,
+        1735
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5262304",
+      "seed_world_xy": [
+        3040,
+        1712
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1712,
+        3063,
+        1735
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5308976",
+      "seed_world_xy": [
+        560,
+        1728
+      ],
+      "core_tiles": 2240,
+      "reporting_bounds_only": [
+        560,
+        1728,
+        615,
+        1767
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5360544",
+      "seed_world_xy": [
+        2976,
+        1744
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1744,
+        2999,
+        1767
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5360576",
+      "seed_world_xy": [
+        3008,
+        1744
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1744,
+        3031,
+        1767
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5360608",
+      "seed_world_xy": [
+        3040,
+        1744
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1744,
+        3063,
+        1767
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5406752",
+      "seed_world_xy": [
+        32,
+        1760
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        32,
+        1760,
+        63,
+        1791
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5458848",
+      "seed_world_xy": [
+        2976,
+        1776
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1776,
+        2999,
+        1799
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5458880",
+      "seed_world_xy": [
+        3008,
+        1776
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1776,
+        3031,
+        1799
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5458912",
+      "seed_world_xy": [
+        3040,
+        1776
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1776,
+        3063,
+        1799
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5554192",
+      "seed_world_xy": [
+        16,
+        1808
+      ],
+      "core_tiles": 83968,
+      "reporting_bounds_only": [
+        16,
+        1808,
+        223,
+        2271
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5557056",
+      "seed_world_xy": [
+        2880,
+        1808
+      ],
+      "core_tiles": 13120,
+      "reporting_bounds_only": [
+        2848,
+        1808,
+        2951,
+        1943
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5557152",
+      "seed_world_xy": [
+        2976,
+        1808
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1808,
+        2999,
+        1831
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5557184",
+      "seed_world_xy": [
+        3008,
+        1808
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1808,
+        3031,
+        1831
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5557216",
+      "seed_world_xy": [
+        3040,
+        1808
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1808,
+        3063,
+        1831
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5603632",
+      "seed_world_xy": [
+        304,
+        1824
+      ],
+      "core_tiles": 4096,
+      "reporting_bounds_only": [
+        304,
+        1824,
+        367,
+        1887
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5655456",
+      "seed_world_xy": [
+        2976,
+        1840
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1840,
+        2999,
+        1863
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5655488",
+      "seed_world_xy": [
+        3008,
+        1840
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1840,
+        3031,
+        1863
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5655520",
+      "seed_world_xy": [
+        3040,
+        1840
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1840,
+        3063,
+        1863
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5753760",
+      "seed_world_xy": [
+        2976,
+        1872
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1872,
+        2999,
+        1895
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5753792",
+      "seed_world_xy": [
+        3008,
+        1872
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1872,
+        3031,
+        1895
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5753824",
+      "seed_world_xy": [
+        3040,
+        1872
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1872,
+        3063,
+        1895
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5852064",
+      "seed_world_xy": [
+        2976,
+        1904
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1904,
+        2999,
+        1927
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5852096",
+      "seed_world_xy": [
+        3008,
+        1904
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1904,
+        3031,
+        1927
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5852128",
+      "seed_world_xy": [
+        3040,
+        1904
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1904,
+        3063,
+        1927
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5873944",
+      "seed_world_xy": [
+        280,
+        1912
+      ],
+      "core_tiles": 4032,
+      "reporting_bounds_only": [
+        280,
+        1912,
+        343,
+        1975
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5950368",
+      "seed_world_xy": [
+        2976,
+        1936
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1936,
+        2999,
+        1959
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5950400",
+      "seed_world_xy": [
+        3008,
+        1936
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1936,
+        3031,
+        1959
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-5950432",
+      "seed_world_xy": [
+        3040,
+        1936
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1936,
+        3063,
+        1959
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6048672",
+      "seed_world_xy": [
+        2976,
+        1968
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        1968,
+        2999,
+        1991
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6048704",
+      "seed_world_xy": [
+        3008,
+        1968
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        1968,
+        3031,
+        1991
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6048736",
+      "seed_world_xy": [
+        3040,
+        1968
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        1968,
+        3063,
+        1991
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6097728",
+      "seed_world_xy": [
+        2880,
+        1984
+      ],
+      "core_tiles": 1536,
+      "reporting_bounds_only": [
+        2880,
+        1984,
+        2911,
+        2031
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6144288",
+      "seed_world_xy": [
+        288,
+        2000
+      ],
+      "core_tiles": 4096,
+      "reporting_bounds_only": [
+        288,
+        2000,
+        351,
+        2063
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6146976",
+      "seed_world_xy": [
+        2976,
+        2000
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        2000,
+        2999,
+        2023
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6147008",
+      "seed_world_xy": [
+        3008,
+        2000
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        2000,
+        3031,
+        2023
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6147040",
+      "seed_world_xy": [
+        3040,
+        2000
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        2000,
+        3063,
+        2023
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6245280",
+      "seed_world_xy": [
+        2976,
+        2032
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        2976,
+        2032,
+        2999,
+        2055
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6245312",
+      "seed_world_xy": [
+        3008,
+        2032
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3008,
+        2032,
+        3031,
+        2055
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6245344",
+      "seed_world_xy": [
+        3040,
+        2032
+      ],
+      "core_tiles": 576,
+      "reporting_bounds_only": [
+        3040,
+        2032,
+        3063,
+        2055
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6343488",
+      "seed_world_xy": [
+        2880,
+        2064
+      ],
+      "core_tiles": 35072,
+      "reporting_bounds_only": [
+        2848,
+        2064,
+        3055,
+        2271
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6390102",
+      "seed_world_xy": [
+        342,
+        2080
+      ],
+      "core_tiles": 16,
+      "reporting_bounds_only": [
+        342,
+        2080,
+        345,
+        2083
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6390144",
+      "seed_world_xy": [
+        384,
+        2080
+      ],
+      "core_tiles": 1585,
+      "reporting_bounds_only": [
+        384,
+        2080,
+        400,
+        2176
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6408535",
+      "seed_world_xy": [
+        343,
+        2086
+      ],
+      "core_tiles": 5,
+      "reporting_bounds_only": [
+        343,
+        2086,
+        344,
+        2088
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6439200",
+      "seed_world_xy": [
+        288,
+        2096
+      ],
+      "core_tiles": 1280,
+      "reporting_bounds_only": [
+        288,
+        2096,
+        303,
+        2175
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6479188",
+      "seed_world_xy": [
+        340,
+        2109
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        340,
+        2109,
+        340,
+        2109
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6479193",
+      "seed_world_xy": [
+        345,
+        2109
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        345,
+        2109,
+        345,
+        2109
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6488402",
+      "seed_world_xy": [
+        338,
+        2112
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        338,
+        2112,
+        338,
+        2112
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6488413",
+      "seed_world_xy": [
+        349,
+        2112
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        349,
+        2112,
+        349,
+        2112
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6494548",
+      "seed_world_xy": [
+        340,
+        2114
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        340,
+        2114,
+        340,
+        2114
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6494551",
+      "seed_world_xy": [
+        343,
+        2114
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        343,
+        2114,
+        343,
+        2115
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6494554",
+      "seed_world_xy": [
+        346,
+        2114
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        346,
+        2114,
+        346,
+        2114
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6497618",
+      "seed_world_xy": [
+        338,
+        2115
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        338,
+        2115,
+        338,
+        2115
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6497627",
+      "seed_world_xy": [
+        347,
+        2115
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        347,
+        2115,
+        347,
+        2116
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6500691",
+      "seed_world_xy": [
+        339,
+        2116
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        339,
+        2116,
+        339,
+        2116
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6500694",
+      "seed_world_xy": [
+        342,
+        2116
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        342,
+        2116,
+        342,
+        2116
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6500696",
+      "seed_world_xy": [
+        344,
+        2116
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        344,
+        2116,
+        344,
+        2116
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6516055",
+      "seed_world_xy": [
+        343,
+        2121
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        343,
+        2121,
+        343,
+        2121
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6595920",
+      "seed_world_xy": [
+        336,
+        2147
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        336,
+        2147,
+        337,
+        2148
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6595932",
+      "seed_world_xy": [
+        348,
+        2147
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        348,
+        2147,
+        349,
+        2148
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6611280",
+      "seed_world_xy": [
+        336,
+        2152
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        336,
+        2152,
+        337,
+        2153
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6611292",
+      "seed_world_xy": [
+        348,
+        2152
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        348,
+        2152,
+        349,
+        2153
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6626640",
+      "seed_world_xy": [
+        336,
+        2157
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        336,
+        2157,
+        337,
+        2158
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6626652",
+      "seed_world_xy": [
+        348,
+        2157
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        348,
+        2157,
+        349,
+        2158
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6642000",
+      "seed_world_xy": [
+        336,
+        2162
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        336,
+        2162,
+        337,
+        2163
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6642007",
+      "seed_world_xy": [
+        343,
+        2162
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        343,
+        2162,
+        343,
+        2162
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6642012",
+      "seed_world_xy": [
+        348,
+        2162
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        348,
+        2162,
+        349,
+        2163
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6654295",
+      "seed_world_xy": [
+        343,
+        2166
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        343,
+        2166,
+        343,
+        2166
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6657360",
+      "seed_world_xy": [
+        336,
+        2167
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        336,
+        2167,
+        337,
+        2168
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6657372",
+      "seed_world_xy": [
+        348,
+        2167
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        348,
+        2167,
+        349,
+        2168
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6672720",
+      "seed_world_xy": [
+        336,
+        2172
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        336,
+        2172,
+        337,
+        2173
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-6672732",
+      "seed_world_xy": [
+        348,
+        2172
+      ],
+      "core_tiles": 4,
+      "reporting_bounds_only": [
+        348,
+        2172,
+        349,
+        2173
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7471488",
+      "seed_world_xy": [
+        384,
+        2432
+      ],
+      "core_tiles": 35840,
+      "reporting_bounds_only": [
+        384,
+        2432,
+        543,
+        2655
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7485412",
+      "seed_world_xy": [
+        2020,
+        2436
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2020,
+        2436,
+        2027,
+        2443
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7485444",
+      "seed_world_xy": [
+        2052,
+        2436
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2052,
+        2436,
+        2059,
+        2443
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7485492",
+      "seed_world_xy": [
+        2100,
+        2436
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2100,
+        2436,
+        2107,
+        2443
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7485540",
+      "seed_world_xy": [
+        2148,
+        2436
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2148,
+        2436,
+        2155,
+        2443
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7534628",
+      "seed_world_xy": [
+        2084,
+        2452
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2084,
+        2452,
+        2091,
+        2459
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7534676",
+      "seed_world_xy": [
+        2132,
+        2452
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2132,
+        2452,
+        2139,
+        2459
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7534708",
+      "seed_world_xy": [
+        2164,
+        2452
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2164,
+        2452,
+        2171,
+        2459
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7577698",
+      "seed_world_xy": [
+        2146,
+        2466
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2146,
+        2466,
+        2153,
+        2473
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7645188",
+      "seed_world_xy": [
+        2052,
+        2488
+      ],
+      "core_tiles": 2243,
+      "reporting_bounds_only": [
+        2040,
+        2488,
+        2135,
+        2559
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7682164",
+      "seed_world_xy": [
+        2164,
+        2500
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2164,
+        2500,
+        2171,
+        2507
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7719888",
+      "seed_world_xy": [
+        3024,
+        2512
+      ],
+      "core_tiles": 9472,
+      "reporting_bounds_only": [
+        2976,
+        2512,
+        3055,
+        2671
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7731316",
+      "seed_world_xy": [
+        2164,
+        2516
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2164,
+        2516,
+        2171,
+        2523
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7737382",
+      "seed_world_xy": [
+        2086,
+        2518
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        2086,
+        2518,
+        2086,
+        2518
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7768064",
+      "seed_world_xy": [
+        2048,
+        2528
+      ],
+      "core_tiles": 16,
+      "reporting_bounds_only": [
+        2048,
+        2528,
+        2051,
+        2531
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7777221",
+      "seed_world_xy": [
+        1989,
+        2531
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        1989,
+        2531,
+        1996,
+        2538
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7780452",
+      "seed_world_xy": [
+        2148,
+        2532
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2148,
+        2532,
+        2155,
+        2539
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7786482",
+      "seed_world_xy": [
+        2034,
+        2534
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2034,
+        2534,
+        2041,
+        2541
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7818112",
+      "seed_world_xy": [
+        2944,
+        2544
+      ],
+      "core_tiles": 4352,
+      "reporting_bounds_only": [
+        2928,
+        2544,
+        2975,
+        2655
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7829588",
+      "seed_world_xy": [
+        2132,
+        2548
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2132,
+        2548,
+        2139,
+        2555
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7829620",
+      "seed_world_xy": [
+        2164,
+        2548
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2164,
+        2548,
+        2171,
+        2555
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7835650",
+      "seed_world_xy": [
+        2050,
+        2550
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2050,
+        2550,
+        2057,
+        2557
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7841863",
+      "seed_world_xy": [
+        2119,
+        2552
+      ],
+      "core_tiles": 64,
+      "reporting_bounds_only": [
+        2119,
+        2552,
+        2126,
+        2559
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7854016",
+      "seed_world_xy": [
+        1984,
+        2556
+      ],
+      "core_tiles": 16,
+      "reporting_bounds_only": [
+        1984,
+        2556,
+        1987,
+        2559
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7866624",
+      "seed_world_xy": [
+        2304,
+        2560
+      ],
+      "core_tiles": 170528,
+      "reporting_bounds_only": [
+        2304,
+        2560,
+        3071,
+        3039
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7867152",
+      "seed_world_xy": [
+        2832,
+        2560
+      ],
+      "core_tiles": 5888,
+      "reporting_bounds_only": [
+        2816,
+        2560,
+        2911,
+        2655
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-7916176",
+      "seed_world_xy": [
+        2704,
+        2576
+      ],
+      "core_tiles": 123,
+      "reporting_bounds_only": [
+        2691,
+        2576,
+        2731,
+        2591
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8014464",
+      "seed_world_xy": [
+        2688,
+        2608
+      ],
+      "core_tiles": 2816,
+      "reporting_bounds_only": [
+        2656,
+        2608,
+        2735,
+        2671
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8162144",
+      "seed_world_xy": [
+        2912,
+        2656
+      ],
+      "core_tiles": 1280,
+      "reporting_bounds_only": [
+        2912,
+        2656,
+        2959,
+        2703
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8211216",
+      "seed_world_xy": [
+        2832,
+        2672
+      ],
+      "core_tiles": 5376,
+      "reporting_bounds_only": [
+        2816,
+        2672,
+        2879,
+        2799
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8211248",
+      "seed_world_xy": [
+        2864,
+        2672
+      ],
+      "core_tiles": 512,
+      "reporting_bounds_only": [
+        2864,
+        2672,
+        2895,
+        2687
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8260512",
+      "seed_world_xy": [
+        2976,
+        2688
+      ],
+      "core_tiles": 7680,
+      "reporting_bounds_only": [
+        2928,
+        2688,
+        3055,
+        2799
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8309584",
+      "seed_world_xy": [
+        2896,
+        2704
+      ],
+      "core_tiles": 1536,
+      "reporting_bounds_only": [
+        2896,
+        2704,
+        2911,
+        2799
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8358768",
+      "seed_world_xy": [
+        2928,
+        2720
+      ],
+      "core_tiles": 512,
+      "reporting_bounds_only": [
+        2928,
+        2720,
+        2959,
+        2735
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8653072",
+      "seed_world_xy": [
+        2320,
+        2816
+      ],
+      "core_tiles": 3072,
+      "reporting_bounds_only": [
+        2320,
+        2816,
+        2367,
+        2943
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8699968",
+      "seed_world_xy": [
+        64,
+        2832
+      ],
+      "core_tiles": 2560,
+      "reporting_bounds_only": [
+        16,
+        2832,
+        79,
+        2911
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8700048",
+      "seed_world_xy": [
+        144,
+        2832
+      ],
+      "core_tiles": 64512,
+      "reporting_bounds_only": [
+        144,
+        2832,
+        495,
+        3055
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8702336",
+      "seed_world_xy": [
+        2432,
+        2832
+      ],
+      "core_tiles": 18446,
+      "reporting_bounds_only": [
+        2384,
+        2832,
+        2543,
+        3071
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8749872",
+      "seed_world_xy": [
+        816,
+        2848
+      ],
+      "core_tiles": 34560,
+      "reporting_bounds_only": [
+        800,
+        2848,
+        991,
+        3039
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8751376",
+      "seed_world_xy": [
+        2320,
+        2848
+      ],
+      "core_tiles": 768,
+      "reporting_bounds_only": [
+        2320,
+        2848,
+        2335,
+        2895
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8799824",
+      "seed_world_xy": [
+        1616,
+        2864
+      ],
+      "core_tiles": 11264,
+      "reporting_bounds_only": [
+        1536,
+        2864,
+        1695,
+        2991
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8799888",
+      "seed_world_xy": [
+        1680,
+        2864
+      ],
+      "core_tiles": 512,
+      "reporting_bounds_only": [
+        1680,
+        2864,
+        1711,
+        2879
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8849088",
+      "seed_world_xy": [
+        1728,
+        2880
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        1728,
+        2880,
+        1759,
+        2911
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8946992",
+      "seed_world_xy": [
+        1328,
+        2912
+      ],
+      "core_tiles": 8576,
+      "reporting_bounds_only": [
+        1312,
+        2912,
+        1471,
+        3039
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8994832",
+      "seed_world_xy": [
+        16,
+        2928
+      ],
+      "core_tiles": 2816,
+      "reporting_bounds_only": [
+        16,
+        2928,
+        63,
+        3039
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8995408",
+      "seed_world_xy": [
+        592,
+        2928
+      ],
+      "core_tiles": 10936,
+      "reporting_bounds_only": [
+        512,
+        2928,
+        639,
+        3071
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8995456",
+      "seed_world_xy": [
+        640,
+        2928
+      ],
+      "core_tiles": 768,
+      "reporting_bounds_only": [
+        640,
+        2928,
+        687,
+        2943
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-8996256",
+      "seed_world_xy": [
+        1440,
+        2928
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        1440,
+        2928,
+        1471,
+        2959
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9046544",
+      "seed_world_xy": [
+        2576,
+        2944
+      ],
+      "core_tiles": 288,
+      "reporting_bounds_only": [
+        2576,
+        2944,
+        2592,
+        2960
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9046600",
+      "seed_world_xy": [
+        2632,
+        2944
+      ],
+      "core_tiles": 417,
+      "reporting_bounds_only": [
+        2632,
+        2944,
+        2656,
+        2960
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9055795",
+      "seed_world_xy": [
+        2611,
+        2947
+      ],
+      "core_tiles": 44,
+      "reporting_bounds_only": [
+        2611,
+        2947,
+        2624,
+        2956
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9071328",
+      "seed_world_xy": [
+        2784,
+        2952
+      ],
+      "core_tiles": 897,
+      "reporting_bounds_only": [
+        2784,
+        2952,
+        2799,
+        3008
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9093776",
+      "seed_world_xy": [
+        656,
+        2960
+      ],
+      "core_tiles": 2624,
+      "reporting_bounds_only": [
+        656,
+        2960,
+        687,
+        3071
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9095440",
+      "seed_world_xy": [
+        2320,
+        2960
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        2320,
+        2960,
+        2351,
+        2991
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9095824",
+      "seed_world_xy": [
+        2704,
+        2960
+      ],
+      "core_tiles": 16,
+      "reporting_bounds_only": [
+        2704,
+        2960,
+        2704,
+        2975
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9105043",
+      "seed_world_xy": [
+        2707,
+        2963
+      ],
+      "core_tiles": 139,
+      "reporting_bounds_only": [
+        2706,
+        2963,
+        2749,
+        2991
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9120320",
+      "seed_world_xy": [
+        2624,
+        2968
+      ],
+      "core_tiles": 128,
+      "reporting_bounds_only": [
+        2624,
+        2968,
+        2639,
+        2975
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9144848",
+      "seed_world_xy": [
+        2576,
+        2976
+      ],
+      "core_tiles": 6656,
+      "reporting_bounds_only": [
+        2576,
+        2976,
+        2687,
+        3047
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9161254",
+      "seed_world_xy": [
+        550,
+        2982
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        550,
+        2982,
+        550,
+        2982
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9185825",
+      "seed_world_xy": [
+        545,
+        2990
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        545,
+        2990,
+        545,
+        2990
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9185833",
+      "seed_world_xy": [
+        553,
+        2990
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        553,
+        2990,
+        553,
+        2990
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9187985",
+      "seed_world_xy": [
+        2705,
+        2990
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        2705,
+        2990,
+        2705,
+        2991
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9191472",
+      "seed_world_xy": [
+        48,
+        2992
+      ],
+      "core_tiles": 768,
+      "reporting_bounds_only": [
+        48,
+        2992,
+        63,
+        3039
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9193104",
+      "seed_world_xy": [
+        1680,
+        2992
+      ],
+      "core_tiles": 1024,
+      "reporting_bounds_only": [
+        1680,
+        2992,
+        1711,
+        3023
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9193792",
+      "seed_world_xy": [
+        2368,
+        2992
+      ],
+      "core_tiles": 2304,
+      "reporting_bounds_only": [
+        2320,
+        2992,
+        2399,
+        3039
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9195038",
+      "seed_world_xy": [
+        542,
+        2993
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        542,
+        2993,
+        542,
+        2993
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9201177",
+      "seed_world_xy": [
+        537,
+        2995
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        537,
+        2995,
+        537,
+        2995
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9207340",
+      "seed_world_xy": [
+        556,
+        2997
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        556,
+        2997,
+        556,
+        2997
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9207342",
+      "seed_world_xy": [
+        558,
+        2997
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        558,
+        2997,
+        558,
+        2998
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9210434",
+      "seed_world_xy": [
+        578,
+        2998
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        578,
+        2998,
+        578,
+        2998
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9210452",
+      "seed_world_xy": [
+        596,
+        2998
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        596,
+        2998,
+        596,
+        2998
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9213485",
+      "seed_world_xy": [
+        557,
+        2999
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        557,
+        2999,
+        557,
+        2999
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9213526",
+      "seed_world_xy": [
+        598,
+        2999
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        598,
+        2999,
+        598,
+        2999
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9216591",
+      "seed_world_xy": [
+        591,
+        3000
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        591,
+        3000,
+        591,
+        3000
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9216599",
+      "seed_world_xy": [
+        599,
+        3000
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        599,
+        3000,
+        599,
+        3000
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9219203",
+      "seed_world_xy": [
+        131,
+        3001
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        131,
+        3001,
+        131,
+        3001
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9219621",
+      "seed_world_xy": [
+        549,
+        3001
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        549,
+        3001,
+        549,
+        3001
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9234968",
+      "seed_world_xy": [
+        536,
+        3006
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        536,
+        3006,
+        536,
+        3006
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9238098",
+      "seed_world_xy": [
+        594,
+        3007
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        594,
+        3007,
+        594,
+        3007
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9241150",
+      "seed_world_xy": [
+        574,
+        3008
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        574,
+        3008,
+        574,
+        3008
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9243280",
+      "seed_world_xy": [
+        2704,
+        3008
+      ],
+      "core_tiles": 3072,
+      "reporting_bounds_only": [
+        2704,
+        3008,
+        2767,
+        3055
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9244250",
+      "seed_world_xy": [
+        602,
+        3009
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        602,
+        3009,
+        602,
+        3009
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9247255",
+      "seed_world_xy": [
+        535,
+        3010
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        535,
+        3010,
+        535,
+        3010
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9250389",
+      "seed_world_xy": [
+        597,
+        3011
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        597,
+        3011,
+        597,
+        3011
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9253445",
+      "seed_world_xy": [
+        581,
+        3012
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        581,
+        3012,
+        581,
+        3012
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9256471",
+      "seed_world_xy": [
+        535,
+        3013
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        535,
+        3013,
+        535,
+        3013
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9256500",
+      "seed_world_xy": [
+        564,
+        3013
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        564,
+        3013,
+        564,
+        3013
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9259601",
+      "seed_world_xy": [
+        593,
+        3014
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        593,
+        3014,
+        593,
+        3014
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9262643",
+      "seed_world_xy": [
+        563,
+        3015
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        563,
+        3015,
+        563,
+        3015
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9262666",
+      "seed_world_xy": [
+        586,
+        3015
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        586,
+        3015,
+        587,
+        3015
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9265688",
+      "seed_world_xy": [
+        536,
+        3016
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        536,
+        3016,
+        536,
+        3016
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9268795",
+      "seed_world_xy": [
+        571,
+        3017
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        571,
+        3017,
+        571,
+        3017
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9271829",
+      "seed_world_xy": [
+        533,
+        3018
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        533,
+        3018,
+        533,
+        3018
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9274932",
+      "seed_world_xy": [
+        564,
+        3019
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        564,
+        3019,
+        564,
+        3019
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9277982",
+      "seed_world_xy": [
+        542,
+        3020
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        542,
+        3020,
+        542,
+        3020
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9278038",
+      "seed_world_xy": [
+        598,
+        3020
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        598,
+        3020,
+        598,
+        3020
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9284163",
+      "seed_world_xy": [
+        579,
+        3022
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        579,
+        3022,
+        579,
+        3022
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9289856",
+      "seed_world_xy": [
+        128,
+        3024
+      ],
+      "core_tiles": 2560,
+      "reporting_bounds_only": [
+        128,
+        3024,
+        255,
+        3055
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9293334",
+      "seed_world_xy": [
+        534,
+        3025
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        534,
+        3025,
+        534,
+        3025
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9293382",
+      "seed_world_xy": [
+        582,
+        3025
+      ],
+      "core_tiles": 3,
+      "reporting_bounds_only": [
+        581,
+        3025,
+        582,
+        3026
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9305653",
+      "seed_world_xy": [
+        565,
+        3029
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        565,
+        3029,
+        565,
+        3029
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9308694",
+      "seed_world_xy": [
+        534,
+        3030
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        534,
+        3030,
+        534,
+        3030
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9308696",
+      "seed_world_xy": [
+        536,
+        3030
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        536,
+        3030,
+        536,
+        3031
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9317965",
+      "seed_world_xy": [
+        589,
+        3033
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        589,
+        3033,
+        589,
+        3033
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9320988",
+      "seed_world_xy": [
+        540,
+        3034
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        540,
+        3034,
+        540,
+        3034
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9324091",
+      "seed_world_xy": [
+        571,
+        3035
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        571,
+        3035,
+        571,
+        3035
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9336394",
+      "seed_world_xy": [
+        586,
+        3039
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        586,
+        3039,
+        586,
+        3039
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9341656",
+      "seed_world_xy": [
+        2776,
+        3040
+      ],
+      "core_tiles": 417,
+      "reporting_bounds_only": [
+        2776,
+        3040,
+        2800,
+        3056
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9341728",
+      "seed_world_xy": [
+        2848,
+        3040
+      ],
+      "core_tiles": 768,
+      "reporting_bounds_only": [
+        2848,
+        3040,
+        2895,
+        3055
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9345586",
+      "seed_world_xy": [
+        562,
+        3042
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        562,
+        3042,
+        562,
+        3042
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9345604",
+      "seed_world_xy": [
+        580,
+        3042
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        580,
+        3042,
+        580,
+        3042
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9348675",
+      "seed_world_xy": [
+        579,
+        3043
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        579,
+        3043,
+        579,
+        3043
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9354823",
+      "seed_world_xy": [
+        583,
+        3045
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        583,
+        3045,
+        583,
+        3045
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9354825",
+      "seed_world_xy": [
+        585,
+        3045
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        585,
+        3045,
+        585,
+        3045
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9357886",
+      "seed_world_xy": [
+        574,
+        3046
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        574,
+        3046,
+        574,
+        3046
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9360966",
+      "seed_world_xy": [
+        582,
+        3047
+      ],
+      "core_tiles": 1,
+      "reporting_bounds_only": [
+        582,
+        3047,
+        582,
+        3047
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    },
+    {
+      "id": "VC-9367109",
+      "seed_world_xy": [
+        581,
+        3049
+      ],
+      "core_tiles": 2,
+      "reporting_bounds_only": [
+        581,
+        3049,
+        581,
+        3050
+      ],
+      "rule": "64-tile toroidal viewing envelope; preserve original safe background; retained foreground/land and corner exclusions remain explicit conflicts, never blind copies"
+    }
+  ],
+  "conflict_rule": "Mask includes required original nonRLE terrain, but does not authorize moving retained foreground or changing collision. Keep Fawn/Monitor and all canonical retained content onMap0. Do not copy unrelated retained content or substitute void and claim fidelity. Exact private conflict mask is an unresolved visibility/occlusion and context-disposition worklist for targeted candidate checks, not migration authority.",
+  "runtime_fidelity": "NOT_TESTED",
+  "conversion_authorized": false
+}
