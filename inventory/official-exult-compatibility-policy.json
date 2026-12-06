@@ -37,5 +37,12 @@
     "Forcing party/quest flags or treating launch-only success as fidelity PASS"
   ],
   "audit_scope": "Stock mod implementation authorized under issue12; preserve prior DWD candidate; no new production engine changes or upstream proposals authorized",
-  "tracking_issue": "https://github.com/fermix42/serpent-isle-restoration/issues/12"
+  "tracking_issue": "https://github.com/fermix42/serpent-isle-restoration/issues/12",
+  "native_save_protection_owner_review": {
+    "status": "PENDING",
+    "preserved_DWD_guard_unchanged": true,
+    "demonstrated_limitation": "Copied same-base SI saves can load without identity warning; native profile isolation is not strict partition/ABI refusal.",
+    "receipt": "validation/stock-native-save-identity.json",
+    "no_implicit_waiver": true
+  }
 }

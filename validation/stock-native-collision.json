@@ -1,0 +1,333 @@
+{
+  "scope": "Compare native static collision in selected relocated dungeons; synthetic approach only.",
+  "run": "native-static-collision-a",
+  "checks": [
+    {
+      "check": "Original collision fixture samples selected three dungeon areas",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:383,1374",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:383,1378",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:383,1382",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:383,1386",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:383,1390",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:387,1374",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:387,1378",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:387,1382",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:387,1386",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:387,1390",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:391,1374",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:391,1378",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:391,1386",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:391,1390",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:395,1374",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:395,1378",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:395,1382",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:395,1386",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:395,1390",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:399,1374",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:399,1378",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:399,1382",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:399,1386",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 391,1382:399,1390",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:639,865",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:639,869",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:639,873",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:639,877",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:639,881",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:643,865",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:643,869",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:643,873",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:643,877",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:643,881",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:647,865",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:647,869",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:647,877",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:647,881",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:651,865",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:651,869",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:651,873",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:651,877",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:651,881",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:655,865",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:655,869",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:655,873",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:655,877",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 647,873:655,881",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:745,868",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:745,872",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:745,876",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:745,880",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:745,884",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:749,868",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:749,872",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:749,876",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:749,880",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:749,884",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:753,868",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:753,872",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:753,880",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:753,884",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:757,868",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:757,872",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:757,876",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:757,880",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:757,884",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:761,868",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:761,872",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:761,876",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:761,880",
+      "pass": true
+    },
+    {
+      "check": "Original collision/ground result 753,876:761,884",
+      "pass": true
+    },
+    {
+      "check": "Comparison includes actual blocked static geometry",
+      "pass": true
+    },
+    {
+      "check": "Comparison includes actual clear floor/terrain",
+      "pass": true
+    }
+  ],
+  "coverage": {
+    "static_samples": 72,
+    "blocked_samples": 32,
+    "clear_samples": 40,
+    "dynamic_actor_samples_skipped": [
+      "391,1382:391,1382",
+      "647,873:647,873",
+      "753,876:753,876"
+    ]
+  },
+  "variants": {
+    "original": {
+      "assertions": 1,
+      "failures": 0,
+      "result": "PASS",
+      "exit_code": 0,
+      "termination": "normal"
+    },
+    "candidate": {
+      "assertions": 74,
+      "failures": 0,
+      "result": "PASS",
+      "exit_code": 0,
+      "termination": "normal"
+    }
+  },
+  "bounds": "72 static samples compare blocked state, native ground resolution and terrain at3 selected relocated dungeon areas. Three actor-occupied centers excluded explicitly. No full-world collision or campaign claim."
+}

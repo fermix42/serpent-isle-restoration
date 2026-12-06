@@ -1,0 +1,19 @@
+{
+  "scope": "Fresh isolated installation J of unchanged native Candidate I with clarified save warnings; no gameplay launch",
+  "native_patch_file_count": 293,
+  "all_patch_files_match_candidate_I": true,
+  "all44_official_runtime_files_match": true,
+  "official_version": "1.12.1",
+  "official_commit": "cacb4f584901dab59ff288c750d3622d3378435b",
+  "official_tag": "v1.12.1",
+  "official_architecture": "x86_64",
+  "official_build": "2026-03-27 10:32:53 GCC15.2.0",
+  "official_executable_sha256": "267ae92e56910925af60d06cf3e0b6cfe1f54922f3a008ca39de843be9467ef8",
+  "official_installer_sha256": "90f5495e7810d1ef847191779420f2abb93e56ebb99bd198ad3a374dd74c56db",
+  "installer_tool_sha256": "368eb33449c629c34541314e300cbcc8743bc6a8fa6dcfa4e4d2fd0caa94e440",
+  "copy_policy": "Explicit manifest only; output/input overlap rejected",
+  "gameplay_launch_performed": false,
+  "owner_saves_copied": false,
+  "preserved_DWD_executable_sha256": "6ceafea14ed70fed6d422416f8ce22ee55729833d507b046fe2ca7e6bdfbc284",
+  "save_residual_receipt": "stock-native-save-identity.json"
+}

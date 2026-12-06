@@ -1,0 +1,112 @@
+{
+  "scope": "Native save-isolation limits; diagnostic assertions do not certify incompatible saves as safe",
+  "classification": "LIMITATION_DEMONSTRATED_OWNER_REVIEW_REQUIRED",
+  "strict_partition_ABI_refusal_provided": false,
+  "official_gameplay_acceptance": false,
+  "runs": [
+    {
+      "run": "native-save-identity-a",
+      "checks": [
+        {
+          "check": "Conventional native mod save/gamedat stay inside fresh CLI run",
+          "pass": true
+        },
+        {
+          "check": "Runtime writes stay outside installed mod resources",
+          "pass": true
+        },
+        {
+          "check": "Native and original SI saves share the base-game IDENTITY",
+          "pass": true
+        },
+        {
+          "check": "Before negative import, native Hawk belongs to Map01",
+          "pass": true
+        },
+        {
+          "check": "Copied same-identity foreign save actually replaces native world without mismatch prompt",
+          "pass": true
+        },
+        {
+          "check": "Negative test preserves foreign source save bytes",
+          "pass": true
+        }
+      ],
+      "native_identity": "SILVER SEED",
+      "foreign_identity": "SILVER SEED",
+      "foreign_source_sha256": "ffa7e02ea080dbadac65a122dbbe4ee03bef0428f53ef2bd3495299ce1793f7e",
+      "error": null,
+      "result": {
+        "assertions": 6,
+        "failures": 0,
+        "result": "PASS",
+        "exit_code": 0,
+        "termination": "normal"
+      }
+    },
+    {
+      "run": "native-save-identity-b",
+      "checks": [
+        {
+          "check": "Conventional native mod save/gamedat stay inside fresh CLI run",
+          "pass": true
+        },
+        {
+          "check": "Runtime writes stay outside installed mod resources",
+          "pass": true
+        },
+        {
+          "check": "Native and original SI saves share the base-game IDENTITY",
+          "pass": true
+        },
+        {
+          "check": "Before negative import, native Hawk belongs to Map01",
+          "pass": true
+        },
+        {
+          "check": "Copied same-identity foreign save actually replaces native world without mismatch prompt",
+          "pass": true
+        },
+        {
+          "check": "Negative test preserves foreign source save bytes",
+          "pass": true
+        },
+        {
+          "check": "Native checkpoint restores the disposable restored-world state",
+          "pass": true
+        },
+        {
+          "check": "Changed IDENTITY reaches actual native mismatch modal",
+          "pass": true
+        },
+        {
+          "check": "Native mismatch cancellation preserves extracted gamedat bytes",
+          "pass": true
+        },
+        {
+          "check": "Native mismatch cancellation retains restored actor ownership",
+          "pass": true
+        }
+      ],
+      "native_identity": "SILVER SEED",
+      "foreign_identity": "SILVER SEED",
+      "foreign_source_sha256": "ffa7e02ea080dbadac65a122dbbe4ee03bef0428f53ef2bd3495299ce1793f7e",
+      "error": null,
+      "result": {
+        "assertions": 10,
+        "failures": 0,
+        "result": "PASS",
+        "exit_code": 0,
+        "termination": "normal"
+      }
+    }
+  ],
+  "finding": "Copied original SI saves share SILVER SEED identity and can replace the native restoration world without warning. A changed identity instead reaches the original Yes/No prompt; cancel preserves extracted gamedat. This is not mod/partition ABI verification.",
+  "native_alternatives_reviewed": [
+    "Separate conventional mod/profile and fresh installation prevents normal save discovery/copying; it cannot stop manual foreign import.",
+    "Native identity mismatch prompt protects different identities if the player cancels; native same-base SI identities match.",
+    "Official restore and gamedat resume compare against the base static initgame identity, not mod title or partition metadata. Changing only the mod descriptor does not add an archive ABI guard.",
+    "Usecode runs after world extraction and cannot reproduce the previous pre-extraction atomic refusal. A post-load reset would not preserve the former guarantee."
+  ],
+  "preservation": "Only marked disposable CLI runs were imported into. Foreign source save, installed candidates and owner playtest saves unchanged."
+}

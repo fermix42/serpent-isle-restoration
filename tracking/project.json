@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Preserved corrected DWD candidate unchanged. Separate native Candidate I generated and installed with official1.12.1 runtime; focused CLI-baseline fidelity mechanisms validated. Official executable acceptance, explicit save-protection residual review and story-dependent qualification remain pending. Accepted geography unchanged; no full WP6/WP7/WP8 or release.",
+  "snapshot": "Preserved corrected DWD candidate unchanged. Separate native Candidate K generated and installed with official1.12.1 runtime in fresh installation L; focused CLI-baseline fidelity mechanisms validated. Official executable acceptance, explicit save-protection residual review and story-dependent qualification remain pending. Accepted geography unchanged; no full WP6/WP7/WP8 or release.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -835,6 +835,10 @@
     "development_host_changes": "CLI-only read-only observations; no Restoration production changes",
     "native_source_api_receipt": "validation/stock-official-1.12.1-api-contracts.json",
     "native_deferred_dismissal_receipt": "validation/stock-native-deferred-and-dismissal.json",
-    "strict_save_protection_residual": "Conventional isolation/identity permits native override/manual incompatible save copying; not equivalent to private pre-extraction ABI refusal. Explicit owner review required before acceptance."
+    "strict_save_protection_residual": "Conventional profile isolation prevents normal discovery, but copied original SI saves share SILVER SEED identity and demonstrably load without warning, replacing the restored world. Changed identities prompt but allow override. Strict pre-extraction partition/ABI refusal is not supplied; explicit owner review remains required.",
+    "native_handoff": "docs/NATIVE_PORTABILITY_HANDOFF.md",
+    "latest_install_receipt": "validation/stock-native-default-handoff.json",
+    "save_identity_limitation_receipt": "validation/stock-native-save-identity.json",
+    "collision_receipt": "validation/stock-native-collision.json"
   }
 }

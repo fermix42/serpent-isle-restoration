@@ -1,0 +1,21 @@
+{
+  "scope": "Default native generation K and isolated official installation L; gameplay gate pending",
+  "native_camera_enabled_by_default": true,
+  "resource_count": 293,
+  "all293_patch_resources_identical_to_tested_candidate_I": true,
+  "all44_official_runtime_resources_verified": true,
+  "candidate_usecode_sha256": "67d06b717e0eabd0d366d7318c412efb1b80646ada72bedd366bd72fa2f73e72",
+  "candidate_manifest_sha256": "113c3eb78d7d33c2bef94df11c9e45969069d91dae89a04166fa1b5fc3bc90d0",
+  "installer_tool_sha256": "368eb33449c629c34541314e300cbcc8743bc6a8fa6dcfa4e4d2fd0caa94e440",
+  "official_version": "1.12.1",
+  "official_commit": "cacb4f584901dab59ff288c750d3622d3378435b",
+  "official_executable_sha256": "267ae92e56910925af60d06cf3e0b6cfe1f54922f3a008ca39de843be9467ef8",
+  "official_installer_sha256": "90f5495e7810d1ef847191779420f2abb93e56ebb99bd198ad3a374dd74c56db",
+  "profile_config_identical_to_tested_I": true,
+  "save_imports_supported": false,
+  "strict_save_protection_owner_decision": "PENDING",
+  "official_gameplay_acceptance": "PENDING owner manual gate",
+  "full_campaign": "NOT_STARTED",
+  "owner_saves_copied": false,
+  "desktop_control_used": false
+}

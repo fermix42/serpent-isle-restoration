@@ -1,8 +1,8 @@
 {
-  "scope": "Public repository structure/privacy/link validation after native receipt label correction",
+  "scope": "Public structure/privacy/link validation including native handoff, save limitation, collision and source receipts",
   "pass": true,
   "checks": 152,
-  "files_checked": 313,
+  "files_checked": 318,
   "broken_links": [],
   "validator_sha256": "d00d0fa0a40ffb407136274992f581274de37d10d25a055e0699384753987506",
   "rules_changed": false,

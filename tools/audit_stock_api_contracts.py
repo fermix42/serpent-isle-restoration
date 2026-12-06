@@ -12,7 +12,7 @@ def main():
     p.add_argument('--baseline-source',type=Path,required=True)
     p.add_argument('--output',type=Path,required=True)
     a=p.parse_args()
-    paths=('usecode/intrinsics.cc','gamewin.cc','actors.cc','actorio.cc')
+    paths=('usecode/intrinsics.cc','gamewin.cc','actors.cc','actorio.cc','gamemgr/modmgr.cc','gamedat.cc')
     source={name:(a.official_source/name).read_text() for name in paths}
     baseline=(a.baseline_source/'usecode/intrinsics.cc').read_text()
     def function(text,name):
@@ -44,6 +44,20 @@ def main():
     check('native actor reader distinguishes original-first-load from Exult map field',
           'int map_num = nfile->read1();' in source['actorio.cc']
           and 'if (fix_first)' in source['actorio.cc'] and 'gwin->get_map(map_num)' in source['actorio.cc'])
+    mod=source['gamemgr/modmgr.cc']
+    check('official mod resource macro resolves to installed data directory',
+          'ReplaceMacro(patchdir, mod_path_macro, data_directory)' in mod)
+    check('official mod writable macros resolve to separate save directory',
+          all('ReplaceMacro('+name+', mod_path_macro, savedata_directory)' in mod
+              for name in ('gamedatdir','savedir')))
+    check('official native mod save namespace nests under configured base save path',
+          'const string mods_save_dir("<" + path_prefix + "_SAVEGAME>/mods")' in mod
+          and 'const string savedata_directory(mods_save_dir + "/" + mod_title)' in mod)
+    restore=source['gamedat.cc'].split('void Game_window::restore_gamedat(const char* fname',1)[1].split('// Check for a ZIP file first',1)[0]
+    check('official restore compares archive identity with base static initgame identity',
+          'get_game_identity(INITGAME, Game::get_gametitle())' in restore)
+    check('official mismatch prompt precedes extraction and allows user choice',
+          'Yesno_gump::ask' in restore and 'Open anyway?' in restore)
     def schedule_clock(text):
         return text.split('void Game_window::schedule_npcs(',1)[1].split('\n}',1)[0]
     check('official clock scheduler preserves Wait rather than activating future duty',

@@ -7,7 +7,8 @@
 > from original lawful assets and official1.12.1 headers, without private runtime
 > metadata or extra schedule/query arguments. Focused CLI-baseline checks cover
 > opening/reunion, maps/saves, native mechanisms, live visions and dismissal/rejoin.
-> See [native generation and isolated installation](docs/NATIVE_BUILD_AND_PROFILE.md).
+> See [native generation and isolated installation](docs/NATIVE_BUILD_AND_PROFILE.md)
+> and the [requirement-by-requirement handoff](docs/NATIVE_PORTABILITY_HANDOFF.md).
 > Official-executable acceptance and explicit save-protection residual review
 > remain pending. The preserved DWD candidate and owner saves are unchanged.
 

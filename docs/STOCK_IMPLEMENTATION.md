@@ -225,7 +225,7 @@ Native daily scheduling already excludes Wait actors; native duty lookup also
 excludes party members and dead actors. Do not create a new scheduler based on
 the assumption that assigning a future duty activates it on the next clock tick.
 The stable1.12.1 Wait-clock body matches the CLI baseline after formatting/comment
-normalization; the expanded API receipt now passes21 source-contract checks.
+normalization; the expanded API receipt now passes26 source-contract checks.
 
 `native-deferred-wait-d` passes six focused assertions. With explicitly synthetic
 registered-actor placement, original9AC parks an eligible potential companion in
@@ -248,3 +248,14 @@ The sanitized receipt retains incorrect fixture assumptions and UI handling
 attempts separately: `validation/stock-native-deferred-and-dismissal.json`.
 These mechanisms do not certify every later story release or resurrection branch.
 Candidate I itself is unchanged by this added coverage.
+
+## Handoff audit follow-up
+
+A focused native collision comparison adds72 static samples across three selected
+relocated dungeon areas:32 blocked and40 clear, with three actor-occupied centers
+explicitly excluded. All source/candidate ground and collision results match.
+The save-isolation test demonstrates a separate limitation: manually copied base
+SI saves share this candidate's `SILVER SEED` identity and load without warning.
+Changing identity reaches a cancellable native prompt, but does not create mod ABI
+protection. These are ten diagnostic assertions, not acceptance of foreign saves.
+See [the requirement-by-requirement handoff](NATIVE_PORTABILITY_HANDOFF.md).

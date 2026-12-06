@@ -44,25 +44,31 @@ and isolated mod save/gamedat paths.
 
 ## Save isolation and residual protection
 
-This profile has a different native mod identity from preserved `sirdev`; existing
+This profile has a different conventional mod/profile name from preserved `sirdev`; existing
 owner/candidate saves are neither copied nor discovered in its isolated root.
 Native saves/gamedat belong under the root's save tree, outside the mod patch.
 The CLI smoke redirects them into its fresh disposable run as usual.
 
 Ordinary Exult identity checking does not reproduce non-overridable partition/ABI
-validation before archive extraction. Wildcards/"Open anyway" and manually copying
-incompatible saves remain possible. Do not claim the protection guarantees are
-equivalent or silently migrate saves. This residual limitation requires owner
+validation before archive extraction. Original SI and this candidate share the
+base-game `SILVER SEED` identity: a manually copied original SI save demonstrably
+loads without a warning and replaces the restored world. A different identity
+reaches the user-overridable "Open anyway" prompt. Do not claim the protection
+guarantees are equivalent or silently migrate saves. This residual limitation requires owner
 review at handoff. No new private metadata guard or production engine changes
 are introduced to disguise it.
 
 ## Latest isolated candidate
 
-Candidate I includes the native live-camera profile,17 qualified mirror targets
+Candidate K includes the native live-camera profile,17 qualified mirror targets
 and Hawk activation-boundary handoff. It has293 resources; onlyUsecode differs
-from G, specifically original functions3A6 and428. The installed review copy is
-`test-output/stock-official-candidate-i` in the local DWD workspace. It preserves
-all earlier candidates and copies no owner saves. The official executable remains
+from G, specifically original functions3A6 and428. The latest installed review copy is
+`test-output/stock-official-candidate-l` in the local DWD workspace: installation L
+contains all293 unchanged Candidate I resources with clearer save-protection warnings.
+Native camera composition is enabled by default. The explicit
+`--native-camera-context` flag remains valid; `--no-native-camera-context` is only
+for incomplete diagnostic profiles. It preserves
+all earlier candidates and copies no owner saves. Official gameplay remains
 unlaunched pending owner acceptance; CLI checks use the verified existing host.
 The reproducible commands above remain valid with fresh output names.
 
@@ -70,3 +76,11 @@ Official1.12.1 source API contracts and known differences from the CLI baseline
 are recorded in `validation/stock-official-1.12.1-api-contracts.json`. No claim of
 full source identity or final runtime equivalence follows from those bounded
 checks. The isolated candidate remains a compatibility test build.
+
+Official1.12.1 mod-path resolution is also verified: `__MOD_PATH__` in `patch`
+uses the installed mod directory, while the same macro in writable save/gamedat
+settings uses the separate native save namespace. The owner launcher sets CWD
+to this isolated root. The conventional CLI negative-save test confirms its
+redirected paths remain inside a fresh run and outside installed mod resources.
+See [the requirement audit and handoff](NATIVE_PORTABILITY_HANDOFF.md), including
+the demonstrated copied-save limitation requiring owner review.

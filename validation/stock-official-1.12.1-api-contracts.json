@@ -5,7 +5,9 @@
     "usecode/intrinsics.cc": "2b2ad8ea592d870cd98ab48006ffaeec31b7b9f07ad698fc99f3227131341a93",
     "gamewin.cc": "e108d649d17822e132b1f621ce5818179c3930d4ef4ab635bf40a50c17e6fe8d",
     "actors.cc": "09a59f746233f92c560e6b246ae0a5db6ea76d7054e454a2fb40faccf5191d57",
-    "actorio.cc": "062187e41385d82dd88f38c5fc3dbb3ef6b2653f4565f2fbf8db75ae55aff1f3"
+    "actorio.cc": "062187e41385d82dd88f38c5fc3dbb3ef6b2653f4565f2fbf8db75ae55aff1f3",
+    "gamemgr/modmgr.cc": "add7d9cb15469e5a67acc99aef3406e1c235dbc9743845fcd4626aa9d6488f8f",
+    "gamedat.cc": "450609199e74f03ae7f2b959ce0df247ee52b0fa52bdecb491019decf6c500c1"
   },
   "checks": [
     {
@@ -42,6 +44,26 @@
     },
     {
       "check": "native actor reader distinguishes original-first-load from Exult map field",
+      "pass": true
+    },
+    {
+      "check": "official mod resource macro resolves to installed data directory",
+      "pass": true
+    },
+    {
+      "check": "official mod writable macros resolve to separate save directory",
+      "pass": true
+    },
+    {
+      "check": "official native mod save namespace nests under configured base save path",
+      "pass": true
+    },
+    {
+      "check": "official restore compares archive identity with base static initgame identity",
+      "pass": true
+    },
+    {
+      "check": "official mismatch prompt precedes extraction and allows user choice",
       "pass": true
     },
     {

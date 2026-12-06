@@ -25,7 +25,8 @@ def main():
     for name in ('static','private-selectors','fixtures','engine-source','output'):
         p.add_argument('--'+name,type=Path,required=True)
     p.add_argument('--official-source-ref',required=True)
-    p.add_argument('--native-camera-context',action='store_true')
+    p.add_argument('--native-camera-context',action=argparse.BooleanOptionalAction,default=True,
+        help='Use the tested native camera composition by default; disable only for incomplete diagnostic profiles')
     a = p.parse_args()
     target = a.output.resolve()
     if target.exists() or not target.is_relative_to(ROOT.parents[1]/'test-output'):

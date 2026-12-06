@@ -10,7 +10,7 @@ or claim a completed portable implementation.
 
 ## Present status and historical audit
 
-Native candidate I is now generated independently from official1.12.1 headers
+Native candidate K is now generated independently from official1.12.1 headers
 and installed beside an unmodified official1.12.1 runtime. It contains293
 conventional resources, no private metadata and no extra schedule/query arguments.
 Pinned pre-Restoration CLI testing covers the documented native mechanisms; final
@@ -49,7 +49,7 @@ not permission to require or implement it without demonstrated gameplay need.
 
 | Existing dependency | Classification and minimum-dependency strategy |
 |---|---|
-| DWD#2: save compatibility | B for implemented conventional mod/save identity and isolated directories. Native IDENTITY allows wildcard/"Open anyway" and is not equivalent to non-overridable partition/ABI validation before extraction. Keep that residual protection gap explicit for owner review; do not silently weaken it or introduce a new engine guard. See `NATIVE_BUILD_AND_PROFILE.md`. |
+| DWD#2: save compatibility | B for implemented conventional mod/save identity and isolated directories. Native IDENTITY allows wildcard/"Open anyway"; same-base SI saves also match SILVER SEED identity and demonstrably load without a warning when manually copied. This is not equivalent to non-overridable partition/ABI validation before extraction. Keep that residual protection gap explicit for owner review; do not silently weaken it or introduce a new engine guard. See `NATIVE_BUILD_AND_PROFILE.md` and the ten-check diagnostic receipt `stock-native-save-identity.json`; owner review remains required. |
 | DWD#3: initial NPC maps | B. Generate a conventional Exult-format initial `npc.dat` inside mod `initgame.dat`, with native map fields and semantic identity/inventory reconciliation. Official patch-initgame startup is the ordinary mod path and does not apply original-game map0 forcing. Raw original records cannot simply have their map byte patched: original-only normalization and reserved/extended fields differ. This replaces the reason for `sirnpc.map` and original-byte special detection. It requires deterministic format-aware generation, not a played campaign save used as initial state. |
 | DWD#4: schedules, local/one-map duties | A/B. Initialize the actor on its correct map; use ordinary schedule records and original four/five-argument calls. Explicit native movement at an existing authored transfer can make later ordinary schedules operate on the right map. Remove needless sixth arguments per proven call-site contract. |
 | DWD#4: genuine mixed-map duties, delayed/restored targets | Native activation-boundary implementation remains the target. No original NPC has multiple map destinations within its initial schedule list; initial placement versus active duty mismatches are corrected through ordinary opening Usecode. Native shared captures/returns pass tests without sixth arguments. Hawk now selects Map00 at its original428:29E activation, preserving assignment timing and liveXYZ; five boundary/save checks pass. Other deferred fallback contexts still need coverage; do not infer an engine requirement from mapless records alone. |
@@ -155,7 +155,7 @@ and Exult-native initial-state loading, native Map00/Map01 save/load and Type11,
 map-aware movement/creation, the actually emitted official intrinsic/opcode
 features and native Usecode state persistence. No DWD binary, metadata protocol,
 installer/audio feature or DWD-only intrinsic argument may be silently required.
-The pinned1.12.1 API audit now passes21 source-contract checks, including native
+The pinned1.12.1 API audit now passes26 source-contract checks, including native
 map-aware placement and camera/event primitives. Six selected intrinsic bodies
 match the CLI host after formatting/unused-warning normalization. Known later
 host differences (gump closure, malformed schedule validation and optional
@@ -244,3 +244,11 @@ python tools/audit_upstream_compatibility.py --upstream-source local/upstream-co
 
 A PASS here means the19 pinned source facts and resource-preservation assertions
 hold. It never means unmodified upstream gameplay was executed or qualified.
+
+## Consolidated native handoff
+
+[NATIVE_PORTABILITY_HANDOFF.md](NATIVE_PORTABILITY_HANDOFF.md) audits each
+implementation/validation requirement and names the fresh isolated installation L
+of Candidate K, byte-identical to the tested Candidate I resources. It distinguishes development PASS evidence, unqualified
+story contexts, actual save-protection limits and the owner official-executable
+gate. No additional production engine work or full campaign is authorized.
