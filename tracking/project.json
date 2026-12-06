@@ -714,13 +714,14 @@
   "implementation_approval": "inventory/approved-m1-implementation.json",
   "implementation_execution": {
     "status": "IN_PROGRESS_NOT_INSTALLABLE",
-    "restoration_source": "6848a4c",
+    "restoration_source": "34052f9",
     "restoration_receipt": "a5814c2",
     "engine_source": "9093249e2",
     "engine_receipt": "bc1f7d0f5",
-    "stage": "Movement closure263 accounted:261 corrected and two reviewed dormant sites preserved; remaining WP5 classifier/query/creation integration pending.",
+    "stage": "Movement closure263 accounted; map-qualified original classifier16 structural/20 native checks PASS. Sparse native patch preserves DWD built-ins. Natural opening and remaining WP5 schedule/query/creation integration in progress.",
     "campaign_fidelity": "NOT_QUALIFIED",
     "WP7": "NOT_STARTED",
-    "WP8": "NOT_STARTED"
+    "WP8": "NOT_STARTED",
+    "classifier_validation": "validation/wp5-classifier-component-execution.json"
   }
 }
