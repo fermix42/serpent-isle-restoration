@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Simplified native two-map M1 ready for owner review; full original Map01 terrain, initial Map00 ocean in WP4, unique gameplay ownership and 88 native intermap links retained. Implementation unauthorized.",
+  "snapshot": "R3 Option A approved: complete turret, snowy setting and associated dungeon Map01; initial native ocean on Map00 in WP4. Canonical selectors and88 native intermap links unchanged. R1/R2/R4 pending; M1 not accepted; implementation unauthorized.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -206,7 +206,7 @@
     "scope": "Current proposed variant; historical model retained under historical_m1_research_checkpoint",
     "owner_review_package": "docs/M1_OWNER_REVIEW.md",
     "independent_design_work": "COMPLETE_FOR_PROPOSED_VARIANT",
-    "remaining": "R1-R4 consolidated owner review only; candidate scenery/access/opening/campaign fidelity NOT TESTED. No envelope research gate."
+    "remaining": "R1/R2/R4 owner review only; R3 Option A approved. Candidate scenery/access/opening/campaign fidelity NOT TESTED."
   },
   "engine_design_dependencies": [
     {
@@ -252,19 +252,19 @@
     "engineering_closure": "OWNER_DIRECTED_DESIGN_COMPLETE_FOR_REVIEW",
     "owner_review_ready": true,
     "independent_gaps": [],
-    "owner_acceptance": "PENDING_EXCEPT_O1",
+    "owner_acceptance": "PENDING_EXCEPT_O1_AND_R3",
     "approved_decisions": [
-      "O1"
+      "O1",
+      "R3"
     ],
     "remaining_owner_decisions": [
       "R1",
       "R2",
-      "R3",
       "R4"
     ],
     "scope": "Simplified two-map design and retained canonical/ocean selector provenance; no native candidate validation or implementation authorization",
     "architecture": "inventory/native-two-map-architecture.json",
-    "latest_execution_receipt": "validation/native-two-map-execution.json"
+    "latest_execution_receipt": "validation/r3-option-a-execution.json"
   },
   "approved_monitor_retention": {
     "component_count": 33,
@@ -703,5 +703,10 @@
       "conversion_authorized": false
     },
     "map1_preserved_tiles": 3718243
+  },
+  "approved_r3": {
+    "path": "inventory/approved-r3-option-a.json",
+    "option": "A",
+    "implementation_authorized": false
   }
 }

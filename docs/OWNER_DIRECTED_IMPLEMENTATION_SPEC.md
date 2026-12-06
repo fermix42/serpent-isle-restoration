@@ -278,18 +278,22 @@ saved_map already exists; prefer it and ordinary captured-owner maps over anothe
 saved-position subsystem. No pursuit/combat/shared mutable projection engine exists
 in the revised implementation scope.
 
-## Bounded Claw boundary alternative
+## R3 approved: complete snowy turret allocation on Map01
 
-The whole-allocation proposal is not the only native-compatible partition. The
-previous exact snowy-turret retention volume X752â€“767/Y864â€“879 has existing
-coordinate boundaries T-061 and T-067. Retaining that context on Map0 while the
-selected cave rooms migrate uses native Type11 on those two links, not a walking
-seam or cross-map interaction system. Their original frame5/selector255 class is
-already represented in the bounded compatibility evidence. This alternative has
-no demonstrated additional engine requirement. Owner judgment determines whether
-the small snowy site is authentic geography worth retaining; the current proposed
-complete-allocation owners remain unchanged until that judgment. Regenerate the
-whole-root/context and dependent point tables if the alternative is selected.
+On December6 the owner selected Option A: complete turret, original snowy mountain
+setting and associated dungeon on Map01, with native ocean restored in the vacated
+Map00 allocation. Preserve original XYZ, scene objects, corpse-to-skeleton trap,
+stair activation and gameplay relationships. Existing canonical/ocean selectors
+already describe Option A; retain their fingerprints. T-061 and T-067 remain
+same-map Type7 on Map01; total proposed Type11 links remains88.
+
+The old X752..767/Y864..879 turret-only retention alternative is not selected. It
+also excluded much of the original snowy setting, so it was not a complete island
+preservation specification. Claw-side remains a historical provisional label;
+original proper-game identity is unconfirmed and the location spell is generic
+wilderness. See inventory/approved-r3-option-a.json and the current owner review.
+No resource conversion, ocean replacement, production engine or usecode work is
+authorized by R3 design approval. R1/R2/R4 and full M1 acceptance remain pending.
 
 ## WP4/WP5 sequence and acceptance
 

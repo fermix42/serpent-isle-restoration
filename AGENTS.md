@@ -103,3 +103,12 @@ coast refinement later. Keep accepted geography and existing dependency matrices
 No new exhaustive research, conversion, ocean edits, production engine changes or
 usecode migration at this stage. Stop at consolidated M1 owner review. See
 inventory/native-two-map-architecture.json for exact proposed selectors and gates.
+
+## Approved R3 Option A — December 6
+
+Owner approved complete turret, snowy setting and associated dungeon on Map01,
+with native ocean on vacated Map00 in the first authorized WP4 candidate. Do not
+reopen the turret-only Map00 alternative. Existing selectors/88 Type11 links stay;
+T-061/T-067 remain same-map Type7 on Map01. Claw-side is a provisional label,
+not confirmed original identity. R1/R2/R4 and M1 acceptance remain pending. This
+approval expressly does not authorize implementation. Record: inventory/approved-r3-option-a.json.

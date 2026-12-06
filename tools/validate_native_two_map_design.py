@@ -66,6 +66,21 @@ def main():
     check('native88 Type11 and224 Type7 retained',
           counts['NATIVE_TYPE11'] == 88 and counts['NATIVE_TYPE7_MAP0'] == 62
           and counts['NATIVE_TYPE7_MAP1'] == 162 and not d['teleports']['parallel_routing'])
+    approval = read(d['R3_approval'])
+    check('R3 approves complete Option A without implementation or M1 acceptance',
+          approval['decision'] == 'R3' and approval['option'] == 'A'
+          and approval['status'] == 'OWNER_APPROVED' and not approval['implementation_authorized']
+          and not approval['M1_accepted'] and not approval['canonical_selector_changes']
+          and not approval['ocean_selector_changes'])
+    check('approved turret links stay native same-map on Map01',
+          all(r['source_map'] == r['destination_map'] == 1 and r['treatment'] == approval['turret_links'][r['id']]
+              for r in rows if r['id'] in approval['turret_links'])
+          and set(approval['turret_links']) == {'T-061','T-067'})
+    check('approved R3 decision fingerprint and approval lists agree',
+          manifest['R3_approval']['path'] == d['R3_approval']
+          and manifest['R3_approval']['sha256'] == hashlib.sha256((ROOT / d['R3_approval']).read_bytes()).hexdigest()
+          and d['approved_owner_decisions'] == manifest['approved_M1_decisions']
+          == track['m1_deliverable_audit']['approved_decisions'] == ['O1','R3'])
     check('manifest architecture fingerprint', manifest['architecture_contract']['sha256'] == hashlib.sha256((ROOT / manifest['architecture_contract']['path']).read_bytes()).hexdigest())
     check('all retained matrix fingerprints match', all(hashlib.sha256((ROOT / r['path']).read_bytes()).hexdigest() == r['sha256'] for r in manifest['matrix_files'].values()))
     check('project and owner gates synchronized', track['native_two_map_architecture']['path'] == manifest['architecture_contract']['path']

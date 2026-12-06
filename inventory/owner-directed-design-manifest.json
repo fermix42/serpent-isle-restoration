@@ -9,7 +9,7 @@
   "implementation_specification": "docs/OWNER_DIRECTED_IMPLEMENTATION_SPEC.md",
   "architecture_contract": {
     "path": "inventory/native-two-map-architecture.json",
-    "sha256": "e35bbd9ec1dc60ae40424219d7cff81560843ec9d7535cad2903994332883260"
+    "sha256": "30571b3895bead614b193373b28d415dbb41dc776c5449642298257add662f82"
   },
   "historical_terrain_requirements": "visible-surroundings, cropped terrain fields/dry-run in partition-design and old preservation masks are superseded by architecture_contract; canonical ownership remains current",
   "matrix_files": {
@@ -89,12 +89,16 @@
   "owner_decisions_pending": [
     "R1",
     "R2",
-    "R3",
     "R4"
   ],
   "approved_M1_decisions": [
-    "O1"
+    "O1",
+    "R3"
   ],
+  "R3_approval": {
+    "path": "inventory/approved-r3-option-a.json",
+    "sha256": "ea311365bc871152736264d38e5f8eab22c7efbbe44655cdfb09a972d5443f5b"
+  },
   "standing_owner_direction": [
     "Unpainted staysMap0",
     "Paint is approximate; preserve authentic mainland",
@@ -109,5 +113,5 @@
   "legacy_model_status": "Historical original research matrices retained for traceability; their83 intermap/root/projection totals are superseded by these owner-directed matrices",
   "future_validation_reference": "inventory/m1-validation-order-manifest.json; retain its20 candidate requirements, supersede old geographic/cut/projection scope with this specification",
   "candidate_runtime_status": "NOT_TESTED; NO_CANDIDATE_GENERATED",
-  "next_action": "Owner reviews R1-R4; changed choices require deterministic regeneration and validation before S0 freeze. No conversion without applicable approval."
+  "next_action": "R3 Option A approved; owner reviews R1/R2/R4; changed choices require deterministic regeneration and validation before S0 freeze. No conversion without applicable approval."
 }

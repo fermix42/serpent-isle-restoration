@@ -1,7 +1,7 @@
-# M1 owner review — simplified native two-map architecture
+# M1 owner review â€” simplified native two-map architecture
 
 Status: ready for review, not accepted. No map conversion, ocean replacement,
-production engine change or usecode migration is authorized. Approved Monitor O1
+production engine change or usecode migration is authorized. Approved Monitor O1, approved R3 Option A
 and all explicit owner geographic corrections remain binding.
 
 ## Architecture for approval
@@ -95,13 +95,32 @@ terrain, natural opening timing, map-qualified schedules/fixups/queries and remo
 camera return. No design check can certify these. Recompute serialized terrain
 capacity in WP4; the old 4,250-template dry run belongs to the cropped proposal.
 
+## R3 owner approval — December 6
+
+The owner approved Option A after reviewing actual native roofed/roofless imagery
+and original-data links. Preserve the complete turret, snowy mountain setting and
+associated dungeon on Map01 at original XYZ; restore ocean in their vacated Map00
+allocation as part of the first authorized WP4 candidate. This is design approval
+only. No converter, ocean edit, engine change or usecode migration may begin.
+
+The existing proposed selectors already implement this ownership, so their
+fingerprints and the 88 native intermap links stay unchanged. T-061 and T-067
+remain same-map Type7 links on Map01; no additional two intermap links or turret
+walking seam. Option B's old16x16 retained volume is not selected.
+
+“Claw-side” was a provisional project label, not a confirmed original-game name.
+The original location classifier/spell reports generic wilderness. The native
+scene includes a corpse-to-skeleton trap; retain that original gameplay and its
+complete snowy visual setting. The seven review images and11 provenance checks
+remain local. The ocean comparison was a raster preview, not a converted render.
+See [recorded owner decision](../inventory/approved-r3-option-a.json).
+
 ## Remaining consequential owner decisions
 
 | Decision | Recommendation |
 | --- | --- |
 | R1 | Approve complete selected Sunrise/Balance and detached special/storage allocations on Map01; no reopening Fawn, Monitor, amber or upper-left decisions. |
 | R2 | Approve existing exact whole-floor/root/opening extensions and the stated initial ocean stencil/protection rules. |
-| R3 | Keep the complete selected detached Claw/turret context on Map01. Retaining its snowy turret as an authentic Map00 islet remains an alternative using existing T-061/T-067 and two additional Type11 links; no seam machinery. |
 | R4 | Accept/amend M1. Implementation authorization is separate and is not assumed. |
 
 The sequence after authorization is: demonstrated engine prerequisites; WP4 full

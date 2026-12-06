@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "decision": "R3",
+  "option": "A",
+  "status": "OWNER_APPROVED",
+  "owner_decision_date": "2026-12-06",
+  "owner_instruction": "Approve R3 Option A: move the complete turret, snowy setting and associated dungeon to Map01, and restore ocean on Map00. Update the M1 documentation and GitHub tracking, but do not begin implementation.",
+  "scope": "Complete original snowy turret scene, its snowy mountain setting and associated dungeon allocation retain original XYZ on Map01; vacated Map00 allocation becomes native ocean in the first authorized WP4 candidate.",
+  "implementation_authorized": false,
+  "M1_accepted": false,
+  "canonical_selector_changes": false,
+  "ocean_selector_changes": false,
+  "native_type11_links": 88,
+  "turret_links": {
+    "T-061": "NATIVE_TYPE7_MAP1",
+    "T-067": "NATIVE_TYPE7_MAP1"
+  },
+  "option_B": "Not selected; old16x16 retention volume is historical only, not a new cut or retained Map00 islet.",
+  "name_correction": "Claw-side was a provisional research label. Original classifier/spell uses generic wilderness here; proper original-game identity remains unconfirmed.",
+  "preservation": "Retain complete scene, canonical objects, original corpse-to-skeleton trap, stairs, activation and native gameplay relationships; no duplicate gameplay population.",
+  "visual_review": "Seven native-imagery review images and11 provenance/consistency checks retained locally; no copyrighted imagery or raw fixtures published. Ocean comparison is an image-only preview, not a converted-world render.",
+  "validation": "Design/provenance only; native converted-world rendering/collision/gameplay/campaign NOT_TESTED."
+}

@@ -18,13 +18,14 @@ def main():
        'owner_package':'docs/M1_OWNER_REVIEW.md','implementation_specification':'docs/OWNER_DIRECTED_IMPLEMENTATION_SPEC.md',
        'architecture_contract':{'path':'inventory/native-two-map-architecture.json','sha256':hashlib.sha256((ROOT/'inventory/native-two-map-architecture.json').read_bytes()).hexdigest()},
        'historical_terrain_requirements':'visible-surroundings, cropped terrain fields/dry-run in partition-design and old preservation masks are superseded by architecture_contract; canonical ownership remains current',
-       'matrix_files':matrix,'owner_decisions_pending':['R1','R2','R3','R4'],'approved_M1_decisions':['O1'],
+       'matrix_files':matrix,'owner_decisions_pending':['R1','R2','R4'],'approved_M1_decisions':['O1','R3'],
+       'R3_approval':{'path':'inventory/approved-r3-option-a.json','sha256':hashlib.sha256((ROOT/'inventory/approved-r3-option-a.json').read_bytes()).hexdigest()},
        'standing_owner_direction':['Unpainted staysMap0','Paint is approximate; preserve authentic mainland','Fawn city staysMap0; only black detached areas north are relocation focus','Both duplicate opening shoresMap1; genuine shoreMap0; ship stationary','Owner correction: upper-left void/island and amber structure Map1; three corner shores initial WP4 ocean; no canonical surf copies; full original Map01 terrain','Preserve complete original Map01 terrain; canonical objects unique; initial Map00 ocean in WP4; no viewport envelope or orange worklist','Player sailingMap0 only','Native Type11 preferred'],
        'source_checkpoint':'0a8ecdc872ceb71a236e00e157ef02493d87c4f7',
        'legacy_model_status':'Historical original research matrices retained for traceability; their83 intermap/root/projection totals are superseded by these owner-directed matrices',
        'future_validation_reference':'inventory/m1-validation-order-manifest.json; retain its20 candidate requirements, supersede old geographic/cut/projection scope with this specification',
        'candidate_runtime_status':'NOT_TESTED; NO_CANDIDATE_GENERATED',
-       'next_action':'Owner reviews R1-R4; changed choices require deterministic regeneration and validation before S0 freeze. No conversion without applicable approval.'}
+       'next_action':'R3 Option A approved; owner reviews R1/R2/R4; changed choices require deterministic regeneration and validation before S0 freeze. No conversion without applicable approval.'}
     (ROOT/'inventory/owner-directed-design-manifest.json').write_text(json.dumps(d,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps({'owner_review_ready':True,'matrices':len(matrix),'accepted':False}))
 

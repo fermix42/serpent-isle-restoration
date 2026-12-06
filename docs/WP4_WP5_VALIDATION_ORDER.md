@@ -1,3 +1,8 @@
+> **R3 Option A approved — December 6:** complete turret, snowy setting and
+> associated dungeon belong on Map01; restore native ocean on Map00 in WP4.
+> Existing selectors and88 native Type11 links unchanged; T-061/T-067 stay Type7
+> on Map01. R1/R2/R4 remain pending. M1 not accepted; implementation not authorized.
+
 > **December 6 simplified architecture:** [Current owner review](M1_OWNER_REVIEW.md)
 > and [implementation specification](OWNER_DIRECTED_IMPLEMENTATION_SPEC.md) control.
 > Map01 keeps complete original terrain; initial Map00 ocean is WP4. Earlier

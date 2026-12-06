@@ -1,3 +1,14 @@
+# December 6 — owner approves R3 Option A
+
+Move the complete turret, original snowy setting and associated dungeon to Map01;
+restore native ocean on Map00 in the first authorized WP4 candidate. Existing
+canonical and ocean selectors already describe A, so no selector changes or two
+extra Type11 links. T-061/T-067 stay same-map Type7. Option B not selected.
+Claw-side is a provisional label; original named identity remains unconfirmed.
+Native imagery review/provenance remains local. R1/R2/R4 remain pending. No M1
+acceptance, conversion, ocean edits, production engine or usecode authorization.
+See [owner decision](../inventory/approved-r3-option-a.json). Earlier history follows.
+
 # December 6 — simplified native two-map design (owner directed)
 
 Complete original Map01 terrain replaces cropped preservation envelopes. Existing
