@@ -72,6 +72,26 @@ the accepted DWD candidate and its ordinary generated Usecode remain unchanged.
 
 ## Development status
 
+`native-camera-context-boundaries-a` adds26 passing synthetic assertions: forward
+and reverse map direction, target/origin elevation6, equalXYZ on different maps,
+non-actor camera target, preserved original flags and ordinary saves on both maps.
+These authored controls are mechanism tests, not fabricated original quest progress.
+They do not establish every cached egg or action-sensitive story boundary.
+
+`audit_native_camera_origins.py` reproduces the original-data bound: all eight
+placed shape519/934 balls and mirrors have infinite native weight (encoded zero)
+and no opposite-owner eggs within36 tiles (cached32 plus four approach tiles).
+The sanitized receipt is `stock-native-camera-origin-audit.json`. This covers
+initial immovable origins, not every future computed camera context.
+
+`native-scene-query-context-c` passes six assertions using original7B2, ordinary
+four-argument queries and native scheduled event3 on each selected map. Creation
+and the original nearby duplicate guard both work. Earlier fixture attempts are
+retained as failures: an out-of-cache source and an obstructed control approach.
+This removes any inference that the synthetic remote-handler test alone proves
+an extra engine query argument is necessary. Full72B callback fidelity remains
+open; no original quest flags were forced to reach guarded branches.
+
 Continue representative camera/query contexts and interruption/egg tests through
 the existing CLI baseline. No desktop control or production engine change is used.
 Native candidates can be generated and installed separately with the conventional

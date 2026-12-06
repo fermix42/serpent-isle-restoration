@@ -1,0 +1,110 @@
+{
+  "scope": "Initial placed ball/mirror origins only; not every computed camera context",
+  "envelope_tiles": 36,
+  "envelope_basis": "32-tile cached area plus four approach tiles",
+  "zero_weight_means": "Infinite native weight; not ordinarily draggable",
+  "source_sha256": {
+    "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+    "selectors": "5e5d004e5bd1dad6c344e0d81aeb48041d5810c3b2f45ead499492ad7c80212e",
+    "wgtvol": "8c6584e34ff382db62de88adbd99d6ef43c074a6bc6e4a09b54c857a35562e74"
+  },
+  "origins": [
+    {
+      "id": "u7ireg09:000C37",
+      "shape": 934,
+      "map": 1,
+      "xyz": [
+        2364,
+        168,
+        1
+      ],
+      "native_weight": 0,
+      "opposite_owner_eggs_within_36": []
+    },
+    {
+      "id": "u7ireg29:0007EA",
+      "shape": 519,
+      "map": 0,
+      "xyz": [
+        1464,
+        994,
+        0
+      ],
+      "native_weight": 0,
+      "opposite_owner_eggs_within_36": []
+    },
+    {
+      "id": "u7ireg3c:0006B3",
+      "shape": 519,
+      "map": 1,
+      "xyz": [
+        200,
+        1474,
+        0
+      ],
+      "native_weight": 0,
+      "opposite_owner_eggs_within_36": []
+    },
+    {
+      "id": "u7ireg44:00032D",
+      "shape": 934,
+      "map": 0,
+      "xyz": [
+        2056,
+        1332,
+        11
+      ],
+      "native_weight": 0,
+      "opposite_owner_eggs_within_36": []
+    },
+    {
+      "id": "u7ireg50:000686",
+      "shape": 934,
+      "map": 0,
+      "xyz": [
+        2191,
+        1700,
+        11
+      ],
+      "native_weight": 0,
+      "opposite_owner_eggs_within_36": []
+    },
+    {
+      "id": "u7ireg5d:001D6B",
+      "shape": 934,
+      "map": 0,
+      "xyz": [
+        2488,
+        2040,
+        6
+      ],
+      "native_weight": 0,
+      "opposite_owner_eggs_within_36": []
+    },
+    {
+      "id": "u7ireg69:00031C",
+      "shape": 519,
+      "map": 0,
+      "xyz": [
+        2363,
+        2088,
+        2
+      ],
+      "native_weight": 0,
+      "opposite_owner_eggs_within_36": []
+    },
+    {
+      "id": "u7ireg7b:00131C",
+      "shape": 519,
+      "map": 0,
+      "xyz": [
+        851,
+        2691,
+        2
+      ],
+      "native_weight": 0,
+      "opposite_owner_eggs_within_36": []
+    }
+  ],
+  "pass": true
+}

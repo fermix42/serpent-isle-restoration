@@ -1,0 +1,216 @@
+{
+  "scope": "Synthetic boundary and native original-handler checks; not campaign acceptance",
+  "production_engine_changes": false,
+  "desktop_control_used": false,
+  "runs": [
+    {
+      "run": "native-camera-context-boundaries-a",
+      "scope": "Synthetic native camera composition boundaries; not original campaign progress.",
+      "checks": [
+        {
+          "check": "forward selects target map",
+          "pass": true
+        },
+        {
+          "check": "forward restores Avatar XYZ/map before visible pause",
+          "pass": true
+        },
+        {
+          "check": "forward returns view and preserves Avatar flags",
+          "pass": true
+        },
+        {
+          "check": "forward preserves original global flags",
+          "pass": true
+        },
+        {
+          "check": "reverse selects target map",
+          "pass": true
+        },
+        {
+          "check": "reverse restores Avatar XYZ/map before visible pause",
+          "pass": true
+        },
+        {
+          "check": "reverse returns view and preserves Avatar flags",
+          "pass": true
+        },
+        {
+          "check": "reverse preserves original global flags",
+          "pass": true
+        },
+        {
+          "check": "target-lift6 selects target map",
+          "pass": true
+        },
+        {
+          "check": "target-lift6 restores Avatar XYZ/map before visible pause",
+          "pass": true
+        },
+        {
+          "check": "target-lift6 returns view and preserves Avatar flags",
+          "pass": true
+        },
+        {
+          "check": "target-lift6 preserves original global flags",
+          "pass": true
+        },
+        {
+          "check": "equalXYZ selects target map",
+          "pass": true
+        },
+        {
+          "check": "equalXYZ restores Avatar XYZ/map before visible pause",
+          "pass": true
+        },
+        {
+          "check": "equalXYZ returns view and preserves Avatar flags",
+          "pass": true
+        },
+        {
+          "check": "equalXYZ preserves original global flags",
+          "pass": true
+        },
+        {
+          "check": "object-target selects target map",
+          "pass": true
+        },
+        {
+          "check": "object-target restores Avatar XYZ/map before visible pause",
+          "pass": true
+        },
+        {
+          "check": "object-target returns view and preserves Avatar flags",
+          "pass": true
+        },
+        {
+          "check": "object-target preserves original global flags",
+          "pass": true
+        },
+        {
+          "check": "origin-lift6 selects target map",
+          "pass": true
+        },
+        {
+          "check": "origin-lift6 restores Avatar XYZ/map before visible pause",
+          "pass": true
+        },
+        {
+          "check": "origin-lift6 returns view and preserves Avatar flags",
+          "pass": true
+        },
+        {
+          "check": "origin-lift6 preserves original global flags",
+          "pass": true
+        },
+        {
+          "check": "Map1 native save/load retains ordinary Avatar view",
+          "pass": true
+        },
+        {
+          "check": "Map0 native save/load retains ordinary Avatar view",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 26,
+        "failures": 0,
+        "result": "PASS"
+      }
+    },
+    {
+      "run": "native-scene-query-context-a",
+      "scope": "Original7B2 with synthetic native event setup; not campaign",
+      "checks": [
+        {
+          "check": "Original7B2 creates its original shape on Map00",
+          "pass": false
+        },
+        {
+          "check": "Remote scene leaves Avatar and view map unchanged",
+          "pass": true
+        },
+        {
+          "check": "Original nearby guard prevents duplicate scene creation",
+          "pass": true
+        },
+        {
+          "check": "Original7B2 creates its original shape on Map01",
+          "pass": false
+        },
+        {
+          "check": "Remote scene leaves Avatar and view map unchanged",
+          "pass": true
+        },
+        {
+          "check": "Original nearby guard prevents duplicate scene creation",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 6,
+        "failures": 2,
+        "result": "FAIL"
+      }
+    },
+    {
+      "run": "native-scene-query-context-b",
+      "scope": "Original7B2 with synthetic native event setup; not campaign",
+      "checks": [
+        {
+          "check": "Original7B2 creates its original shape on Map00",
+          "pass": true
+        },
+        {
+          "check": "Remote scene leaves Avatar and view map unchanged",
+          "pass": true
+        }
+      ],
+      "error": "object_unreachable",
+      "result": {
+        "assertions": 2,
+        "failures": 1,
+        "result": "FAIL"
+      }
+    },
+    {
+      "run": "native-scene-query-context-c",
+      "scope": "Original7B2 with synthetic native event setup; not campaign",
+      "checks": [
+        {
+          "check": "Original7B2 creates its original shape on Map00",
+          "pass": true
+        },
+        {
+          "check": "Remote scene leaves Avatar and view map unchanged",
+          "pass": true
+        },
+        {
+          "check": "Original nearby guard prevents duplicate scene creation",
+          "pass": true
+        },
+        {
+          "check": "Original7B2 creates its original shape on Map01",
+          "pass": true
+        },
+        {
+          "check": "Remote scene leaves Avatar and view map unchanged",
+          "pass": true
+        },
+        {
+          "check": "Original nearby guard prevents duplicate scene creation",
+          "pass": true
+        }
+      ],
+      "error": null,
+      "result": {
+        "assertions": 6,
+        "failures": 0,
+        "result": "PASS"
+      }
+    }
+  ],
+  "fixture_failures": "Query attempt a scheduled the source outside active cached area; b placed the created object across the control approach. Both retained. c uses nearby accessible fixture, ordinary native query and original7B2."
+}

@@ -174,18 +174,25 @@ conventional initgame, Usecode and multiple native map resources. No `.uc` sourc
 files are bundled. Inspect native resource/compiled behavior examples without
 publishing extracted game resources or claiming unexamined techniques work here.
 
-## Remaining implementation and acceptance
+## Current development evidence and remaining acceptance
 
-Replace supplemental schedule ownership at original execution boundaries; preserve
-future duty timing rather than moving actors eagerly when assigning later duties.
-Implement and test native alternatives for mixed schedules, source-scene queries,
-cameras, returns and static fixups. Standard mod identity/save isolation must be
-evaluated with its weaker override protections documented for owner review.
+The pinned CLI baseline now has passing natural opening/reunion, native initial
+actor state, shared returns, transitions, both-map saves, environment/static fixes,
+Silver Seed lever and Monitor live-camera evidence. See the individual validation
+receipts for exact bounds; these do not certify full campaigns or official binary
+acceptance. The static removal count is four (the native query for shape692 uses
+XY and finds its original Z2 object); the earlier three-removal description above
+records an incomplete initial analysis, corrected by the environment receipt.
 
-Natural opening/storm/reunion, transitions, schedules, saves on both maps,
-environment/collision, representative dungeon access, cameras, Silver Seed and
-quest/control preservation all remain pending unmodified-engine execution.
-Existing DWD receipts are auxiliary evidence only. No demonstrated stock blocker
-has yet been established. Do not infer engine necessity from the earlier private
-ABI architecture. Full campaigns, coastline refinement and sailing remain outside
-this implementation scope.
+The native camera context helper additionally passes26 synthetic boundary checks.
+Original7B2 passes six native-context checks, including duplicate prevention on
+both maps without a fifth query argument. All eight placed ball/mirror origins
+pass the bounded opposite-owner egg audit. See `NATIVE_CAMERA_EXPERIENCE.md`.
+
+Remaining work includes future duty timing, complete72B/7B2 callback contexts,
+representative additional original camera sequences and interruption boundaries.
+Standard mod identity/save isolation has weaker protections than the private ABI;
+retain that difference for owner review. No demonstrated unavoidable stock blocker
+has been established. Full campaigns, coastline refinement and sailing remain
+outside this implementation scope. Official executable acceptance remains a
+separate owner gate after CLI-assisted development.

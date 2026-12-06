@@ -144,12 +144,10 @@ fix commits/features; set a numerical release floor only after qualification.
    query rewrites by actual scene/view context and test their original sequences.
    Do not implement broad remote-query or schedule machinery to solve hypothetical
    cases.
-4. Prepare small, independently reviewable upstream proposals for the owning-map
-   receiver bug and native cross-map camera/return. Retain only demonstrated
-   residual mixed-map scheduling, strict save-ABI and remote-query capabilities.
-   Generalize those interfaces and persistence; no Restoration project literals,
-   hardcoded Map01 or gameplay policy in upstream code. Do not submit the DWD
-   implementations wholesale as if they were already upstream-ready.
+4. Exhaust reasonable ordinary mod/Usecode alternatives for demonstrated residual
+   cases. The owner now requires zero production engine changes and has not
+   authorized upstream proposals. Record actual residual limitations for owner
+   review; do not retain hypothetical engine requirements from the earlier audit.
 5. Prefer one ordinary mod artifact usable on a sufficient official release and
    DWD with the same generic capabilities. Keep development instrumentation
    separate from the mod. No default-branch merge, upstream submission or release
