@@ -53,3 +53,13 @@ The Monitor seam and16 demonstrator transport eggs are eliminated from current s
 Other M1 decisions remain pending; this approval does not authorize conversion or
 engine/game integration. See inventory/approved-monitor-retention.json and
 inventory/geographic-separation-principle.json. Keep historicalB evidence as history.
+
+## Owner-directed geographic planning
+
+Prioritize the local planner over further automated geographic reclassification.
+Wait for owner-exported geographic intent before resuming eligibility decisions.
+Treat that input as authoritative geographic direction, not exact object cuts.
+Unselected areas remain unclassified. Reconcile whole components, roots, terrain,
+roofs, NPCs, transitions and usecode; flag crossings and conflicting categories.
+Preserve O1 and existing research. Keep native imagery and generated planner bundles
+local. Planner work never authorizes conversion or M1 acceptance.

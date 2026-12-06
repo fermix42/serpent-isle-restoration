@@ -512,5 +512,13 @@
     "path": "inventory/geographic-migration-eligibility.json",
     "pending_component_hypotheses": 798,
     "full_M1_acceptance": false
+  },
+  "owner_directed_geographic_planner": {
+    "status": "READY_FOR_OWNER_SELECTIONS",
+    "source": "planner/README.md",
+    "automatic_reclassification": "DEFERRED_PENDING_OWNER_EXPORTED_INTENT",
+    "unselected": "UNCLASSIFIED",
+    "conversion_authorized": false,
+    "M1_accepted": false
   }
 }

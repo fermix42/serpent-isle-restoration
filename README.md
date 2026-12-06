@@ -1,5 +1,8 @@
 # Serpent Isle Restoration
 
+Owner review now uses the [local geographic planner](planner/README.md). Further
+geographic classification awaits owner selections; unselected areas remain unclassified.
+
 **Current status:** [O1 approved; remaining geographic scope pending](docs/M1_READINESS_REPORT.md).
 Earlier research snapshots below remain historical context. Full M1 acceptance is
 pending; no conversion or game implementation is authorized.

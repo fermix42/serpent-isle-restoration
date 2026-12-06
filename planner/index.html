@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Serpent Isle — Geographic Planner</title>
+  <link rel="stylesheet" href="planner.css">
+</head>
+<body>
+<header>
+  <div class="brand"><strong>Serpent Isle</strong><span>Owner-directed geographic planner</span></div>
+  <div class="layers" aria-label="Native map layer"><button id="roofed" aria-pressed="true">Roofed</button><button id="roofless" aria-pressed="false">Roofless</button></div>
+  <button id="fit">Whole world</button><button id="monitor">Monitor</button><button id="opening">Opening coasts</button>
+  <span class="save" id="saveState" role="status">Loading local data…</span>
+</header>
+<main>
+  <section class="map-area" aria-label="Geographic map">
+    <canvas id="map" tabindex="0" aria-label="Serpent Isle map. Mouse wheel zooms; drag pans. Use selection tools to mark geographic intent."></canvas>
+    <nav class="tools" aria-label="Map tools">
+      <button data-tool="pan" aria-pressed="true" title="Pan (H). Space or middle-drag also pans.">✥ Pan</button>
+      <button data-tool="square" aria-pressed="false" title="Select one grid square (S)">□ Square</button>
+      <button data-tool="rectangle" aria-pressed="false" title="Drag a snapped rectangle (R)">▭ Rectangle</button>
+      <button data-tool="paint" aria-pressed="false" title="Drag to paint grid squares (B)">▧ Paint</button>
+      <button data-tool="erase" aria-pressed="false" title="Drag to remove draft direction (E)">⌫ Erase</button>
+      <div class="tool-line"></div><button id="undo" disabled title="Ctrl+Z">↶ Undo</button><button id="redo" disabled title="Ctrl+Shift+Z / Ctrl+Y">↷ Redo</button>
+    </nav>
+    <div class="zoom"><button id="zoomIn" aria-label="Zoom in">+</button><output id="zoomLabel">Fit</output><button id="zoomOut" aria-label="Zoom out">−</button></div>
+    <div class="north">N ↑</div>
+    <div id="mapHint" class="hint">Wheel to zoom · drag to pan · choose a category before selecting</div>
+    <div id="loading" class="loading" hidden>Loading native detail…</div>
+  </section>
+  <aside>
+    <h1>Geographic intent</h1>
+    <p class="intro">Mark what to investigate, move or keep. These selections guide later whole-region and whole-object reconciliation. They do not cut game data.</p>
+    <label for="category">Selection category</label>
+    <select id="category">
+      <option value="unclassified">Unclassified — no direction</option>
+      <option value="migration">Migration focus → Map1</option>
+      <option value="retain">Retain in place → Map0</option>
+      <option value="investigate">Investigate</option>
+    </select>
+    <div class="grid-controls"><label><input id="showGrid" type="checkbox" checked> Grid</label><select id="gridSize" aria-label="Grid size in world tiles"><option>16</option><option>32</option><option selected>64</option><option>256</option></select><span>tiles</span></div>
+    <button id="newRegion" class="wide">＋ New named region</button>
+    <label for="regions">Draft region</label><select id="regions"><option value="">No new owner direction yet</option></select>
+    <label for="regionName">Name <span class="optional">optional</span></label><input id="regionName" maxlength="160" disabled placeholder="e.g. Western staging shoreline">
+    <label for="regionNotes">Notes <span class="optional">optional</span></label><textarea id="regionNotes" maxlength="4000" rows="3" disabled placeholder="What should be investigated or preserved?"></textarea>
+    <button id="applyNotes" class="wide" disabled>Save name &amp; notes</button>
+    <div id="coverage" class="coverage">No new direction supplied.</div>
+    <div id="conflicts" class="notice" hidden></div>
+    <details open><summary>Map reference layers</summary>
+      <label><input id="showMonitor" type="checkbox" checked> Approved Monitor retention <span class="lock">locked</span></label>
+      <label><input id="showComponents" type="checkbox"> Architectural component footprints</label>
+      <label><input id="showOwnership" type="checkbox"> Existing proposed ownership <span class="optional">reference only</span></label>
+      <label><input id="showTeleports" type="checkbox"> Original teleport sources</label>
+      <p class="small">Old numeric proposals are not owner direction. Unselected areas stay unclassified. Monitor O1 is an existing decision, not a grid approximation.</p>
+    </details>
+    <div id="inspect" class="inspect">Hover to inspect original coordinates.</div>
+    <div class="file-actions"><button id="export">Export JSON</button><button id="import">Import JSON</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
+    <p class="small">Progress autosaves in this browser. Export a JSON backup before switching browsers or computers. Imports replace the draft and can be undone.</p>
+    <div id="message" role="alert" class="message" hidden></div>
+    <details><summary>Controls &amp; standing decisions</summary><p class="small">Wheel: zoom at cursor. Space or middle-drag: pan with any tool. H/S/R/B/E: tools. Ctrl+Z: undo. Ctrl+Shift+Z or Ctrl+Y: redo. Esc: cancel a gesture. Grid size changes the brush, not existing selections.</p><p class="small">Monitor’s 33-component allocation stays Map0. Both duplicate opening shorelines are directed to Map1; their exact scene selectors still need reconciliation. Future player-controlled sailing is Map0 only. No map conversion occurs in this app.</p></details>
+  </aside>
+</main>
+<footer><output id="cursor">World X — · Y —</output><span id="tileStatus">3,072 × 3,072 world tiles · north up · native imagery</span><span>Local only · no game writes</span></footer>
+<script src="planner-data.js"></script><script src="core.js"></script><script src="planner.js"></script>
+</body></html>
