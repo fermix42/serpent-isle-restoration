@@ -141,8 +141,8 @@
       "WP2",
       "WP3"
     ],
-    "result": "M1 proposed specification complete for owner review: four landing contexts retained, exact terrain/context policies,322 transition bindings and8782 dependency dispositions. Prefer33-component Monitor retention if coastal footprint acceptable; full seam fallback specified. Owner acceptance pending; no conversion or game implementation.",
-    "evidence": "docs/M1_READINESS_REPORT.md"
+    "result": "Bounded native-intermap reassessment: all83 selected coordinate links recommend native11; no demonstrated selected incompatibility or teleport-specific engine enhancement. Earlier restoration routing metadata withdrawn.22 successful representative native assertions; initial fixture path failures retained. Owner acceptance pending.",
+    "evidence": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md"
   },
   "publication_policy": {
     "project": "public open-source community project",
@@ -481,6 +481,7 @@
     "owner_acceptance": "PENDING",
     "bounded_boundary_assessment": "inventory/monitor-boundary-alternatives.json",
     "dependency_design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md",
-    "selector_compatibility": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md"
+    "selector_compatibility": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md",
+    "teleport_reassessment": "inventory/native-intermap-compatibility-review.json"
   }
 }

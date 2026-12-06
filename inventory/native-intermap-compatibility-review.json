@@ -1,0 +1,1634 @@
+{
+  "schema_version": 1,
+  "status": "BOUNDED_REVIEW_COMPLETE; NATIVE_TYPE11_RECOMMENDED",
+  "scope": "All83 selected rows; retained index and bounded source review, not exhaustive alias/quest proof",
+  "documentation": "https://exult.info/studio.html",
+  "source_policy_digests": {
+    "transition-dispositions-proposal.json": "5a90a4f48c3b8f7d50143f565aba8f98f4e21e43cabfae7e23317ba45032e839",
+    "quality-consumer-provenance.json": "6eca2841e75c3187012f08fb656247001508aef14fe589e52bcb1501396b3922",
+    "teleport-quality-consumer-reviews.json": "cbc733e511368c4fbe4449e8e31ab8b7833955c51938223b1db3bbcbf2af0c07",
+    "quality-6b6-initial-domain.json": "fe49024bbea03bbe48c2348427af79a0996a2fcb2e7a0264b5541ba129891e67"
+  },
+  "counts": {
+    "selected": 83,
+    "frames": {
+      "5": 62,
+      "0": 21
+    },
+    "directions": {
+      "1->0": 42,
+      "0->1": 41
+    },
+    "demonstrated_selected_incompatibilities": 0,
+    "required_teleport_engine_enhancements": 0,
+    "direct_shape275_quality_queries": 14,
+    "direct_shape275_quality_writes": 0
+  },
+  "bounded_source_followup": {
+    "fixed_shape_query_prefixes": [
+      "414:323",
+      "44B:40A",
+      "44B:611",
+      "4B3:24F",
+      "4CA:1CF",
+      "4CA:245",
+      "4CA:272",
+      "4CA:29C"
+    ],
+    "array_shape_domains": {
+      "1C7:288": [
+        270,
+        376,
+        432,
+        433
+      ],
+      "8E4:031": [
+        270,
+        376,
+        432,
+        433
+      ]
+    },
+    "930:00C": "Generic helper accepts shape argument but returns only quality108;255 and fresh native11 quality0 both fail that guard",
+    "limits": "Retain21 function diagnostics and indirect/dynamic uncertainty; no selected mutation dependency demonstrated. These are not engine defects."
+  },
+  "rows": [
+    {
+      "id": "T-001",
+      "source_record_id": "u7ireg00:000078",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-010",
+      "source_record_id": "u7ireg09:00027F",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-013",
+      "source_record_id": "u7ireg09:000E29",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-017",
+      "source_record_id": "u7ireg0a:000057",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-023",
+      "source_record_id": "u7ireg0a:000819",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-024",
+      "source_record_id": "u7ireg0a:000892",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-025",
+      "source_record_id": "u7ireg0b:000188",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-026",
+      "source_record_id": "u7ireg0b:0002B7",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-027",
+      "source_record_id": "u7ireg0b:000362",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-028",
+      "source_record_id": "u7ireg0b:0004A4",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-029",
+      "source_record_id": "u7ireg0b:0004E4",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-030",
+      "source_record_id": "u7ireg0b:0008B9",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-037",
+      "source_record_id": "u7ireg11:0001E2",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-038",
+      "source_record_id": "u7ireg11:0004F3",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-042",
+      "source_record_id": "u7ireg1e:000433",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-043",
+      "source_record_id": "u7ireg1f:000277",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-045",
+      "source_record_id": "u7ireg1f:000874",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-046",
+      "source_record_id": "u7ireg1f:0008A5",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-061",
+      "source_record_id": "u7ireg26:00008B",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-067",
+      "source_record_id": "u7ireg26:000219",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-080",
+      "source_record_id": "u7ireg2b:0004C4",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-082",
+      "source_record_id": "u7ireg2c:000194",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-083",
+      "source_record_id": "u7ireg2d:00028F",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-084",
+      "source_record_id": "u7ireg2d:000378",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-085",
+      "source_record_id": "u7ireg2e:0004A9",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-091",
+      "source_record_id": "u7ireg35:0000DD",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-094",
+      "source_record_id": "u7ireg38:000296",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-095",
+      "source_record_id": "u7ireg39:000429",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-097",
+      "source_record_id": "u7ireg3a:000029",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-099",
+      "source_record_id": "u7ireg3a:000098",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-105",
+      "source_record_id": "u7ireg3a:000400",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-107",
+      "source_record_id": "u7ireg3d:00016A",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-109",
+      "source_record_id": "u7ireg3d:000390",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-112",
+      "source_record_id": "u7ireg42:0001D9",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-119",
+      "source_record_id": "u7ireg48:000836",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-122",
+      "source_record_id": "u7ireg49:00006A",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-125",
+      "source_record_id": "u7ireg49:0006CA",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-136",
+      "source_record_id": "u7ireg4b:000170",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-138",
+      "source_record_id": "u7ireg4b:000544",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-139",
+      "source_record_id": "u7ireg4b:000880",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-140",
+      "source_record_id": "u7ireg4b:0010A4",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-142",
+      "source_record_id": "u7ireg4c:000022",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-144",
+      "source_record_id": "u7ireg4c:0001A8",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-145",
+      "source_record_id": "u7ireg4c:0010CF",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-146",
+      "source_record_id": "u7ireg4e:0000F4",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-147",
+      "source_record_id": "u7ireg4e:0001B7",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-148",
+      "source_record_id": "u7ireg4f:000495",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-151",
+      "source_record_id": "u7ireg50:000380",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-156",
+      "source_record_id": "u7ireg51:000175",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-157",
+      "source_record_id": "u7ireg51:00018F",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-158",
+      "source_record_id": "u7ireg51:0001A3",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-159",
+      "source_record_id": "u7ireg51:00021C",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-161",
+      "source_record_id": "u7ireg54:00009C",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-170",
+      "source_record_id": "u7ireg56:000047",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-172",
+      "source_record_id": "u7ireg56:000AB3",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-173",
+      "source_record_id": "u7ireg57:000162",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-174",
+      "source_record_id": "u7ireg58:0008A7",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-175",
+      "source_record_id": "u7ireg59:000206",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-178",
+      "source_record_id": "u7ireg5c:000443",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-179",
+      "source_record_id": "u7ireg5c:00177C",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-180",
+      "source_record_id": "u7ireg5d:000611",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-181",
+      "source_record_id": "u7ireg5d:001136",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-182",
+      "source_record_id": "u7ireg5d:001957",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-183",
+      "source_record_id": "u7ireg5d:001AE9",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-184",
+      "source_record_id": "u7ireg5d:001BE4",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-189",
+      "source_record_id": "u7ireg61:0000B1",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-191",
+      "source_record_id": "u7ireg61:0002AE",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-192",
+      "source_record_id": "u7ireg61:000351",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-193",
+      "source_record_id": "u7ireg63:00028E",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-194",
+      "source_record_id": "u7ireg64:00011F",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-195",
+      "source_record_id": "u7ireg65:0005A7",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-197",
+      "source_record_id": "u7ireg66:0005C4",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-199",
+      "source_record_id": "u7ireg68:0000E6",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-200",
+      "source_record_id": "u7ireg68:00013E",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-201",
+      "source_record_id": "u7ireg68:00018C",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-202",
+      "source_record_id": "u7ireg68:00024E",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-204",
+      "source_record_id": "u7ireg69:00002B",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-205",
+      "source_record_id": "u7ireg69:0002B3",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-206",
+      "source_record_id": "u7ireg69:00086C",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-207",
+      "source_record_id": "u7ireg69:0009C0",
+      "source_map": 1,
+      "destination_map": 0,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-210",
+      "source_record_id": "u7ireg70:0000D0",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "OBSERVED_NATIVE_ARRIVAL",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-212",
+      "source_record_id": "u7ireg71:000315",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 5,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    },
+    {
+      "id": "T-215",
+      "source_record_id": "u7ireg75:0001DD",
+      "source_map": 0,
+      "destination_map": 1,
+      "original_frame": 0,
+      "original_selector": 255,
+      "recommendation": "NATIVE_TYPE11; NO_DEMONSTRATED_SELECTED_DEPENDENCY",
+      "evidence_basis": [
+        "COORDINATE_MODE_NOT_MARKER",
+        "FRAME0_OR5_NOT6_OR7",
+        "FIXED_OTHER_QUALITY_BRANCHES_UNCHANGED",
+        "6B6_INITIAL_SPATIAL_EXCLUSION"
+      ],
+      "native_original_observation": "NOT_TESTED_IN_SELECTED_NATIVE_STAIR_SUITE",
+      "selected_converted_runtime_status": "NOT_TESTED"
+    }
+  ],
+  "native_representatives": [
+    {
+      "evidence_sha256": "8a41fdc99325864ccdb5b8c842d158e7e78576d89df1992d6f3b041b86ca5789",
+      "scope": "Native synthetic fixture; not converted SI or original quest replay",
+      "executable_sha256": "0c520ab089a26b1a0035ce4dd81074316c1e7a79af0ad3f54c019431fcd36e6d",
+      "checks": [
+        {
+          "name": "type7_control_path",
+          "pass": false
+        },
+        {
+          "name": "type11_outbound_path",
+          "pass": true
+        },
+        {
+          "name": "type11_outbound_arrival",
+          "pass": true
+        },
+        {
+          "name": "map1_save_reload",
+          "pass": true
+        },
+        {
+          "name": "type11_return_after_reload_path",
+          "pass": true
+        },
+        {
+          "name": "type11_return_after_reload_arrival",
+          "pass": true
+        },
+        {
+          "name": "type11_party_near_no_auto_reset_path",
+          "pass": true
+        },
+        {
+          "name": "type11_party_near_no_auto_reset_arrival",
+          "pass": true
+        },
+        {
+          "name": "type11_party_near_return_path",
+          "pass": false
+        }
+      ],
+      "result": "FAIL",
+      "exit_code": 0,
+      "cleanup_complete": true
+    },
+    {
+      "evidence_sha256": "29d4721e0677f7a56d52019243e9b9751449fb98640cc742b1827788f8118b87",
+      "scope": "Native synthetic fixture; not converted SI or original quest replay",
+      "executable_sha256": "0c520ab089a26b1a0035ce4dd81074316c1e7a79af0ad3f54c019431fcd36e6d",
+      "checks": [
+        {
+          "name": "type7_control_path",
+          "pass": true
+        },
+        {
+          "name": "type7_control_arrival",
+          "pass": true
+        },
+        {
+          "name": "type11_outbound_path",
+          "pass": true
+        },
+        {
+          "name": "type11_outbound_arrival",
+          "pass": true
+        },
+        {
+          "name": "map1_save_reload",
+          "pass": true
+        },
+        {
+          "name": "type11_return_after_reload_path",
+          "pass": true
+        },
+        {
+          "name": "type11_return_after_reload_arrival",
+          "pass": true
+        },
+        {
+          "name": "type11_party_near_no_auto_reset_path",
+          "pass": true
+        },
+        {
+          "name": "type11_party_near_no_auto_reset_arrival",
+          "pass": true
+        },
+        {
+          "name": "type11_party_near_return_path",
+          "pass": true
+        },
+        {
+          "name": "type11_party_near_return_arrival",
+          "pass": true
+        }
+      ],
+      "result": "PASS",
+      "exit_code": 0,
+      "cleanup_complete": true
+    },
+    {
+      "evidence_sha256": "8fe030c8215b24051d06b0d253e05bfdc76bbf776ade0b87919f2be111583d3b",
+      "scope": "Native synthetic fixture; not converted SI or original quest replay",
+      "executable_sha256": "0c520ab089a26b1a0035ce4dd81074316c1e7a79af0ad3f54c019431fcd36e6d",
+      "checks": [
+        {
+          "name": "type7_control_path",
+          "pass": true
+        },
+        {
+          "name": "type7_control_arrival",
+          "pass": true
+        },
+        {
+          "name": "type11_outbound_path",
+          "pass": true
+        },
+        {
+          "name": "type11_outbound_arrival",
+          "pass": true
+        },
+        {
+          "name": "map1_save_reload",
+          "pass": true
+        },
+        {
+          "name": "type11_return_after_reload_path",
+          "pass": true
+        },
+        {
+          "name": "type11_return_after_reload_arrival",
+          "pass": true
+        },
+        {
+          "name": "type11_frame0_party_near_no_auto_reset_path",
+          "pass": true
+        },
+        {
+          "name": "type11_frame0_party_near_no_auto_reset_arrival",
+          "pass": true
+        },
+        {
+          "name": "type11_frame0_party_near_return_path",
+          "pass": true
+        },
+        {
+          "name": "type11_frame0_party_near_return_arrival",
+          "pass": true
+        }
+      ],
+      "result": "PASS",
+      "exit_code": 0,
+      "cleanup_complete": true
+    }
+  ],
+  "rejected_scope": [
+    "siregg.map",
+    "parallel restoration teleport routing",
+    "engine quality/selector emulation without demonstrated selected dependency"
+  ],
+  "candidate_gate": "Preserve original frame/activation/XYZ/high destination bytes; change kind and destination-map byte. Validate representative converted links later; ordinary map-qualified usecode changes remain WP5.",
+  "engine_source_files_sha256": {
+    "objs/egg.cc": "ba9564b7afdc9b77d6094a63002e212f20052207dd56805c025d2c1df411884e",
+    "objs/objs.h": "de392621bb143e1403c4061f35c9c7515f1ef0dc2547365f934b3c54dcf05325"
+  }
+}

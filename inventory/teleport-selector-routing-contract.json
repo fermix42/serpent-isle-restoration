@@ -1,9 +1,5 @@
 {
   "schema_version": 1,
-  "status": "PROPOSED; NOT_IMPLEMENTED",
-  "contract": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md",
-  "historical_treatment_label": "CONVERT_TO_NATIVE_INTERMAP_TYPE11",
-  "backend": "ORIGINAL_TYPE7_WITH_SEPARATE_MAP_ROUTING",
   "routing_rows": [
     "T-001",
     "T-010",
@@ -89,17 +85,18 @@
     "T-212",
     "T-215"
   ],
+  "contract": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md",
+  "status": "REVISED_PROPOSAL; NATIVE_TYPE11; NOT_IMPLEMENTED",
+  "backend": "NATIVE_TYPE11",
   "coordinate_selector": 255,
-  "coordinate_map_source": "DECLARED_DESTINATION_OWNER",
-  "marker_map_source": "SELECTED_CANONICAL_MARKER_OWNER",
-  "native_type_quality_preserved": true,
-  "identity_binding": "ORIGINAL_ROOT_AND_NATIVE_RECORD_LOCATOR; PARTITION_DIGEST_ON_LOAD",
-  "native11_requires_compatibility_proof": true,
-  "candidate_tests": {
-    "quality_read_write_and_selector_switch": "NOT_TESTED",
-    "marker_wrapped_radius_order_and_noop": "NOT_TESTED",
-    "cross_map_arrival": "NOT_TESTED",
-    "save_reload_identity_and_mutations": "NOT_TESTED",
-    "legacy_games_unchanged": "NOT_TESTED"
-  }
+  "original_frames_preserved": [
+    0,
+    5
+  ],
+  "destination_map_field": "NATIVE_DATA1_LOW_BYTE",
+  "selected_incompatibilities_demonstrated": [],
+  "teleport_engine_enhancements_required": [],
+  "runtime_metadata_authorized": false,
+  "compatibility_review": "inventory/native-intermap-compatibility-review.json",
+  "history": "Supersedes original type7 plus metadata proposal; retained filename is an engineering contract, not a runtime routing resource."
 }

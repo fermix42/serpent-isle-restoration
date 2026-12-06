@@ -36,7 +36,7 @@
     {
       "id": "E1",
       "name": "OWNING_MAP_LOADING",
-      "purpose": "Implement/reconcile owner-map queries, roof setup and fixup loading without view changes; restoration type7 routing preserves original quality/marker semantics",
+      "purpose": "Implement/reconcile owner-map queries, roof setup and fixup loading without view changes; reuse native11 coordinate routing without restoration teleport metadata",
       "work_package": "WP5",
       "depends_on": [
         "S0"
@@ -167,7 +167,7 @@
       "id": "V05",
       "method": "static_and_native_representatives",
       "scope": "322 directed teleport records with coordinate/type/activation fields",
-      "required_result": "Preserve XYZ, directionality, source criteria/lift/flags/probability; test distinct mechanisms/exceptions and no arrival recursion; do not demand all original quests during M1; preserve original type7 quality reads/writes and selector switching using separate map metadata; unconditional native11 replacement fails",
+      "required_result": "Preserve XYZ, original frame0/5, directionality, criteria/lift/flags/probability;83 cross-map coordinates use native11; test mechanisms/exceptions/save round trips and no arrival recursion. No selected usecode dependency requires legacy quality emulation; no exhaustive original quests during M1.",
       "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
     },
     {
@@ -244,7 +244,7 @@
       "id": "V16",
       "method": "native_round_trip",
       "scope": "All-map world deltas, actor maps, saved positions and schedule state",
-      "required_result": "Loaded/unloaded maps persist together; native saved-map returns retained; restoration parallel captures/pending duty maps round-trip; no half-transfer or initial-map reset; teleporter mutable fields/stable routing identity and canonical context state round-trip",
+      "required_result": "Loaded/unloaded maps persist together; native saved-map returns retained; restoration parallel captures/pending duty maps round-trip; no half-transfer or initial-map reset; native intermap fields and canonical context state round-trip",
       "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
     },
     {

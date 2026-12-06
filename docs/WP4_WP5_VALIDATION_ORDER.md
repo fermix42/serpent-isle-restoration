@@ -72,9 +72,11 @@ Candidate cases derive from that selected variant; an unsupported implementation
 or new material geometry consequence is a hard gate, not silent permission to
 guess. Campaign validation stays inWP6; no conversion belongs to current research.
 
-## Teleporter compatibility requirement
+## Native intermap compatibility — revised recommendation
 
-The83 historical native11 candidate labels denote cross-map routing, not an
-unconditional type conversion. Use the [selector-preserving routing contract](TELEPORT_SELECTOR_COMPATIBILITY.md): unchanged original type7/quality plus
-restoration-only destination-map metadata. Preserve mutable marker selection and
-save identity. Native11 substitution requires separate compatibility proof.
+Use native Type11 for all83 proposed cross-map coordinate transitions, preserving
+original frame0/5, activation fields and destinationXYZ. The [bounded reassessment](TELEPORT_SELECTOR_COMPATIBILITY.md) finds no demonstrated selected usecode
+incompatibility and retains representative native travel/save tests. Withdraw the
+previous type7-plus-restoration-metadata requirement; no teleport-specific engine
+facility is proposed. Ordinary map-qualified usecode and genuinely required
+continuous seams retain their separate contracts.

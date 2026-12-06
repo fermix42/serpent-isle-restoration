@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "PARTIAL_STATIC_REVIEW; DEPENDENCY_GATE_OPEN",
+  "status": "BOUNDED_SELECTED83_REASSESSMENT_COMPLETE; NOT_EXHAUSTIVE_ALIAS_PROOF",
   "scope": "Original shape275 discovery is a candidate index, not proof of query arguments or exhaustive consumer coverage. No proprietary bytecode or dialogue is distributed.",
   "candidate_index": {
     "functions": 45,
@@ -13,7 +13,7 @@
       "quality_read_offset": "0168",
       "frame_read_offset": "016F",
       "conclusion": "FRAME6_GUARDED_DOWNSTREAM_CONSUMER",
-      "evidence": "Query results enter local6; the quality truth test is conjoined with local6 frame==6 before the downstream call. Converted source eggs retain frame5. Query still reads quality before frame comparison, but its effect is guarded.",
+      "evidence": "Query results enter local6; the quality truth test is conjoined with local6 frame==6 before the downstream call. Converted source eggs retain original frame0 or5. Query still reads quality before frame comparison, but its effect is guarded.",
       "limits": "This closes only the reviewed downstream quality-dependent branch, not every caller, dynamic frame mutation or global egg query."
     },
     {
@@ -29,7 +29,7 @@
       "quality_read_offset": "0028",
       "frame_read_offset": "0032",
       "conclusion": "FRAME7_GUARDED_DOWNSTREAM_CONSUMER",
-      "evidence": "Query result local3 quality is stored in local4 and frame in local5. Its quality200-dependent flag/script branch requires frame7 first. Converted original coordinate sources retain frame5.",
+      "evidence": "Query result local3 quality is stored in local4 and frame in local5. Its quality200-dependent flag/script branch requires frame7 first. Converted original coordinate sources retain original frame0 or5.",
       "limits": "Only the identified branch is excluded by original frame. Dynamic frame changes and query map domains remain separate."
     },
     {
@@ -38,7 +38,7 @@
       "quality_read_offset": "0034",
       "frame_read_offset": "0026",
       "conclusion": "FRAME6_GUARDED_READ; AUTHORED_TRAVEL_TABLE_DEPENDENCY",
-      "evidence": "Only frame6 query results supply local1 quality. Local1 selects an authored XYZ table or fallback, then party move occurs at02EA. Converted coordinate source frame5 cannot supply this selector.",
+      "evidence": "Only frame6 query results supply local1 quality. Local1 selects an authored XYZ table or fallback, then party move occurs at02EA. Converted coordinate source frame0 or5 cannot supply this selector.",
       "limits": "This does not fix table destination maps or prove future marker searches remain on the correct map. Those are WP5 authored-travel/query dependencies."
     },
     {
@@ -46,7 +46,7 @@
       "query_offset": "00D6",
       "quality_read_offset": "00EC",
       "conclusion": "FRAME7_GUARDED_DOWNSTREAM_CONSUMER",
-      "evidence": "Quality200 and frame7 are conjoined before the downstream branch; original converted sources retain frame5.",
+      "evidence": "Quality200 and frame7 are conjoined before the downstream branch; original converted sources retain original frame0 or5.",
       "limits": "Original-state local branch evidence only. Dynamic mutation and map-sensitive query domain remain separate dependencies."
     },
     {
@@ -94,7 +94,7 @@
       "query_offset": "0CBA",
       "quality_read_offset": "0CDA",
       "conclusion": "NATIVE_QUERY_FRAME6_FILTER",
-      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain frame5.",
+      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain original frame0 or5.",
       "limits": "This is source review, including the explicit local array construction where abstract analysis has diagnostics; not a claim the whole function is resolved. Map-qualified marker searching and dynamic frame mutation remain separate."
     },
     {
@@ -102,7 +102,7 @@
       "query_offset": "0157",
       "quality_read_offset": "0167",
       "conclusion": "NATIVE_QUERY_FRAME6_FILTER",
-      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain frame5.",
+      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain original frame0 or5.",
       "limits": "This is source review, including the explicit local array construction where abstract analysis has diagnostics; not a claim the whole function is resolved. Map-qualified marker searching and dynamic frame mutation remain separate."
     },
     {
@@ -110,7 +110,7 @@
       "query_offset": "0030",
       "quality_read_offset": "0046/0099",
       "conclusion": "NATIVE_QUERY_FRAME6_FILTER",
-      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain frame5.",
+      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain original frame0 or5.",
       "limits": "This is source review, including the explicit local array construction where abstract analysis has diagnostics; not a claim the whole function is resolved. Map-qualified marker searching and dynamic frame mutation remain separate."
     },
     {
@@ -118,7 +118,7 @@
       "query_offset": "001E",
       "quality_read_offset": "003E",
       "conclusion": "NATIVE_QUERY_FRAME6_FILTER",
-      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain frame5.",
+      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain original frame0 or5.",
       "limits": "This is source review, including the explicit local array construction where abstract analysis has diagnostics; not a claim the whole function is resolved. Map-qualified marker searching and dynamic frame mutation remain separate."
     },
     {
@@ -126,7 +126,7 @@
       "query_offset": "004B",
       "quality_read_offset": "006F/0102/012B/0154",
       "conclusion": "NATIVE_QUERY_FRAME6_FILTER",
-      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain frame5.",
+      "evidence": "Original get_object_position result is extended with wildcard quality(-359) and frame6 before find_nearby. Native Usecode_internal::find_nearby interprets five elements as XYZ,quality,frame and applies the frame filter. Original converted coordinate sources retain original frame0 or5.",
       "limits": "This is source review, including the explicit local array construction where abstract analysis has diagnostics; not a claim the whole function is resolved. Map-qualified marker searching and dynamic frame mutation remain separate."
     }
   ],
@@ -144,8 +144,10 @@
     ],
     "scope": "All fourteen directly resolved shape275 receiver queries in quality-consumer-provenance.json. This does not close every quality consumer or indirect/wildcard query.",
     "engine_filter_source": "usecode/ucinternal.cc Usecode_internal::find_nearby arraysize3/5 branch",
-    "conversion_constraint": "Preserve original source frame5; do not infer safety after arbitrary script frame/quality mutations.",
+    "conversion_constraint": "Preserve62 original frame5 and21 original frame0 sources; both are excluded by reviewed frame6/frame7 guards. Arbitrary mutation remains theoretical, not a demonstrated selected dependency.",
     "initial_caller_domain_followup": "quality-6b6-initial-domain.json",
     "initial_authored_callers_excluded_by_spatial_separation": 1
-  }
+  },
+  "selected_83_reassessment": "native-intermap-compatibility-review.json",
+  "selected_83_demonstrated_blockers": []
 }
