@@ -589,3 +589,13 @@ whole inventory/special closure and exactly-once barge serialization despite sep
 world-root identities. Defined hard failure/precedence/readback constraints and kept
 vacated/exterior terrain treatment explicit rather than inventing water/void resources.
 No converter or game resources were generated.
+
+## Engine save dependency tracking
+
+Fetched the live DWD issue inventory: existing issue1 concerns CLI setup only. Created
+narrow save preflight issue2 against demonstrated native behavior, with committed
+contract/evidence links and future acceptance checks. Linked it from the standing
+engine contracts and project tracker; publication dependency10 remains closed.
+Separately inspected seven mountain-side context exceptions: all are nonsolid class14
+IFIX at storedZ5 (shapes931/959). This does not prove immutability or discharge their
+mutation/query/context policy gate. No engine implementation occurred.

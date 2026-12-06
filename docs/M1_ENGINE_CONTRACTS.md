@@ -191,3 +191,14 @@ The [actor/schedule map design](NPC_SCHEDULE_MAP_DESIGN.md) adds the full map-on
 initial/schedule census, ten active mixed-domain candidates and source-confirmed
 current-Wait, equality/busy and inactive-map execution requirements. It specifies
 proposed metadata/persistence contracts without implementing them.
+
+## Opt-in partition save preflight dependency
+
+[Engine issue2](https://github.com/fermix42/dwd-exult/issues/2) records the demonstrated
+pre-extraction compatibility limitation and the proposed
+[archive-member contract](../inventory/restoration-save-partition-contract.json).
+Native IDENTITY override and destructive restore ordering do not provide the required
+hard partition guard. This issue is distinct from CLI teleport setup issue1; it does
+not reopen publication issue10 or authorize implementation. Required validation
+includes all existing archive modes, resume/new-game paths and rejection before any
+working-state mutation.

@@ -43,5 +43,6 @@
     "gamedat.cc:Game_window::save_gamedat_zip explicit compression-mode file lists",
     "gamewin.cc:Game_window::init_gamedat working-directory identity check",
     "gamemgr/modmgr.cc:get_game_identity first-line identity parsing"
-  ]
+  ],
+  "engine_issue": "https://github.com/fermix42/dwd-exult/issues/2"
 }

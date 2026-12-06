@@ -366,5 +366,13 @@
     "exact_detached_scene_selectors": 2,
     "converted_world_validation": "NOT_TESTED; WP4/WP5 not started",
     "acceptance": "PENDING; no owner boundary approval inferred"
-  }
+  },
+  "engine_design_dependencies": [
+    {
+      "url": "https://github.com/fermix42/dwd-exult/issues/2",
+      "scope": "Restoration opt-in pre-extraction save partition compatibility guard",
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "contract": "inventory/restoration-save-partition-contract.json"
+    }
+  ]
 }
