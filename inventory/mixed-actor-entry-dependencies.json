@@ -7,7 +7,7 @@
     "usecode/ucinternal.cc": "dfa69c8a233b3c3e0d587817fa36e02c092f71028c43d540041832a506ef7dd3"
   },
   "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
-  "bindings_semantic_sha256": "1d569acc4d7d55c621a8d3329a67a6c7aecd28a9a4d0c86e2dd7d7c37a04b4dd",
+  "bindings_semantic_sha256": "82aa98eb463523dfcbb49ebd46fe6bff043900268f9c4a05ee063c239faf4af4",
   "actors": [
     {
       "npc": 3,

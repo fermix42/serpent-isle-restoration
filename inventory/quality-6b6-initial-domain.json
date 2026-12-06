@@ -5,7 +5,7 @@
   "query_site": "6B6:159",
   "query_radius": 30,
   "fixture_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-  "transition_policy_semantic_sha256": "99dca733826b8bfbf24861c1fc7486d1dc5ab22d8ee3db5284a1950221228346",
+  "transition_policy_semantic_sha256": "57dc2bbff0f38fbbbabf6db77ed91c2fd79eb94c748fee62f3b6fc1499eb468f",
   "initial_type5_callers": [
     {
       "caller_root_id": "u7ireg5a:00006F",

@@ -163,7 +163,12 @@ def main():
         else:
             treatment = 'CONVERT_TO_NATIVE_INTERMAP_TYPE11' if src['map'] != dst['map'] else 'KEEP_NATIVE_TYPE7_ON_MAP'+str(src['map'])
         flags = record['egg_itype']
-        conditional = sorted({cid for binding in (src, dst) for cid in binding.get('component_ids', []) if cid in components and 'migration_eligibility' in components[cid]})
+        def conditional_refs(binding):
+            found = {cid for cid in binding.get('component_ids', []) if cid in components and 'migration_eligibility' in components[cid]}
+            for match in binding.get('initial_matches', []):
+                found |= conditional_refs(match['binding'])
+            return found
+        conditional = sorted(conditional_refs(src) | conditional_refs(dst))
         rows.append({'id': original['id'], 'source_record_id': rid, 'source_xyz': original['source_xyz'],
                      'mode': original['mode'], 'destination_xyz': xyz, 'source_binding': src, 'destination_binding': dst,
                      'treatment': treatment, 'conditional_aboveground_components': conditional,

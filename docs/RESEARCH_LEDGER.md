@@ -526,3 +526,29 @@ set_new_schedules identity/arity before emitting six paired duties. Reused the
 transition point resolver: three scalar replacements propose Map0 and Bwundiai's
 three replacement duties propose Map1 from authored floors, contrasting its original
 Map0 duty. Added provenance/coverage checks; final spatial/control gates remain open.
+
+## Conditional boundary dependency propagation
+
+Boundary audit found nested marker endpoints omitted from the transition eligibility
+summary. Corrected research resolver and added a recursive regression assertion.
+T-011/012/014 gain missing component flags; seven transitions now explicitly carry
+conditional northern allocation dependencies. Asserted every other transition field
+unchanged against committed prior matrix before refreshing dependent provenance.
+No numeric map assignment, teleport treatment or original record changed.
+
+## Exact non-roofed lava-shrine selector
+
+Native atlas0A context plus an original-root audit establish proposed inclusive
+XY2560..2639,0..79, all stored lifts, for the detached lava-shrine scene. Five by five
+chunks;465 roots plus2 contained descendants; zero incoming/outgoing raw-TFA footprints.
+The proposal includes39 roots at stored lifts5/6 and three eggs. Exact selection
+fingerprints are public; full original records remain local. No converted-candidate
+collision/hazard/quest proof or owner acceptance is implied.
+
+## Exact non-roofed starfield-dais selector
+
+Added inclusiveXY2304..2431,0..127/all stored lifts for the native atlas09 starfield
+allocation. Audit:226 roots,0 descendants,0 perimeter-crossing raw-TFA footprints,
+21 eggs and lifts0..11. Type5 call dependencies726/72B/72C/7B2 remain explicit.
+Bounds exclude conditional tower fragments below y128. The existing725:1DB authored
+arrival agrees with proposed Map1; no approval or quest completion is claimed.

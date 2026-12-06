@@ -118,3 +118,25 @@ Twenty conditional aboveground component proposals and other consequential scene
 continuous-cut choices remain for the single consolidated owner review. These
 artifacts reduce individual room inspection; they do not approve M1 or authorize
 ocean restoration, sailing or game implementation.
+
+
+## Conditional northern allocation dependency scope
+
+The20 northern tower-fragment component proposals remain conditional under the
+actual-site retention policy. Native roofed atlas09 shows detached scene allocations;
+it does not by itself establish the intended future ocean footprint or approve a
+migration. No elevation-based eligibility has been inferred.
+
+Recursive endpoint dependency review identifies seven affected transition records:
+T-011/012/013/014/015/016/175. Marker destinations must participate in eligibility,
+including their nested original marker-root bindings. The earlier top-level summary
+omitted T-011's destination C-931-0D1 and omitted one destination component each for
+T-012 and T-014. The corrected resolver now propagates these conditional components.
+The original marker roots, source/destination maps, activation fields and all322
+proposed transition treatments are unchanged. This is a research metadata correction,
+not a game behavior fix or approval of the northern allocations.
+
+The reviewed literal movement, computed numeric-domain, initial actor, schedule and
+84E placement binding records contain no direct references to these20 conditional
+components. That bounded result does not cover dynamic destinations, remote queries
+or transitive scripts; it must not be read as absence of further dependencies.

@@ -137,3 +137,50 @@ WP4 vacated Map0 handling must prevent interaction leaks or sailing beneath
 retained floating cave roofs, but must not implement the later ocean/coastline
 design. No conversion, engine integration, ocean restoration or sailing is
 implemented by this specification.
+
+
+## Exact detached lava-shrine allocation proposal
+
+The [scene selector](../inventory/detached-scene-selectors-proposal.json) specifies
+Map1 proposal NORTHERN_LAVA_SHRINE at inclusive XY2560..2639,0..79, all original
+stored lifts. Terrain context is exactly original chunks x160..164,y0..4. Keep whole
+selected roots with true contained descendants; no global lift5 slicing or independent
+copy of an interactive object. These bounds cover the complete isolated lava/context
+allocation visible in native roofed atlas0A, including authored6D7 arrival2598,26,0.
+
+The [original-root audit](../validation/detached-scene-closure-20261205.json) selects
+465 roots:367 terrain,38 IFIX,60 IREG, plus2 true contained descendants. There are
+no incoming or outgoing raw-TFA footprints across this perimeter, including toroidal
+world-edge handling. Stored lifts include18 roots at5 and21 at6; the scene has two
+type1 eggs and one type5 egg. Fingerprints retain reproducibility without publishing
+the complete original root distribution. This supplies a concrete non-roofed scene
+selector, not a new teleport, actor or geometry change.
+
+Owner acceptance of detached special-scene relocation and vacated Map0 handling is
+pending. Native converted-candidate lava hazards, raised props, eggs and scripted
+arrival/return remain validation gates. Raw-TFA footprint closure does not establish
+native walkability or reachable perimeter closure. Preserve original source metadata,
+ordering and mutable identities; no implementation is authorized by this proposal.
+
+
+## Exact detached starfield-dais allocation proposal
+
+The same [scene-selector policy](../inventory/detached-scene-selectors-proposal.json)
+now specifies NORTHERN_STARFIELD_DAIS: inclusive XY2304..2431,0..127, all original
+stored lifts, terrain chunks x144..151,y0..7. Native roofed atlas09 separates this
+starfield/stone allocation from the northern tower fragments below y128. The latter
+remain independently conditional; this selector does not approve or absorb them.
+
+Original raw-TFA audit selects226 roots (139IFIX/59IREG/28terrain), no contained
+descendants and zero incoming/outgoing footprints. Stored lifts range0..11; selecting
+only low roots would omit part of the raised scene. There are21 eggs:20 initial
+usecode eggs invoking726(1),72B(1),72C(2),7B2(16), plus one type2 egg. These handlers
+remain dependency review targets, not newly verified quest behavior.
+
+The two proposed scene boxes are disjoint. Existing reviewed authored destinations
+inside them are6D7:0FF in the lava allocation and725:1DB in the starfield allocation;
+both already propose Map1. No literal destinations or84E placements occur in the
+lava box; no computed numeric-domain destinations or84E placements occur in the
+starfield box. This bounded anchor cross-check is not dynamic target closure.
+Owner acceptance, mutable identity preservation and converted-candidate behavior
+remain pending. Keep original coordinates and all layers; no maps were generated.

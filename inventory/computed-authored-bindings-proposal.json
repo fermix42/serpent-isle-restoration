@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "Proposed bindings of reviewed authored computed subdomains; coverage limits apply per domain",
-  "transition_matrix_semantic_sha256": "99dca733826b8bfbf24861c1fc7486d1dc5ab22d8ee3db5284a1950221228346",
+  "transition_matrix_semantic_sha256": "57dc2bbff0f38fbbbabf6db77ed91c2fd79eb94c748fee62f3b6fc1499eb468f",
   "domain_policy_semantic_sha256": "e9145ab3c1550e7f6d9e2c5cadb0cd337c8b5130e460cc596e2fdc443f6e6f2b",
   "counts": {
     "domains": 41,

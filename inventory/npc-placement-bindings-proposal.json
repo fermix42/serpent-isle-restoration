@@ -3,7 +3,7 @@
   "scope": "Authored84E table map proposals shared by four movement consumers; not new NPC initial/schedule state",
   "table_semantic_sha256": "8749febd9bd253a97b971abf2de37dc9135dfe7e018c92a67cc779ce6dc6e082",
   "consumer_domains_semantic_sha256": "8a7d5ca55edd343f049ee06ddab94b2ea4a78ad459b5f82eda5d647957376cf3",
-  "transition_matrix_semantic_sha256": "99dca733826b8bfbf24861c1fc7486d1dc5ab22d8ee3db5284a1950221228346",
+  "transition_matrix_semantic_sha256": "57dc2bbff0f38fbbbabf6db77ed91c2fd79eb94c748fee62f3b6fc1499eb468f",
   "consumers": [
     "400:7FE",
     "4CF:449",

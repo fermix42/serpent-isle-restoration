@@ -643,7 +643,9 @@
         "source_reference": "inventory/off-envelope-dispositions-proposal.json"
       },
       "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
-      "conditional_aboveground_components": [],
+      "conditional_aboveground_components": [
+        "C-931-0D1"
+      ],
       "inherited_review_flags": [
         "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"
       ],
@@ -711,6 +713,7 @@
       },
       "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
       "conditional_aboveground_components": [
+        "C-931-0D1",
         "C-974-0A4"
       ],
       "inherited_review_flags": [
@@ -834,7 +837,8 @@
       },
       "treatment": "KEEP_NATIVE_SAME_MAP_MARKER",
       "conditional_aboveground_components": [
-        "C-931-0D1"
+        "C-931-0D1",
+        "C-974-0A4"
       ],
       "inherited_review_flags": [
         "ABOVEGROUND_ALLOCATION_ELIGIBILITY_REVIEW; elevation alone does not justify migration; retain Map0 unless detached footprint conflict or separate requirement is demonstrated"

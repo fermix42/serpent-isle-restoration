@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "approval": "PENDING",
+  "scope": "Exact proposed scene root-anchor and terrain selectors; no conversion or acceptance",
+  "scenes": [
+    {
+      "id": "NORTHERN_LAVA_SHRINE",
+      "proposed_map": 1,
+      "anchor_xy_inclusive": [
+        2560,
+        0,
+        2639,
+        79
+      ],
+      "lift_policy": "All original stored lifts; whole roots and true contained descendants, never clip at lift5",
+      "terrain_policy": "Five by five original chunks at chunk coordinates x160..164,y0..4; preserve native chunk references and ordering",
+      "basis": "Native roofed atlas0A shows a detached lava-ring shrine allocation; authored6D7 arrival2598,26,0 lies inside. Bounds follow the complete five-chunk lava/context allocation, not the room floor alone.",
+      "gates": [
+        "Owner acceptance of detached special-scene relocation and vacated Map0 treatment",
+        "Native converted-candidate geometry, lava hazard, raised props, eggs and scripted arrival/return validation",
+        "Original source-record root closure is a static footprint result, not native collision or reachable perimeter proof"
+      ]
+    },
+    {
+      "id": "NORTHERN_STARFIELD_DAIS",
+      "proposed_map": 1,
+      "anchor_xy_inclusive": [
+        2304,
+        0,
+        2431,
+        127
+      ],
+      "lift_policy": "All original stored lifts; whole roots and true contained descendants, never clip at lift5",
+      "terrain_policy": "Eight by eight original chunks at chunk coordinates x144..151,y0..7; preserve native chunk references and ordering",
+      "basis": "Native roofed atlas09 shows an isolated starfield/stone dais allocation in its northwestern eight-chunk square; authored725 arrival2364,70,1 lies inside. Excludes the detached northern tower fragments below y128.",
+      "gates": [
+        "Owner acceptance of detached special-scene relocation and vacated Map0 treatment",
+        "Native converted-candidate raised geometry, scenery, eggs and scripted arrival/return validation",
+        "Original source-record root closure is a static footprint result, not native collision or reachable perimeter proof"
+      ]
+    }
+  ]
+}

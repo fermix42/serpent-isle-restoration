@@ -2,8 +2,8 @@
   "schema_version": 1,
   "approval": "PENDING",
   "scope": "Selected runtime replacement point maps; not final volumes or control-flow/native certification",
-  "entry_census_semantic_sha256": "b79c6772311066e1c443be5b056449bc09ba64af551a2f8bb8cc6c0eb9ed0552",
-  "transition_matrix_semantic_sha256": "99dca733826b8bfbf24861c1fc7486d1dc5ab22d8ee3db5284a1950221228346",
+  "entry_census_semantic_sha256": "74a9eae1bb8913cf92312054f8d7a8d5ca9c8f91176f1436a36bf36246740048",
+  "transition_matrix_semantic_sha256": "57dc2bbff0f38fbbbabf6db77ed91c2fd79eb94c748fee62f3b6fc1499eb468f",
   "replacements": [
     {
       "site": "403:341",

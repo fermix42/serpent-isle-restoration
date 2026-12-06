@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "scope": "Original raw-TFA footprint/whole-root closure; not native collision or conversion PASS",
+  "records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+  "policy_semantic_sha256": "e6b2cb0d852266bac7f6ea07fa348d3d0507109975be063edc7bde0d135f835f",
+  "scenes": [
+    {
+      "id": "NORTHERN_LAVA_SHRINE",
+      "root_count": 465,
+      "root_ids_semantic_sha256": "49fc88893644982c237c7f73f67ccf173d9ba781252371d8884ae76a39cc0b2f",
+      "contained_descendant_count": 2,
+      "descendant_ids_semantic_sha256": "5df55b76f5954e80ad5ff95c40500576214ffa69bd20d7b0c2b0893de5d4c7bd",
+      "source_kind_counts": {
+        "u7ifix": 38,
+        "u7ireg": 60,
+        "TERRAI": 367
+      },
+      "stored_lift_counts": {
+        "0": 424,
+        "6": 21,
+        "5": 18,
+        "1": 1,
+        "2": 1
+      },
+      "initial_type5_function_counts": {
+        "6D7": 1
+      },
+      "outgoing_footprint_roots": [],
+      "incoming_footprint_roots": [],
+      "egg_dependencies": [
+        {
+          "root_id": "u7ireg0a:0000DC",
+          "native_type": 1,
+          "stored_lift": 6
+        },
+        {
+          "root_id": "u7ireg0a:000151",
+          "native_type": 1,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg0a:00016B",
+          "native_type": 5,
+          "stored_lift": 1
+        }
+      ]
+    },
+    {
+      "id": "NORTHERN_STARFIELD_DAIS",
+      "root_count": 226,
+      "root_ids_semantic_sha256": "4e3315c0cd45a93bbb5421a0bf1c24632fd9234063633278ae7bc7e024fdf449",
+      "contained_descendant_count": 0,
+      "descendant_ids_semantic_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_kind_counts": {
+        "u7ifix": 139,
+        "u7ireg": 59,
+        "TERRAI": 28
+      },
+      "stored_lift_counts": {
+        "6": 41,
+        "5": 40,
+        "7": 2,
+        "10": 3,
+        "9": 16,
+        "11": 3,
+        "0": 78,
+        "1": 12,
+        "2": 16,
+        "3": 6,
+        "4": 4,
+        "8": 5
+      },
+      "initial_type5_function_counts": {
+        "72B": 1,
+        "726": 1,
+        "7B2": 16,
+        "72C": 2
+      },
+      "outgoing_footprint_roots": [],
+      "incoming_footprint_roots": [],
+      "egg_dependencies": [
+        {
+          "root_id": "u7ireg09:000013",
+          "native_type": 5,
+          "stored_lift": 8
+        },
+        {
+          "root_id": "u7ireg09:000020",
+          "native_type": 5,
+          "stored_lift": 6
+        },
+        {
+          "root_id": "u7ireg09:00002D",
+          "native_type": 5,
+          "stored_lift": 8
+        },
+        {
+          "root_id": "u7ireg09:00005E",
+          "native_type": 5,
+          "stored_lift": 8
+        },
+        {
+          "root_id": "u7ireg09:000106",
+          "native_type": 5,
+          "stored_lift": 2
+        },
+        {
+          "root_id": "u7ireg09:000113",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:000152",
+          "native_type": 5,
+          "stored_lift": 2
+        },
+        {
+          "root_id": "u7ireg09:00015F",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:000364",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:000371",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:000394",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:0003A1",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:000612",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:00061F",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:000634",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:000641",
+          "native_type": 2,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:00064E",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:0008D7",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:0008E4",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:0008F2",
+          "native_type": 5,
+          "stored_lift": 0
+        },
+        {
+          "root_id": "u7ireg09:0008FF",
+          "native_type": 5,
+          "stored_lift": 0
+        }
+      ]
+    }
+  ]
+}
