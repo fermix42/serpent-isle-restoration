@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "approval": "PENDING",
+  "scope": "Exact shared snow-roof original-owner proposal, not approval of context duplication",
+  "source_records_sha256": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
+  "root_ids": [
+    "u7ifix24:000AFC",
+    "u7ifix24:000B00",
+    "u7ifix24:000B88",
+    "u7ifix24:000B98",
+    "u7ifix24:000B9C",
+    "u7ifix24:000BA0",
+    "u7ifix24:000C34",
+    "u7ifix24:000C3C",
+    "u7ifix24:000CC4",
+    "u7ifix24:000CD8"
+  ],
+  "expected_shape": 436,
+  "expected_frame": 0,
+  "expected_stored_lift": 15,
+  "expected_component_ids": [
+    "C-04C-370",
+    "C-049-372"
+  ],
+  "proposed_original_map": 0,
+  "original_identity_policy": "Retain each complete original IFIX root once on Map0 with the actual surface mountain. Do not slice source geometry or move the mountain solely because its footprint covers an interior.",
+  "secondary_context_requirement": "Map1 cave C-049-372 requires its original roof/dungeon context. Specify an approved derived context representation separately; no second original logical identity or inferred immutability.",
+  "gates": [
+    "Owner acceptance of original Map0 retention and secondary context treatment",
+    "Explicit context mutation/query/collision policy before conversion",
+    "Native IFIX-time Map1 dungeon setup and absence of Map0 aboveground regressions in generated candidate"
+  ],
+  "validation": [
+    "All ten source identities match expected shape/frame/lift and the same two component contacts",
+    "Original roots occur once on Map0; any derived Map1 context has distinct declared identity and treatment",
+    "Original surface mountain geometry retained; cave roof/lighting metadata preserved with native SI ceiling behavior",
+    "No interaction/query leaks or unexplained shared-state divergence across maps; no reachable Map1 exterior from contextual footprint overhang"
+  ],
+  "terrain_context_roots": [
+    {
+      "root_id": "TERRAIN:29AC4C",
+      "shape": 390,
+      "frame": 20,
+      "xyz": [
+        76,
+        889,
+        0
+      ]
+    },
+    {
+      "root_id": "TERRAIN:29D04B",
+      "shape": 390,
+      "frame": 20,
+      "xyz": [
+        75,
+        892,
+        0
+      ]
+    },
+    {
+      "root_id": "TERRAIN:2A9C3B",
+      "shape": 390,
+      "frame": 20,
+      "xyz": [
+        59,
+        909,
+        0
+      ]
+    },
+    {
+      "root_id": "TERRAIN:2AA83B",
+      "shape": 390,
+      "frame": 17,
+      "xyz": [
+        59,
+        910,
+        0
+      ]
+    },
+    {
+      "root_id": "TERRAIN:2AB43B",
+      "shape": 390,
+      "frame": 16,
+      "xyz": [
+        59,
+        911,
+        0
+      ]
+    },
+    {
+      "root_id": "TERRAIN:2AB43C",
+      "shape": 928,
+      "frame": 8,
+      "xyz": [
+        60,
+        911,
+        0
+      ]
+    },
+    {
+      "root_id": "TERRAIN:2A004B",
+      "shape": 390,
+      "frame": 20,
+      "xyz": [
+        75,
+        896,
+        0
+      ]
+    },
+    {
+      "root_id": "TERRAIN:2A844C",
+      "shape": 390,
+      "frame": 14,
+      "xyz": [
+        76,
+        907,
+        0
+      ]
+    },
+    {
+      "root_id": "TERRAIN:2B803B",
+      "shape": 390,
+      "frame": 20,
+      "xyz": [
+        59,
+        928,
+        0
+      ]
+    },
+    {
+      "root_id": "TERRAIN:2B9844",
+      "shape": 390,
+      "frame": 20,
+      "xyz": [
+        68,
+        930,
+        0
+      ]
+    }
+  ],
+  "terrain_original_policy": "Retain each original terrain tile instance on Map0 with its surrounding mountain wall; require approved Map1 cave-wall context using per-instance terrain variants. Do not mutate a shared u7chunks template in place or clip the solid footprint."
+}

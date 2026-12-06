@@ -184,3 +184,70 @@ original IDs remain in the report for an explicit state/roof policy. Do not choo
 one map solely from anchor proximity, slice their geometry at a floor boundary or
 silently clone them as independent mutable originals. This groups the remaining
 root-owner ambiguity while retaining the separate low shared-terrain context case.
+
+
+## Shared snow-roof original identity proposal
+
+The [exact ten-root proposal](../inventory/shared-snow-roof-boundary-proposal.json)
+retains the complete original shape436/frame0/Z15 roots on Map0 with the mountain
+geography. The secondary cave still requires equivalent roof/dungeon context, which
+must receive an explicit derived-context and mutation/query/collision policy before
+conversion. No immutable copy, synchronized duplicate or new roof facility is assumed.
+
+The reproducer verifies all ten IDs, source hash, shape/frame/lift and exact paired
+component contacts before applying this exception. Current whole-root counts become
+161117Map0/131700Map1 with no missing numeric original-root owner. The ten records
+now carry SHARED_SNOW_ROOF_CONTEXT_PENDING rather than an absent map assignment.
+This is a proposed separation of original identity from required context; it does
+not clear the roof/context gate, prove scene completeness or approve M1 conversion.
+Earlier counts above remain historical checkpoints.
+
+
+## Transition/root consistency correction and contact-free context
+
+Cross-checking all322 original type7 roots and8 matched marker endpoints exposed
+64 differences between the first whole-root plan and the reviewed transition matrix.
+All64 had no classified floor contact:45 had positive stored-roof context, while19
+had explicit reviewed source context. Thus the initial whole-root owner count was
+not sufficient evidence of a usable partition. The earlier numeric-closure statement
+above is superseded by this stronger cross-artifact check, not conversion acceptance.
+
+The resolver now applies native-footprint stored-roof allocation context to roots
+without floor contacts, retaining exact exceptions and actual-site retention volumes
+at higher priority. This collectively binds25529 contact-free roots; it is not an
+ad-hoc relocation of only the mismatching eggs.67 roots use the existing exact
+actual-site retention volumes, and34 use explicit reviewed transition-source rules
+with structural-allocation closure gates. All330 source/marker checks now agree.
+Original transition maps, activation fields and treatments were not changed to fit
+this reconciliation.
+
+Current root proposals are135782Map0/157025Map1/10unresolved. The new unresolved
+class is ten solid terrain wall instances (shapes390/928, lift0/height5) under
+mixed snow-roof context near XY59..76,889..930. They are distinct from the ten
+original snow-roof records already proposed for Map0 retention. Their IDs remain
+explicit; no automatic retention, geometry clipping or duplicate mutable wall is
+used to erase this conflict.123212 unselected roots still retain Map0 provisionally.
+Native collision, complete special-scene context and roof-copy policy remain separate.
+
+
+## Shared terrain instance proposal and native-fixup ownership
+
+The shared-boundary policy now names ten solid terrain instances (shape/frame/XYZ)
+under the mixed snow-roof context. Retain their original Map0 tile instances, and
+specify required Map1 cave-wall context through approved per-instance terrain variants.
+This follows the earlier shared terrain-edge treatment; it does not permit editing
+shared u7chunks templates or independently duplicating mutable original identities.
+The exact ten-root evidence is checked by the reproducer before applying the rule.
+
+Current numeric root proposal:135792Map0/157025Map1, no missing original-root map.
+All330 transition root checks agree. The18 explicit context-copy cases (seven
+mountain-side pieces, one prior terrain edge, ten new terrain instances) and ten
+shared snow-roof context requirements remain pending. These gates still prevent
+conversion-ready status; numeric closure is expressly narrower.
+
+The root plan additionally binds all17 initial candidates across13 native load-time
+fixups. Skullcrusher's three fixes and the Silver Seed lever have Map1 candidates;
+all other found candidates are Map0. Neyobi fur retains no initial candidate. Keep
+native filters, radius-zero XY behavior, registration/search order and later dynamic
+targets; these root bindings do not replace native patch execution or prove its
+converted-world behavior. No fix is cloned indiscriminately onto both maps.

@@ -365,7 +365,15 @@
     "conditional_northern_transition_records": 7,
     "exact_detached_scene_selectors": 2,
     "converted_world_validation": "NOT_TESTED; WP4/WP5 not started",
-    "acceptance": "PENDING; no owner boundary approval inferred"
+    "acceptance": "PENDING; no owner boundary approval inferred",
+    "whole_root_proposed_maps": {
+      "0": 135792,
+      "1": 157025
+    },
+    "root_transition_identity_checks": 330,
+    "root_transition_mismatches": 0,
+    "native_fixup_candidate_bindings": 17,
+    "root_ownership_scope": "Proposed numeric owners only; context/eligibility/allocation completeness gates remain. Contact-free stored-roof rule corrects earlier64 teleporter discrepancies."
   },
   "engine_design_dependencies": [
     {

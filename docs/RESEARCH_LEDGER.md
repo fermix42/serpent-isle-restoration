@@ -617,3 +617,29 @@ remain assembly-owned. Ten unresolved IDs are one shape436/Z15 shared snow-roof
 class across retained C-04C-370 and cave C-049-372.148852 unselected roots retain
 Map0 provisionally; this is explicitly not proof of full non-stencil scene closure.
 Roof/context/eligibility gates remain counted and no original resources were output.
+
+## Shared snow-roof original owner proposal
+
+Added exact ten-root proposal retaining original snow mountain pieces on Map0 while
+keeping Map1 cave roof/context requirements explicit. Reproducer verifies all ten
+source identities, shape/frame/Z15 and paired components. Root numeric owners now
+161117Map0/131700Map1 with no missing root map; the ten context-policy gates remain.
+No duplication/immutability assumption, owner acceptance or generated-world result.
+
+## Cross-artifact root/transition consistency
+
+A stronger330-check audit found64 source-root mismatches hidden by the initial
+whole-root totals. Added general stored-roof context for contact-free roots and
+existing exact retention/source reviews;25529 roots receive roof context,67 exact
+retention volumes and34 reviewed source overrides. All330 teleporter/marker checks
+now match without changing the transition matrix. Counts135782Map0/157025Map1 and
+ten explicit mixed-roof terrain-wall instances unresolved. Earlier numeric root
+closure is transparently superseded; no implementation acceptance is claimed.
+
+## Shared terrain and native-fixup root contracts
+
+Ten exact mixed-context terrain instances now propose original Map0 retention and
+separately gated Map1 cave-wall context. Numeric root counts135792Map0/157025Map1;
+all330 teleport/marker checks agree. Reconciled17 initial native-fixup candidates
+across13 rules: Skullcrusher and SS lever Map1, other found candidates Map0, Neyobi
+fur absent. Context state/geometry and native patch execution remain future gates.
