@@ -1,133 +1,68 @@
 # M1 consolidated decision package — preparation draft
 
-
-
 This is the single working package for consequential owner review, not a request
-
 for approval yet. Independent technical items listed below remain incomplete.
-
 No boundary, implementation or M1 acceptance is inferred from publication.
-
-
 
 ## Fixed constraints and completed choices
 
-
-
 Actual-site aboveground buildings, upper floors and towers remain Map0. Elevation
-
 or indoor status alone cannot establish migration eligibility. One global NPC
-
 registry, preservation of original XYZ where practical, new restoration saves in
-
 a distinct namespace, original campaign fidelity before ocean/sailing, read-only
-
 original assets and local-only proprietary fixtures constrain every proposal.
-
 The native atlas stays local; public diagrams may show original engineering
-
 annotations and references rather than redistribute the game raster.
-
-
 
 ## Review choices and recommendations
 
-
-
 | ID | Concrete proposed scope | Recommendation and consequence | Evidence and unresolved technical prerequisite |
-
 | --- | --- | --- | --- |
-
 | O1 | New cuts at formerly continuous cavern mouths, beginning with the cache799/800 and memorial801/802 planes | Preserve original nonparty movement, pursuit, schedules, callback completion and interaction behavior wherever the cut affects them. Native party-only eggs alone do not meet that contract. Accept the demonstrated additional engine scope or revise affected cuts; do not silently accept gameplay loss. | [Monitor planes](MONITOR_SECTOR_BOUNDARIES.md), [native contracts](M1_ENGINE_CONTRACTS.md). Still identify affected path/actor domains and specify the minimal cross-map interface; original32 collar arrivals do not certify this. |
-
 | O2 | Twenty conditional northern tower-fragment components and seven dependent transition records | Retain actual-site upper structures on Map0. Do not approve blanket Map1 migration for the20 conditional components until a detached footprint conflict or necessary separation requirement is demonstrated. Any owner-selected detached treatment must rebind the seven affected records together. | [Root/layer evidence](GLOBAL_PARTITION_LAYERS.md), [ownership policy](DECISIONS.md). Stored separation/elevation alone is insufficient; future ocean layout is not implemented here. |
-
 | O3 | Two detached special scenes: lava shrine XY2560..2639,0..79 and starfield dais XY2304..2431,0..127, all stored lifts | Propose Map1 for each complete scene, preserving original scripted arrivals, outbound Map0 destinations, hazards, raised geometry, eggs and state. No new portal or ordinary tower migration follows from this choice. | [Exact scene selectors](../inventory/detached-scene-selectors-proposal.json), [script contracts](../inventory/detached-scene-script-contracts.json). Static closure691roots/2descendants; future candidate validation is separate. |
-
 | O4 | Retained surface mountains and migrated cave roof/wall context, including ten snow roofs and18 explicit context cases | Keep original identities unique and preserve actual surface geometry. Declare every derived context representation and its mutation/query/collision behavior. Do not approve an assumption that IFIX is immutable or that two mutable copies share state. | [Shared-boundary proposal](../inventory/shared-snow-roof-boundary-proposal.json), [root plan](../inventory/root-ownership-reconciliation-proposal.json). Still finish the context-state/terrain recipe and distinguish retained geographic roofs from vacated storage roofs. |
-
 | O5 | Vacated Map0 areas and unowned Map1 exterior in the separated candidate, before WP7 | Preserve the original campaign's permitted geography and prevent leaks; keep coastline/ocean construction and sailing out of WP4/WP5. Use an explicit reversible candidate treatment, not guessed water/void tiles or a second fully traversable world. | [Serialization contract](M1_SPATIAL_DESIGN.md). Exact temporary cell/template treatment and affected boundary set must be prepared before owner approval is requested. |
 
-
-
 These choices must be reviewed as one coherent partition. Approving a scene does
-
 not approve every entrance cut, context clone or interaction change. Approving a
-
 map number does not establish resource serialization or gameplay acceptance.
-
-
 
 ## Technical decisions to finish independently
 
-
-
 - Complete the retained-geography versus vacated-storage roof/context rule and
-
   exact candidate exterior/terrain recipe. Validate scene/root/terrain selections
-
   together, rather than treating point maps or review envelopes as full volumes.
-
 - Complete the specific cross-map transport/query/view/path interfaces required
-
   by chosen geometry. Use existing native features where sufficient. Record only
-
   demonstrated engine gaps; save preflight is already tracked in
-
   [DWD Exult2](https://github.com/fermix42/dwd-exult/issues/2).
-
 - Finish semantic map-qualified classifier regions. The94 direct calls now have
-
   map origins; the final region classes/return-code behavior still need specification.
-
 - Consolidate the remaining query/environment/scene dependency rules into a
-
   traceable correction matrix. Keep bounded dynamic domains explicit; do not replay
-
   full original quests or require every branch to be manually exercised.
-
 - Produce the final validation/order manifest and check each requested M1 deliverable
-
   against its actual evidence. Existing structural checks certify only their stated
-
   assertions; converted-world and campaign tests belong to later work packages.
-
-
 
 ## Current quantitative evidence
 
-
-
 At the current research state, all322 transitions have proposed directed treatments;
-
 all263 movement sites have correction domains. Numeric point maps cover158 literal
-
 sites,468 computed-domain records,356 initial actors and581 schedule rows. Root
-
 reconciliation proposes135792Map0/157025Map1 owners and agrees with330 source/marker
-
 identity checks plus17 initial candidates across13 native fixups. These counts do
-
 not discharge eligibility, context-state or structural-completeness gates.
 
-
-
 NPC strategy, save compatibility and deterministic output constraints are described
-
 in [the spatial specification](M1_SPATIAL_DESIGN.md), [actor/schedule design](NPC_SCHEDULE_MAP_DESIGN.md)
-
 and [engine contracts](M1_ENGINE_CONTRACTS.md). The first candidate uses a new save
-
 namespace; no original or SI Fixes save migration is implied. The opt-in partition
-
 marker and early rejection design is technical specification, not a new owner
-
 permission request or an implemented facility.
 
-
-
 WP2/WP3 remain open. WP4/WP5, ocean restoration and sailing remain unstarted.
-
 
 Concrete [actor/schedule interfaces](../inventory/actor-schedule-map-interface-proposal.json)
 now specify initial placement, original row maps, runtime replacement and persistence.
