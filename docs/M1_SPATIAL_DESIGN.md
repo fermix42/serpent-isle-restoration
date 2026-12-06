@@ -513,3 +513,17 @@ union1741410cells covers1133 Map1 point records except T-016/136/137/192/196/218
 destinations and unused schedule536. Fill remains unauthorized. The concrete room
 proposal resolves an internal split; actual town lower-storey, upper retention and
 remaining void/platform context are not approved or inferred from this result.
+
+## Uncovered destinations: unchanged void versus changed floor
+
+Source map/chunk lookup now qualifies every uncovered point against the proposed
+fill material. T-016/T-196 and unused Kessler536 already have original flat48/frame5;
+the base terrain would remain byte-equivalent to the selected fill at those cells.
+This does not certify their roof/volume context, actual safety or quest applicability,
+and it does not turn a questionable original destination into a new walkable landing.
+
+T-136/T-137 use original flat15/frame4 and15/frame5; T-192 uses50/frame4; T-218
+uses147/frame20. These four floors would change under fill and require actual
+room/layer/context preservation. All seven points remain listed in the report, with
+four terrain-changing and three unchanged-base-flat cases distinguished. The fill
+policy/source hashes are verified during lookup. Fill authorization remains false.

@@ -7,6 +7,7 @@ import argparse
 from collections import Counter, defaultdict
 import hashlib
 import json
+import struct
 from pathlib import Path
 from reproduce_floor_model import MOUNTAINS
 
@@ -69,12 +70,28 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions):
         actor = actors[row['npc']];add('initial_actor',str(row['npc']),[actor['x'],actor['y'],actor['z']],row['proposed_binding']['map'])
     for row in bindings['schedules']:
         duty = original['schedules'][row['original_row_index']];add('original_schedule',str(row['original_row_index']),[duty['x'],duty['y'],0],row['proposed_binding']['map'])
+    fill = read('inventory/candidate-exterior-terrain-proposal.json')
+    mapdata = (args.static/'u7map').read_bytes();chunks = (args.static/'u7chunks').read_bytes()
+    if hashlib.sha256(mapdata).hexdigest()!=fill['source_map_sha256'] or hashlib.sha256(chunks).hexdigest()!=fill['source_chunks_sha256']:
+        raise ValueError('Candidate fill source terrain mismatch')
+    outside = [r for r in points if not r['preserved']]
+    for row in outside:
+        x,y,z = row['xyz'];sc = y//256*12+x//256;chunk = y%256//16*16+x%256//16
+        template = struct.unpack_from('<H',mapdata,(sc*256+chunk)*2)[0]
+        wordval = struct.unpack_from('<H',chunks,template*512+(y%16*16+x%16)*2)[0]
+        shape,frame = wordval&1023,(wordval>>10)&31
+        row['original_flat'] = {'shape':shape,'frame':frame}
+        row['original_cell_word_hex'] = f'{wordval:04x}'
+        row['base_flat_matches_proposed_fill'] = wordval==int(fill['terrain_cell_word_hex'],16)
+        row['scope'] = 'BASE_FLAT_ONLY; ROOF_VOLUME_IDENTITY_AND_SAFETY_NOT_CERTIFIED'
     return {'scope':'Proposed2D preserved-terrain union only; not collision, complete volumes or a fill authorization',
             'fill_authorized':False,'inventory_sha256':hashlib.sha256(args.inventory.read_bytes()).hexdigest(),
             'binding_policy_semantic_sha256':{name:digest(read('inventory/'+name)) for name in ('literal-movement-bindings-proposal.json','computed-authored-bindings-proposal.json','npc-placement-bindings-proposal.json','actor-schedule-map-bindings-proposal.json')},
             'floor_mask_sha256':cross['ownership_mask_sha256'],'mask_sha256':hashlib.sha256(mask).hexdigest(),
             'stages':stages,'cut_policy_semantic_sha256':digest(cuts),'point_counts':dict(Counter(r['kind'] for r in points)),
-            'outside_preserved_mask':[r for r in points if not r['preserved']]}
+            'candidate_fill_policy_semantic_sha256':digest(fill),
+            'outside_mask_base_flat_counts':dict(Counter('UNCHANGED_BASE_FLAT' if r['base_flat_matches_proposed_fill'] else 'BASE_FLAT_WOULD_CHANGE' for r in outside)),
+            'outside_preserved_mask':outside}
 
 
 def main():
@@ -230,7 +247,7 @@ def main():
               'plan_semantic_sha256':digest(plan)}
     if a.floor_mask:
         result['preserved_cell_mask_audit'] = audit_preserved_mask(a,read,records,owners,scenes,transition_policy)
-    a.output.write_text(json.dumps(result,indent=2)+'\n')
+    a.output.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(result))
 
 

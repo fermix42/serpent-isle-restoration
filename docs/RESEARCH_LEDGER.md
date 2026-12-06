@@ -749,3 +749,11 @@ Only T-136 numeric transition treatment changes; intermap candidates82/native7Ma
 227.6B6 distances recomputed200..222>30. Current literal95/63 and computed174/294;
 actors/schedules unchanged. Root proposals135500/157317, preserved mask1741410cells;
 6 teleport targets plus unused536 still omitted. Original fields/observations intact.
+
+## Original uncovered flat-terrain classification
+
+Verified source map/chunk hashes and looked up all seven uncovered points. T-016,
+T-196 and unused536 already use48/frame5, so candidate base fill is a no-op there;
+roof/context/safety still unresolved. T-136/T-137/T-192/T-218 have different original
+floors and remain four terrain-changing preservation blockers. No repair or safe
+landing inferred, no fill authorized and no game resource written.

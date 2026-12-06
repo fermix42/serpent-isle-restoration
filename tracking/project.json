@@ -390,7 +390,12 @@
       "reviewed_point_records": 1133,
       "omitted_teleport_destinations": 6,
       "omitted_unused_schedule_anchors": 1,
-      "fill_authorized": false
+      "fill_authorized": false,
+      "uncovered_base_flat_cases": {
+        "unchanged_original_void": 3,
+        "terrain_would_change": 4,
+        "roof_volume_safety_not_certified": true
+      }
     },
     "transition_proposed_treatments": {
       "intermap_coordinate": 82,
