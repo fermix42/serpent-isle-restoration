@@ -1,3 +1,14 @@
+# December 6 — simplified native two-map design (owner directed)
+
+Complete original Map01 terrain replaces cropped preservation envelopes. Existing
+canonical owners/88 native Type11 links remain proposed unchanged. Initial Map00
+ocean moves into WP4; WP7 becomes detailed coastline refinement. Full terrain
+retention supersedes prior Map01 corner-flat exclusions; corner surf removals
+remain explicit Map00 cleanup exceptions. No new campaign/object population.
+Use native rendering, loading and map behavior. No orange-tile research gate.
+R1–R4 remain consolidated owner-review items; implementation is not authorized.
+See [current owner review](M1_OWNER_REVIEW.md). Earlier decisions follow as history.
+
 # Architecture and decision ledger
 
 | ID | Status | Decision / rationale | Consequence / open gate |

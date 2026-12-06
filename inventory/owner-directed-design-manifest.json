@@ -7,6 +7,11 @@
   "implementation_authorized": false,
   "owner_package": "docs/M1_OWNER_REVIEW.md",
   "implementation_specification": "docs/OWNER_DIRECTED_IMPLEMENTATION_SPEC.md",
+  "architecture_contract": {
+    "path": "inventory/native-two-map-architecture.json",
+    "sha256": "e35bbd9ec1dc60ae40424219d7cff81560843ec9d7535cad2903994332883260"
+  },
+  "historical_terrain_requirements": "visible-surroundings, cropped terrain fields/dry-run in partition-design and old preservation masks are superseded by architecture_contract; canonical ownership remains current",
   "matrix_files": {
     "visible-surroundings": {
       "path": "inventory/owner-directed-visible-surroundings.json",
@@ -70,7 +75,7 @@
     },
     "engine-scope": {
       "path": "inventory/owner-directed-engine-scope.json",
-      "sha256": "893ff18e2ad225564bb17f1377ab44296d0fe697eae7f436869d98c3d56043ab"
+      "sha256": "c56cbdcf2a641504fa7898fc425cf56c3796a4117cce760aa9079c8f4e4c3a6d"
     },
     "opening-and-ocean-review": {
       "path": "inventory/owner-directed-opening-and-ocean-review.json",
@@ -95,8 +100,8 @@
     "Paint is approximate; preserve authentic mainland",
     "Fawn city staysMap0; only black detached areas north are relocation focus",
     "Both duplicate opening shoresMap1; genuine shoreMap0; ship stationary",
-    "Owner correction: upper-left void/island and amber structure Map1; three corner shores future ocean without Map1 copies",
-    "Preserve original visible surroundings for everyMap1 allocation; background context is separate from content ownership and ocean recovery",
+    "Owner correction: upper-left void/island and amber structure Map1; three corner shores initial WP4 ocean; no canonical surf copies; full original Map01 terrain",
+    "Preserve complete original Map01 terrain; canonical objects unique; initial Map00 ocean in WP4; no viewport envelope or orange worklist",
     "Player sailingMap0 only",
     "Native Type11 preferred"
   ],

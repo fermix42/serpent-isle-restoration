@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "status": "M1_OWNER_REVIEW_ONLY",
+  "implementation_authorized": false,
+  "candidate_runtime": "NOT_TESTED",
+  "canonical_ownership": {
+    "source": "inventory/owner-directed-partition-design.json",
+    "root_sha256": "af0a5800461951e89466889c9a8d57daea3112859cb8a5d8bcba9a90c828f9fc",
+    "contained_sha256": "233a6acca2b532daf20521422ae127ec11a9d739d501bff173014251168a7aec",
+    "root_maps": {
+      "1": 99133,
+      "0": 193684
+    },
+    "contained_maps": {
+      "0": 2476,
+      "1": 855
+    },
+    "policy": "Keep established whole-allocation owners, XYZ, subtree and NPC identity; paint is intent, never a rectangular cut.",
+    "corner_exception": "21 explicitly owner-discarded surf roots are audited removals on Map00, not duplicated canonical objects or Map01 preservation copies."
+  },
+  "map00": {
+    "role": "Authentic overworld; original geography and actual-site gameplay retained",
+    "initial_ocean_stage": "WP4_INITIAL_CANDIDATE",
+    "ocean_selector": {
+      "private_member": "future-ocean-recovery-candidates.bin",
+      "encoding": "3072*3072 row-major bytes, index=y*3072+x, selected=1, unselected=0",
+      "tiles": 3000606,
+      "sha256": "14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd",
+      "derivation": "Existing build_owner_partition_design.py recovery calculation: core plus migration chunk cells; subtract retained component floors, all retained native root footprints, authentic surface guard, Fawn and approved Monitor; union exact corner cleanup.",
+      "interpretation": "Exact proposed initial ocean stencil, subject to M1 review and converter protection assertions; not authority to erase genuine land or cut whole objects.",
+      "coast_contact": "Keep protected authentic shoreline. Local joins use existing native water/coast assets; record a localized reconstruction delta if collision/continuity requires it. No new landmass.",
+      "both_duplicate_opening_shores": "Included through complete authored-scene core; genuine opening shore protected",
+      "corner_cleanup_tiles": 1920,
+      "corner_surf_removals": 21,
+      "offshore_fill": "Existing native ocean flats, deterministic source template/frame selection; remove relocated scenery and obsolete surf by whole-root identity, never by paint alone",
+      "execution": "NOT_STARTED"
+    },
+    "player_sailing": "FUTURE_WP8_ONLY"
+  },
+  "map01": {
+    "role": "Secondary relocated gameplay; complete original terrain, no second campaign",
+    "terrain_extent": [
+      3072,
+      3072
+    ],
+    "terrain_tiles": 9437184,
+    "terrain_policy": "Preserve original native terrain at every XYZ/XY instance, including ocean, snow, void, both duplicate shore contexts and corner terrain. Never crop by content or viewport masks.",
+    "corner_clarification": "Full original terrain retention supersedes prior Map01 corner-flat exclusions. No special corner-scene preservation copies, canonical surf-root duplication or gameplay are introduced.",
+    "object_policy": "Full terrain is not wholesale IFIX/IREG copying. Assign each gameplay object/NPC once; reproduce only audited independent noninteractive native decorative context as needed.",
+    "player_sailing": "PROHIBITED"
+  },
+  "scenery": {
+    "terrain": "Shared immutable native terrain values may appear on both maps.",
+    "canonical": "Stateful, scripted, quest, inventory, collision-bearing interactive objects and NPCs have one owner; no mutable projections.",
+    "decorative": "Independent reproducible scenery needs source identity, shape/frame/XYZ, derived identity, no state/usecode/quest role and candidate roof/light/collision comparison. IFIX/IREG membership alone is insufficient.",
+    "old_475_copies": "Historical bounded-envelope list is evidence, not an exhaustive current requirement or blanket authorization."
+  },
+  "teleports": {
+    "native_type11": 88,
+    "native_type7_map00": 62,
+    "native_type7_map01": 162,
+    "same_map_markers": 8,
+    "original_noops": 2,
+    "parallel_routing": false
+  },
+  "retired_requirements": [
+    "64_TILE_VIEW_ENVELOPES",
+    "174537_TILE_ORANGE_WORKLIST",
+    "CROPPED_MAP01_VOID_FILL",
+    "CONTINUOUS_CUT_TRANSPORT",
+    "CROSS_MAP_WALKING_SEAMS",
+    "CROSS_MAP_PURSUIT_COMBAT",
+    "MUTABLE_PROJECTIONS",
+    "PARALLEL_TELEPORT_ROUTING",
+    "CUSTOM_RENDERER",
+    "RESTORATION_VIEWPORT_LIMITS"
+  ],
+  "engine_dependencies": {
+    "2": "Retain pre-extraction compatibility protection",
+    "3": "Retain initial actor map before placement: native new-game map0 forcing",
+    "4": "Retain destination-map schedule state/replacement/persistence; no portal walking",
+    "5": "Retain owning-map IFIX dungeon metadata receiver fix and data-bound fixup owners",
+    "6": "Narrow to cross-map authored remote camera target/return; native rendering unchanged"
+  },
+  "sequence": [
+    "M1_APPROVAL",
+    "DEMONSTRATED_ENGINE_PREREQUISITES",
+    "WP4_TWO_COMPLETE_TERRAINS",
+    "WP4_CANONICAL_PARTITION",
+    "WP4_INITIAL_MAP00_OCEAN",
+    "WP5_NATIVE_EGGS_AND_MAP_LOGIC",
+    "STRUCTURAL_READBACK",
+    "NATIVE_GAMEPLAY_AND_VISUAL_COMPARISON",
+    "DEMONSTRATED_CORRECTIONS",
+    "WP6_SI_AND_SILVER_SEED_CAMPAIGNS",
+    "OWNER_GAMEPLAY_ACCEPTANCE",
+    "WP7_COAST_REFINEMENT",
+    "WP8_MAP00_SAILING"
+  ],
+  "remaining_owner_decisions": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "historical_terrain_analysis": "Prior envelope masks, corner exclusions, 4250-template dry run and visible-surroundings totals are retained evidence, superseded as generation requirements. Recompute actual candidate capacity during WP4."
+}

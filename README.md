@@ -1,3 +1,8 @@
+> Current M1: [simplified native two-map owner review](docs/M1_OWNER_REVIEW.md).
+> Full original Map01 terrain, unique gameplay ownership, initial Map00 ocean in
+> WP4. No conversion or engine/usecode implementation authorized. Older cropped
+> terrain metrics below are historical where inconsistent with that review.
+
 # Serpent Isle Restoration
 
 **Current status: revised M1 ready for owner review; not accepted.**

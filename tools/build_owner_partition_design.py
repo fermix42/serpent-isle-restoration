@@ -1,3 +1,7 @@
+# Historical cropped-terrain analysis compiler. Canonical ownership and recovery
+# selectors remain inputs to the simplified specification, but emitted viewport
+# masks/terrain policies are superseded by native-two-map-architecture.json.
+# This tool is not the authorized future WP4 converter.
 """Compile a review-only owner-directed partition from retained original fixtures.
 
 Outputs are design inventories and private selectors, never game resources. All

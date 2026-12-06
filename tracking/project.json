@@ -26,7 +26,7 @@
     "4": {
       "number": 5,
       "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/5",
-      "title": "M4 \u2014 Ocean and coastline restoration"
+      "title": "M4 \u2014 Detailed coastline refinement"
     },
     "5": {
       "number": 6,
@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Owner-directed revised M1 design ready for consolidated owner review, not accepted. Fawn city/mainland/Monitor retainMap0; complete selected displaced allocations proposedMap1. All292817 world roots assigned once;88 native intermap candidates. Exact extensions and R1-R4 await owner review. No conversion or implementation.",
+  "snapshot": "Simplified native two-map M1 ready for owner review; full original Map01 terrain, initial Map00 ocean in WP4, unique gameplay ownership and 88 native intermap links retained. Implementation unauthorized.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -84,7 +84,8 @@
       "dependencies": [
         "WP2",
         "WP3"
-      ]
+      ],
+      "scope": "Two full original terrain maps, unique canonical partition and initial native Map00 ocean replacement; fresh deterministic output/readback"
     },
     "WP5": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/6",
@@ -109,7 +110,8 @@
         "WP4",
         "WP5",
         "WP6"
-      ]
+      ],
+      "scope": "Detailed localized coastline refinement after campaign/owner acceptance; initial ocean belongs to WP4"
     },
     "WP8": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/9",
@@ -182,135 +184,14 @@
     "engine_candidate_is_ancestor": true
   },
   "m1_design_progress": {
-    "status": "READY_FOR_OWNER_REVIEW_NOT_ACCEPTED",
-    "manifest": "inventory/owner-directed-design-manifest.json",
-    "proposal": "inventory/owner-directed-partition-design.json",
-    "implementation": "NOT_STARTED",
+    "architecture": "inventory/native-two-map-architecture.json",
     "canonical_root_maps": {
-      "1": 99133,
-      "0": 193684
+      "0": 193684,
+      "1": 99133
     },
-    "contained_maps": {
-      "0": 2476,
-      "1": 855
-    },
-    "transition_treatments": {
-      "NATIVE_TYPE11": 88,
-      "NATIVE_TYPE7_MAP0": 62,
-      "PRESERVE_NATIVE_MARKER_QUERY": 8,
-      "NATIVE_TYPE7_MAP1": 162,
-      "PRESERVE_ORIGINAL_UNMATCHED_NOOP": 2
-    },
-    "initial_actor_maps": {
-      "1": 107,
-      "0": 249
-    },
-    "schedule_maps": {
-      "1": 77,
-      "0": 504
-    },
-    "mutable_projections": 0,
-    "new_continuous_cuts": 0,
-    "latest_validation": "validation/owner-directed-m1-execution.json",
-    "owner_corrections": {
-      "authority": "Explicit owner correction: complete upper-left void/island and amber toMap1; three extreme corner shores become ocean without Map1 preservation; Fawn and Monitor stayMap0; no conversion",
-      "upper_left_source_context_frame": [
-        48,
-        0,
-        255,
-        95
-      ],
-      "upper_left_exact_nonwater_flat_tiles": 16640,
-      "upper_left_exact_nonwater_flat_mask_sha256": "6fe1945a80588406d2ebdece8066f0ae29804611661e4d3fe3a010e60312bda3",
-      "corner_source_frames": [
-        [
-          0,
-          0,
-          47,
-          47
-        ],
-        [
-          3024,
-          0,
-          3071,
-          47
-        ],
-        [
-          3024,
-          3024,
-          3071,
-          3071
-        ]
-      ],
-      "corner_cleanup_tiles": 1920,
-      "corner_cleanup_mask_sha256": "a3299c7ee6f6aeddd9133606359045e52e57c0b0528436dd5d81812c72c7f7ac",
-      "corner_surf_root_ids": [
-        "TERRAIN:00B40F",
-        "TERRAIN:005417",
-        "TERRAIN:00541F",
-        "TERRAIN:00B417",
-        "TERRAIN:011407",
-        "TERRAIN:01140F",
-        "TERRAIN:017407",
-        "TERRAIN:005FE7",
-        "TERRAIN:005FEF",
-        "TERRAIN:00BFEF",
-        "TERRAIN:00BFF7",
-        "TERRAIN:011FF7",
-        "TERRAIN:011FFF",
-        "TERRAIN:017FFF",
-        "TERRAIN:8EDFFF",
-        "TERRAIN:8F3FF7",
-        "TERRAIN:8F3FFF",
-        "TERRAIN:8F9FEF",
-        "TERRAIN:8FFFE7",
-        "TERRAIN:8FFFEF",
-        "TERRAIN:8F9FF7"
-      ],
-      "corner_surf_roots": 21,
-      "corner_rule": "Keep native Map0 fidelity baseline until ocean work; then replace exact natural flats and whole surf footprints with ocean, remove listed surf roots; no Map1 copy. Original data remains immutable.",
-      "amber_map": 1,
-      "purpose_unverified": true,
-      "conversion_authorized": false
-    },
-    "visible_surroundings": {
-      "schema_version": 1,
-      "scope": "Original visible background preservation design, separate from canonical migration ownership; no conversion",
-      "logical_viewport_review_pixels": [
-        640,
-        480
-      ],
-      "tile_pixels": 8,
-      "surround_radius_tiles": 64,
-      "viewport_half_width_tiles": 40,
-      "extra_lift_art_scroll_allowance_tiles": 24,
-      "source_basis": [
-        "gamewin.h:get_win_tile_rect uses game width/height divided by c_tilesize",
-        "gamerend.cc:paint_map uses lift*c_tilesize/2 and wraparound",
-        "Original static/u7map and u7chunks instance bytes"
-      ],
-      "limit": "Conservative source-supported envelope, not pixel occlusion or runtime fidelity certification. Larger logical views, free camera outside selected contexts and opaque roof clipping require later candidate checks; do not infer infinite coverage.",
-      "core_tiles": 1523400,
-      "required_view_envelope_tiles": 3720163,
-      "added_original_background_tiles": 2194843,
-      "retained_context_or_corner_conflict_tiles": 174537,
-      "core_mask_sha256": "ad414c33ac97b8a822233a31a4b032138ec4c003b17d6e64e64c4be5d5f4bceb",
-      "required_envelope_sha256": "76ee622424e3287d24ecd68c0162a32433ee0fcbf4f1d01531b5f34924c717a7",
-      "added_background_mask_sha256": "0b8f8e6abaa6547055d816db9c167fd675fc18eb2dab0ebdfd748227b9da20b2",
-      "conflict_mask_sha256": "396deec24854e6557663be6218aad2f6c4b0f03ecff1523e1e8412aff8137353",
-      "original_background_instance_values_sha256": "f6c4bf2003bb36d1d1039a26ef10b4e762876d2dd9fff23dde0c9018538cf17c",
-      "preservation_mask_sha256": "e2e4d5d7c6956734c807161161b83a477f74bba4e92e015d55db98f2c43029c1",
-      "retained_root_contact_count": 5518,
-      "retained_root_contact_ids_sha256": "5acc31d214b5a94868b6ad26cdb4b279d5825a16bc9ab71dad9baa8702a8d965",
-      "canonical_root_ownership_changed": false,
-      "independent_decorative_terrain_copies": 475,
-      "decorative_copy_rule": "Only original TERRAIN_RLE surf/waves, whole footprint, no corner fragments; native independent scenery, never NPCs/eggs/containers/doors or shared mutable projections",
-      "every_core_connected_allocation_has_context_rule": true,
-      "conflict_rule": "Mask includes required original nonRLE terrain, but does not authorize moving retained foreground or changing collision. Keep Fawn/Monitor and all canonical retained content onMap0. Do not copy unrelated retained content or substitute void and claim fidelity. Exact private conflict mask is an unresolved visibility/occlusion and context-disposition worklist for targeted candidate checks, not migration authority.",
-      "runtime_fidelity": "NOT_TESTED",
-      "conversion_authorized": false
-    },
-    "map1_preserved_tiles": 3718243
+    "terrain_policy": "Full original Map01 terrain; initial Map00 ocean WP4",
+    "runtime": "NOT_TESTED",
+    "conversion_authorized": false
   },
   "research_artifacts": {
     "world_record_ownership": "docs/WORLD_RECORD_OWNERSHIP.md",
@@ -325,7 +206,7 @@
     "scope": "Current proposed variant; historical model retained under historical_m1_research_checkpoint",
     "owner_review_package": "docs/M1_OWNER_REVIEW.md",
     "independent_design_work": "COMPLETE_FOR_PROPOSED_VARIANT",
-    "remaining": "R1-R4 owner judgments; retained foreground/roof/context contacts, actual supported viewport/camera coverage and converted fidelity require targeted candidate checks, NOT_TESTED"
+    "remaining": "R1-R4 consolidated owner review only; candidate scenery/access/opening/campaign fidelity NOT TESTED. No envelope research gate."
   },
   "engine_design_dependencies": [
     {
@@ -381,7 +262,9 @@
       "R3",
       "R4"
     ],
-    "scope": "Exact proposed selectors and engineering contracts; no candidate runtime certification, conversion or acceptance"
+    "scope": "Simplified two-map design and retained canonical/ocean selector provenance; no native candidate validation or implementation authorization",
+    "architecture": "inventory/native-two-map-architecture.json",
+    "latest_execution_receipt": "validation/native-two-map-execution.json"
   },
   "approved_monitor_retention": {
     "component_count": 33,
@@ -684,5 +567,141 @@
       "O4",
       "O5"
     ]
+  },
+  "native_two_map_architecture": {
+    "path": "inventory/native-two-map-architecture.json",
+    "status": "READY_FOR_OWNER_REVIEW",
+    "implementation_authorized": false
+  },
+  "historical_cropped_m1_design_progress": {
+    "status": "READY_FOR_OWNER_REVIEW_NOT_ACCEPTED",
+    "manifest": "inventory/owner-directed-design-manifest.json",
+    "proposal": "inventory/owner-directed-partition-design.json",
+    "implementation": "NOT_STARTED",
+    "canonical_root_maps": {
+      "1": 99133,
+      "0": 193684
+    },
+    "contained_maps": {
+      "0": 2476,
+      "1": 855
+    },
+    "transition_treatments": {
+      "NATIVE_TYPE11": 88,
+      "NATIVE_TYPE7_MAP0": 62,
+      "PRESERVE_NATIVE_MARKER_QUERY": 8,
+      "NATIVE_TYPE7_MAP1": 162,
+      "PRESERVE_ORIGINAL_UNMATCHED_NOOP": 2
+    },
+    "initial_actor_maps": {
+      "1": 107,
+      "0": 249
+    },
+    "schedule_maps": {
+      "1": 77,
+      "0": 504
+    },
+    "mutable_projections": 0,
+    "new_continuous_cuts": 0,
+    "latest_validation": "validation/owner-directed-m1-execution.json",
+    "owner_corrections": {
+      "authority": "Explicit owner correction: complete upper-left void/island and amber toMap1; three extreme corner shores become ocean without Map1 preservation; Fawn and Monitor stayMap0; no conversion",
+      "upper_left_source_context_frame": [
+        48,
+        0,
+        255,
+        95
+      ],
+      "upper_left_exact_nonwater_flat_tiles": 16640,
+      "upper_left_exact_nonwater_flat_mask_sha256": "6fe1945a80588406d2ebdece8066f0ae29804611661e4d3fe3a010e60312bda3",
+      "corner_source_frames": [
+        [
+          0,
+          0,
+          47,
+          47
+        ],
+        [
+          3024,
+          0,
+          3071,
+          47
+        ],
+        [
+          3024,
+          3024,
+          3071,
+          3071
+        ]
+      ],
+      "corner_cleanup_tiles": 1920,
+      "corner_cleanup_mask_sha256": "a3299c7ee6f6aeddd9133606359045e52e57c0b0528436dd5d81812c72c7f7ac",
+      "corner_surf_root_ids": [
+        "TERRAIN:00B40F",
+        "TERRAIN:005417",
+        "TERRAIN:00541F",
+        "TERRAIN:00B417",
+        "TERRAIN:011407",
+        "TERRAIN:01140F",
+        "TERRAIN:017407",
+        "TERRAIN:005FE7",
+        "TERRAIN:005FEF",
+        "TERRAIN:00BFEF",
+        "TERRAIN:00BFF7",
+        "TERRAIN:011FF7",
+        "TERRAIN:011FFF",
+        "TERRAIN:017FFF",
+        "TERRAIN:8EDFFF",
+        "TERRAIN:8F3FF7",
+        "TERRAIN:8F3FFF",
+        "TERRAIN:8F9FEF",
+        "TERRAIN:8FFFE7",
+        "TERRAIN:8FFFEF",
+        "TERRAIN:8F9FF7"
+      ],
+      "corner_surf_roots": 21,
+      "corner_rule": "Keep native Map0 fidelity baseline until ocean work; then replace exact natural flats and whole surf footprints with ocean, remove listed surf roots; no Map1 copy. Original data remains immutable.",
+      "amber_map": 1,
+      "purpose_unverified": true,
+      "conversion_authorized": false
+    },
+    "visible_surroundings": {
+      "schema_version": 1,
+      "scope": "Original visible background preservation design, separate from canonical migration ownership; no conversion",
+      "logical_viewport_review_pixels": [
+        640,
+        480
+      ],
+      "tile_pixels": 8,
+      "surround_radius_tiles": 64,
+      "viewport_half_width_tiles": 40,
+      "extra_lift_art_scroll_allowance_tiles": 24,
+      "source_basis": [
+        "gamewin.h:get_win_tile_rect uses game width/height divided by c_tilesize",
+        "gamerend.cc:paint_map uses lift*c_tilesize/2 and wraparound",
+        "Original static/u7map and u7chunks instance bytes"
+      ],
+      "limit": "Conservative source-supported envelope, not pixel occlusion or runtime fidelity certification. Larger logical views, free camera outside selected contexts and opaque roof clipping require later candidate checks; do not infer infinite coverage.",
+      "core_tiles": 1523400,
+      "required_view_envelope_tiles": 3720163,
+      "added_original_background_tiles": 2194843,
+      "retained_context_or_corner_conflict_tiles": 174537,
+      "core_mask_sha256": "ad414c33ac97b8a822233a31a4b032138ec4c003b17d6e64e64c4be5d5f4bceb",
+      "required_envelope_sha256": "76ee622424e3287d24ecd68c0162a32433ee0fcbf4f1d01531b5f34924c717a7",
+      "added_background_mask_sha256": "0b8f8e6abaa6547055d816db9c167fd675fc18eb2dab0ebdfd748227b9da20b2",
+      "conflict_mask_sha256": "396deec24854e6557663be6218aad2f6c4b0f03ecff1523e1e8412aff8137353",
+      "original_background_instance_values_sha256": "f6c4bf2003bb36d1d1039a26ef10b4e762876d2dd9fff23dde0c9018538cf17c",
+      "preservation_mask_sha256": "e2e4d5d7c6956734c807161161b83a477f74bba4e92e015d55db98f2c43029c1",
+      "retained_root_contact_count": 5518,
+      "retained_root_contact_ids_sha256": "5acc31d214b5a94868b6ad26cdb4b279d5825a16bc9ab71dad9baa8702a8d965",
+      "canonical_root_ownership_changed": false,
+      "independent_decorative_terrain_copies": 475,
+      "decorative_copy_rule": "Only original TERRAIN_RLE surf/waves, whole footprint, no corner fragments; native independent scenery, never NPCs/eggs/containers/doors or shared mutable projections",
+      "every_core_connected_allocation_has_context_rule": true,
+      "conflict_rule": "Mask includes required original nonRLE terrain, but does not authorize moving retained foreground or changing collision. Keep Fawn/Monitor and all canonical retained content onMap0. Do not copy unrelated retained content or substitute void and claim fidelity. Exact private conflict mask is an unresolved visibility/occlusion and context-disposition worklist for targeted candidate checks, not migration authority.",
+      "runtime_fidelity": "NOT_TESTED",
+      "conversion_authorized": false
+    },
+    "map1_preserved_tiles": 3718243
   }
 }

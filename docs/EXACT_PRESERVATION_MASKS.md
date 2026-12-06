@@ -1,3 +1,10 @@
+> **December 6 simplified architecture:** [Current owner review](M1_OWNER_REVIEW.md)
+> and [implementation specification](OWNER_DIRECTED_IMPLEMENTATION_SPEC.md) control.
+> Map01 keeps complete original terrain; initial Map00 ocean is WP4. Earlier
+> cropped masks, 64-tile envelopes, orange-contact worklists, corner terrain
+> exclusions and deferred initial ocean requirements below are historical.
+> Canonical ownership evidence remains applicable. No implementation authorization.
+
 # Exact terrain preservation masks — approved MonitorA binding
 
 **Current owner-directed supersession:** [M1 owner review](M1_OWNER_REVIEW.md) and

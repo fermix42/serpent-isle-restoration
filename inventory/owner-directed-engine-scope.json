@@ -66,6 +66,11 @@
       "id": "MAP1_PLAYER_SAILING",
       "disposition": "EXCLUDED",
       "basis": "All five native barge assemblies remainMap0. Opening ship consists of stationary pieces. Player-controlled sailing isMap0 only; no Map1 sailing subsystem."
+    },
+    {
+      "id": "RESTORATION_VIEWPORT_OR_RENDERER",
+      "disposition": "ELIMINATED",
+      "basis": "Complete original Map01 terrain removes cropped-context envelopes and the174537-tile orange worklist. Use native rendering/roof/light/scrolling; remote camera target-map handling is a separate narrow authored operation."
     }
   ],
   "constraints": [
@@ -80,5 +85,6 @@
     "schedules": "https://github.com/fermix42/dwd-exult/issues/4",
     "owning_map": "https://github.com/fermix42/dwd-exult/issues/5",
     "camera": "https://github.com/fermix42/dwd-exult/issues/6"
-  }
+  },
+  "architecture_contract": "inventory/native-two-map-architecture.json"
 }

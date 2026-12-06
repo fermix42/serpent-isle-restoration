@@ -1,10 +1,10 @@
 # Engineering plan
 
-**Current status:** [O1 approved; remaining geographic scope pending](M1_READINESS_REPORT.md).
+**Current status:** [Simplified native two-map M1 ready for owner review](M1_OWNER_REVIEW.md).
 Earlier research snapshots below remain historical context. Full M1 acceptance is
 pending; no conversion or game implementation is authorized.
 
-The architecture is a working strategy; map cuts and scope choices are gates, not defaults.
+Current architecture: complete original terrain on Map01, unique canonical gameplay ownership and initial native Map00 ocean in WP4. No viewport-mask prerequisite. The current implementation specification supersedes older terrain/cut hypotheses below.
 
 ## WP1 — Research consolidation and project baseline
 
@@ -109,9 +109,9 @@ Validation:
 
 [Issue](https://github.com/fermix42/serpent-isle-restoration/issues/5) · Milestone: M2 — Reproducible separated-world candidate
 
-Build deterministic conversion using immutable owner-supplied inputs and approved region definitions. PreserveXYZ and handle terrain, IFIX/IREG, eggs and references without duplicating NPCs.
+Build deterministic two-map conversion using immutable inputs and approved ownership. Preserve complete original Map01 terrain and XYZ; partition IFIX/IREG/gameplay and NPCs once. Include initial native Map00 ocean replacement, obsolete shoreline/scenery removal and exact corner cleanup in the first candidate. Preserve authentic geography and record localized coast joins.
 
-Dependencies: WP2, WP3.
+Dependencies: WP2, WP3, M1 approval and demonstrated engine prerequisites. Production work still requires explicit implementation authorization.
 
 Completed research:
 
@@ -187,11 +187,11 @@ Validation:
 - Automated structural and targeted CLI comparisons, then practical campaign-level checks.
 - Final owner acceptance is a genuine gate.
 
-## WP7 — Ocean and coastline restoration
+## WP7 — Detailed coastline refinement
 
 [Issue](https://github.com/fermix42/serpent-isle-restoration/issues/8) · Milestone: M4 — Ocean and coastline restoration
 
-Restore ocean and appropriate coastlines in vacated Map0 regions while preserving original landmasses. No new land or major redesign without owner approval.
+Refine localized coastline details after WP6 and owner gameplay acceptance. Initial native ocean replacement is mandatory in WP4, not deferred here. Preserve original landmasses; no new land or major redesign without owner approval.
 
 Dependencies: WP4, WP5, WP6.
 
@@ -242,16 +242,14 @@ Validation:
 ## Architectural gates and implementation boundaries
 
 Before WP4: approve region/lift ownership, exact cuts, marker/search policy,
-unique NPC/schedule identity and save compatibility. A second map number is
-provisional; Map0 is retained. Generator output is not hand-edited without a
+unique NPC/schedule identity and save compatibility. Use Map00 for authentic overworld and Map01 for complete original terrain with relocated canonical gameplay. Generator output is not hand-edited without a
 recorded reproducible rule. Preserve XYZ wherever possible.
 
 Prefer data/usecode map qualification. Add a narrowly scoped engine enhancement
 only when engine behavior prevents correct semantics; track it in DWD Exult.
 Do not reimplement normal movement, story rules or transport for tests.
 
-M0 baseline → M1 classified design → M2 candidate → M3 fidelity/owner acceptance
-→ M4 ocean/coastline → M5 sailing. Milestone readiness requires its work-package
+M0 baseline → M1 approved simplified design → demonstrated engine prerequisites → M2 two-map candidate with initial ocean and map-aware corrections → M3 SI/Silver Seed fidelity and owner acceptance → M4 detailed coastline refinement → M5 Map00 sailing. Milestone readiness requires its work-package
 acceptance criteria, not merely an implementation commit. No dates are promised.
 
 Do not restart accepted research just to populate this plan. Reopen a finding

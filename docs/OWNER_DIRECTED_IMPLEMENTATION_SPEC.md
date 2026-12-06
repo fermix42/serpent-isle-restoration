@@ -23,7 +23,7 @@ are emitted as candidate game resources. Reproduce into a fresh local directory.
 The proposed rules, in order:
 
 1. The original export remains unchanged. Apply the explicit owner clarification:
-   unpainted means retainMap0 except subsequent explicit owner corrections: upper-left void/island and amber migrateMap1; three extreme corner shore fragments become ocean without Map1 preservation copies.
+   unpainted means retainMap0 except subsequent explicit owner corrections: upper-left void/island and amber migrateMap1; three extreme corner shore fragments become initial Map00 ocean without canonical surf copies; Map01 retains full original terrain.
 2. Interpret migration paint as focus. Select whole original modeled components
    touched by that focus; their seeds reproduce exact floor spans. Select neither
    an entire named review envelope nor a floor's bounding rectangle.
@@ -65,64 +65,87 @@ allocation and are not fabricated initial roots.
 
 ## Explicit owner correction selectors
 
-Use `tools/owner_geographic_corrections.py` with original instance terrain and canonical roots. Upper-left native frame X48–255/Y0–95 supplies exactly16,640 nonwater original flat cells; select whole source roots by complete allocation and preserve its black/ethereal context. The frame is not a blind rectangle cut. Amber X1984–2175/Y2432–2559 moves all323 whole roots, including its ring, toMap1. Source purpose/access remains unverified.
+Use `tools/owner_geographic_corrections.py` with original instance terrain and canonical roots. Upper-left native frame X48â€“255/Y0â€“95 supplies exactly16,640 nonwater original flat cells; select whole source roots by complete allocation and preserve its black/ethereal context. The frame is not a blind rectangle cut. Amber X1984â€“2175/Y2432â€“2559 moves all323 whole roots, including its ring, toMap1. Source purpose/access remains unverified.
 
-Three extreme corner source frames identify only original natural flats and whole surf footprints, not every cell in their boxes. The exact1,920-cell cleanup mask and21 surf-root identities bind future WP7 removal/ocean replacement. No Map1 copy is made. Keep the original Map0 fidelity stage until WP7; do not implement cleanup or ocean fill during design. Native saved state and original resources are never rewritten here. Fawn and approved Monitor retain absolute protection.
+Three extreme corner source frames identify only original natural flats and whole surf footprints, not every cell in their boxes. The exact1,920-cell cleanup mask and21 surf-root identities bind initial WP4 removal/ocean replacement. No canonical surf copies are made on Map01; its full original terrain remains. Include cleanup and initial ocean fill in the first authorized WP4 candidate; do not implement them during design. Native saved state and original resources are never rewritten here. Fawn and approved Monitor retain absolute protection.
 
-## Full visible surroundings preservation
+## Complete original terrain on Map01
 
-`owner-directed-visible-surroundings.json` binds the source-backed rule for all404 connected original Map1 content-core allocations. Reproduce private `map1-core-preservation-mask.bin`, `map1-visible-required-mask.bin`, `map1-visible-background-mask.bin`, `map1-visible-conflict-mask.bin`, the final preservation union, background-scenery list and retained-context root contacts. Original core membership and canonical owners are unchanged. The separate background mask must never feed geographic ownership, transition/NPC/schedule routing or future Map0 ocean cleanup.
+Map01 retains the complete 3072 by 3072 original native SI terrain, at original
+coordinates, including original ocean, snow, void, both duplicate opening shores
+and their complete surroundings. It has no cropped preservation edge. Native
+Exult supplies scrolling, viewport, roofs, lighting, camera and map loading.
+There is no 64-tile context requirement, viewport restriction or orange-tile
+research worklist. The former masks and 4,250-template dry run are historical
+analysis, not current generator requirements or candidate capacity certification.
 
-The current review envelope is the exact toroidal64-tile Chebyshev dilation of every core cell, excluding the owner-discarded corner shore cells. Native `Game_window::get_win_tile_rect` uses logical game pixels/c_tilesize; `gamerend.cc` expands chunk drawing for scrolling and projects lift by c_tilesize/2. A640x480 logical view spans80x60 tiles; the envelope adds24 tiles beyond its40-tile half-width. This is a bounded design/test profile, not an engine guarantee or new resolution limit. Before candidate fidelity validation, cover the actual supported logical viewport, scrolling, camera centers, shape art overhang and roofs. Enlarge the preservation context if needed; never claim runtime equivalence solely from dilation.
+Terrain retention does not copy a campaign. Preserve native terrain instance
+shape/frame values throughout Map01, but partition canonical gameplay roots and
+NPCs once. If a terrain template instantiates an RLE gameplay object, the converter
+must suppress that nonowner instance through a derived template/record treatment;
+never let copying u7map/u7chunks silently instantiate duplicate gameplay. Preserve
+the underlying original terrain and log every such object-bearing cell treatment.
+Shared source templates are immutable; derive map-instance variants, deduplicate
+by full bytes and reject native template-index overflow. Recompute actual capacity
+on the implemented converter rather than reusing a cropped-map dry run.
 
-Preserve all original non-RLE background instances in that envelope (water, void, snow, scene terrain and shoreline), not just the floor mask. Independent native surf/wave copies use whole original footprints and exact original shape/frame values; Map0 canonical sources remain untouched. Other retained foreground/roof contacts are explicit unresolved visibility/collision requirements. They do not authorize moving Fawn or Monitor, making interactive duplicates, adding engine projections or silently leaving visible gaps. The union includes required source terrain in those contacts, but a converted candidate must prove the full rendered view and reachable context before acceptance. The174,537-cell potential conflict mask includes1,920 explicit corner exclusions; do not interpret all contacts as visible defects. Preserve native occlusion and collision; background copying is not permission to create new playable access to an unrelated area.
+Original terrain may occur on both maps. Canonical doors, gates, switches, eggs,
+containers/contents, quest objects, scripted objects, NPCs and mutable scenery may
+not. Reproduce independent decorative scenery only with source identity,
+shape/frame/XYZ, derived instance identity and an explicit noninteractive/context
+classification. IFIX versus IREG is not itself a duplication rule. Static walls,
+roofs, lights and collision-bearing props need targeted native comparisons where
+context is actually missing; never duplicate them indiscriminately. The old 475
+surf/wave copies are a useful source list, not an exhaustive new-map specification.
 
-The opening stages must show original ocean on every supported view throughout arrival, animation, party placement and scripted transition. Roofed/roofless context must match each applicable original scene. Moon's Eye and other scripted camera targets require the same coverage at their owning map without Avatar movement. Those are targeted candidate checks, not a request for exhaustive campaign replay.
+The complete-terrain instruction supersedes the earlier Map01 corner-flat
+exclusions. Keep original terrain there as elsewhere on Map01; no special corner
+scene copies or duplicate canonical surf roots are required. The 21 discarded
+surf roots remain explicit Map00 cleanup removals. This resolves the distinction
+between terrain everywhere and canonical objects only where assigned.
 
-## Terrain and record serialization
+## Initial Map00 ocean replacement â€” WP4
 
-Original terrain templates are shared by world instances and maps. Never edit an
-original shared template in place. The design dry run evaluates complete original
-512-byte chunks and derived variants only in memory, publishes their fingerprint
-and proves capacity. It does not write `u7map`, `u7chunks` or object archives.
+The exact proposed stencil is the existing private row-major byte mask
+`future-ocean-recovery-candidates.bin`: 3,000,606 selected cells, SHA-256
+`14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd`.
+Its name is historical; initial ocean replacement now belongs in the first WP4
+candidate, before campaign qualification. It is not deferred wholesale to WP7.
+The machine-readable contract is
+[native-two-map-architecture.json](../inventory/native-two-map-architecture.json).
 
-For a future approved converter:
+Reproduce the established recovery expression: union complete relocated core
+and migration chunk cells; subtract retained modeled floors, complete retained
+native root footprints, authentic surface guard, Fawn and approved Monitor;
+then union the exact three corner-cleanup selectors. Paint and bounding boxes
+are never final cuts. Map01's full terrain does not expand this Map00 stencil.
 
-- Map0 keeps all original non-RLE flats during the fidelity candidate. Original
-  RLE instances owned byMap0 keep their exact shape/frame references; those owned
-  byMap1 are replaced with the existing native ethereal-void flat, shape48/frame0.
-  This temporary vacated storage is not claimed as restored ocean.
-- Map1 keeps original non-RLE shape/frame instance values under the complete
-  visible-surroundings preservation union, plus canonical Map1 RLE instances and
-  the explicitly enumerated independent native surf/wave scenery copies. Derive
-  separate IDs such as `(background, source root ID, Map1)` for these475 scenery
-  instances; never count them as migrated canonical roots or shared mutable
-  projections. No NPC/egg/door/container/quest object or roof duplication is
-  implied. Outside the verified visible envelope native void is permitted; its
-  edge must not become visible during supported gameplay/camera views.
-- Include full selected component floors, complete native root/roof footprints,
-  both complete opening contexts and reviewed Map1 authored points except the explicit corner terrain exclusions in
-  that union. The terrain under a coordinate is preserved even when the recovered
-  architectural model supplies no chamber. Preserve authored invalid/void points
-  as authored; this is not permission to repair them.
-- Reuse original template indices for byte-identical chunks. Append unique
-  variants in native superchunk0..143, chunk0..255, Map0 thenMap1 first-use order;
-  deduplicate by complete bytes, not hash alone. Patch only owned map-instance
-  references. Reject an unsigned16 template-index overflow.
-- Preserve original IFIX/IREG object fields, flags, quantities, quality, frame,
-  lifetimes, container order, embedded data and special records. Repack by the
-  owning map/chunk without changing original coordinates or splitting subtrees.
-  Record a reversible provenance map from original IDs to serialized records.
-- Treat IFIX-time dungeon setup, mountain chunk expansion and later IREG behavior
-  according to the owning map's native metadata. Do not turn generated context
-  into independent mutable copies of original objects.
+Remove migrated canonical structures, walls, roofs and associated scenery by
+whole source identity. Remove obsolete surf/shore objects belonging to those
+allocations; do not remove legitimate original coastal surf by brush position.
+Both duplicate opening shores leave Map00; genuine opening shore stays. Include
+the upper-left allocation, amber structure/ring and exact 1,920 corner cells with
+21 surf-root removals. Preserve all other retained native gameplay identities.
 
-The future recovery candidate mask combines selected storage/complete context,
-then excludes retained floor geometry, all Map0 root footprints, the native
-surface guard, Fawn city and O1, except the explicitly directed three corner cleanup masks. Amber is migrated, not protected retention. It defines later WP7 investigation scope.
-Actual fill/coastline reconstruction is separately reviewed; the original data
-does not establish every intended coastline inside vacated storage. Do not render
-speculative water as established geography in M1 visuals.
+Fill wholly offshore stencil cells with existing native ocean flats using a
+fixed, source-fingerprinted ocean template/frame recipe chosen in WP4. A dry-run
+manifest must list source references, changed cell spans and whole-root removals.
+There is no native-void intermediate acceptance candidate. At protected land
+contacts retain the genuine shore and identify localized coastline joins; use
+existing native coast/water assets and test continuity/collision/water behavior.
+If the proposed stencil conflicts with authentic geography or a whole retained
+root, reject that output and record the localized correction; do not erase land
+to force counts. This is an exact proposed stencil, not a claim that reconstructed
+coastline art or collision has already been validated. No new landmasses or major
+island redesign. Detailed coastline refinement and maritime qualification remain
+WP7/WP8 after campaign and owner acceptance.
+
+Serialize IFIX/IREG fields, flags, quality, quantity, lifetimes, embedded records
+and container order unchanged except reviewed map/egg corrections. Preserve XYZ,
+whole subtrees, barge assemblies/attachments and reversible original identity
+provenance. One global NPC registry and unchanged opaque NPC inventories remain;
+no per-map NPC.DAT. All generation uses immutable fingerprinted inputs and fresh
+mod-owned outputs, with repeat generation and native readback required.
 
 ## Teleports, scripts and geographic semantics
 
@@ -179,11 +202,16 @@ effects, companion removal, inventory exchanges, flags and original delays. Do
 not replace the original progression with a fabricated final teleport or new
 ship movement. The scene's original southern stair and items follow the scene.
 
-Map0 has no campaign portal to vacated staging. Keep original one-time scene
-mechanisms and directed access rather than adding public entrances. Map1 outside
-selected preserved environments is native void; do not build a coherent navigable
-ocean or allow player-controlled sailing there. Original scripted travel is still
-preserved; all five original barge assemblies stayMap0 under this partition.
+Map00 has no added campaign portal to the vacated staging allocations. Preserve
+original one-time script guards and directed transitions. Map01 has the complete
+original terrain, but its unused overworld receives no duplicate NPCs, quest
+objects or campaign population. Inventory actual ingress/egress, original barriers,
+dungeon boundaries and scripted transfers from the existing matrices. Verify
+unintended access and return to staging in the candidate; do not invent walls,
+invisible barriers or teleport restrictions merely because background exists.
+Player-controlled sailing is prohibited on Map01. All five native barge assemblies
+remain Map00; the opening ship is a stationary scene. Enforce future sailing map
+eligibility in WP8 without changing original opening mechanics.
 
 ## Actors, schedules, views and engine prerequisites
 
@@ -253,7 +281,7 @@ in the revised implementation scope.
 ## Bounded Claw boundary alternative
 
 The whole-allocation proposal is not the only native-compatible partition. The
-previous exact snowy-turret retention volume X752–767/Y864–879 has existing
+previous exact snowy-turret retention volume X752â€“767/Y864â€“879 has existing
 coordinate boundaries T-061 and T-067. Retaining that context on Map0 while the
 selected cave rooms migrate uses native Type11 on those two links, not a walking
 seam or cross-map interaction system. Their original frame5/selector255 class is
@@ -265,35 +293,36 @@ whole-root/context and dependent point tables if the alternative is selected.
 
 ## WP4/WP5 sequence and acceptance
 
-1. Owner reviews R1–R5 and records an accepted/amended partition. Freeze exact input,
-   rule, selector, engine ABI and usecode compatibility digests. Rebuild affected
-   design outputs if any choice changes; do not merely relabel current hashes.
-2. Implement the offline converter from this deterministic specification (WP4).
-   Generate only into fresh mod-owned staged directories. Read back every record,
-   chunk instance and opaque preserved resource; compare two independent runs.
-3. Implement only retained engine prerequisites in the normal DWD executable/build,
-   isolated from protected audio/combat/Wait experiments. Verify generic no-opt-in
-   behavior. Keep existing source/history, one global actor registry and native maps.
-4. Apply WP5 ordinary usecode/data corrections from the rebound matrices: opening,
-   authored/table movement, capture/return, classifiers, NPC duty/replacement and
-   source-relative creation/query/view domains. Preserve original code/resources
-   locally and publish original transformation tooling and technical deltas only.
-5. Run structural readback, then representative separated-candidate native tests:
-   both directions of the88 transitions by equivalent mechanism plus exceptions;
-   marker/no-op behavior; natural opening; Fawn city/north pod boundaries; complete
-   Dream/crypt/Claw geometry; roofs/lighting/collision; actor map before placement;
-   schedules/replacements; Moon's Eye view/return; native fixups/Silver Seed;
-   save rejection before extraction and persistence after valid saves.
-6. Verify original resources, normal configs/saves and accepted features remain
-   protected. Report PASS/FAIL/NOT TESTED from actual engine state, never dispatch
-   alone or forced quest flags. Native originals are references, not converted
-   fidelity passes. Original campaign/Silver Seed practical acceptance is WP6.
-   Ocean/coast restoration is WP7; player sailingMap0 is WP8.
+1. Obtain M1 review of R1â€“R4 and separate implementation authorization. Freeze
+   input, canonical ownership, ocean stencil, correction rules and save ABI.
+2. Implement demonstrated engine prerequisites in the ordinary DWD executable
+   and build; verify normal games/mods without opt-in. Keep protected experiments,
+   audio and accepted behavior untouched. No speculative new engine facilities.
+3. WP4 deterministically derives two full source worlds, partitions canonical
+   content exactly once and applies initial native Map00 ocean replacement.
+   Map01 keeps complete original terrain; no viewport-based crop or void fill.
+4. WP5 applies the 88 native Type11 links and map-qualified usecode/NPC/schedule,
+   opening, creation/search/classifier, saved-return and native fixup corrections.
+   Reuse existing detailed dependency matrices, changing bindings only if ownership
+   changes. Implement no parallel teleport backend or autonomous walking seam.
+5. Structural validation reads back every terrain instance, root/subtree, actor,
+   egg and reference. Compare two fresh outputs, full Map01 terrain coverage,
+   canonical uniqueness, corner removal exceptions, Map00 protected geography,
+   ocean/water cells, template capacity and fingerprints. Compare original files
+   AND directories before/after; include source provenance/publication checks.
+6. Compare actual native gameplay and visuals systematically: representative and
+   exceptional Type11 mechanisms/both directions, all same-map and marker/no-op
+   dispositions, actual arrival/input owner, roofs/light/collision, opening from
+   original initial party through genuine-shore arrival, equipment/storm/timing,
+   companions, schedules/replacements, remote Moon's Eye view/return, native
+   fixups/Silver Seed, save rejection and multi-map persistence. Verify original
+   isolation and demonstrated sequence-breaking routes; correct actual defects.
+7. WP6 completes original SI and Silver Seed campaign qualification and obtains
+   owner gameplay acceptance. Loading and isolated checks never establish campaign
+   fidelity. Only then undertake detailed WP7 coastline refinement and WP8 Map00
+   sailing and maritime qualification.
 
-No step here starts until its applicable owner gate. Current design validation
-does not certify candidate collision, natural opening, complete campaign behavior,
-save migration or M1 acceptance. New material geometry consequences return to the
-owner with bounded evidence; routine implementation details do not require repeated
-approval once their work package is expressly authorized.
-
-Four existing authored references at three corner coordinates (0,0;8,8;3066,3066) do not authorize copying corner land toMap1. Preserve their original computed/caller/schedule semantics and native Map1 void; the exact exclusions are recorded in `corner_authored_point_terrain_exemptions`. Candidate runtime behavior remains NOT TESTED.
+Design checks are structural/provenance only. Converted-world rendering, collision,
+natural opening, access, save/load and full campaigns remain NOT TESTED. The current
+work stops at the M1 owner-review gate: no converter, ocean edit, production engine
+change or usecode migration is authorized by this specification revision.

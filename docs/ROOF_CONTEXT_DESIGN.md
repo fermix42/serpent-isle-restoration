@@ -1,3 +1,10 @@
+> **December 6 simplified architecture:** [Current owner review](M1_OWNER_REVIEW.md)
+> and [implementation specification](OWNER_DIRECTED_IMPLEMENTATION_SPEC.md) control.
+> Map01 keeps complete original terrain; initial Map00 ocean is WP4. Earlier
+> cropped masks, 64-tile envelopes, orange-contact worklists, corner terrain
+> exclusions and deferred initial ocean requirements below are historical.
+> Canonical ownership evidence remains applicable. No implementation authorization.
+
 # Proposed roof/context design constraints
 
 **Current scope after owner approval:** O1 retains native Monitor walls/roofs/objectsMap0 and removes382 projections, including all six memorial projections. Residual26352 projection candidates are counterfactual; geographic necessity and remaining owner approval must select any engine facility.

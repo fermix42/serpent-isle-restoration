@@ -1,3 +1,10 @@
+> **December 6 simplified architecture:** [Current owner review](M1_OWNER_REVIEW.md)
+> and [implementation specification](OWNER_DIRECTED_IMPLEMENTATION_SPEC.md) control.
+> Map01 keeps complete original terrain; initial Map00 ocean is WP4. Earlier
+> cropped masks, 64-tile envelopes, orange-contact worklists, corner terrain
+> exclusions and deferred initial ocean requirements below are historical.
+> Canonical ownership evidence remains applicable. No implementation authorization.
+
 # M1 spatial integration proposal
 
 **O1 supersession:** The complete Monitor allocation and Harnna duty remain nativeMap0. Monitor cuts, callback/proximity adapters and six memorial projections are eliminated. Other numericalMap1 hypotheses require geographic evidence and remaining owner approval before they can create engine requirements. EarlierB-specific figures/examples below are historical; current matrices and M1_DECISION_PACKAGE.md govern.

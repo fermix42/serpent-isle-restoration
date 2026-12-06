@@ -92,3 +92,14 @@ Upper-left void/island allocation and whole amber structure migrateMap1. Amber p
 ## Original visible surroundings preservation
 
 Map1 selections include original visible surroundings, including ocean around both opening shores. Content ownership and copied background context are distinct. Preserve native surrounding terrain/shore/snow/void and account for necessary whole native surf/wave scenery separately; never duplicate NPCs/eggs/doors/containers/quest objects or silently move retained Fawn/Monitor. Context envelopes must cover actual supported views/cameras; flag retained foreground/roof/collision conflicts and verify them before fidelity acceptance. Context copies never authorize Map0 ocean edits or conversion. Three owner-discarded corner shore fragments remain excluded fromMap1.
+
+## Simplified native two-map specification — December 6
+
+The current owner request and docs/M1_OWNER_REVIEW.md supersede cropped Map01
+terrain, viewport envelopes, corner-flat exclusions and orange-contact research
+requirements above. Preserve complete original Map01 terrain; partition canonical
+gameplay objects/NPCs once. Initial native Map00 ocean belongs in WP4, with detailed
+coast refinement later. Keep accepted geography and existing dependency matrices.
+No new exhaustive research, conversion, ocean edits, production engine changes or
+usecode migration at this stage. Stop at consolidated M1 owner review. See
+inventory/native-two-map-architecture.json for exact proposed selectors and gates.
