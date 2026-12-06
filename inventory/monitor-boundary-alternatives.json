@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "status": "BOUNDED_ALTERNATIVE_PROPOSAL; NOT_APPLIED",
+  "status": "OWNER_APPROVED_A; APPLIED_TO_DESIGN_ONLY",
   "scope": "Counterfactual retention of Monitor continuous approaches; no conversion or native traversal certification",
   "input_sha256": {
     "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-    "contacts": "6715a582661c7561178992588aa06e00f4803e7baccf4de1a3da1e68157a2981",
+    "contacts": "e336a7c346c96b47f0d5507c5b5bb72adb51733b915eb7a82677d7c14d3369a4",
     "inventory": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77"
   },
   "rule": "Fixed point of existing low(<5), non-mountain, non-barge whole-root contact adjacency; conservative grouping, not proof all contacts are traversable",
@@ -86,5 +86,5 @@
   "cost": "Retains this coastal/mountain/cave footprint onMap0; may constrain later ocean/coastline design. Native atlas is not proof it is all canonical mainland. No claim all boat routes are freed.",
   "fallback": "Retain the full seam contract wherever required relocation cuts a genuinely continuous original route; shifting a cut to an opening door does not remove that requirement",
   "validation_gate": "Before applying the alternative, regenerate full ownership/transition/actor/schedule/mask reports and verify no unlisted continuous boundary is introduced. If closure expands materially or conflicts with required ocean footprint, revise the choice or retain the seam.",
-  "unchanged_baseline": "Existing322-row matrices remain the executed full-separation proposal; this alternative is not silently substituted into their counts."
+  "unchanged_baseline": "Current matrices are regenerated with approvedA. EarlierB reports remain in Git history; no game conversion."
 }

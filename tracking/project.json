@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "M1 proposed specification complete for owner review: four landing contexts retained, exact terrain/context policies,322 transition bindings and8782 dependency dispositions. Prefer33-component Monitor retention if coastal footprint acceptable; full seam fallback specified. Owner acceptance pending; no conversion or game implementation.",
+  "snapshot": "Owner approvedO1: complete33-component Monitor allocation remainsMap0;2357 associated roots/17 contents, native entrances, no Monitor seams. Permanent geographic-purpose policy screens whole proposal;798 numericMap1 hypotheses lack explicit geographic justification and are blocked from conversion/engine scope. Other M1 decisions pending; no implementation.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -65,14 +65,14 @@
     },
     "WP2": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3",
-      "status": "PROPOSED_DESIGN_COMPLETE; OWNER_REVIEW_PENDING",
+      "status": "O1_APPROVED_APPLIED; REMAINING_GEOGRAPHIC_SCOPE_PENDING",
       "dependencies": [
         "WP1"
       ]
     },
     "WP3": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4",
-      "status": "PROPOSED_DESIGN_COMPLETE; OWNER_REVIEW_PENDING",
+      "status": "MONITOR_ARTIFICIAL_BOUNDARIES_REMOVED; OTHER_REQUIREMENTS_CONDITIONAL",
       "dependencies": [
         "WP1",
         "WP2"
@@ -141,8 +141,8 @@
       "WP2",
       "WP3"
     ],
-    "result": "Bounded native-intermap reassessment: all83 selected coordinate links recommend native11; no demonstrated selected incompatibility or teleport-specific engine enhancement. Earlier restoration routing metadata withdrawn.22 successful representative native assertions; initial fixture path failures retained. Owner acceptance pending.",
-    "evidence": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md"
+    "result": "Owner approvedO1: complete33-component Monitor allocation remainsMap0;2357 associated roots/17 contents, native entrances, no Monitor seams. Permanent geographic-purpose policy screens whole proposal;798 numericMap1 hypotheses lack explicit geographic justification and are blocked from conversion/engine scope. Other M1 decisions pending; no implementation.",
+    "evidence": "docs/M1_DECISION_PACKAGE.md"
   },
   "publication_policy": {
     "project": "public open-source community project",
@@ -187,7 +187,7 @@
     "coordinate_arrivals_audited": 312,
     "coordinate_arrival_original_teleport_area_overlaps": 0,
     "marker_records_requiring_separate_policy": 10,
-    "design_acceptance": "NOT_APPROVED",
+    "design_acceptance": "O1_ONLY_APPROVED",
     "game_implementation": "NOT_STARTED",
     "contracts": "docs/M1_ENGINE_CONTRACTS.md",
     "arrival_audit": "inventory/arrival-egg-audit.json",
@@ -212,12 +212,13 @@
     "residual_proposals": {
       "path": "inventory/residual-ownership-proposal.json",
       "records": 197,
-      "proposed_map0": 51,
-      "proposed_map1": 146,
+      "proposed_map0": 54,
+      "proposed_map1": 143,
       "without_recommendation": 0,
-      "approved": 0,
+      "approved": 3,
       "exact_boundary_pending": 197,
-      "lower_layer_sector_recipes": 2
+      "lower_layer_sector_recipes": 2,
+      "scope": "O1 rows approved; all others pending geographic/owner gates"
     },
     "off_envelope_proposals": {
       "path": "inventory/off-envelope-dispositions-proposal.json",
@@ -227,7 +228,7 @@
       "approved": 0,
       "final_region_selectors_pending": 34
     },
-    "latest_validation": "validation/barge-member-correction-20261205.json",
+    "latest_validation": "validation/structural-execution-receipt.json",
     "aboveground_policy": {
       "actual_geographic_sites": "RETAIN_MAP0",
       "elevation_alone_justifies_migration": false,
@@ -282,7 +283,8 @@
       "complete_roof_terrain_boundaries": 0,
       "accepted_boundaries": 0,
       "native_collar_assertions": 32,
-      "native_collar_failures": 0
+      "native_collar_failures": 0,
+      "current_status": "HISTORICAL_B_GEOMETRY_ONLY; CUTS_ELIMINATED"
     },
     "barrier_adjacency": {
       "path": "inventory/barrier-adjacency.json",
@@ -361,14 +363,14 @@
     "initial_actor_records": 356,
     "schedule_rows": 581,
     "numeric_point_map_gaps": 0,
-    "active_mixed_actor_domains": 10,
+    "active_mixed_actor_domains": 9,
     "conditional_northern_transition_records": 7,
     "exact_detached_scene_selectors": 5,
     "converted_world_validation": "NOT_TESTED; WP4/WP5 not started",
-    "acceptance": "PENDING; no owner boundary approval inferred",
+    "acceptance": "O1_ONLY_APPROVED; REMAINING_M1_PENDING",
     "whole_root_proposed_maps": {
-      "0": 135505,
-      "1": 157312
+      "0": 137856,
+      "1": 154961
     },
     "root_transition_identity_checks": 330,
     "root_transition_mismatches": 0,
@@ -386,8 +388,8 @@
     },
     "query_interface": "inventory/map-aware-query-interface-proposal.json",
     "preserved_cell_mask_audit": {
-      "cells": 1741758,
-      "reviewed_point_records": 1126,
+      "cells": 1717637,
+      "reviewed_point_records": 1120,
       "omitted_teleport_destinations": 0,
       "omitted_unused_schedule_anchors": 0,
       "fill_authorized": false,
@@ -397,15 +399,15 @@
         "roof_volume_safety_not_certified": true
       },
       "authored_void_anchors_preserved_without_repair": 3,
-      "mask_sha256": "db8ba1d96bc0227a8636f24e3c1c42732ada12c40ce80b6d17a0a0572b711c38",
+      "mask_sha256": "a19c36e679c32de8aa21efe2788833791c34a14f44d28195447f5560cc2747cd",
       "four_changing_flat_landings": "All four destination contexts proposed retainedMap0; original runtime statuses unchanged",
       "map0_terrain_proposal": {
         "scope": "Retain original terrain outside the five exact detached-scene allocations before WP7; not full ocean restoration or native movement proof",
         "preserved_cells": 9406720,
         "mask_sha256": "38a87a21a6a26bcd0a62a7d0968a97f4f2c08e0a578e4af1e8e1fdecc4f4170b",
-        "reviewed_points": 1160,
+        "reviewed_points": 1166,
         "outside_preserved_mask": [],
-        "root_and_context_footprint_checks": 162205,
+        "root_and_context_footprint_checks": 164180,
         "footprint_conflicts": [],
         "fill_authorized": false
       }
@@ -419,21 +421,22 @@
     },
     "fawn_actual_site_retention": "Reconciled792roots/33descendants;4 endpoint changes; actual-town0, detached north pod1; northern hatch eligibility remains separate",
     "linked_context_proposal": {
-      "scope": "Exact proposed context selection; no projection objects generated or runtime behavior certified",
-      "policy_semantic_sha256": "9b02abb349bba05a333e116e2723f79214e466b405bd36fbf57b006df31d19a1",
-      "selection_semantic_sha256": "2b3532424ebc18bc79bc8fee73695c5064bb8298c988c43ac5f99ff3fad82cdf",
-      "canonical_roots": 26734,
-      "projection_count": 26734,
+      "scope": "Residual counterfactual context candidates only; require geographically justified approved split, not a blanket engine requirement",
+      "policy_semantic_sha256": "d34b20b76c477f566bbc8fc767546a9b2bfddfa7b55f21f4a43bcc2086b166dc",
+      "selection_semantic_sha256": "7c675c0bde9509ee0ad7f17bd1cff479efb4801cfe3632fa909e00cce5f3ccc5",
+      "canonical_roots": 26352,
+      "projection_count": 26352,
       "canonical_map_counts": {
-        "1": 26700,
-        "0": 34
+        "1": 26324,
+        "0": 28
       },
       "projection_map_counts": {
-        "0": 26700,
-        "1": 34
+        "0": 26324,
+        "1": 28
       },
       "identity_rule": "One canonical original root; opposite-map representations share state and canonical identity under proposed engine contract"
-    }
+    },
+    "scope": "Approved MonitorA numeric binding; remainingMap1 numerics are hypotheses subject to geographic eligibility"
   },
   "engine_design_dependencies": [
     {
@@ -463,9 +466,9 @@
   ],
   "m1_decision_package": {
     "path": "docs/M1_DECISION_PACKAGE.md",
-    "status": "READY_FOR_OWNER_REVIEW; ACCEPTANCE_PENDING",
-    "owner_request_pending": true,
-    "independent_technical_work_remaining": false
+    "status": "O1_APPROVED; REMAINING_DECISIONS_AND_GEOGRAPHIC_GATE_PENDING",
+    "owner_request_pending": false,
+    "independent_technical_work_remaining": true
   },
   "m1_deliverable_audit": {
     "manifest": "inventory/m1-validation-order-manifest.json",
@@ -473,15 +476,41 @@
     "deliverables": 11,
     "implementation_stages": 12,
     "candidate_validation_requirements": 20,
-    "engineering_closure": "PROPOSED_DESIGN_READY_FOR_OWNER_REVIEW",
-    "owner_review_ready": true,
-    "independent_gaps": [],
+    "engineering_closure": "O1_APPLIED; GEOGRAPHIC_SCOPE_REQUALIFICATION_PENDING",
+    "owner_review_ready": false,
+    "independent_gaps": [
+      "798 numericMap1 hypotheses need positive geographic evidence or native-retention rebinding"
+    ],
     "scope": "Traceability/order structure is checked; no candidate execution or implementation approval inferred",
-    "decision_content": "Complete consolidated proposal; recommends33-component Monitor retention to avoid two new seams where footprint acceptable. Full separation/seam option retained with explicit cost. No conversion authorization.",
-    "owner_acceptance": "PENDING",
+    "decision_content": "Owner approvedO1: complete33-component Monitor allocation remainsMap0;2357 associated roots/17 contents, native entrances, no Monitor seams. Permanent geographic-purpose policy screens whole proposal;798 numericMap1 hypotheses lack explicit geographic justification and are blocked from conversion/engine scope. Other M1 decisions pending; no implementation.",
+    "owner_acceptance": "PENDING_EXCEPT_O1",
     "bounded_boundary_assessment": "inventory/monitor-boundary-alternatives.json",
     "dependency_design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md",
     "selector_compatibility": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md",
-    "teleport_reassessment": "inventory/native-intermap-compatibility-review.json"
+    "teleport_reassessment": "inventory/native-intermap-compatibility-review.json",
+    "approved_decisions": [
+      "O1"
+    ],
+    "remaining_owner_decisions": [
+      "O2",
+      "O3",
+      "O4",
+      "O5"
+    ]
+  },
+  "approved_monitor_retention": {
+    "component_count": 33,
+    "floor_cells": 10908,
+    "context_xy_cells": 24117,
+    "associated_roots": 2357,
+    "native_roof_roots": 376,
+    "associated_root_ids_sha256": "ad8c8cfe26c63f495fa1d1171066ad01691b14720b397d3d43fe93bbb95d2d56",
+    "all_associated_roots_map0": true,
+    "new_monitor_seams": 0
+  },
+  "geographic_eligibility": {
+    "path": "inventory/geographic-migration-eligibility.json",
+    "pending_component_hypotheses": 798,
+    "full_M1_acceptance": false
   }
 }

@@ -1,5 +1,8 @@
 # Proposed actor and schedule map design
 
+**O1 supersession:** The complete Monitor allocation and Harnna duty remain nativeMap0. Monitor cuts, callback/proximity adapters and six memorial projections are eliminated. Other numericalMap1 hypotheses require geographic evidence and remaining owner approval before they can create engine requirements. EarlierB-specific figures/examples below are historical; current matrices and M1_DECISION_PACKAGE.md govern.
+
+
 The [map-only dependency inventory](../inventory/actor-schedule-map-bindings-proposal.json)
 assigns proposed maps to original actor and schedule anchors using the same resolver
 as the transition inventory. It publishes NPC IDs, original schedule row indices,
@@ -10,7 +13,7 @@ coordinates, duties and resource distributions remain local.
 | --- | ---: | ---: | ---: |
 |All356 initial records|218|138|0|
 |267 active initial records|189|78|0|
-|All581 schedule records|489|92|0|
+|All581 schedule records|490|91|0|
 |523 schedule records belonging to active actors|440|83|0|
 
 These are point assignments, not actor-footprint certificates, final structural
@@ -21,7 +24,7 @@ their explicit gates; being assigned a number here does not approve migration.
 ## Mixed authored domains
 
 Seventeen actors have differing proposed initial/schedule maps or duties on both
-maps. Ten are active: Iolo3, Hawk40, Harnna67, Gobl18/118, Baiyanda143, Bwundiai144,
+maps. Nine are active afterO1: Iolo3, Hawk40, Gobl18/118, Baiyanda143, Bwundiai144,
 Mwaerno145, Myauri146, Ivor158 and Sabrina217. Seven are unused:237,239,243,247,248,254,255. Their complete
 map-only domain records remain in the inventory; unused entries stay inactive.
 
@@ -121,7 +124,7 @@ actor behavior through other callers or scheduled scripts.
 | --- | --- |
 | Iolo3 | Party addition/removal, runtime schedule replacement and run operations require preserving party ownership and replacement-map metadata. An authored Wait duty alone cannot dismiss these calls. |
 | Hawk40 | Direct movement, multiple replacement/run operations and schedule-type changes require paired destination-map review across release/boarding/voyage states. Original schedule rows alone are insufficient. |
-| Harnna67 | Revert/run operations require restoring destination maps with duties. Preserve the source-confirmed tend_shop activity rather than inventing a memorial-prayer behavior. |
+| Harnna67 | O1 removes this mixed-map candidate: crypt and town duties remain nativeMap0. Preserve original revert/run and tend_shop behavior; no Monitor intermap metadata/transport requirement. |
 | Baiyanda143, Bwundiai144, Mwaerno145, Myauri146 | All four entry functions contain schedule-type and run operations; Bwundiai also replaces schedules. Proposed cave/snowfield partition must support their nonparty duty transport and active/inactive-map execution. |
 | Ivor158 | Entry schedule-type changes make current state relevant to applicability of the mixed-map authored duties. Trace called helpers before deciding no runtime replacement exists. |
 | Sabrina217 | Entry schedule-type mutation requires reviewing when the original Wait duty is active and how later controls supersede it. |

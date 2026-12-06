@@ -1,51 +1,29 @@
-# M1 proposed specification — ready for owner review
+# M1 status after approved Monitor retention
 
-WP2/WP3 engineering proposals are complete at the bounded design level requested.
-Owner acceptance remains pending. No conversion, engine integration, ocean work
-or sailing has begun. The [single decision package](M1_DECISION_PACKAGE.md) is the
-review entry point; the [manifest](../inventory/m1-validation-order-manifest.json)
-binds eleven requirements, twelve implementation stages and twenty future gates.
+O1 is approved and applied to the proposed numeric design. The permanent geographic
+purpose is recorded in project instructions and the decision ledger. Other M1
+choices and full acceptance remain pending; no implementation is authorized.
 
-| Required deliverable | Completed proposed treatment and evidence |
-| --- | --- |
-| Ownership | All1391 larger components and197 residuals have proposals; whole roots/contents/barge semantics in the [root reconciliation](../inventory/root-ownership-reconciliation-proposal.json). Actual-site buildings remain0. Conditional northern choices remain explicit. |
-| Exact boundaries/lifts | Complete detached-scene selectors, four retained landing contexts, root footprints and linked roof rules; [exact terrain masks](EXACT_PRESERVATION_MASKS.md). Monitor planes have full fallback contracts; [alternative33-component retention](BOUNDARY_ALTERNATIVES.md) avoids those cuts if its coastal footprint is acceptable. |
-| Transition matrix | All322 rows bound;330 source/marker identity checks,83 cross-map routes,223 Map1 and6 Map0 coordinate routes,8 matched markers and2 original no-ops. [Bounded compatibility review](TELEPORT_SELECTOR_COMPATIBILITY.md) recommends native11 for all83; no selected dependency requires teleport engine changes. |
-| Spatial dependencies | All8782 indexed sites assigned17 mechanism treatments; [conservative map provenance](SPATIAL_OPERATION_REWRITE_CONTRACT.md), classifiers, fixups, camera and dynamic-entry exceptions specified. Unknown escaping maps fail WP5 builds. |
-| NPCs/schedules | One global registry;356 initial actors,581 schedules and runtime replacements have owner/identity rules. [Interface](../inventory/actor-schedule-map-interface-proposal.json) preserves unused actors and callbacks; no duplicates. |
-| Saves | [Partition preflight](../inventory/restoration-save-partition-contract.json), explicit opt-in/digests, persisted map/identity and rejection before destructive extraction. Legacy saves are not silently migrated. |
-| Engine requirements | Owning-map load/query/fixups, initial actor/schedule metadata, canonical linked contexts, separate remote view; native11 supplies coordinate routing; full per-actor seams only where retained partition requires them. [Interfaces](SPATIAL_CONTEXT_INTERFACES.md). |
-| Deterministic conversion | Exact inputs/digests and root selectors, canonical contents/context identity, masks, map-bound transitions and readback gates in the root report and manifest. Owner-selected variant must be materialized/reconciled before S0; current quantitative execution is variantB. No converter exists yet. |
-| WP4/WP5 sequence | [Twelve-stage dependency order](WP4_WP5_VALIDATION_ORDER.md): owner gate, schema freeze, engine facilities, converter/data, source integration, structural/native/fidelity validation. All implementation stages remain NOT_STARTED. |
-| Validation | Exact-revision [structural receipt](../validation/structural-execution-receipt.json); retained original native evidence and failures; twenty separated-candidate gates explicitly NOT TESTED. Structural PASS is not campaign acceptance. |
-| Risks/owner choices | One [five-choice package](M1_DECISION_PACKAGE.md): Monitor retention versus relocation, conditional north, detached scenes, linked contexts and exact conservative terrain. No hidden approval or implementation authorization. |
+The [updated owner package](M1_DECISION_PACKAGE.md) is authoritative. The prior
+full-M1 review-ready claim is superseded: a bounded screen of existing evidence
+leaves798 numericalMap1 component hypotheses without explicit geographic-conflict
+justification. They are blocked from conversion and from generating engine work.
+Review envelopes/underground classification are not geographic evidence. Positive
+evidence or native-retention rebinding must resolve them before schema freeze.
+This does not reopen accepted entrance/quest research or require exhaustive replay.
 
-The recommended Monitor alternative preserves native local behavior with less
-engine complexity, at the cost of retained coastal/mountain/cave footprint. A door
-or short collar does not eliminate continuity requirements once opened. Retain the
-full seam mechanism wherever relocation actually cuts a continuous route. Its
-actor/callback/pursuit/query/view/body-clearance semantics cannot be replaced by
-party-only eggs. No claim that all boat routes are freed is made.
+The exact33-component Monitor allocation now keeps2357 associated roots and17
+contentsMap0. Root maps:137856/154961; schedule maps:490/91; computed-domain maps:
+179/289. Initial actor maps remain218/138. Both Monitor seams and16 proposed eggs
+are retired;382 context projections disappear. The remaining26352 are conditional
+counterfactual candidates, not an approved engine facility.
 
-The executed full-separationB plan has292817 canonical roots:135505 on0 and157312
-on1, plus3331 contained descendants. Its26734 linked projections are one-state
-contexts, not new original objects. Local Map1 mask preserves1741758 cells and
-Map0 preserves9406720; both forbid fill. Owner variantA uses exact component IDs
-and whole-allocation retention, but its downstream counts are deliberately not
-misrepresented as the executedB counts. Binding an approved variant and rerunning
-the deterministic metadata checks precedes conversion, rather than requiring more
-exhaustive original-game replay during M1.
-
-Evidence limits remain visible: original T-192/T-218 arrivals were not selected
-for runtime checks; dynamic/dormant branches are not exhaustive proofs; floor/contact
-models are not complete actor-clearance certification. Original evidence includes55
-native arrivals and2 unmatched hatches;265 transitions lack selected runtime
-certification. None is silently promoted to PASS. Candidate tests must establish
-collision, mutable contexts, quality/marker behavior, save/load, scenes and campaign
-fidelity. Proprietary maps/pixels/usecode/private fixtures stay local; research and
-tracking history remain intact. The receipt names its exact tested source commit;
-a receipt-only successor is not relabeled as tested.
-
-The earlier restoration teleport routing proposal is withdrawn after bounded source
-review and22/22 successful representative native assertions (plus retained first
-fixture approach failures). No converted per-row runtime certification is inferred.
+All322 transitions,263 movement sites,1391 larger component identities,197 residual
+recommendations,356 actor records,581 schedules and8782 dependency-site identities
+remain preserved. Original observations and failed probes retain their scopes.
+The [manifest](../inventory/m1-validation-order-manifest.json) still traces all11
+requested deliverables,12 implementation stages and20 future candidate gates;
+new geographic justification and remaining approvals gateS0. No candidate stage
+has started. Exact structural execution is recorded in the
+[receipt](../validation/structural-execution-receipt.json); structuralPASS is not
+M1 owner acceptance, campaign fidelity or permission to convert maps.

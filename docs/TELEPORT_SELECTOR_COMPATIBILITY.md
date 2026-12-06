@@ -1,5 +1,8 @@
 # Native Type11 intermap eggs — bounded SI reassessment
 
+**Current scope after owner approval:** O1 is bound and removes no original coordinate transition from the83-candidate compatibility set. Mechanism compatibility does not authorize geographic migration; the permanent eligibility gate and remaining owner decisions apply.
+
+
 **Use native Type11 for all83 proposed cross-map coordinate transitions. No
 demonstrated selected-egg dependency requires a teleport engine enhancement.**
 Withdraw the earlier type7-plus-routing-metadata contract and `siregg.map` proposal.

@@ -1,15 +1,26 @@
 {
   "schema_version": 1,
   "scope": "Proposed whole-root ownership reconciliation; not final geometry, context policy or conversion acceptance",
+  "approved_retention_policy_semantic_sha256": "2490769f5ac13155a5bf5b06c53de6ae974c445dca23b4f828198fe7ecce7de1",
+  "approved_retention_summary": {
+    "component_count": 33,
+    "floor_cells": 10908,
+    "context_xy_cells": 24117,
+    "associated_roots": 2357,
+    "native_roof_roots": 376,
+    "associated_root_ids_sha256": "ad8c8cfe26c63f495fa1d1171066ad01691b14720b397d3d43fe93bbb95d2d56",
+    "all_associated_roots_map0": true,
+    "new_monitor_seams": 0
+  },
   "input_sha256": {
     "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-    "contacts": "6715a582661c7561178992588aa06e00f4803e7baccf4de1a3da1e68157a2981",
-    "upper": "e7bbb76264770b4072350ba7a098fbf20f373b47a48b05b94569950ac81fdf3f"
+    "contacts": "e336a7c346c96b47f0d5507c5b5bb72adb51733b915eb7a82677d7c14d3369a4",
+    "upper": "80b1972add6d7a8969fbb117aedd2070af3a85f6f70419a3b2d39cd085d5556f"
   },
   "rule_policy_semantic_sha256": "6020145fcd9d0e546459318233c17093575fc4a869edc5f58423f0f2711b434a",
   "scene_policy_semantic_sha256": "52ab6cc6e6ef6081e9b960ef87e2ffcd145316934ccac78aabb97a823ed05ada",
   "shared_roof_policy_semantic_sha256": "b8430f17a8f4af3f2dc305e099117b8db440c17da137a8c6167e868d1bf8116c",
-  "transition_policy_semantic_sha256": "5a90a4f48c3b8f7d50143f565aba8f98f4e21e43cabfae7e23317ba45032e839",
+  "transition_policy_semantic_sha256": "66b4cbd2b566832a5cd532ad0b0ea307526688895c3440e30a0fcf5b4d1cc32f",
   "endpoint_policy_semantic_sha256": "02fe728823f2d79476d135ac3f306b8f3c5fe9ddd80601e550f5a8a52b927ac3",
   "native_fixup_policy_semantic_sha256": "41419b2e2f67d8b4a435680b835f0e9168b5900e5b6b958612f8e340b162827b",
   "native_fixup_bindings": [
@@ -163,25 +174,25 @@
   "transition_root_mismatches": [],
   "root_count": 292817,
   "root_maps": {
-    "0": 135505,
-    "1": 157312
+    "0": 137856,
+    "1": 154961
   },
   "descendant_maps": {
-    "0": 1519,
-    "1": 1812
+    "0": 1536,
+    "1": 1795
   },
   "rule_counts": {
     "UNSELECTED_ORIGINAL_MAP0_RETENTION": 122055,
-    "MOUNTAIN_CONTEXT_OWNER": 26700,
+    "MOUNTAIN_CONTEXT_OWNER": 26324,
     "UPPER_INTERIOR": 6140,
-    "NO_FLOOR_STORED_ROOF_CONTEXT": 25500,
-    "UNAMBIGUOUS_ROOT_CONTACT": 110214,
+    "NO_FLOOR_STORED_ROOF_CONTEXT": 25076,
+    "UNAMBIGUOUS_ROOT_CONTACT": 108663,
     "EXACT_DETACHED_SCENE": 986,
     "EXACT_CAVE_EDGE_LIGHT": 1,
     "EXACT_SHARED_SNOW_ROOF_ORIGINAL": 10,
     "EXACT_ACTUAL_SITE_RETENTION_VOLUME": 1085,
     "EXACT_MOUNTAIN_SIDE_CONTEXT": 7,
-    "EXACT_ACTUAL_SITE_MEMORIAL_SUPERSTRUCTURE": 6,
+    "OWNER_APPROVED_MONITOR_WHOLE_ALLOCATION": 2357,
     "EXACT_REVIEWED_TRANSITION_SOURCE": 27,
     "BARGE_ASSEMBLY": 32,
     "EXACT_LORTHONDO_RAISED_PROPS": 42,
@@ -190,12 +201,11 @@
     "EXACT_SHARED_TERRAIN_CONTEXT": 1
   },
   "gate_counts": {
-    "ROOF_CONTEXT_POLICY_PENDING": 26700,
+    "ROOF_CONTEXT_POLICY_PENDING": 26324,
     "DETACHED_SCENE_ACCEPTANCE_PENDING": 986,
     "ABOVEGROUND_ELIGIBILITY_PENDING": 438,
     "SHARED_SNOW_ROOF_CONTEXT_PENDING": 10,
     "CONTEXT_COPY_POLICY_PENDING": 18,
-    "SHARED_SUPERSTRUCTURE_CONTEXT_PENDING": 6,
     "SOURCE_ALLOCATION_STRUCTURAL_CLOSURE_PENDING": 27
   },
   "exact_scene_root_counts": {
@@ -207,65 +217,68 @@
   },
   "scene_exception_conflicts": [],
   "unresolved_root_ids": [],
-  "plan_semantic_sha256": "99f733473064994a225e6b355882b16f5f9a4a02139cc02fc523884772985371",
+  "plan_semantic_sha256": "64fb85d9d8dcc695a468bb98a14e6be0c9b64ec3d11a2e8afdbf582d07cca7e6",
   "linked_context_proposal": {
-    "scope": "Exact proposed context selection; no projection objects generated or runtime behavior certified",
-    "policy_semantic_sha256": "9b02abb349bba05a333e116e2723f79214e466b405bd36fbf57b006df31d19a1",
-    "selection_semantic_sha256": "2b3532424ebc18bc79bc8fee73695c5064bb8298c988c43ac5f99ff3fad82cdf",
-    "canonical_roots": 26734,
-    "projection_count": 26734,
+    "scope": "Residual counterfactual context candidates only; require geographically justified approved split, not a blanket engine requirement",
+    "policy_semantic_sha256": "d34b20b76c477f566bbc8fc767546a9b2bfddfa7b55f21f4a43bcc2086b166dc",
+    "selection_semantic_sha256": "7c675c0bde9509ee0ad7f17bd1cff479efb4801cfe3632fa909e00cce5f3ccc5",
+    "canonical_roots": 26352,
+    "projection_count": 26352,
     "canonical_map_counts": {
-      "1": 26700,
-      "0": 34
+      "1": 26324,
+      "0": 28
     },
     "projection_map_counts": {
-      "0": 26700,
-      "1": 34
+      "0": 26324,
+      "1": 28
     },
     "identity_rule": "One canonical original root; opposite-map representations share state and canonical identity under proposed engine contract"
   },
   "preserved_cell_mask_audit": {
     "scope": "Proposed2D preserved-terrain union only; not collision, complete volumes or a fill authorization",
+    "approved_monitor_context_cells": 24117,
+    "approved_monitor_map1_overlap": 0,
     "fill_authorized": false,
     "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
     "binding_policy_semantic_sha256": {
-      "literal-movement-bindings-proposal.json": "1baa349e9cf13295e11c9c6e581ae9e984166e35126b859abf3713879c199be3",
-      "computed-authored-bindings-proposal.json": "a6500059d9948c630a114f10231fe3f3d49a3ce9341defeeb56840e5a094935e",
-      "npc-placement-bindings-proposal.json": "e0065e754085dc723b8ba429c411e0c5c3885cf4aa1f80368531809e101cfd69",
-      "actor-schedule-map-bindings-proposal.json": "5b0ada496d6c12c1d36b9c908a98851fd775e0064abf448021b69f4d1d8610c3"
+      "literal-movement-bindings-proposal.json": "c044a49acb6feb7860ab8365a57855b36d9ee8cccaf9fc385c8ba8deb33bf978",
+      "computed-authored-bindings-proposal.json": "164389078c5b8f209eca2e9cd21cf3d6992a5eabeeda9eebebd9b2ece4474009",
+      "npc-placement-bindings-proposal.json": "952940f6007c56822003d55d9ddb4a26b991e42b4a4a84ecc3dc3e2d360741b4",
+      "actor-schedule-map-bindings-proposal.json": "6ac32b4578421e96621e199bd64ed74e46ea18c01fac4b2a585262b61f27f9d6"
     },
     "floor_mask_sha256": "3cf7cd5f15fd94f4e1e5e9864cbf5e6f515a5ae0622adb55a79ee50bc096e66d",
-    "mask_sha256": "db8ba1d96bc0227a8636f24e3c1c42732ada12c40ce80b6d17a0a0572b711c38",
+    "mask_sha256": "a19c36e679c32de8aa21efe2788833791c34a14f44d28195447f5560cc2747cd",
     "stages": {
       "original_proposed_floor": 1007612,
-      "after_actual_site_retention_exclusions": 1007612,
-      "with_map1_root_footprints": 1719514,
-      "with_map1_linked_context_footprints": 1719874,
-      "with_exact_detached_scenes": 1741751,
-      "with_proposed_collar_planes": 1741755,
-      "with_authored_void_flat_preservation": 1741758
+      "after_approved_monitor_retention": 996704,
+      "after_actual_site_retention_exclusions": 996704,
+      "with_map1_root_footprints": 1695421,
+      "with_map1_linked_context_footprints": 1695757,
+      "with_exact_detached_scenes": 1717634,
+      "with_proposed_collar_planes": 1717634,
+      "with_authored_void_flat_preservation": 1717637
     },
-    "cut_policy_semantic_sha256": "74156003aa2b72eca2514c2929912c0926994d387016803dd4b29e85d5ff65d3",
+    "cut_policy_semantic_sha256": "6277da52ed1c4d070174999f191e8ef8eefd21daf1a7635d7e6f4243755b6c1b",
     "point_counts": {
       "transition_source": 271,
       "transition_destination": 264,
       "initial_marker": 3,
       "literal_move": 63,
-      "computed_point": 294,
+      "computed_point": 289,
       "npc_table": 1,
       "initial_actor": 138,
-      "original_schedule": 92
+      "original_schedule": 91
     },
     "candidate_fill_policy_semantic_sha256": "20d3c196d948570ecc8b311de496fb774c31c8e233b929a0382d8a439be7e7da",
     "mandatory_terrain_points_policy_semantic_sha256": "2506da4f15af14041b5b851d67617e1a4d9828263647d6a7bf4a53fcd56017a3",
-    "linked_context_policy_semantic_sha256": "9b02abb349bba05a333e116e2723f79214e466b405bd36fbf57b006df31d19a1",
+    "linked_context_policy_semantic_sha256": "d34b20b76c477f566bbc8fc767546a9b2bfddfa7b55f21f4a43bcc2086b166dc",
     "map0_terrain_proposal": {
       "scope": "Retain original terrain outside the five exact detached-scene allocations before WP7; not full ocean restoration or native movement proof",
       "preserved_cells": 9406720,
       "mask_sha256": "38a87a21a6a26bcd0a62a7d0968a97f4f2c08e0a578e4af1e8e1fdecc4f4170b",
-      "reviewed_points": 1160,
+      "reviewed_points": 1166,
       "outside_preserved_mask": [],
-      "root_and_context_footprint_checks": 162205,
+      "root_and_context_footprint_checks": 164180,
       "footprint_conflicts": [],
       "fill_authorized": false
     },

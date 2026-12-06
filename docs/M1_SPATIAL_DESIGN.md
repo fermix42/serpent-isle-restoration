@@ -1,5 +1,8 @@
 # M1 spatial integration proposal
 
+**O1 supersession:** The complete Monitor allocation and Harnna duty remain nativeMap0. Monitor cuts, callback/proximity adapters and six memorial projections are eliminated. Other numericalMap1 hypotheses require geographic evidence and remaining owner approval before they can create engine requirements. EarlierB-specific figures/examples below are historical; current matrices and M1_DECISION_PACKAGE.md govern.
+
+
 Implementation design in progress for WP3/WP5. This establishes common correction
 rules and validation requirements; it does not discharge all263 movement sites,
 approve cuts, or authorize WP4 conversion. Final per-site ownership assignments

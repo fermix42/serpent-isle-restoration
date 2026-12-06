@@ -4,10 +4,10 @@
   "scope": "All83 selected rows; retained index and bounded source review, not exhaustive alias/quest proof",
   "documentation": "https://exult.info/studio.html",
   "source_policy_digests": {
-    "transition-dispositions-proposal.json": "5a90a4f48c3b8f7d50143f565aba8f98f4e21e43cabfae7e23317ba45032e839",
+    "transition-dispositions-proposal.json": "66b4cbd2b566832a5cd532ad0b0ea307526688895c3440e30a0fcf5b4d1cc32f",
     "quality-consumer-provenance.json": "6eca2841e75c3187012f08fb656247001508aef14fe589e52bcb1501396b3922",
     "teleport-quality-consumer-reviews.json": "cbc733e511368c4fbe4449e8e31ab8b7833955c51938223b1db3bbcbf2af0c07",
-    "quality-6b6-initial-domain.json": "fe49024bbea03bbe48c2348427af79a0996a2fcb2e7a0264b5541ba129891e67"
+    "quality-6b6-initial-domain.json": "52d42a1c8af515cefa0287e071407f92530763983df3d4861d4b961ca28232ee"
   },
   "counts": {
     "selected": 83,

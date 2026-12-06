@@ -1,5 +1,8 @@
 # M1 engine contracts and correction constraints
 
+**O1 supersession:** The complete Monitor allocation and Harnna duty remain nativeMap0. Monitor cuts, callback/proximity adapters and six memorial projections are eliminated. Other numericalMap1 hypotheses require geographic evidence and remaining owner approval before they can create engine requirements. EarlierB-specific figures/examples below are historical; current matrices and M1_DECISION_PACKAGE.md govern.
+
+
 Research checkpoint, not M1 approval or an implementation. Source references use
 DWD Exult commit `dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62`. These findings
 constrain the forthcoming ownership and dependency matrices; they do not assign

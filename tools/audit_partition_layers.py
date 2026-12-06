@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 
 from audit_sector_closure import contacts
+from geographic_retention import Retention
 from reproduce_floor_model import MOUNTAINS, N, fixed_anchor_xy
 
 
@@ -19,6 +20,7 @@ def main():
     parser.add_argument('--records', type=Path, required=True)
     parser.add_argument('--inventory', type=Path, required=True)
     parser.add_argument('--ownership', type=Path, required=True)
+    parser.add_argument('--static', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--private-output', type=Path, required=True)
     args = parser.parse_args()
@@ -32,8 +34,10 @@ def main():
     ownership = json.loads(args.ownership.read_text())
     root_rules = json.loads((repo/'inventory/root-layer-rules-proposal.json').read_text())
     barge_owners = {r['root_id']: r['proposed_map'] for r in root_rules['barge_assembly_owner_proposals']}
+    retention = Retention(repo, original_inventory, records, (args.static/'tfa.dat').read_bytes())
     by_id = {r['id']: r for r in ownership['components']}
     fixed = {i: by_id[c['id']]['proposed_map'] for i, c in enumerate(chambers, 1) if c['id'] in by_id}
+    fixed.update({i:0 for i,c in enumerate(chambers,1) if c['id'] in retention.components})
     conditional = {i for i, c in enumerate(chambers, 1) if c['id'] in by_id and 'migration_eligibility' in by_id[c['id']]}
     labels = array('H', [0])*(N*N)
     for i, chamber in enumerate(chambers, 1):
@@ -102,6 +106,9 @@ def main():
                 raise ValueError('Barge assembly needs explicit owner: '+assembly)
             domain = {barge_owners[assembly]}
             counts['BARGE_ASSEMBLY_WORLD_ROOTS'] += 1
+        if record['id'] in retention.roots:
+            if assembly and domain!={0}:raise ValueError('Approved retention conflicts with barge owner')
+            domain={0}
         influences = set().union(*(conditional_influence.get(n, set()) for n in touched)) if touched else set()
         low = record['world_xyz'][2] < 5
         base = 'MAP'+str(next(iter(domain))) if len(domain) == 1 else 'MIXED_MAPS' if domain else 'NO_CLASSIFIED_FLOOR_CONTACT'
@@ -129,7 +136,7 @@ def main():
         private_roots.append({'root_id': record['id'], 'component_ids': ids,
                               'candidate_maps': sorted(domain), 'layer_class': tag,
                               'contact_maps_before_assembly_override': sorted(contact_domain) if assembly else None,
-                              'barge_assembly': assembly,
+                              'barge_assembly': assembly, 'owner_approved_retention': record['id'] in retention.roots,
                               'conditional_component_ids': [chambers[n-1]['id'] for n in sorted(influences)]})
     unseeded_anchors = []
     anchors = fixed_anchor_xy(original_inventory, repo)
@@ -138,7 +145,7 @@ def main():
             label = labels[y*N+x]
             if label and not domains[label]:
                 unseeded_anchors.append({'kind': kind, 'id': aid, 'component': chambers[label-1]['id']})
-    public = {'scope': 'Global proposed XY/root/lift audit, not complete3D volumes or native traversal certification',
+    public = {'approved_retention_policy':retention.policy, 'scope': 'Global proposed XY/root/lift audit, not complete3D volumes or native traversal certification',
               'ownership_semantic_sha256': hashlib.sha256(json.dumps(ownership, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'root_rules_semantic_sha256': hashlib.sha256(json.dumps(root_rules, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'input_sha256': {k: hashlib.sha256(p.read_bytes()).hexdigest() for k, p in [('records', args.records), ('inventory', args.inventory), ('ownership', args.ownership)]},

@@ -1,5 +1,8 @@
 # Bounded WP3 operation specification
 
+**Current scope after owner approval:** O1 keeps Monitor callbacks, doors/curtain, proximity and Harnna duties nativeMap0. No Monitor crossing adapter is required. All other migration-related operations below are conditional on the permanent geographic eligibility gate.
+
+
 The17 existing mechanism contracts cover all8782 indexed sites. The design does
 not need to predict every runtime quest permutation or optimize which same-map
 calls can be left byte-identical. Apply conservative qualification to world operations;

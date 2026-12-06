@@ -1,5 +1,8 @@
 # Proposed continuous-cut transport design
 
+**Current scope after owner approval:** O1 eliminates every Monitor-specific seam requirement. The mechanism below is a conditional historical design reference only for a future geographically justified, separately approved relocation. Do not implement it for retained Monitor geography.
+
+
 This is an unimplemented engineering proposal for O1 in the consolidated review.
 It applies to new cuts in formerly continuous geography. Existing authored stairs
 retain original eligibility and behavior. No cut or engine change is approved.

@@ -3,7 +3,7 @@
   "approval": "PENDING",
   "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
   "source_index_semantic_sha256": "d34c5f0f5c649ffea49af4eb158a2eb681445dcfc65d95a4a944c889bae4ead7",
-  "rule_policy_semantic_sha256": "af2ab873fed4b4bcb4c517835a66a4003b1bcd0924b25c85023eca429343b3d9",
+  "rule_policy_semantic_sha256": "5bf1156dccc60676c4d978c88f700d6e8938d75f15c3cb472fd079303bc7d164",
   "scope": "Every indexed site has conservative design treatment/implementation/validation; not defect count or runtime/branch certification",
   "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md",
   "counts": {

@@ -10,6 +10,7 @@ import json
 import struct
 from pathlib import Path
 from reproduce_floor_model import MOUNTAINS
+from geographic_retention import Retention
 
 
 def digest(value):
@@ -22,6 +23,9 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions,context_row
     if len(mask)!=3072*3072 or set(mask)-{0,1} or hashlib.sha256(mask).hexdigest()!=cross['ownership_mask_sha256']:
         raise ValueError('Floor ownership mask mismatch')
     stages = {'original_proposed_floor':sum(mask)}
+    approved=Retention(Path(__file__).resolve().parents[1],json.loads(args.inventory.read_text()),records,(args.static/'tfa.dat').read_bytes())
+    for x,y in approved.xy:mask[y*3072+x]=0
+    stages['after_approved_monitor_retention']=sum(mask)
     exclusions = [r for r in read('inventory/transition-endpoint-reviews.json')['areas']
                   if r.get('map1_floor_mask_exclusion')]
     for area in exclusions:
@@ -55,6 +59,7 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions,context_row
     stages['with_exact_detached_scenes'] = sum(mask)
     cuts = read('inventory/entrance-cut-proposals.json')
     for cut in cuts['entrances']:
+        if cut.get('current_status')=='ELIMINATED_BY_OWNER_APPROVED_OPTION_A':continue
         collar = cut['context_collars'];ys = collar['y_inclusive']
         xs = collar.get('map1_retains_original_exterior_x_inclusive')
         if xs is None:
@@ -124,6 +129,8 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions,context_row
         wordval = struct.unpack_from('<H',chunks,template*512+(y%16*16+x%16)*2)[0]
         if wordval!=int(row['expected_original_word_hex'],16):
             raise ValueError('Mandatory authored void flat source mismatch')
+    approved_overlap=sum(mask[y*3072+x] for x,y in approved.xy)
+    if approved_overlap:raise ValueError('Map1 terrain leaks into approved Monitor context')
     outside = [r for r in points if not r['preserved']]
     for row in outside:
         x,y,z = row['xyz'];sc = y//256*12+x//256;chunk = y%256//16*16+x%256//16
@@ -155,6 +162,7 @@ def audit_preserved_mask(args,read,records,owners,scenes,transitions,context_row
         else:
             target.write_bytes(map0_mask)
     return {'scope':'Proposed2D preserved-terrain union only; not collision, complete volumes or a fill authorization',
+            'approved_monitor_context_cells':len(approved.xy),'approved_monitor_map1_overlap':approved_overlap,
             'fill_authorized':False,'inventory_sha256':hashlib.sha256(args.inventory.read_bytes()).hexdigest(),
             'binding_policy_semantic_sha256':{name:digest(read('inventory/'+name)) for name in ('literal-movement-bindings-proposal.json','computed-authored-bindings-proposal.json','npc-placement-bindings-proposal.json','actor-schedule-map-bindings-proposal.json')},
             'floor_mask_sha256':cross['ownership_mask_sha256'],'mask_sha256':hashlib.sha256(mask).hexdigest(),
@@ -182,7 +190,7 @@ def main():
                    help='Optional local-only analysis mask; never game resource output')
     p.add_argument('--map0-preserved-mask-output',type=Path,
                    help='Optional local-only conservative Map0 terrain mask; never game resources')
-    p.add_argument('--inventory',type=Path)
+    p.add_argument('--inventory',type=Path,required=True)
     p.add_argument('--output',type=Path,required=True)
     a = p.parse_args()
     if bool(a.floor_mask)!=bool(a.inventory):
@@ -193,6 +201,7 @@ def main():
     tfa = (a.static/'tfa.dat').read_bytes()
     if hashlib.sha256(tfa).hexdigest()!=fixture['source_sha256']['tfa.dat']:
         raise ValueError('TFA source mismatch')
+    approved = Retention(repo,json.loads(a.inventory.read_text()),records,tfa)
     contacts = {r['root_id']:r for r in json.loads(a.contacts.read_text())['roots']}
     upper = {r['root_id']:r for r in json.loads(a.upper.read_text())['roots']}
     rules = read('inventory/root-layer-rules-proposal.json')
@@ -228,7 +237,9 @@ def main():
         if len(selected)>1:
             raise ValueError('Overlapping scene selectors')
         flags = []
-        if retained:
+        if rid in approved.roots:
+            owner=0;tag='OWNER_APPROVED_MONITOR_WHOLE_ALLOCATION'
+        elif retained:
             owner = retained[0]['proposed_map'];tag = 'EXACT_ACTUAL_SITE_RETENTION_VOLUME'
             if selected and owner!=selected[0]['proposed_map']:
                 conflicts.append(rid)
@@ -325,6 +336,8 @@ def main():
     fixup_bindings = [{'id':r['id'],'candidate_root_maps':[{'root_id':rid,'map':owners[rid]} for rid in r['initial_candidate_ids']],
                        'scope':'INITIAL_CANDIDATE_MAPS_ONLY; NATIVE_FILTER_ORDER_AND_DYNAMIC_TARGETS_PRESERVED'} for r in native['fixups']]
     result = {'schema_version':1,'scope':'Proposed whole-root ownership reconciliation; not final geometry, context policy or conversion acceptance',
+              'approved_retention_policy_semantic_sha256':digest(approved.policy),
+              'approved_retention_summary':{'component_count':33,'floor_cells':10908,'context_xy_cells':len(approved.xy),'associated_roots':len(approved.roots),'native_roof_roots':len(approved.roofs),'associated_root_ids_sha256':digest(sorted(approved.roots)),'all_associated_roots_map0':all(owners[rid]==0 for rid in approved.roots),'new_monitor_seams':0},
               'input_sha256':{k:hashlib.sha256(path.read_bytes()).hexdigest() for k,path in [('records',a.records),('contacts',a.contacts),('upper',a.upper)]},
               'rule_policy_semantic_sha256':digest(rules),'scene_policy_semantic_sha256':digest(scenes),
               'shared_roof_policy_semantic_sha256':digest(shared),
@@ -339,7 +352,7 @@ def main():
               'unresolved_root_ids':[r['root_id'] for r in plan if r['map'] is None],
               'plan_semantic_sha256':digest(plan)}
     result['linked_context_proposal'] = {
-        'scope':'Exact proposed context selection; no projection objects generated or runtime behavior certified',
+        'scope':'Residual counterfactual context candidates only; require geographically justified approved split, not a blanket engine requirement',
         'policy_semantic_sha256':digest(context_policy),'selection_semantic_sha256':digest(context_rows),
         'canonical_roots':len(context_rows),'projection_count':len(context_rows),
         'canonical_map_counts':dict(Counter(str(r['canonical_map']) for r in context_rows)),

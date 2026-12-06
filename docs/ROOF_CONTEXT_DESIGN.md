@@ -1,5 +1,8 @@
 # Proposed roof/context design constraints
 
+**Current scope after owner approval:** O1 retains native Monitor walls/roofs/objectsMap0 and removes382 projections, including all six memorial projections. Residual26352 projection candidates are counterfactual; geographic necessity and remaining owner approval must select any engine facility.
+
+
 Every original root has one proposed owning map. A retained surface mountain is
 not implicitly copied as a second mutable game object to make a migrated cave
 look correct. Likewise, a stored cave roof does not automatically become retained

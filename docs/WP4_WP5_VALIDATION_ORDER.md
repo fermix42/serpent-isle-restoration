@@ -4,9 +4,9 @@ The [machine-readable manifest](../inventory/m1-validation-order-manifest.json)
 maps all11 requested M1 deliverables to current evidence, remaining work and20
 validation requirements. It also defines a12-stage dependency graph. This is a
 design artifact, not implementation permission, M1 acceptance or candidate PASS.
-The manifest reports proposed design ready for owner review, with M1 acceptance
-and implementation authorization still pending. Owner choices select the partition
-parameters; candidate/runtime evidence remains separate.
+O1 is approved and bound. Remaining geographic justification and O2–O5 gate
+schema freeze; no full M1 acceptance or implementation authorization is inferred.
+Monitor seams are eliminated; other engine facilities require a justified split.
 
 ## Order and dependencies
 
@@ -17,7 +17,7 @@ parameters; candidate/runtime evidence remains separate.
 | E0 | Save partition preflight before destructive extraction | S0 |
 | E1 | Owning-map remote loading, queries, roof setup and fixup routing | S0 |
 | E2 | Initial actor maps, schedule maps/replacements/revert/persistence | E0,E1 |
-| E3 | Required remote view and continuous-cut interfaces | E1,E2 |
+| E3 | Only justified remote view/context/cut interfaces; none for retained Monitor | E1,E2 |
 | D0 | Offline deterministic converter implementation | S0 |
 | D1 | Fresh local staged candidate resources/manifests | D0 |
 | U0 | Restoration usecode corrections against frozen interfaces | S0,E1,E2,E3 |

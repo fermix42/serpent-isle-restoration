@@ -1,5 +1,8 @@
 # Global component and layer proposals
 
+**O1 supersession:** The complete Monitor allocation and Harnna duty remain nativeMap0. Monitor cuts, callback/proximity adapters and six memorial projections are eliminated. Other numericalMap1 hypotheses require geographic evidence and remaining owner approval before they can create engine requirements. EarlierB-specific figures/examples below are historical; current matrices and M1_DECISION_PACKAGE.md govern.
+
+
 WP2/WP3 batch design evidence. These are explicit recommendations and repeatable
 selection rules, not approved complete3D cuts. No world conversion is implemented.
 

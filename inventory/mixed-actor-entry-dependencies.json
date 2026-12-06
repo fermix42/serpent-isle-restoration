@@ -7,7 +7,7 @@
     "usecode/ucinternal.cc": "dfa69c8a233b3c3e0d587817fa36e02c092f71028c43d540041832a506ef7dd3"
   },
   "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
-  "bindings_semantic_sha256": "5b0ada496d6c12c1d36b9c908a98851fd775e0064abf448021b69f4d1d8610c3",
+  "bindings_semantic_sha256": "9b750282383eab7991c92586e2244f825f11d6bd62e5cd4aea350e359ab193f8",
   "actors": [
     {
       "npc": 3,
@@ -278,113 +278,6 @@
         "97F",
         "992",
         "994"
-      ]
-    },
-    {
-      "npc": 67,
-      "entry_function": "443",
-      "entry_present": true,
-      "control_calls": [
-        {
-          "site": "443:058",
-          "intrinsic": "execute_usecode_array"
-        },
-        {
-          "site": "443:0A0",
-          "intrinsic": "set_schedule_type"
-        },
-        {
-          "site": "443:0B6",
-          "intrinsic": "run_schedule"
-        },
-        {
-          "site": "443:0D8",
-          "intrinsic": "revert_schedule"
-        },
-        {
-          "site": "443:0DF",
-          "intrinsic": "run_schedule"
-        },
-        {
-          "site": "443:134",
-          "intrinsic": "set_schedule_type"
-        },
-        {
-          "site": "443:145",
-          "intrinsic": "set_schedule_type"
-        },
-        {
-          "site": "443:18C",
-          "intrinsic": "get_item_flag"
-        },
-        {
-          "site": "443:1B1",
-          "intrinsic": "set_item_flag"
-        },
-        {
-          "site": "443:1DB",
-          "intrinsic": "get_item_flag"
-        },
-        {
-          "site": "443:200",
-          "intrinsic": "set_item_flag"
-        },
-        {
-          "site": "443:259",
-          "intrinsic": "get_item_flag"
-        },
-        {
-          "site": "443:27E",
-          "intrinsic": "set_item_flag"
-        },
-        {
-          "site": "443:445",
-          "intrinsic": "get_schedule_type"
-        },
-        {
-          "site": "443:47F",
-          "intrinsic": "get_item_flag"
-        },
-        {
-          "site": "443:54B",
-          "intrinsic": "clear_item_flag"
-        },
-        {
-          "site": "443:558",
-          "intrinsic": "get_item_flag"
-        },
-        {
-          "site": "443:5D0",
-          "intrinsic": "get_item_flag"
-        },
-        {
-          "site": "443:638",
-          "intrinsic": "set_item_flag"
-        },
-        {
-          "site": "443:948",
-          "intrinsic": "get_item_flag"
-        },
-        {
-          "site": "443:D75",
-          "intrinsic": "get_schedule_type"
-        }
-      ],
-      "native_binding": "NPC_ID_BELOW256_FORCES_0x400_PLUS_ID; NO_SHAPE_FALLBACK_FOR_MISSING_FUNCTION",
-      "scope": "DIRECT_ENTRY_ONLY; RECEIVERS_BRANCHES_TRANSITIVE_HELPERS_AND_RUNTIME_NOT_CERTIFIED",
-      "direct_helpers": [
-        "7D1",
-        "836",
-        "837",
-        "954",
-        "955",
-        "97D",
-        "97F",
-        "988",
-        "992",
-        "99B",
-        "9AC",
-        "9AE"
       ]
     },
     {

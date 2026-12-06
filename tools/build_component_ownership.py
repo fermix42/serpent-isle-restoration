@@ -15,6 +15,8 @@ def build():
     residual = json.loads((ROOT/'inventory/residual-ownership-proposal.json').read_text())
     overrides = {r['id']: r for r in residual['components']}
     rules = residual['context_map_rules']
+    retention=json.loads((ROOT/'inventory/approved-monitor-retention.json').read_text())
+    approved=set(retention['component_ids'])
     rows = []
     for candidate in candidates:
         cid, units = candidate['id'], candidate['review_units']
@@ -43,6 +45,8 @@ def build():
         if cid in overrides and 'migration_eligibility' in overrides[cid]:
             row['migration_eligibility'] = overrides[cid]['migration_eligibility']
             row['alternative_if_ineligible'] = 0
+        if cid in approved:
+            row.update(proposed_map=0,basis='OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION',approval='OWNER_APPROVED_O1_OPTION_A',lift_status='COMPLETE_NATIVE_ALLOCATION_RETAINED; ALL_LIFTS',prior_map_proposal=1)
         rows.append(row)
     return {'schema_version': 1,
             'status': 'EXPLICIT_COMPONENT_SCOPE_RECOMMENDATIONS; NOT_APPROVED_3D_CUTS',
@@ -50,7 +54,9 @@ def build():
             'floor_recipe': 'inventory-v2-xy-recovered-v1',
             'counts': {'candidates': len(rows), 'maps': {str(k): v for k, v in Counter(r['proposed_map'] for r in rows).items()},
                        'conditional_aboveground': sum('migration_eligibility' in r for r in rows),
-                       'approved': 0},
+                       'approved': sum(r['approval']=='OWNER_APPROVED_O1_OPTION_A' for r in rows)},
+            'approved_monitor_retention':'inventory/approved-monitor-retention.json',
+            'geographic_migration_policy':'inventory/geographic-separation-principle.json',
             'components': rows}
 
 

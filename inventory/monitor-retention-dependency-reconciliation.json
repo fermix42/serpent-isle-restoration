@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "approval": "OWNER_APPROVED_O1_ONLY",
+  "root_plan_semantic_sha256": "de3ccafef5ea967532a753f8617d4b8a686f1550f438631e2a59cf19e9ff71ee",
+  "actor_bindings_semantic_sha256": "6ac32b4578421e96621e199bd64ed74e46ea18c01fac4b2a585262b61f27f9d6",
+  "computed_bindings_semantic_sha256": "164389078c5b8f209eca2e9cd21cf3d6992a5eabeeda9eebebd9b2ece4474009",
+  "approved_allocation": {
+    "component_count": 33,
+    "floor_cells": 10908,
+    "context_xy_cells": 24117,
+    "associated_roots": 2357,
+    "native_roof_roots": 376,
+    "associated_root_ids_sha256": "ad8c8cfe26c63f495fa1d1171066ad01691b14720b397d3d43fe93bbb95d2d56",
+    "all_associated_roots_map0": true,
+    "new_monitor_seams": 0
+  },
+  "world_root_delta": {
+    "map0_plus": 2351,
+    "map1_minus": 2351,
+    "six_memorial_roots_already_map0": 6,
+    "contained_descendants_map1_to0": 17
+  },
+  "changed_original_schedule_maps": [
+    {
+      "row": 224,
+      "npc": 67,
+      "from": 1,
+      "to": 0
+    }
+  ],
+  "changed_computed_point_maps": [
+    {
+      "site": "7E0:2EA",
+      "xyz": [
+        719,
+        2609,
+        1
+      ],
+      "old_map": 1,
+      "map": 0
+    },
+    {
+      "site": "9AC:0A3",
+      "xyz": [
+        784,
+        2662,
+        0
+      ],
+      "old_map": 1,
+      "map": 0
+    },
+    {
+      "site": "9AC:0A3",
+      "xyz": [
+        783,
+        2660,
+        0
+      ],
+      "old_map": 1,
+      "map": 0
+    },
+    {
+      "site": "9AC:0A3",
+      "xyz": [
+        784,
+        2666,
+        0
+      ],
+      "old_map": 1,
+      "map": 0
+    },
+    {
+      "site": "9AC:0A3",
+      "xyz": [
+        783,
+        2664,
+        0
+      ],
+      "old_map": 1,
+      "map": 0
+    }
+  ],
+  "eliminated_monitor_requirements": [
+    "Two continuous-mouth seams",
+    "16 synthetic transport eggs",
+    "Cross-mouth per-actor path/pursuit/callback transport",
+    "Cross-mouth reach/sight/click/projectile/proximity adapters",
+    "Monitor roof/state projections, including six memorial pieces",
+    "HarnnaNPC67 crypt-vs-town intermap schedule",
+    "Separate Monitor seam save/continuation state"
+  ],
+  "native_handlers_preserved": [
+    "2A6 curtain",
+    "6F5 companion/Thoxa context",
+    "Original cache/crypt keyed doors"
+  ],
+  "remaining_context_candidates": 26352,
+  "remaining_context_engine_scope": "Conditional only; geographically justified split plus remaining approval required",
+  "global_eligibility": "inventory/geographic-migration-eligibility.json",
+  "game_implementation": "NOT_STARTED; SOURCE_GAME_UNCHANGED"
+}

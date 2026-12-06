@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "status": "PROPOSED_OWNERSHIP; NOT_APPROVED; NOT_CONVERSION_BOUNDARIES",
-  "scope": "All197 original residual candidates retained; a proposed map is a design recommendation, not proof of playability, physical connectivity, canonical room identity or owner acceptance.",
+  "status": "O1_RESIDUAL_RETENTIONS_APPROVED; OTHER_NUMERICS_SUBJECT_TO_GEOGRAPHIC_GATE",
+  "scope": "All197 original residual candidates retained. Only selectedO1 rows are approved. Other map numerics are counterfactual until positive geographic evidence and remaining owner approval; underground classification is not migration permission.",
   "model_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
-  "review_context_policy": "For containing review-associated components only: U27 surface temple, on-site U31 temple bodies and geographic Sunrise Isle components of U34 are provisionally Map0; other referenced interior/displaced candidates provisionally Map1. This is context for proposals, not final whole-unit ownership or an approved boundary.",
+  "review_context_policy": "Historical review-associated numeric model retained for traceability. DefaultMap1 is not a relocation instruction: geographic-migration-eligibility.json rejects cave/roof/envelope membership as sufficient evidence.",
   "context_map_rules": {
     "default_for_review_associated_candidates": 1,
     "overrides": [
@@ -27,7 +27,8 @@
         "proposed_map": 0
       }
     ],
-    "residual_component_overrides": "Use explicit component proposed_map values before review context rules."
+    "residual_component_overrides": "Use explicit component proposed_map values before review context rules.",
+    "numeric_model_only_not_conversion_permission": true
   },
   "groups": [
     {
@@ -38,7 +39,7 @@
     {
       "id": "AUTHORED_INTERIOR",
       "proposed_map": 1,
-      "basis": "Propose secondary-map ownership for positive-evidence cave, displaced interior or quest allocation; exact structural closure and lift ownership remain separate boundary work."
+      "basis": "Historic numericMap1 cave/interior candidates; cave/quest naming alone is not geographic evidence. Consult the permanent eligibility gate; O1 rows remain approvedMap0."
     },
     {
       "id": "OFFSTAGE_NORTH",
@@ -101,11 +102,16 @@
     "proposed": 197,
     "requiring_further_disposition": 0,
     "maps": {
-      "1": 146,
-      "0": 51
+      "1": 143,
+      "0": 54
     },
     "known_aboveground_recommendations_requiring_eligibility_review": 20,
-    "with_low_layer_sector_recipe": 2
+    "with_low_layer_sector_recipe": 2,
+    "current_maps": {
+      "1": 143,
+      "0": 54
+    },
+    "owner_approved_O1": 3
   },
   "components": [
     {
@@ -1768,11 +1774,13 @@
     },
     {
       "id": "C-256-956",
-      "proposed_map": 1,
+      "proposed_map": 0,
       "group": "AUTHORED_INTERIOR",
       "context_component_ids": [],
-      "boundary_status": "NOT_YET_SPECIFIED",
-      "approval": "PENDING"
+      "boundary_status": "NATIVE_CONTINUOUS_GEOGRAPHY; NO_NEW_SEAM",
+      "approval": "OWNER_APPROVED_O1_OPTION_A",
+      "prior_map_proposal": 1,
+      "basis": "OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION"
     },
     {
       "id": "C-5C1-966",
@@ -1784,23 +1792,25 @@
     },
     {
       "id": "C-27F-9A4",
-      "proposed_map": 1,
+      "proposed_map": 0,
       "group": "AUTHORED_INTERIOR",
       "context_component_ids": [],
-      "boundary_status": "LOW_LAYER_SECTOR_RECIPE_SPECIFIED; ROOF_TERRAIN_NATIVE_CLOSURE_PENDING",
-      "approval": "PENDING",
+      "boundary_status": "NATIVE_CONTINUOUS_GEOGRAPHY; NO_NEW_SEAM",
+      "approval": "OWNER_APPROVED_O1_OPTION_A",
       "sector_recipe": "inventory/monitor-sector-closure-proposal.json",
-      "entrance_cut": "CUT-U02-MEMORIAL-EAST"
+      "prior_map_proposal": 1,
+      "basis": "OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION"
     },
     {
       "id": "C-2C4-A24",
-      "proposed_map": 1,
+      "proposed_map": 0,
       "group": "AUTHORED_INTERIOR",
       "context_component_ids": [],
-      "boundary_status": "LOW_LAYER_SECTOR_RECIPE_SPECIFIED; ROOF_TERRAIN_NATIVE_CLOSURE_PENDING",
-      "approval": "PENDING",
+      "boundary_status": "NATIVE_CONTINUOUS_GEOGRAPHY; NO_NEW_SEAM",
+      "approval": "OWNER_APPROVED_O1_OPTION_A",
       "sector_recipe": "inventory/monitor-sector-closure-proposal.json",
-      "entrance_cut": "CUT-U02-MEMORIAL-EAST"
+      "prior_map_proposal": 1,
+      "basis": "OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION"
     },
     {
       "id": "C-7FE-AB0",
@@ -1818,5 +1828,6 @@
     "elevation_alone_justifies_migration": false,
     "detached_aboveground": "REQUIRE_DEMONSTRATED_OVERWORLD_OCEAN_FOOTPRINT_CONFLICT_OR_SEPARATION_REQUIREMENT",
     "scope_note": "Existing aboveground numerical Map1 proposals are conditional recommendations, not approved instructions."
-  }
+  },
+  "approved_monitor_retention": "inventory/approved-monitor-retention.json"
 }

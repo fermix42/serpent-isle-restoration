@@ -20,3 +20,22 @@ searches and markers, NPC/schedule ownership, quest staging and return pairs.
 Potential engine work: initial NPC map loading, genuinely unsupported map-aware
 schedule/reference/save semantics, or reusable CLI inspection gaps. These are
 audit candidates, not authorization to modify global engine behavior.
+
+## ADR013 — Owner-approved Monitor OptionA
+
+On2026-12-05 the owner approved the complete33-component connected allocation on
+Map0, with associated walls/roofs/objects/contents/NPCs and original entrances.
+Native local map visualizations supported retention of the existing coastal belt;
+no geographic benefit from relocation was demonstrated. Remove both Monitor cuts,
+16 demonstrator eggs, Harnna's artificial map split and Monitor projection requirements.
+Other M1 choices are not approved. No game implementation permission is implied.
+
+## ADR014 — Permanent geographic purpose
+
+Map separation recovers displaced legitimate overworld/ocean geography. Underground
+status alone is not a migration rationale. Keep genuine underground areas beneath
+existing landMap0 wherever practical. Relocation needs positive geographic conflict
+or displacement evidence; do not manufacture cuts and engine work from roof/review
+classification. Unknown migration hypotheses preserve native state and remain
+ineligible until justified or rebound to retention. Existing research is reused;
+no invented coastline, blanket approval or new exhaustive original-game replay.

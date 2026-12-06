@@ -9,7 +9,7 @@
     "Point bindings are proposed evidence, not final actor-footprint or 3D structural closure"
   ],
   "inventory_sha256": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
-  "transition_matrix_semantic_sha256": "5a90a4f48c3b8f7d50143f565aba8f98f4e21e43cabfae7e23317ba45032e839",
+  "transition_matrix_semantic_sha256": "66b4cbd2b566832a5cd532ad0b0ea307526688895c3440e30a0fcf5b4d1cc32f",
   "counts": {
     "actors": 356,
     "active_actors": 267,
@@ -24,14 +24,14 @@
     "schedule_rows": 581,
     "active_schedule_rows": 523,
     "schedule_maps": {
-      "0": 489,
-      "1": 92
+      "0": 490,
+      "1": 91
     },
     "active_schedule_maps": {
-      "0": 440,
-      "1": 83
+      "0": 441,
+      "1": 82
     },
-    "mixed_initial_schedule_domains": 17
+    "mixed_initial_schedule_domains": 16
   },
   "actors": [
     {
@@ -6461,11 +6461,12 @@
       "npc": 67,
       "unused_actor": false,
       "proposed_binding": {
-        "map": 1,
-        "basis": "EXACT_AUTHORED_FLOOR",
+        "map": 0,
+        "basis": "OWNER_APPROVED_MONITOR_ALLOCATION",
         "component_ids": [
           "C-27F-9A4"
-        ]
+        ],
+        "source_reference": "inventory/approved-monitor-retention.json"
       },
       "conditional_aboveground_components": []
     },
@@ -10669,17 +10670,6 @@
       "unused_actor": false,
       "initial_map": 0,
       "schedule_map_domain": [
-        1
-      ],
-      "unresolved_schedule_rows": 0,
-      "status": "AUTHORED_MAP_DOMAIN_CANDIDATE; ACTIVITY_PARTY_FLAGS_AND_SCRIPT_OVERRIDES_REQUIRE_REVIEW"
-    },
-    {
-      "npc": 67,
-      "unused_actor": false,
-      "initial_map": 0,
-      "schedule_map_domain": [
-        0,
         1
       ],
       "unresolved_schedule_rows": 0,

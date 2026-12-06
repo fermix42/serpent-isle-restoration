@@ -1,105 +1,78 @@
-# Consolidated owner decision package — proposed M1 scope
+# M1 owner decisions — O1 approved, remaining scope pending
 
-**Ready for owner review.** This is the implementation-ready proposed design and
-single set of consequential choices. It is not owner approval, M1 acceptance or
-conversion permission. No implementation begins until the selected partition and
-engine scope pass the owner design gate. Earlier revisions remain in Git/history.
+**O1 is approved and applied to the research/design matrices.** The permanent
+geographic-purpose principle is also an owner directive. This is not blanket
+approval of O2–O5, full M1 acceptance, or permission for game implementation.
+The prior full-M1 review-ready statement is superseded by the new global
+geographic eligibility gate; original research and observations are preserved.
 
-## Constraints already established
+## Approved O1: retain the complete Monitor allocation on Map0
 
-Actual-site aboveground buildings/upper floors/towers stay Map0; height or indoor
-status alone does not justify migration. Preserve original XYZ where practical,
-one global NPC registry, original campaign fidelity, distinct restoration saves,
-read-only original assets/configs/saves and local-only proprietary fixtures. No
-map conversion, ocean restoration or sailing is authorized by this document.
+Use the exact33-component/10908-floor-cell selection and associated native whole
+walls, roofs, objects/contents, NPCs and original continuous mouths. The [approval
+policy](../inventory/approved-monitor-retention.json) binds exact selectors rather
+than a bounding rectangle. Local native roofed/roofless visualizations supported
+this owner decision; copyrighted images remain local.
 
-## Proposed decisions
+The executed approved-A plan retains2357 associated roots, including376 native
+roof roots, and24117 exact floor/context XY cells. Of these,2351 roots move from
+the former proposedMap1 toMap0; six memorial superstructure roots were already0.
+Seventeen contents follow their original roots. Both Monitor-specific seams and
+all16 demonstrator transport eggs are eliminated from current scope.
 
-| ID | Concrete scope and recommendation | Consequence and review boundary |
-| --- | --- | --- |
-| O1 | Prefer [A: retain the33-component Monitor cluster0](BOUNDARY_ALTERNATIVES.md),10908 floor cells, up to existing authored teleport/stair boundaries. Choose B: full relocation/seams if freeing this footprint is required. | A avoids both new mouth seams and preserves local native movement/callback/interaction, but retains coastal/mountain/cave footprint and may constrain later ocean work. B uses exact cache/memorial planes plus the full [seam contract](CONTINUOUS_CUT_TRANSPORT_DESIGN.md); nearby doors/collars do not remove the need. The16 native eggs remain demonstrators, never the accepted fidelity solution alone. |
-| O2 | Resolve20 conditional northern tower-fragment components together with their seven dependent transition rows: T-011/012/013/014/015/016/175. Retain actual-site upper structures0; authorize detachedMap1 treatment only for a demonstrated storage/footprint requirement. | Current quantitative matrices retain their explicitly conditionalMap1 proposals, not approval. Changing this choice requires regenerating component/root/transition and every affected point/actor/schedule policy together. No alternative counts are asserted without execution. The separate northern Fawn hatch remains bounded retention pending positive migration evidence; it is not the reconciled town section. |
-| O3 | Approve or revise five complete detached scenes onMap1: lava shrine2560..2639,0..79; starfield dais2304..2431,0..127; Furnace exchange2560..2623,80..127; Pothos corridor320..351,2080..2175; Fawn north pod976..1023,1552..1583, all stored lifts. | [Exact selectors](../inventory/detached-scene-selectors-proposal.json),986 roots/23 descendants and [script contracts](../inventory/detached-scene-script-contracts.json). Preserve original hazards, raised props, eggs and outboundMap0 targets. This does not move ordinary towers or create new portals. |
-| O4 | Use [linked canonical contexts](../inventory/shared-context-state-contract.json) for the exact26734-root selection:26700 canonicalMap1 roots project originalMap0 context;34 canonicalMap0 roots supplyMap1 context. | One state/identity, receiving-map geometry/query context, mutations invalidate both views, scripts/animation advance once. Native objects have one chunk and pointer identity; independently copied roofs do not satisfy the rule. This is a substantive conditional engine facility. If declined, revise the affected partition before conversion; do not assume IFIX immutable or drop physical/query behavior. |
-| O5 | Use the [exact conservative terrain recipes](EXACT_PRESERVATION_MASKS.md):Map1 union1741758 cells;Map0 retain9406720 cells, vacating only the five positive detached-scene allocations beforeWP7. Preserve the three authored void cells without repair. | Both masks are local analysis artifacts with public digests/provenance. No fill is authorized. Proposed48/frame5 fill blocks ordinary ground walkers only; movement-class/perimeter checks remain mandatory. Map0 must not expose a duplicate underground world. Leaks fail candidate validation and require explicit closure correction, not guessed ocean or arbitrary portals. |
+HarnnaNPC67's crypt duty remains nativeMap0 with her Monitor duties; there is no
+Monitor intermap schedule requirement. Original curtain2A6, cache/crypt gates,
+6F5 companion proximity/Thoxa behavior, path callbacks, pursuit and interactions
+stay native. The five affected authored computed points now bindMap0. No runtime
+quest progress, coordinates or original script operands were changed.
 
-These are one coherent partition choice. A map number does not approve context
-clones, cross-map interaction loss, serialization behavior or campaign acceptance.
-Engine facilities remain proposals; there are no accepted candidate implementations.
+## Permanent purpose, applied across the proposed partition
 
-## Four terrain-changing landing conflicts — proposed closure
+Map separation restores geographically displaced allocations and recovers
+legitimate overworld geography/ocean. Being underground does not justify moving
+an area. Genuine underground areas beneath existing land stayMap0 wherever
+practical; avoid artificial boundaries and their engine complexity.
 
-| Landing | Final proposed context | Link treatment and evidence limit |
-| --- | --- | --- |
-| T-136/T-137 | Retain Fawn town section928..991,1760..1823, all lifts;792 roots/33 contents | T-136 becomes1→0 and T-1730→1; T-137/T-141 native7Map0 under the separate hatch binding. Native original arrivals retained; no original XYZ/flags changed. |
-| T-192 | Retain structure1648..1695,1728..1775, all lifts;177 roots | T-1470→1/T-1921→0 with original detached pod. No floor5 split; sixteen raised floor roots remain with the building. Original arrival NOT TESTED in selected suite. |
-| T-218 | Retain clearing1664..1695,2208..2239, all lifts;49 roots | Native7Map0. Landing lies south of the platform footprint. Outer-ring source resolver retained115/132 samplesMap0; no positive isolatedMap1 room requirement was established. Original arrival NOT TESTED in selected suite. |
+The [bounded existing-evidence screen](../inventory/geographic-migration-eligibility.json)
+records all1391 existing architectural candidates plus the27 approved Monitor
+fragments outside that larger-candidate index. It retains113 existingMap0
+recommendations and six newly approved larger Monitor components. Existing
+displaced/separate-world domain evidence supports447 numericalMap1 candidates,
+plus27 explicit offstage/detached residual candidates. This is evidence triage,
+not owner approval or per-component native volume certification.
 
-All three selectors have zero incoming/outgoing raw footprint crossings. This
-supports whole-root retention, not native arrival safety or canonical room names.
-The two new retention selectors override one earlier inferred garden-frame owner;
-that correction is explicit in the rule history. There is no new terrain repair.
+**798 numericMap1 hypotheses lack a sufficient explicit geographic justification
+in the existing curated records.** Cave/roof/review-envelope classification alone
+is rejected. They are blocked from conversion and cannot justify seam/context
+engine work. Their numeric values remain labeled counterfactual for traceability,
+not an approved migration recommendation. Before S0 they must either receive
+positive existing geographic conflict/displacement evidence or be rebound to
+native retention with complete associated geometry. This is design requalification
+under the new directive, not a request to replay original quests or recreate rooms.
 
-## Exact current evidence
+## Remaining owner decisions — none approved by O1
 
--322 transitions:83 intermap candidates,223 native7Map1,6 native7Map0,8 same-map
-  markers and2 original unmatched no-ops. All330 source/marker identity checks agree.
--292817 canonical roots:135505Map0/157312Map1;3331 true contents remain attached.
-  Context projections are not counted as extra original roots or NPCs.
-- Map1 mask covers1126 reviewed points;Map0 covers1160 points and162205 root/context
-  footprint checks. Zero uncovered points/conflicts. Both raw masks stay local.
--158 literal sites remain95/63 by map;468 computed-domain records174/294; NPC table
-  80/1;356 initial actors218/138;581 schedules489/92. Unused actors remain unused.
--94 classifier calls have map origins and original strict-predicate contracts;
-  15 camera target domains and17 mechanism rules over8782 indexed sites remain
-  traceable. These counts are not exhaustive per-branch certification.
+| Decision | Current status and revised scope |
+| --- | --- |
+| O2 northern components | Pending. Actual-site structures stay0; the20 northern fragment proposals require positive storage/overworld conflict evidence. Their seven transition rows remain conditional, not approval. |
+| O3 five exact detached scenes | Pending. Existing selectors/scripts retained. Geographic displacement evidence is separate from permission to migrate. |
+| O4 context representations | Pending, conditional fallback only. First preserve native co-location. A demonstrated, justified and approved split must require both contexts before linked identities/engine work is selected. Monitor removes382 projections, including all six memorial projections. Residual26352 candidate projections are not blanket engine requirements. |
+| O5 terrain | Pending. Current conservative local analysis masks preserve1717637 cells forMap1 and9406720 forMap0. They authorize neither water fill nor an invented restored coastline. Regenerate after other scope decisions. |
 
-See [root report](../inventory/root-ownership-reconciliation-proposal.json),
-[transition matrix](../inventory/transition-dispositions-proposal.json),
-[NPC/schedule interface](../inventory/actor-schedule-map-interface-proposal.json),
-[save preflight](../inventory/restoration-save-partition-contract.json),
-[view/seam/context interfaces](SPATIAL_CONTEXT_INTERFACES.md) and
-[implementation/validation order](WP4_WP5_VALIDATION_ORDER.md).
-DWD dependencies2/3/4 cover save/initial actor/schedules; dependency5 covers
-owner-map dungeon metadata during remote IFIX loading. No redundant generic
-teleport/creation intrinsic is proposed.
+## Current executed design and evidence limits
 
-## Design closure and later validation
+-292817 original roots:137856Map0/154961Map1;3331 contents:1536/1795.
+-322 original transition dispositions remain83 native11 candidates,223 native7Map1,
+  six native7Map0, eight matched markers and two original no-ops. Compatibility
+  findings remain valid; geographic selection is a separate prerequisite.
+-158 literal bindings remain95/63;468 computed-domain records are179/289.
+-356 actors remain218/138;581 schedule rows are490/91. Mixed actor domains fall
+  from17 to16, including nine active candidates; Harnna's artificial split is gone.
+-All8782 indexed dependency sites remain in17 mechanism families. Original evidence
+  and diagnostics are retained; Monitor-specific cross-boundary work is removed.
 
-The [bounded operation specification](SPATIAL_OPERATION_REWRITE_CONTRACT.md)
-completes R04 design treatment using conservative provenance rules for world
-operations. All17 mechanism families have treatment/location/validation; all59
-environment sites and234 path-family sites have explicit native-domain rules.
-Keep original controls, diagnostics and bounded dynamic entry limits. WP5 must
-prove actual source propagation/compatibility and reject ambiguous escaping values
-before candidate launch. That implementation gate is not a demand for exhaustive
-M1 reverse engineering or a claim that every branch was runtime-tested.
-
-The selected owner parameters must be materialized and all linked metadata rebound
-before S0 freeze. Current executed matrices/masks describe B, including the explicitly
-conditional northern proposals. A has exact reproducible component selectors and a
-whole-allocation retention rule; its downstream counts are not silently claimed to
-be B's counts. Apply the chosen variant deterministically before conversion. Material
-new geometry/footprint consequences return for review rather than adding hidden cuts.
-
-[The M1 manifest](../inventory/m1-validation-order-manifest.json) maps all11 requested
-deliverables,12 implementation stages and20 candidate validation requirements.
-All required decisions are now consolidated here. Known risks are the coastal
-footprint tradeoff, conditional north allocation, substantive linked-context/seam
-engine work and unverified original T-192/T-218 arrival safety. Candidate physics,
-all-map save/load, compatibility, scenes and campaign acceptance remain later tests.
-
-The structural execution receipt names the exact tested commit/tree. Receipt-only
-successors are not relabeled as executed. No structural result constitutes M1 owner
-acceptance, campaignPASS or permission to convert maps. WP2/WP3 engineering proposals
-are complete for owner review; formal acceptance remains pending. Ocean/sailing remain
-out of scope.
-
-## Native intermap compatibility — revised recommendation
-
-Use native Type11 for all83 proposed cross-map coordinate transitions, preserving
-original frame0/5, activation fields and destinationXYZ. The [bounded reassessment](TELEPORT_SELECTOR_COMPATIBILITY.md) finds no demonstrated selected usecode
-incompatibility and retains representative native travel/save tests. Withdraw the
-previous type7-plus-restoration-metadata requirement; no teleport-specific engine
-facility is proposed. Ordinary map-qualified usecode and genuinely required
-continuous seams retain their separate contracts.
+The [structural receipt](../validation/structural-execution-receipt.json) identifies
+its exact tested commit/tree. No separated candidate was generated or executed.
+Original55 native arrivals, two unmatched hatches and later native11 representative
+checks are retained with their original scopes. M1 acceptance remains pending;
+WP4/WP5, ocean restoration and sailing remain NOT STARTED.

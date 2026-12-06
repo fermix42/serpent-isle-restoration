@@ -6,12 +6,14 @@
   "counts": {
     "candidates": 1391,
     "maps": {
-      "0": 113,
-      "1": 1278
+      "0": 119,
+      "1": 1272
     },
     "conditional_aboveground": 20,
-    "approved": 0
+    "approved": 6
   },
+  "approved_monitor_retention": "inventory/approved-monitor-retention.json",
+  "geographic_migration_policy": "inventory/geographic-separation-principle.json",
   "components": [
     {"id": "C-622-002", "proposed_map": 0, "basis": "EXISTING_SURFACE_CONTEXT_EXCEPTION", "review_units": ["U34"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-631-011", "proposed_map": 0, "basis": "EXISTING_SURFACE_CONTEXT_EXCEPTION", "review_units": ["U34"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
@@ -948,7 +950,7 @@
     {"id": "C-714-8EE", "proposed_map": 1, "basis": "RESIDUAL_RECOMMENDATION:EDGE_STRIPS", "review_units": [], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-5CF-954", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-6E4-954", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
-    {"id": "C-256-956", "proposed_map": 1, "basis": "RESIDUAL_RECOMMENDATION:AUTHORED_INTERIOR", "review_units": [], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
+    {"id": "C-256-956", "proposed_map": 0, "basis": "OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION", "review_units": [], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "COMPLETE_NATIVE_ALLOCATION_RETAINED; ALL_LIFTS", "approval": "OWNER_APPROVED_O1_OPTION_A", "prior_map_proposal": 1},
     {"id": "C-5C1-966", "proposed_map": 1, "basis": "RESIDUAL_RECOMMENDATION:EDGE_STRIPS", "review_units": [], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-5C2-980", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-5CC-980", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
@@ -969,7 +971,7 @@
     {"id": "C-6A1-9A0", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-711-9A0", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-5E4-9A2", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
-    {"id": "C-27F-9A4", "proposed_map": 1, "basis": "RESIDUAL_RECOMMENDATION:AUTHORED_INTERIOR", "review_units": [], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
+    {"id": "C-27F-9A4", "proposed_map": 0, "basis": "OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION", "review_units": [], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "COMPLETE_NATIVE_ALLOCATION_RETAINED; ALL_LIFTS", "approval": "OWNER_APPROVED_O1_OPTION_A", "prior_map_proposal": 1},
     {"id": "C-5FC-9A4", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-5E4-9A6", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-5C1-9A7", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
@@ -1078,7 +1080,7 @@
     {"id": "C-627-A23", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-657-A23", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-747-A23", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
-    {"id": "C-2C4-A24", "proposed_map": 1, "basis": "RESIDUAL_RECOMMENDATION:AUTHORED_INTERIOR", "review_units": [], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
+    {"id": "C-2C4-A24", "proposed_map": 0, "basis": "OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION", "review_units": [], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "COMPLETE_NATIVE_ALLOCATION_RETAINED; ALL_LIFTS", "approval": "OWNER_APPROVED_O1_OPTION_A", "prior_map_proposal": 1},
     {"id": "C-635-A29", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-588-A2A", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-76C-A2D", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
@@ -1121,7 +1123,7 @@
     {"id": "C-65B-A43", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-727-A43", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-29E-A44", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U01"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
-    {"id": "C-312-A45", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U02"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
+    {"id": "C-312-A45", "proposed_map": 0, "basis": "OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION", "review_units": ["U02"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "COMPLETE_NATIVE_ALLOCATION_RETAINED; ALL_LIFTS", "approval": "OWNER_APPROVED_O1_OPTION_A", "prior_map_proposal": 1},
     {"id": "C-A00-A48", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U37"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-A33-A48", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U37"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-615-A49", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
@@ -1137,7 +1139,7 @@
     {"id": "C-9E0-A50", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U37"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-657-A53", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-A24-A55", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U37"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
-    {"id": "C-2D6-A56", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U03"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
+    {"id": "C-2D6-A56", "proposed_map": 0, "basis": "OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION", "review_units": ["U03"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "COMPLETE_NATIVE_ALLOCATION_RETAINED; ALL_LIFTS", "approval": "OWNER_APPROVED_O1_OPTION_A", "prior_map_proposal": 1},
     {"id": "C-A20-A56", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U37"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-5C5-A58", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-5CD-A59", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
@@ -1180,7 +1182,7 @@
     {"id": "C-5DE-A72", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-B3E-A72", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U37"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-B40-A72", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U37"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
-    {"id": "C-31F-A74", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U03"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
+    {"id": "C-31F-A74", "proposed_map": 0, "basis": "OWNER_APPROVED_IN_PLACE_UNDERGROUND_RETENTION", "review_units": ["U03"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "COMPLETE_NATIVE_ALLOCATION_RETAINED; ALL_LIFTS", "approval": "OWNER_APPROVED_O1_OPTION_A", "prior_map_proposal": 1},
     {"id": "C-B14-A74", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U37"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-7B1-A7E", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},
     {"id": "C-4F0-A80", "proposed_map": 1, "basis": "REVIEW_CONTEXT_RECOMMENDATION; NOT_ENVELOPE_CUT", "review_units": ["U13"], "floor_selector": "REPRODUCED_COMPONENT_SEED", "lift_status": "FINAL_3D_VOLUME_NOT_SPECIFIED", "approval": "PENDING"},

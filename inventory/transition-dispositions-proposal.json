@@ -4,13 +4,14 @@
   "input_sha256": {
     "inventory": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
     "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-    "root_contacts": "6715a582661c7561178992588aa06e00f4803e7baccf4de1a3da1e68157a2981",
-    "upper_layers": "e7bbb76264770b4072350ba7a098fbf20f373b47a48b05b94569950ac81fdf3f"
+    "root_contacts": "e336a7c346c96b47f0d5507c5b5bb72adb51733b915eb7a82677d7c14d3369a4",
+    "upper_layers": "80b1972add6d7a8969fbb117aedd2070af3a85f6f70419a3b2d39cd085d5556f"
   },
   "endpoint_policy_semantic_sha256": "02fe728823f2d79476d135ac3f306b8f3c5fe9ddd80601e550f5a8a52b927ac3",
   "anchor_policy_semantic_sha256": "154947ff07c28dab2973f461cddb6169c818d3f3df8af9e9bd3f184a5516c7f1",
   "scene_policy_semantic_sha256": "52ab6cc6e6ef6081e9b960ef87e2ffcd145316934ccac78aabb97a823ed05ada",
-  "component_policy_semantic_sha256": "40d7a1217973dfd9b5d0fb8f29edd91b9b9697aad89504ca18d3dc32b68ce3ef",
+  "approved_retention_policy_semantic_sha256": "2490769f5ac13155a5bf5b06c53de6ae974c445dca23b4f828198fe7ecce7de1",
+  "component_policy_semantic_sha256": "252c41844b2ad87093b829901c63d1a987bfaed0aededf3d4fbefb0c99a57103",
   "off_envelope_policy_semantic_sha256": "acc1e52485725c8a9a09e6777a611c5437657012f09cccc4361238f4cfea0a20",
   "crosswalk_policy_semantic_sha256": "707fefa72c69353d31395ec69186f53a29d467d59311ae401f20dbbf0a173efe",
   "counts": {

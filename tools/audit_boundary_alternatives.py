@@ -42,7 +42,7 @@ def main():
     if len(chambers) != len(selected):
         raise ValueError('Unknown component in retention closure')
     result = {
-        'schema_version': 1, 'status': 'BOUNDED_ALTERNATIVE_PROPOSAL; NOT_APPLIED',
+        'schema_version': 1, 'status': 'OWNER_APPROVED_A; APPLIED_TO_DESIGN_ONLY',
         'scope': 'Counterfactual retention of Monitor continuous approaches; no conversion or native traversal certification',
         'input_sha256': {k: hashlib.sha256(getattr(args, k).read_bytes()).hexdigest()
                          for k in ('records', 'contacts', 'inventory')},
@@ -57,7 +57,7 @@ def main():
         'cost': 'Retains this coastal/mountain/cave footprint onMap0; may constrain later ocean/coastline design. Native atlas is not proof it is all canonical mainland. No claim all boat routes are freed.',
         'fallback': 'Retain the full seam contract wherever required relocation cuts a genuinely continuous original route; shifting a cut to an opening door does not remove that requirement',
         'validation_gate': 'Before applying the alternative, regenerate full ownership/transition/actor/schedule/mask reports and verify no unlisted continuous boundary is introduced. If closure expands materially or conflicts with required ocean footprint, revise the choice or retain the seam.',
-        'unchanged_baseline': 'Existing322-row matrices remain the executed full-separation proposal; this alternative is not silently substituted into their counts.'
+        'unchanged_baseline': 'Current matrices are regenerated with approvedA. EarlierB reports remain in Git history; no game conversion.'
     }
     args.output.write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8')
     print(json.dumps({'components': len(selected), 'floor_cells': result['floor_cells'],

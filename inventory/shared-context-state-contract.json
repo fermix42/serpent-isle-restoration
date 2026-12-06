@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approval": "PENDING_CONSOLIDATED_OWNER_SCOPE_REVIEW",
-  "status": "PROPOSED_ENGINE_BACKED_LINKED_CONTEXT; NOT_IMPLEMENTED",
+  "status": "CONDITIONAL_FALLBACK_ONLY; NOT_A_BLANKET_ENGINE_REQUIREMENT",
   "scope": "Roots carrying ROOF_CONTEXT_POLICY_PENDING, SHARED_SNOW_ROOF_CONTEXT_PENDING, CONTEXT_COPY_POLICY_PENDING or SHARED_SUPERSTRUCTURE_CONTEXT_PENDING in the exact root reconciliation; no global clone or second NPC registry",
   "selection": {
     "canonical_owner": "Keep the exact root-plan owner and whole source identity; neither this contract nor projection generation changes canonical root maps",
@@ -9,7 +9,7 @@
     "exceptions": "Exact detached-scene selection takes precedence in the root plan and is not silently reintroduced onMap0. No projection is inferred for an ordinary retained town building or from height alone.",
     "geometry": "Preserve full original shape/frame/XYZ, native footprint, collision, rendering/occlusion and dungeon/ice/light metadata; never slice a source root at a lift or treat it as ceiling-only without proof",
     "manifest": "Proposed PATCH/sirctx.map, versioned and bound to partition/input/rules digests, stable source-root canonical_id, initial canonical native record locator and required projection maps/property profile",
-    "memorial_superstructure": "Include all six exact retained memorial floor/wall/roof roots as linkedMap1 context. They remain canonicalMap0; otherwise the lower passage would lose original overhead collision while retaining only metadata."
+    "memorial_superstructure": "O1 approved retention eliminates all six memorial Map1 projections. They remain nativeMap0 with the whole connected scene."
   },
   "identity_and_queries": [
     "Canonical source-root ID owns state. A projection handle carries canonical identity plus receiving map/context; it is not a second original root or independently mutable object.",
@@ -42,6 +42,7 @@
     "Load/unload both orders, clear_world and save/load with references; native IFIX persistence/reset semantics preserved and aliases never duplicate in archives",
     "Non-restoration objects, global NPCs, ordinary retained buildings, containers and existing scripts retain legacy behavior"
   ],
-  "owner_choice": "Recommend linked engine-backed contexts if preserving both original surface and migrated cave properties is required. Approving this scope accepts a substantive engine facility, not simple map duplication. If declined, revise the affected partition before conversion; do not substitute independently mutable copies or drop properties.",
-  "implementation_phase": "WP5 prerequisite; canonical map/record schema frozen before WP4 generation; candidate behavior remains NOT TESTED"
+  "owner_choice": "Prefer native co-location for in-place underground geography. Only a demonstrated geographically justified and approved split can require dual contexts. Candidate selection counts are not authorization for engine implementation; unsupported migration hypotheses do not justify aliases.",
+  "implementation_phase": "WP5 prerequisite; canonical map/record schema frozen before WP4 generation; candidate behavior remains NOT TESTED",
+  "geographic_gate": "inventory/geographic-migration-eligibility.json"
 }

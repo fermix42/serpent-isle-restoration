@@ -872,3 +872,16 @@ SI camera cached activation remains a no-op, view-only loading avoids travel pur
 Consolidated decision content now uses exact choices/current counts. Final handoff
 awaits remaining R04 affected-domain closure. A clean-revision receipt writer
 records the actual executed source tree; no conversion or M1 acceptance claimed.
+
+## Owner-approved MonitorA and permanent geographic purpose
+
+O1 approved complete33-component retention0 with associated native context. Exact
+rebinding:2357 roots,376 roofs,24117 floor/context cells,17 contents; two seams and
+16 demonstrator eggs retired. Harnna duty224 stays0; five computed points change1→0;
+382 projections removed. Original native evidence retained; no replay/implementation.
+A global existing-evidence screen flags798 numericalMap1 hypotheses without explicit
+geographic justification. They cannot authorize conversion or engine scope; other
+M1 decisions remain pending. This new policy supersedes the earlier full-M1-ready
+claim without discarding completed source/entrance research. Normal runtime file
+drift during this read-only work was identified by the owner as a separate Exult
+launch; original assets and existing saves match the retained baseline.

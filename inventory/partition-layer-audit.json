@@ -1,43 +1,94 @@
 {
+  "approved_retention_policy": {
+    "schema_version": 1,
+    "decision": "O1",
+    "approval": "OWNER_APPROVED_OPTION_A",
+    "approval_date_local": "2026-12-05",
+    "proposed_map": 0,
+    "component_ids": [
+      "C-254-956",
+      "C-256-956",
+      "C-262-9AF",
+      "C-264-956",
+      "C-264-9F6",
+      "C-272-9DF",
+      "C-274-9A6",
+      "C-274-A16",
+      "C-27F-9A4",
+      "C-284-976",
+      "C-284-9C6",
+      "C-28B-9F4",
+      "C-28B-A14",
+      "C-294-976",
+      "C-29B-9F4",
+      "C-2A4-A06",
+      "C-2C2-A23",
+      "C-2C2-A27",
+      "C-2C2-A2B",
+      "C-2C3-A22",
+      "C-2C4-A24",
+      "C-2C7-A22",
+      "C-2CB-A22",
+      "C-2D4-A56",
+      "C-2D6-A56",
+      "C-2E4-A55",
+      "C-2FB-A54",
+      "C-2FB-A84",
+      "C-30B-A44",
+      "C-312-A45",
+      "C-314-A76",
+      "C-316-A44",
+      "C-31F-A74"
+    ],
+    "floor_cells": 10908,
+    "source_selection_sha256": "62985dc017e66b9d4c8011245d1845ba36f3e3986b5e5d80eeb977dbda3ecb98",
+    "scope": "Complete33-component allocation, all associated whole roots/contents/native roof context, actors/schedules and original continuous mouths remainMap0",
+    "geometry_rule": "Exact component floor cells plus contacting whole roots and native roof coverage; never the review bounding rectangle. Native roofs expanded only by the existing engine chunk-coverage rule. Retain objects within that exact context without splitting identities.",
+    "monitor_continuous_seams_required": false,
+    "new_monitor_transport_eggs": 0,
+    "remaining_M1_decisions_approved": false,
+    "implementation_authorized": false,
+    "basis": "Owner approval after local native roofed/roofless footprint visualization: existing coastal mountain belt, no demonstrated geographic benefit from relocation."
+  },
   "scope": "Global proposed XY/root/lift audit, not complete3D volumes or native traversal certification",
-  "ownership_semantic_sha256": "40d7a1217973dfd9b5d0fb8f29edd91b9b9697aad89504ca18d3dc32b68ce3ef",
+  "ownership_semantic_sha256": "252c41844b2ad87093b829901c63d1a987bfaed0aededf3d4fbefb0c99a57103",
   "root_rules_semantic_sha256": "6020145fcd9d0e546459318233c17093575fc4a869edc5f58423f0f2711b434a",
   "input_sha256": {
     "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
     "inventory": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
-    "ownership": "cbaf5e86125de7cf57846feba915885e4626969c33d9fa71fdfb2c317852c63c"
+    "ownership": "dd9a8cc2474659a13d0fc5b3f5a87cf0198e29677deb97004a982035e24dc45e"
   },
   "large_component_counts": {
     "candidates": 1391,
     "maps": {
-      "0": 113,
-      "1": 1278
+      "0": 119,
+      "1": 1272
     },
     "conditional_aboveground": 20,
-    "approved": 0
+    "approved": 6
   },
   "tiny_component_counts": {
     "MAP0": 1996,
     "NO_LARGE_COMPONENT_SEED": 574,
-    "MAP1": 5324
+    "MAP1": 5297
   },
   "tiny_floor_cell_counts": {
     "MAP0": 2078,
     "NO_LARGE_COMPONENT_SEED": 635,
-    "MAP1": 6288
+    "MAP1": 6235
   },
   "tiny_policy": "Inherit only through shared low-root XY contact graph. No seed is unresolved, not automatically Map0/Map1. Mixed seeds are explicit conflicts.",
   "fixed_anchor_checks": 1737,
   "unseeded_tiny_fixed_anchors": [],
   "root_counts": {
-    "LOW_NO_CLASSIFIED_FLOOR_CONTACT": 120636,
-    "HIGH_MAP1": 32898,
-    "HIGH_MAP1_MOUNTAIN_CONTEXT": 26710,
-    "HIGH_MAP1_NON_MOUNTAIN": 6198,
+    "LOW_NO_CLASSIFIED_FLOOR_CONTACT": 120212,
+    "HIGH_MAP1": 32516,
+    "HIGH_MAP1_MOUNTAIN_CONTEXT": 26334,
+    "HIGH_MAP1_NON_MOUNTAIN": 6192,
     "HIGH_NO_CLASSIFIED_FLOOR_CONTACT": 28907,
-    "LOW_MAP1": 98124,
-    "HIGH_MAP0": 4684,
-    "LOW_MAP0": 7557,
+    "LOW_MAP1": 96573,
+    "HIGH_MAP0": 5066,
+    "LOW_MAP0": 9532,
     "CONDITIONAL_ABOVEGROUND_INFLUENCE": 362,
     "HIGH_MIXED_MAPS": 10,
     "BARGE_ASSEMBLY_WORLD_ROOTS": 32,
@@ -46,11 +97,11 @@
   "root_kind_counts": {
     "LOW_NO_CLASSIFIED_FLOOR_CONTACT": {
       "IFIX": 2842,
-      "IREG": 11643,
-      "TERRAIN_RLE": 106151
+      "IREG": 11642,
+      "TERRAIN_RLE": 105728
     },
     "HIGH_MAP1": {
-      "IFIX": 32098,
+      "IFIX": 31716,
       "IREG": 800
     },
     "HIGH_NO_CLASSIFIED_FLOOR_CONTACT": {
@@ -58,18 +109,18 @@
       "IREG": 2315
     },
     "LOW_MAP1": {
-      "IFIX": 5240,
-      "IREG": 16983,
-      "TERRAIN_RLE": 75901
+      "IFIX": 5189,
+      "IREG": 16854,
+      "TERRAIN_RLE": 74530
     },
     "HIGH_MAP0": {
-      "IFIX": 4535,
+      "IFIX": 4917,
       "IREG": 149
     },
     "LOW_MAP0": {
-      "IFIX": 669,
-      "IREG": 1179,
-      "TERRAIN_RLE": 5709
+      "IFIX": 720,
+      "IREG": 1309,
+      "TERRAIN_RLE": 7503
     },
     "HIGH_MIXED_MAPS": {
       "IFIX": 10
@@ -5575,12 +5626,12 @@
     {
       "shape": 962,
       "name": "slate roof",
-      "count": 137
+      "count": 135
     },
     {
       "shape": 871,
       "name": "wall",
-      "count": 118
+      "count": 116
     },
     {
       "shape": 513,
@@ -5673,11 +5724,6 @@
       "count": 29
     },
     {
-      "shape": 369,
-      "name": "floor",
-      "count": 28
-    },
-    {
       "shape": 155,
       "name": "door frame",
       "count": 28
@@ -5696,6 +5742,11 @@
       "shape": 769,
       "name": "wall",
       "count": 27
+    },
+    {
+      "shape": 369,
+      "name": "floor",
+      "count": 26
     },
     {
       "shape": 910,
@@ -6888,9 +6939,13 @@
       "HIGH_MAP1": 4,
       "LOW_MAP1": 4
     },
+    "C-254-956": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
     "C-256-956": {
-      "HIGH_MAP1": 110,
-      "LOW_MAP1": 427
+      "HIGH_MAP0": 110,
+      "LOW_MAP0": 427
     },
     "C-25C-B83": {
       "HIGH_MAP1": 36,
@@ -6900,13 +6955,37 @@
       "HIGH_MAP1": 90,
       "LOW_MAP1": 381
     },
+    "C-262-9AF": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
+    "C-264-956": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
+    "C-264-9F6": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
     "C-272-392": {
       "HIGH_MAP1": 6,
       "LOW_MAP1": 31
     },
+    "C-272-9DF": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
+    "C-274-9A6": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
+    "C-274-A16": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
     "C-27F-9A4": {
-      "HIGH_MAP1": 196,
-      "LOW_MAP1": 838
+      "HIGH_MAP0": 196,
+      "LOW_MAP0": 838
     },
     "C-280-368": {
       "HIGH_MAP1": 2,
@@ -6916,6 +6995,14 @@
       "HIGH_MAP1": 4,
       "LOW_MAP1": 25
     },
+    "C-284-976": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
+    "C-284-9C6": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
     "C-285-39B": {
       "HIGH_MAP1": 2,
       "LOW_MAP1": 6
@@ -6924,6 +7011,18 @@
       "HIGH_MAP1": 8,
       "LOW_MAP1": 31
     },
+    "C-28B-9F4": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 1
+    },
+    "C-28B-A14": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 1
+    },
+    "C-294-976": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
     "C-296-3C6": {
       "HIGH_MAP1": 243,
       "LOW_MAP1": 1039
@@ -6931,6 +7030,10 @@
     "C-299-B94": {
       "HIGH_MAP1": 20,
       "LOW_MAP1": 66
+    },
+    "C-29B-9F4": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 2
     },
     "C-29E-A44": {
       "HIGH_MAP1": 16,
@@ -6956,6 +7059,10 @@
       "HIGH_MAP1": 4,
       "LOW_MAP1": 29
     },
+    "C-2A4-A06": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
     "C-2A4-BCC": {
       "HIGH_MAP1": 6,
       "LOW_MAP1": 19
@@ -6976,9 +7083,33 @@
       "HIGH_MAP1": 4,
       "LOW_MAP1": 31
     },
+    "C-2C2-A23": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 2
+    },
+    "C-2C2-A27": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 2
+    },
+    "C-2C2-A2B": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 2
+    },
+    "C-2C3-A22": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 2
+    },
     "C-2C4-A24": {
-      "HIGH_MAP1": 16,
-      "LOW_MAP1": 38
+      "HIGH_MAP0": 16,
+      "LOW_MAP0": 38
+    },
+    "C-2C7-A22": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 2
+    },
+    "C-2CB-A22": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 2
     },
     "C-2D0-090": {
       "HIGH_MAP1": 461,
@@ -6988,13 +7119,21 @@
       "HIGH_MAP1": 2,
       "LOW_MAP1": 4
     },
+    "C-2D4-A56": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
     "C-2D6-A56": {
-      "HIGH_MAP1": 56,
-      "LOW_MAP1": 223
+      "HIGH_MAP0": 56,
+      "LOW_MAP0": 223
     },
     "C-2DC-394": {
       "HIGH_MAP1": 53,
       "LOW_MAP1": 226
+    },
+    "C-2E4-A55": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 5
     },
     "C-2F6-0A4": {
       "HIGH_MAP1": 102,
@@ -7004,13 +7143,33 @@
       "HIGH_MAP1": 16,
       "LOW_MAP1": 45
     },
+    "C-2FB-A54": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 1
+    },
+    "C-2FB-A84": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 1
+    },
+    "C-30B-A44": {
+      "HIGH_MAP0": 1,
+      "LOW_MAP0": 1
+    },
     "C-312-A45": {
-      "HIGH_MAP1": 10,
-      "LOW_MAP1": 24
+      "HIGH_MAP0": 10,
+      "LOW_MAP0": 24
+    },
+    "C-314-A76": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 1
+    },
+    "C-316-A44": {
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 2
     },
     "C-31F-A74": {
-      "HIGH_MAP1": 2,
-      "LOW_MAP1": 9
+      "HIGH_MAP0": 2,
+      "LOW_MAP0": 9
     },
     "C-321-8A0": {
       "HIGH_MAP1": 2,

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scope": "M1 deliverable audit and proposed implementation/validation order; no implementation or acceptance claim",
-  "m1_engineering_closure": "PROPOSED_DESIGN_READY_FOR_OWNER_REVIEW",
-  "owner_review_ready": true,
+  "m1_engineering_closure": "O1_APPLIED; GEOGRAPHIC_SCOPE_REQUALIFICATION_PENDING",
+  "owner_review_ready": false,
   "implementation_authorized": false,
   "phases": [
     {
@@ -11,12 +11,12 @@
       "purpose": "Review complete proposed design and bind consequential owner choices",
       "work_package": "none",
       "depends_on": [],
-      "state": "READY_FOR_OWNER_REVIEW"
+      "state": "O1_APPROVED; OTHER_GEOGRAPHIC_DECISIONS_PENDING"
     },
     {
       "id": "S0",
       "name": "SCHEMA_FREEZE",
-      "purpose": "Freeze approved inputs, rules and interface/archive schemas",
+      "purpose": "Freeze approved inputs, rules and interface/archive schemas; reject selected Map1 domains lacking positive geographic justification and applicable owner approval",
       "work_package": "WP4_WP5",
       "depends_on": [
         "G0"
@@ -57,7 +57,7 @@
     {
       "id": "E3",
       "name": "VIEW_AND_SEAMS",
-      "purpose": "Implement required view/continuous-cut interfaces after exact aperture/property design",
+      "purpose": "Only implement context/view/seam facilities selected by justified approved geographic splits; Monitor cuts are eliminated",
       "work_package": "WP5",
       "depends_on": [
         "E1",
@@ -201,8 +201,8 @@
     {
       "id": "V10",
       "method": "native_disposable",
-      "scope": "New continuous cuts and actual route/callback ownership",
-      "required_result": "Independent nonparty/party pursuit and schedule transit; final success/failure exactly once; blockage/interruption and reciprocal re-entry; original reach/sight/click/projectiles through apertures",
+      "scope": "Only remaining justified new cuts; no active Monitor seams",
+      "required_result": "Monitor retains native continuous behavior, original barriers/NPCs/callbacks. Any other cut requires positive geographic necessity and approval before its actor/path/interaction tests.",
       "execution_status": "NOT_TESTED_ON_SEPARATED_CANDIDATE"
     },
     {
@@ -280,12 +280,14 @@
     {
       "id": "R01",
       "deliverable": "Authoritative region ownership",
-      "current_evidence_status": "COMPLETE_PROPOSED_OWNER_RULES; OWNER_CHOICE_PENDING",
+      "current_evidence_status": "O1_APPROVED_AND_REBOUND; GLOBAL_GEOGRAPHIC_ELIGIBILITY_SCREENED",
       "evidence": [
         "inventory/component-ownership-proposal.json",
-        "inventory/root-ownership-reconciliation-proposal.json"
+        "inventory/root-ownership-reconciliation-proposal.json",
+        "inventory/approved-monitor-retention.json",
+        "inventory/geographic-migration-eligibility.json"
       ],
-      "remaining": "Owner chooses partition parameters; retain provisionalMap0 defaults and explicit northern conditional set. Regenerate selected variant beforeS0 freeze, without changing original records.",
+      "remaining": "Resolve798 unsubstantiated numericMap1 hypotheses by positive existing geographic evidence or native-retention rebinding, then remaining owner choices. Underground-only rationale rejected.",
       "validation_ids": [
         "V02",
         "V04"
@@ -294,7 +296,7 @@
     {
       "id": "R02",
       "deliverable": "Exact boundaries and lifts",
-      "current_evidence_status": "EXACT_PROPOSED_SELECTORS_AND_RETENTION_ALTERNATIVE",
+      "current_evidence_status": "APPROVED_MONITOR_NATIVE_RETENTION; OTHER_BOUNDARIES_PENDING",
       "evidence": [
         "inventory/entrance-cut-proposals.json",
         "inventory/remaining-landing-context-proposals.json",
@@ -302,7 +304,7 @@
         "docs/EXACT_PRESERVATION_MASKS.md",
         "inventory/monitor-boundary-alternatives.json"
       ],
-      "remaining": "Owner chooses native-boundary retention versus required relocation/seams; futureV04 validates actual collision/lifts, not only stencil geometry.",
+      "remaining": "Monitor uses original native entrances with no artificial cuts. Other boundaries require geographic benefit and remaining owner approval.",
       "validation_ids": [
         "V04",
         "V10"
@@ -311,12 +313,12 @@
     {
       "id": "R03",
       "deliverable": "Complete transition disposition",
-      "current_evidence_status": "COMPLETE_EXECUTED_FULL_SEPARATION_PROPOSAL; ALTERNATIVE_PARAMETER_EXPLICIT",
+      "current_evidence_status": "ALL322_REGENERATED_WITH_APPROVED_MONITOR_A",
       "evidence": [
         "inventory/transition-dispositions-proposal.json",
         "inventory/off-envelope-dispositions-proposal.json"
       ],
-      "remaining": "Current322 matrix is full-separation caseB; rebind chosen33-component retention caseA before schema freeze if accepted. No silent count relabeling.",
+      "remaining": "Native compatibility is separate from geographic eligibility and remaining owner approval; future candidate validation.",
       "validation_ids": [
         "V05",
         "V06"
@@ -455,12 +457,12 @@
     {
       "id": "R11",
       "deliverable": "Remaining risks and owner decisions",
-      "current_evidence_status": "CONSOLIDATED_OWNER_REVIEW_PACKAGE_READY",
+      "current_evidence_status": "O1_APPROVAL_RECORDED; OTHER_DECISIONS_PENDING",
       "evidence": [
         "docs/M1_DECISION_PACKAGE.md",
         "docs/BOUNDARY_ALTERNATIVES.md"
       ],
-      "remaining": "Owner chooses consequential partition/engine scope. No M1 acceptance, implementation permission or campaignPASS inferred.",
+      "remaining": "No blanket approval; new global geographic gate supersedes earlier full-M1 readiness claim.",
       "validation_ids": [
         "V04",
         "V10",
@@ -478,5 +480,17 @@
   ],
   "m1_owner_acceptance": "PENDING",
   "boundary_alternative": "inventory/monitor-boundary-alternatives.json",
-  "teleporter_selector_contract": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md"
+  "teleporter_selector_contract": "docs/TELEPORT_SELECTOR_COMPATIBILITY.md",
+  "approved_decisions": [
+    "O1"
+  ],
+  "remaining_owner_decisions": [
+    "O2",
+    "O3",
+    "O4",
+    "O5"
+  ],
+  "geographic_eligibility": "inventory/geographic-migration-eligibility.json",
+  "geographic_justification_pending": 798,
+  "monitor_retention": "inventory/approved-monitor-retention.json"
 }

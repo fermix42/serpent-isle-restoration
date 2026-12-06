@@ -47,7 +47,7 @@
       ],
       "change_kind": "PRESERVE_WITH_TRANSPORT_REVIEW",
       "implementation": "WP5 original callers and approved cut contract",
-      "treatment": "Keep native membership/eligibility. Membership is not an authored destination map or proof of cross-map following.",
+      "treatment": "Keep native membership/eligibility. Membership is not an authored destination map or proof of cross-map following. Approved Monitor scene stays nativeMap0; no Monitor seam, cross-mouth callback/proximity adapter or Harnna intermap duty. Other cross-map work requires justified partition.",
       "validation": "Join/dismiss/rejoin,waiting/dead exclusions and identity across map/save changes.",
       "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
@@ -78,7 +78,7 @@
       ],
       "change_kind": "CONDITIONAL_USECODE_AND_NARROW_ENGINE",
       "implementation": "WP5 actor-schedule map interface",
-      "treatment": "Attach maps to original/replacement/pending/restored duties where required; retain type-only/get/control behavior. Destination metadata does not implement transport.",
+      "treatment": "Attach maps to original/replacement/pending/restored duties where required; retain type-only/get/control behavior. Destination metadata does not implement transport. Approved Monitor scene stays nativeMap0; no Monitor seam, cross-mouth callback/proximity adapter or Harnna intermap duty. Other cross-map work requires justified partition.",
       "validation": "Override/revert,sameXYZ-otherMap,currentWait/combat/party,inactive-map and save/load.",
       "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
@@ -94,7 +94,7 @@
       ],
       "change_kind": "CONDITIONAL_USECODE_AND_CUT_ENGINE",
       "implementation": "WP5 approved path/callback and nonparty-cut contracts",
-      "treatment": "Use explicit destination map outsideXYZ for any required crossing. SI path optional seventh argument follows always; generic path optional sixth follows simode; reachability optional second map. Preserve native local paths, original stair semantics and callback owners. Do not invent routes or generic warps. Use the bounded88D/8E7/90F source rules and required seam contract.",
+      "treatment": "Use explicit destination map outsideXYZ for any required crossing. SI path optional seventh argument follows always; generic path optional sixth follows simode; reachability optional second map. Preserve native local paths, original stair semantics and callback owners. Do not invent routes or generic warps. Use the bounded88D/8E7/90F source rules and required seam contract. Approved Monitor scene stays nativeMap0; no Monitor seam, cross-mouth callback/proximity adapter or Harnna intermap duty. Other cross-map work requires justified partition.",
       "validation": "Same/cross-map path,blocked gate,callback success/failure,interruption and mid-route save.",
       "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
@@ -113,7 +113,7 @@
       ],
       "change_kind": "CONDITIONAL_MAP_DOMAIN_GUARD",
       "implementation": "WP5 receiver/position predicates; narrow native support only if demonstrated",
-      "treatment": "Use the intended physical/receiver domain and preserve the native predicate, not universal map equality. Declared originally continuous seam regions retain original range/viewport/can-act behavior; apply obstruction only where native did. Other distinct-map domains do not become local from equalXYZ. Terrain queries use explicit owner map.",
+      "treatment": "Use the intended physical/receiver domain and preserve the native predicate, not universal map equality. Declared originally continuous seam regions retain original range/viewport/can-act behavior; apply obstruction only where native did. Other distinct-map domains do not become local from equalXYZ. Terrain queries use explicit owner map. Approved Monitor scene stays nativeMap0; no Monitor seam, cross-mouth callback/proximity adapter or Harnna intermap duty. Other cross-map work requires justified partition.",
       "validation": "EqualXYZ across maps,receiver offscreen/contained,terrain/footprint and original fallbacks.",
       "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     },
@@ -244,5 +244,7 @@
       "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
     }
   ],
-  "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md"
+  "design_contract": "docs/SPATIAL_OPERATION_REWRITE_CONTRACT.md",
+  "approved_monitor_retention": "inventory/approved-monitor-retention.json",
+  "geographic_gate": "inventory/geographic-migration-eligibility.json"
 }

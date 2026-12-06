@@ -1,5 +1,8 @@
 # Monitor cache and memorial boundary proposals
 
+**Current scope after owner approval:** O1 approved OptionA. Both Monitor cuts and16 demonstrator eggs below are historicalB proposals, eliminated from current scope. The complete native allocation staysMap0. Original collar/door observations remain evidence, not seam requirements.
+
+
 These are concrete proposed entrance planes and deterministic low-layer selectors,
 not approved complete migration volumes. Roof/native metadata/terrain closure and
 the continuous-cut behavior decision remain open. No game data was converted.

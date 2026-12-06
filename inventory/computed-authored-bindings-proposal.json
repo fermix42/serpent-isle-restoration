@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "scope": "Proposed bindings of reviewed authored computed subdomains; coverage limits apply per domain",
-  "transition_matrix_semantic_sha256": "5a90a4f48c3b8f7d50143f565aba8f98f4e21e43cabfae7e23317ba45032e839",
+  "transition_matrix_semantic_sha256": "66b4cbd2b566832a5cd532ad0b0ea307526688895c3440e30a0fcf5b4d1cc32f",
   "domain_policy_semantic_sha256": "e9145ab3c1550e7f6d9e2c5cadb0cd337c8b5130e460cc596e2fdc443f6e6f2b",
   "counts": {
     "domains": 41,
     "points": 468,
     "proposed_maps": {
-      "0": 174,
-      "1": 294
+      "0": 179,
+      "1": 289
     }
   },
   "domains": [
@@ -298,11 +298,12 @@
           ],
           "source_assignment_offset": "27C",
           "proposed_binding": {
-            "map": 1,
-            "basis": "EXACT_AUTHORED_FLOOR",
+            "map": 0,
+            "basis": "OWNER_APPROVED_MONITOR_ALLOCATION",
             "component_ids": [
               "C-2C4-A24"
-            ]
+            ],
+            "source_reference": "inventory/approved-monitor-retention.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []
@@ -3672,11 +3673,12 @@
             0
           ],
           "proposed_binding": {
-            "map": 1,
-            "basis": "EXACT_AUTHORED_FLOOR",
+            "map": 0,
+            "basis": "OWNER_APPROVED_MONITOR_ALLOCATION",
             "component_ids": [
               "C-27F-9A4"
-            ]
+            ],
+            "source_reference": "inventory/approved-monitor-retention.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []
@@ -3690,11 +3692,12 @@
             0
           ],
           "proposed_binding": {
-            "map": 1,
-            "basis": "EXACT_AUTHORED_FLOOR",
+            "map": 0,
+            "basis": "OWNER_APPROVED_MONITOR_ALLOCATION",
             "component_ids": [
               "C-27F-9A4"
-            ]
+            ],
+            "source_reference": "inventory/approved-monitor-retention.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []
@@ -3708,11 +3711,12 @@
             0
           ],
           "proposed_binding": {
-            "map": 1,
-            "basis": "EXACT_AUTHORED_FLOOR",
+            "map": 0,
+            "basis": "OWNER_APPROVED_MONITOR_ALLOCATION",
             "component_ids": [
               "C-27F-9A4"
-            ]
+            ],
+            "source_reference": "inventory/approved-monitor-retention.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []
@@ -3726,11 +3730,12 @@
             0
           ],
           "proposed_binding": {
-            "map": 1,
-            "basis": "EXACT_AUTHORED_FLOOR",
+            "map": 0,
+            "basis": "OWNER_APPROVED_MONITOR_ALLOCATION",
             "component_ids": [
               "C-27F-9A4"
-            ]
+            ],
+            "source_reference": "inventory/approved-monitor-retention.json"
           },
           "exact_endpoint_reviews": [],
           "conditional_aboveground_components": []

@@ -4,12 +4,12 @@
   "roof_records": 40654,
   "input_sha256": {
     "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
-    "contacts": "6715a582661c7561178992588aa06e00f4803e7baccf4de1a3da1e68157a2981",
+    "contacts": "e336a7c346c96b47f0d5507c5b5bb72adb51733b915eb7a82677d7c14d3369a4",
     "tfa": "36df7ba7cae42ef9fb1f75ddc0636ecdde445a4273f32875de1edccfc839036a"
   },
   "counts": {
     "ANCHOR_BELOW_STORED_ROOF": 6140,
-    "NO_MOUNTAIN_ROOF_AT_ANCHOR": 16,
+    "NO_MOUNTAIN_ROOF_AT_ANCHOR": 10,
     "ANCHOR_AT_OR_ABOVE_STORED_ROOF": 42
   },
   "conditional_counts": {
@@ -833,21 +833,6 @@
         "count": 2
       },
       {
-        "shape": 962,
-        "name": "slate roof",
-        "count": 2
-      },
-      {
-        "shape": 871,
-        "name": "wall",
-        "count": 2
-      },
-      {
-        "shape": 369,
-        "name": "floor",
-        "count": 2
-      },
-      {
         "shape": 155,
         "name": "door frame",
         "count": 2
@@ -945,9 +930,6 @@
     },
     "C-2DC-394": {
       "ANCHOR_BELOW_STORED_ROOF": 1
-    },
-    "C-312-A45": {
-      "NO_MOUNTAIN_ROOF_AT_ANCHOR": 6
     },
     "C-33F-572": {
       "NO_MOUNTAIN_ROOF_AT_ANCHOR": 1

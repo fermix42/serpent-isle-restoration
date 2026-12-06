@@ -36,3 +36,20 @@ For meaningful completed work: update inventory/docs, validate, scoped issue-lin
 commit, push the development branch, update issue and master status.
 Keep research, implementation, automated/practical validation and owner acceptance
 separate. Do not close a package solely because code exists.
+
+## Permanent geographic purpose and approved Monitor decision
+
+Map separation restores geographically displaced allocations and recovers legitimate
+overworld geography/ocean. Underground status alone is never a migration reason.
+Genuine underground areas beneath existing landmasses stayMap0 wherever practical.
+Require positive geographic conflict/displacement evidence before relocating a domain;
+review envelopes, cave/roof classification or elevation do not establish that evidence.
+Preserve unknown domains natively and flag their migration eligibility rather than
+inventing a coastline. Reuse existing research; avoid artificial cuts/engine work.
+
+Owner-approvedO1 selects OptionA: retain the complete33-component Monitor allocation
+onMap0, including walls/roofs/objects/contents/NPCs and native continuous entrances.
+The Monitor seam and16 demonstrator transport eggs are eliminated from current scope.
+Other M1 decisions remain pending; this approval does not authorize conversion or
+engine/game integration. See inventory/approved-monitor-retention.json and
+inventory/geographic-separation-principle.json. Keep historicalB evidence as history.

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "PERMANENT_OWNER_DIRECTIVE",
+  "principle": "Separate geographically displaced allocations to recover legitimate overworld geography and ocean; underground status alone never justifies relocation.",
+  "in_place_underground": "Retain genuine underground allocations beneath existing landmasses onMap0 wherever practical, including whole walls/roofs/objects/actors and native continuous entrances.",
+  "migration_gate": "Require positive existing geographic displacement/overworld-conflict/ocean-recovery evidence for each migration domain. A review-envelope membership, cave name, darkness, roof or elevation is not that evidence.",
+  "unknown_evidence": "Preserve native state and mark relocation eligibility pending; do not invent a restored coastline or approve a migration by inference. Existing numericMap1 counterfactuals with pending eligibility do not authorize conversion.",
+  "seams": "Do not create artificial boundaries and engine work without demonstrated geographic benefit. Remove Monitor cuts underO1. Any remaining continuous-cut mechanism is conditional on a separately justified and approved relocation.",
+  "approval_scope": "Only MonitorO1 is approved; all other consequential decisions remain pending. No game conversion/integration is authorized."
+}

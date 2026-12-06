@@ -1,5 +1,8 @@
 # Proposed context/view/seam interfaces
 
+**Current scope after owner approval:** Approved Monitor geography remains entirelyMap0, so it requires no cross-mouth view, path, interaction or alias interface. General interfaces below remain conditional on independently justified and approved map splits.
+
+
 These are implementation contracts, not engine declarations or implemented APIs.
 The restoration opt-in must be validated before enabling them. Normal Exult behavior
 and the single ordinary build remain unchanged. Required engine work is substantive;

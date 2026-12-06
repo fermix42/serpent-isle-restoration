@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 
 from reproduce_floor_model import MOUNTAINS, N
+from geographic_retention import Retention
 
 NORMAL = MOUNTAINS-{436, 437, 444, 448, 466, 477}
 
@@ -70,6 +71,7 @@ def main():
     tfa = (args.static/'tfa.dat').read_bytes()
     if hashlib.sha256(tfa).hexdigest() != record_fixture['source_sha256']['tfa.dat']:
         raise ValueError('TFA must match the record fixture')
+    retention = Retention(repo, original_inventory, list(roots.values()), tfa)
     hatch = {rid: r['effect'] for r in read('inventory/native-map-fixups.json')['hatch_rules'] for rid in r['initial_egg_ids']}
     roof_chunks = defaultdict(list)
     for record in roots.values():
@@ -85,6 +87,8 @@ def main():
 
     def point(xyz):
         x, y, z = xyz
+        if retention.contains(xyz):
+            return {'map':0,'basis':'OWNER_APPROVED_MONITOR_ALLOCATION','component_ids':sorted(retention.components & {chambers[floor[y*N+x]-1]['id']}) if floor[y*N+x] else [],'source_reference':'inventory/approved-monitor-retention.json'}
         if tuple(xyz) in anchor_reviews:
             review = anchor_reviews[tuple(xyz)]
             return {'map': review['proposed_map'], 'basis': 'EXACT_REVIEWED_SURFACE_ANCHOR',
@@ -126,6 +130,7 @@ def main():
 
     def source(record):
         rid = record['id']
+        if rid in retention.roots:return {'map':0,'basis':'OWNER_APPROVED_MONITOR_WHOLE_ROOT','component_ids':contacts[rid]['component_ids'],'source_reference':'inventory/approved-monitor-retention.json'}
         binding = contacts[rid]
         domain = binding['candidate_maps']
         xyz = record['world_xyz']
@@ -198,6 +203,7 @@ def main():
               'endpoint_policy_semantic_sha256': hashlib.sha256(json.dumps(endpoint_reviews, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'anchor_policy_semantic_sha256': hashlib.sha256(json.dumps(anchor_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'scene_policy_semantic_sha256': hashlib.sha256(json.dumps(scene_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
+              'approved_retention_policy_semantic_sha256':hashlib.sha256(json.dumps(retention.policy,sort_keys=True,separators=(',',':')).encode()).hexdigest(),
               'component_policy_semantic_sha256': hashlib.sha256(json.dumps(component_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'off_envelope_policy_semantic_sha256': hashlib.sha256(json.dumps(off_policy, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
               'crosswalk_policy_semantic_sha256': hashlib.sha256(json.dumps(crosswalk, sort_keys=True, separators=(',', ':')).encode()).hexdigest(),

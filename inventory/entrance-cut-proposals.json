@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "PROPOSED_GEOMETRIC_CUTS; OWNER_APPROVAL_PENDING; NOT_IMPLEMENTED",
+  "status": "HISTORICAL_MONITOR_B_PROPOSAL; ELIMINATED_BY_APPROVED_A",
   "coordinate_system": "decimal original XYZ; proposed Map0 overworld and Map1 underground",
   "stencil_recipe": "inventory-v2-xy-recovered-v1",
   "stencil_sha256": "9e0abc030a746762d5df05fc17a78cb450e06632e51e971c5d72a495bd910eb1",
@@ -88,7 +88,8 @@
         "Continuous-cut owner behavior decision"
       ],
       "native_clearance_evidence": "validation/cut-collars-20261205.json",
-      "original_collar_status": "OBSERVED_NATIVE_TILE_BY_TILE_BIDIRECTIONAL_ARRIVAL"
+      "original_collar_status": "OBSERVED_NATIVE_TILE_BY_TILE_BIDIRECTIONAL_ARRIVAL",
+      "current_status": "ELIMINATED_BY_OWNER_APPROVED_OPTION_A"
     },
     {
       "id": "CUT-U02-MEMORIAL-EAST",
@@ -170,7 +171,10 @@
         "Continuous-cut owner behavior decision"
       ],
       "native_clearance_evidence": "validation/cut-collars-20261205.json",
-      "original_collar_status": "OBSERVED_NATIVE_TILE_BY_TILE_BIDIRECTIONAL_ARRIVAL"
+      "original_collar_status": "OBSERVED_NATIVE_TILE_BY_TILE_BIDIRECTIONAL_ARRIVAL",
+      "current_status": "ELIMINATED_BY_OWNER_APPROVED_OPTION_A"
     }
-  ]
+  ],
+  "active_entrances": [],
+  "current_monitor_transport_egg_count": 0
 }

@@ -1,6 +1,6 @@
 {
   "scope": "Proposed structural XY/root closure, not implementation or native geometry certification",
-  "cut_definitions_semantic_sha256": "74156003aa2b72eca2514c2929912c0926994d387016803dd4b29e85d5ff65d3",
+  "cut_definitions_semantic_sha256": "6277da52ed1c4d070174999f191e8ef8eefd21daf1a7635d7e6f4243755b6c1b",
   "source_sha256": {
     "records": "60caddfc9cf2db46fa67cf7fede2ff11b97935a2ead4d5ade73e0531d57f946b",
     "inventory": "e95affb8814207cf93119bce58cd91f8f3275142aceaa89a9c97e00e31bd0f77",
@@ -89,5 +89,7 @@
       "root_id_set_sha256": "96b37df73f52c719745084da5dfb90d89aa9bc6d1e5e90bc416e87c8988b7e00",
       "status": "DETERMINISTIC_LOW_LAYER_PROPOSAL; NATIVE_METADATA_ROOF_AND_TERRAIN_CLOSURE_PENDING"
     }
-  ]
+  ],
+  "historical_cut_definitions_semantic_sha256": "74156003aa2b72eca2514c2929912c0926994d387016803dd4b29e85d5ff65d3",
+  "current_status": "HISTORICAL_B_RESEARCH; MONITOR_CUTS_ELIMINATED_BY_O1"
 }
