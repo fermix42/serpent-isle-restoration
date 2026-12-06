@@ -1,0 +1,188 @@
+{
+  "scope": "Representative native environment/static fixes and lever activation; not full campaign or official acceptance",
+  "host_base": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+  "CLI_only_observations": "e74874694",
+  "runs": [
+    {
+      "run": "stock-environment-c",
+      "active_map_first": false,
+      "checks": [
+        {
+          "check": "391,1382 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "391,1382 original dungeon/ice metadata preserved",
+          "pass": false
+        },
+        {
+          "check": "647,873 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "647,873 original dungeon/ice metadata preserved",
+          "pass": false
+        },
+        {
+          "check": "753,876 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "753,876 original dungeon/ice metadata preserved",
+          "pass": true
+        },
+        {
+          "check": "35,1942 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "35,1942 original dungeon/ice metadata preserved",
+          "pass": false
+        },
+        {
+          "check": "2937,2727 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "2937,2727 original dungeon/ice metadata preserved",
+          "pass": false
+        },
+        {
+          "check": "Native static removal at35,1942",
+          "pass": true
+        },
+        {
+          "check": "Native static removal at35,1954",
+          "pass": false
+        },
+        {
+          "check": "Native static removal at60,1937",
+          "pass": true
+        },
+        {
+          "check": "Native static removal at406,2548",
+          "pass": true
+        },
+        {
+          "check": "Silver Seed lever at corrected native tile/lift",
+          "pass": true
+        },
+        {
+          "check": "Static lever correction survives native save/load",
+          "pass": true
+        }
+      ],
+      "candidate_result": {
+        "assertions": 16,
+        "failures": 5,
+        "result": "FAIL",
+        "exit_code": 0
+      }
+    },
+    {
+      "run": "stock-environment-d-lever",
+      "active_map_first": true,
+      "checks": [
+        {
+          "check": "391,1382 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "391,1382 original dungeon/ice metadata preserved",
+          "pass": true
+        },
+        {
+          "check": "647,873 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "647,873 original dungeon/ice metadata preserved",
+          "pass": true
+        },
+        {
+          "check": "753,876 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "753,876 original dungeon/ice metadata preserved",
+          "pass": true
+        },
+        {
+          "check": "35,1942 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "35,1942 original dungeon/ice metadata preserved",
+          "pass": true
+        },
+        {
+          "check": "2937,2727 original terrain preserved",
+          "pass": true
+        },
+        {
+          "check": "2937,2727 original dungeon/ice metadata preserved",
+          "pass": true
+        },
+        {
+          "check": "Native static removal at35,1942",
+          "pass": true
+        },
+        {
+          "check": "Native static removal at35,1954",
+          "pass": true
+        },
+        {
+          "check": "Native static removal at60,1937",
+          "pass": true
+        },
+        {
+          "check": "Native static removal at406,2548",
+          "pass": true
+        },
+        {
+          "check": "Silver Seed lever at corrected native tile/lift",
+          "pass": true
+        },
+        {
+          "check": "Silver Seed lever activation matches original native behavior",
+          "pass": true
+        },
+        {
+          "check": "Static lever correction survives native save/load",
+          "pass": true
+        },
+        {
+          "check": "Silver Seed dungeon metadata survives native save/load",
+          "pass": true
+        }
+      ],
+      "candidate_result": {
+        "assertions": 18,
+        "failures": 0,
+        "result": "PASS",
+        "exit_code": 0
+      },
+      "lever_native_transition": {
+        "before": [
+          {
+            "shape": 787,
+            "frame": 5,
+            "quality": 3,
+            "z": 2
+          }
+        ],
+        "after": [
+          {
+            "shape": 787,
+            "frame": 4,
+            "quality": 3,
+            "z": 2
+          }
+        ]
+      }
+    }
+  ],
+  "correction": "Earlier absence inference for second instrument was wrong: original692 frame0 is at35,1954,lift2; native XY query ignores Z. PrototypeD removes this source IREG record. Earlier receipts retained as superseded history.",
+  "open_constraint": "Inactive IFIX metadata loading differs; active destination loading matches. Remote scene contexts still require investigation.",
+  "desktop_control_used": false
+}

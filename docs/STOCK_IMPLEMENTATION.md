@@ -89,6 +89,31 @@ The natural opening/storm/physical Shamino reunion scenario was revalidated onC
 and passes eight checks. See `validation/stock-native-startup-and-returns.json`.
 Future duties and remote scene contexts still require their own validation.
 
+## Static fix correction and native environment evidence
+
+PrototypeD corrects the earlier second-instrument omission. The original692/frame0
+record is at35,1954,lift2 (`u7ireg54:000A76`), although the native fixup's query
+uses lift0: its XY search ignores Z. The previous strict XYZ match incorrectly
+reported absence. Earlier receipts are preserved as history, superseded by this
+correction. No terrain change is needed. Static preapplication now removes four
+original IREG records and moves the original Silver Seed lever, preserving quality3.
+
+Baseline environment comparison against original-game resources passes eighteen
+assertions with native active-map destination loading: five terrain/dungeon sample
+pairs, four removals, corrected lever placement, actual lever activation matching
+the original5-to-4 frame change at lift2/quality3, and lever/dungeon persistence
+through save/load. Setup teleports are synthetic entrance setup; this is native
+mechanism validation, not campaign progress. Native startup checks onD also pass.
+
+The separate inactive-load probe fails four dungeon metadata comparisons
+(original lift5 versus missing0), plus the now-corrected instrument omission inC.
+It is retained as FAIL. This identifies an active-owner loading constraint, not
+yet a demonstrated unavoidable mod blocker. Native destination-first loading
+works without engine changes; remote query/camera execution contexts still need
+their own tests and native alternatives. Do not hide the inactive-loading failure
+or conclude active-map tests establish all remote scenes.
+See `validation/stock-native-environment.json` for both passing and failing scopes.
+
 ## First implementation checkpoint
 
 The official Windows 1.12.1-1 installer was obtained through the official download

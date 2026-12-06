@@ -1,7 +1,7 @@
 """Preapply source-proven static SI fixes to relocated native initial IREG.
 
 These reproduce official SI startup fixes, not new restoration gameplay rules.
-The second Skullcrusher instrument has no matching original world record.
+Native nearby lookup ignores source Z: the second instrument is actually at lift2.
 """
 from native_resources import read_flex, write_flex
 from read_world_records import WorldRecords
@@ -9,7 +9,7 @@ from read_world_records import WorldRecords
 
 def apply(archive, static):
     specs = {(35,1942,0,690,0): ('remove', 1),
-             (35,1954,0,692,0): ('remove', 0),
+             (35,1954,2,692,0): ('remove', 1),
              (60,1937,0,275,0): ('remove', 1),
              (406,2548,0,275,4): ('remove', 1),
              (2936,2726,0,787,5): ('move_lever', 1)}
@@ -51,6 +51,6 @@ def apply(archive, static):
     if any(seen[key] != expected for key, (_, expected) in specs.items()):
         raise ValueError('Static native fixup source identity/count mismatch')
     return write_flex(outer, archive[:128]), {
-        'removed_records': 3, 'moved_levers': 1,
-        'absent_original_second_instrument': True,
+        'removed_records': 4, 'moved_levers': 1,
+        'second_instrument_original_lift': 2,
         'sources': ['gamemgr/sigame.cc', 'gamemap.cc']}
