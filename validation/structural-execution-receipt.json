@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "scope": "Executed structural/provenance checks only; not native gameplay, conversion, owner approval or M1 acceptance",
-  "tested_commit": "0e87d341d9b043013fe0e06176b9721a48b6efad",
-  "tested_tree": "b416c51e6140de92ebcac5aa21e607d42b10c757",
-  "tested_at_utc": "2026-12-06T03:18:46.041650+00:00",
+  "tested_commit": "eb7edfb8413cfda213fa57952675692971806101",
+  "tested_tree": "b3a79324af3ca120067746f28abdf565b039ae8c",
+  "tested_at_utc": "2026-12-06T03:41:21.232164+00:00",
   "worktree_clean_before_and_after": true,
   "command": [
     "python",
@@ -12,10 +12,10 @@
   "python_version": "3.14.10",
   "returncode": 0,
   "pass": true,
-  "checks_total": 147,
-  "checks_passed": 147,
-  "files_checked": 175,
-  "stdout_sha256": "768f5084306381fdc30449a0c182a142ffc5637bd8dc778ed6bb1bf4f95bd542",
+  "checks_total": 149,
+  "checks_passed": 149,
+  "files_checked": 177,
+  "stdout_sha256": "00f4a0643d2046156df51f3a145855855d639edd4037e4c92786797b7b67c6fa",
   "check_results": [
     {
       "check": "regions count",
@@ -582,7 +582,15 @@
       "pass": true
     },
     {
-      "check": "cross-map routing conservatively preserves original mutable teleporter selectors",
+      "check": "native11 recommendation binds all83 coordinate rows without parallel routing",
+      "pass": true
+    },
+    {
+      "check": "native11 bounded review preserves original frame0 and5 and policy provenance",
+      "pass": true
+    },
+    {
+      "check": "native11 representative evidence retains22 passing assertions and original fixture failures",
       "pass": true
     },
     {
