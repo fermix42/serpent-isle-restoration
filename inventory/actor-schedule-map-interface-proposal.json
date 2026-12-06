@@ -45,5 +45,9 @@
     "usecode/intrinsics.cc:modify_schedule readsXYZ only; revert_schedule reloads native schedule.dat",
     "docs/NPC_SCHEDULE_MAP_DESIGN.md source-confirmed native equality, Wait and inactive-map behavior",
     "tools/compiler/ucsym.cc:Uc_intrinsic_symbol::gen_call emits actual parmcnt after intrinsic ID; no fixed four-argument ABI encoding"
-  ]
+  ],
+  "engine_issues": {
+    "initial_placement": "https://github.com/fermix42/dwd-exult/issues/3",
+    "schedule_map_state": "https://github.com/fermix42/dwd-exult/issues/4"
+  }
 }

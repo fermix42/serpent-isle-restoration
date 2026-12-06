@@ -697,3 +697,12 @@ treatment and future validation contracts; source/site/policy provenance reconci
 This is mechanism traceability, not8782 proven defects or full branch/map closure.
 Source confirms native update_last_createdXYZ/map and create_new_object2 delegation;
 no redundant placement enhancement required. Accepted audio remains protected.
+
+## Initial/schedule engine issues and exterior material evidence
+
+Created DWD issues3(initial map before native placement) and4(schedule target-map
+metadata/persistence) against committed source/interface evidence; no implementation.
+Original map/chunk lookup identifies shape48/frame5 at four negative-space samples.
+Its TFA8,0,0 and native terrain checks support a proposed ordinary-walker-blocking
+black candidate fill. Explicitly exclude any claim it blocks fly/swim/ethereal/raised
+movement; exact preserved-cell mask and boundary treatment remain unfinished.

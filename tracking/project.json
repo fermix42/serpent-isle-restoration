@@ -392,6 +392,18 @@
       "scope": "Restoration opt-in pre-extraction save partition compatibility guard",
       "status": "SPECIFIED_NOT_IMPLEMENTED",
       "contract": "inventory/restoration-save-partition-contract.json"
+    },
+    {
+      "url": "https://github.com/fermix42/dwd-exult/issues/3",
+      "scope": "Opt-in initial actor map before placement",
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "contract": "inventory/actor-schedule-map-interface-proposal.json"
+    },
+    {
+      "url": "https://github.com/fermix42/dwd-exult/issues/4",
+      "scope": "Opt-in schedule destination map state/persistence; transport separate",
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "contract": "inventory/actor-schedule-map-interface-proposal.json"
     }
   ],
   "m1_decision_package": {

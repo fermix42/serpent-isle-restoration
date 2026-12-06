@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "approval": "PENDING",
+  "scope": "Proposed reversible M1 exterior terrain fill, not ocean/coastline construction or a generated candidate",
+  "fill_shape": 48,
+  "fill_frame": 5,
+  "terrain_cell_word_hex": "1430",
+  "source_tfa_bytes": [
+    8,
+    0,
+    0
+  ],
+  "source_tfa_sha256": "36df7ba7cae42ef9fb1f75ddc0636ecdde445a4273f32875de1edccfc839036a",
+  "original_sample_xy": [
+    [
+      2700,
+      150
+    ],
+    [
+      2560,
+      128
+    ],
+    [
+      2500,
+      150
+    ],
+    [
+      2400,
+      100
+    ]
+  ],
+  "basis": "Original map/chunk lookup identifies shape48/frame5 at all four sampled negative-space tiles; native roofed atlas0A shows black exterior. Raw TFA marks solid/nonwater/height0.",
+  "native_movement_limit": "Check_terrain yields solid bit; Chunk_cache::is_blocked rejects ordinary non-swimming/non-flying walkers at new_lift0. This is not a barrier for flying, swimming-capable, ethereal, map-edit or raised movement.",
+  "proposed_application": [
+    "Use only in exact approved Map1 exterior and selected vacated-Map0 candidate cells; preserve retained geography and approved collars/context",
+    "Construct per-instance chunk variants in the shared u7chunks dictionary; do not modify original shared templates in place",
+    "Keep original cell/template pointers in the local conversion provenance so later WP7 ocean work is separate and reversible",
+    "Do not extend this fill across valid original paths, raised floors, scene areas, landing collars or retained surface structures"
+  ],
+  "design_gates": [
+    "Complete deterministic preserved-cell mask from approved allocation/layer/scene/collar selectors",
+    "Confirm native supplemental metadata and candidate rendering/collision before accepting the tile in generated output",
+    "Specify boundary treatment for flying, swimming, ethereal and raised actors where relevant; no claim the flat tile alone seals Map1",
+    "Owner acceptance of visible temporary negative space rather than premature ocean restoration"
+  ],
+  "validation": [
+    "Source lookup/TFA provenance reproduces exact shape/frame/cell word",
+    "Original retained terrain and all authored source/destination/collar cells outside approved fill remain unchanged",
+    "Candidate native walk/swim/fly/raised boundary checks use actual actors and movement completion",
+    "No Map1 exterior leak, reciprocal portal loop or route regression; compare original and generated entry geometry",
+    "No original assets/config/saves or accepted art/audio changed"
+  ],
+  "native_sources": [
+    "objs/chunks.cc:Check_terrain",
+    "objs/chunks.cc:Chunk_cache::is_blocked lift0 terrain checks",
+    "tools/read_world_records.py:original u7map/u7chunks pointer and shape/frame encoding"
+  ],
+  "source_map_sha256": "c6d4592f841cb71f4a09b80b2379ff28a8d0a3ffc4729f3d5b0a7787cd2c9488",
+  "source_chunks_sha256": "edfb1e095d2da7f0d106763512375cf71bd8c0a399744f8b354cf22728dcd61d"
+}
