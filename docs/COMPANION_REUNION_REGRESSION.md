@@ -10,6 +10,11 @@ The original candidate and all owner saves remain untouched. A private,
 hash-verified snapshot preserves 309 save/gamedat/configuration files. Diagnosis
 loads disposable copies only; the original files still match their captured hashes.
 
+Correction source: `4c1299970131a7921d96b21f07fbf363bdba7167`.
+Native diagnostics/test source: `4a2c7abc8c02f215c80116f88f25de3e22c0b015`.
+Installed Exult.exe SHA-256:
+`6ceafea14ed70fed6d422416f8ce22ee55729833d507b046fe2ca7e6bdfbc284`.
+
 ## Actual owner-save state
 
 The Avatar is on Map00 at (644, 2678, 0). Native global actor inspection reports:
@@ -98,7 +103,9 @@ Use its `Launch-Restoration.cmd`. It contains the new patch and the ordinary
 executable with read-only NPC diagnostic fields. The earlier owner installation
 is preserved separately. **Start a fresh game:** older candidate saves contain
 the incorrect live schedule maps and have a different partition fingerprint.
-No save migration or one-off actor repair has been applied. The preserved owner
+Three installed-package checks also pass: correct initial actor/Wait metadata,
+atomic rejection of the older owner partition, and preservation of Avatar/input
+state after refusal. No save migration or one-off actor repair has been applied. The preserved owner
 save remains available for diagnosis with the original candidate.
 
 Full campaign fidelity, later companion quest arcs, WP7/WP8 and release acceptance

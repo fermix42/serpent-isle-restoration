@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "M1 accepted; WP4/WP5 integrated isolated candidate handed off for owner review.59 structural,23 integrated native and18 ordinary regression assertions PASS; exact clean-source artifact adds8 native checks. Full WP6 campaigns, WP7/WP8 and release are not started/accepted.",
+  "snapshot": "Owner-reported companion reunion regression corrected: explicit storm/reunion Map00 duties and original Map00 Wait placeholders restored. Original8/8 and corrected8/8 natural opening/reunion assertions PASS;59 structural checks PASS. Corrected isolated candidate available; no full campaign acceptance.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -95,7 +95,7 @@
         "WP3",
         "WP4"
       ],
-      "implementation_progress": "Engine prerequisites implemented;263 movement sites accounted (261 corrected,two dormant preserved),113 shared callers, classifiers, reviewed schedules and scene queries/creation. Natural opening4, travel/identity8, environment8 and installed save guard3 native assertions PASS; ordinary BG8/SI10. Final exact artifact adds8 arrival/save/identity checks. WP6 full branches remain unqualified."
+      "implementation_progress": "Engine prerequisites implemented;263 movement sites accounted (261 corrected,two dormant preserved),113 shared callers, classifiers, reviewed schedules and scene queries/creation. Natural opening4, travel/identity8, environment8 and installed save guard3 native assertions PASS; ordinary BG8/SI10. Final exact artifact adds8 arrival/save/identity checks. WP6 full branches remain unqualified. Owner regression11 corrected: original8/corrected8 natural companion reunion assertions pass;59 structural checks. Earlier shore-only opening coverage was insufficient for reunion."
     },
     "WP6": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/7",
@@ -746,12 +746,12 @@
   "implementation_approval": "inventory/approved-m1-implementation.json",
   "implementation_execution": {
     "status": "INTEGRATED_CANDIDATE_HANDOFF",
-    "engine_source": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
+    "engine_source": "4a2c7abc8c02f215c80116f88f25de3e22c0b015",
     "engine_behavior_source": "29ad51b89d8dacfb0fcc375d7128fe645752912e",
-    "restoration_source": "6461ad868aa0f821e4a39a948bbcbf7c8f35bae4",
-    "engine_sha256": "aa77323bd578a19e599699e78a235e371f8cebaa84121fc217f88977a030b4a3",
-    "candidate_manifest_sha256": "f32456a8e36ed7b51db6f92248840f1ca2f558ce9561073648bf0dc596f3e4c5",
-    "handoff": "docs/INTEGRATED_CANDIDATE_HANDOFF.md",
+    "restoration_source": "4c1299970131a7921d96b21f07fbf363bdba7167",
+    "engine_sha256": "6ceafea14ed70fed6d422416f8ce22ee55729833d507b046fe2ca7e6bdfbc284",
+    "candidate_manifest_sha256": "f31e949a7ad8262d24430885f175fbfc75757f1496bd7447c3866d32bf294f5f",
+    "handoff": "docs/COMPANION_REUNION_REGRESSION.md",
     "structural_checks_passed": 59,
     "integrated_native_assertions_passed": 23,
     "ordinary_regression_assertions_passed": 18,
@@ -761,8 +761,35 @@
     "WP6": "NOT_STARTED",
     "WP7": "NOT_STARTED",
     "WP8": "NOT_STARTED",
-    "release_ready": false
+    "release_ready": false,
+    "prior_integrated_assertions_scope": "Initial candidate baseline23, not the later reunion; retained only for unchanged behavior."
   },
   "handoff_gate": "OWNER_REVIEW_BEFORE_WP6",
-  "owner_review_pending": true
+  "owner_review_pending": true,
+  "companion_reunion_correction": {
+    "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/11",
+    "status": "FIXED_VALIDATED_CORRECTED_CANDIDATE",
+    "owner_save_preserved": true,
+    "natural_original_passed": 8,
+    "natural_corrected_passed": 8,
+    "structural_passed": 59,
+    "runtime_schedule_sites_added": [
+      "759:287",
+      "759:2A4",
+      "401:22E",
+      "402:290"
+    ],
+    "original_wait_rows_map0": [
+      0,
+      1
+    ],
+    "original_schedule_map_counts": {
+      "0": 506,
+      "1": 75
+    },
+    "fresh_start_required": true,
+    "report": "docs/COMPANION_REUNION_REGRESSION.md",
+    "receipt": "validation/companion-reunion-correction.json",
+    "installed_smoke_passed": 3
+  }
 }

@@ -1,3 +1,9 @@
+> **Owner-playtest correction:** companion storm/reunion map bindings are fixed.
+> Use the [corrected candidate and diagnosis](docs/COMPANION_REUNION_REGRESSION.md).
+> The initial handoff candidate remains preserved for diagnosis. Original and
+> corrected natural opening/reunion comparisons both pass8/8; no party/flag or
+> teleport workaround was used.
+
 # Serpent Isle Restoration
 
 **Current status: M1 accepted; integrated WP4/WP5 development candidate available for owner review.**

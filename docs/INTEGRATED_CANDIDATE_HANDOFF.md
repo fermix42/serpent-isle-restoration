@@ -1,3 +1,9 @@
+> **Superseded installation:** owner playtesting found a companion reunion defect
+> in the initial candidate described below. The [focused correction and current
+> candidate](COMPANION_REUNION_REGRESSION.md) replace its launch/source/artifact
+> references. The earlier results remain historical evidence for their stated
+> scope; the earlier opening check did not qualify the later Shamino reunion.
+
 # Native two-map development candidate handoff
 
 WP4 and WP5 have an integrated, isolated local development candidate for owner
