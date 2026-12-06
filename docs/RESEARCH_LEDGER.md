@@ -599,3 +599,21 @@ engine contracts and project tracker; publication dependency10 remains closed.
 Separately inspected seven mountain-side context exceptions: all are nonsolid class14
 IFIX at storedZ5 (shapes931/959). This does not prove immutability or discharge their
 mutation/query/context policy gate. No engine implementation occurred.
+
+## Mountain-side context query evidence
+
+Reproducible795-site scan across three query intrinsics found no literal931/959
+shape candidate.640 other-positive literal sites are separated from47 with function
+diagnostics and108 dynamic/wildcard/unresolved sites. All42 diagnostic functions
+retained. This is bounded query discovery, not alias/immutability proof, so static
+context-copy acceptance remains open. No engine or original resource changes.
+
+## Global root plan reconciliation
+
+Combined existing policies into a reproducible aggregate whole-root plan:292817
+roots,3331 descendants, proposed161107Map0/131700Map1/10unresolved. Exact scene rules
+cover691 roots and do not conflict with explicit exceptions. All32 barge roots
+remain assembly-owned. Ten unresolved IDs are one shape436/Z15 shared snow-roof
+class across retained C-04C-370 and cave C-049-372.148852 unselected roots retain
+Map0 provisionally; this is explicitly not proof of full non-stencil scene closure.
+Roof/context/eligibility gates remain counted and no original resources were output.

@@ -140,3 +140,47 @@ The reviewed literal movement, computed numeric-domain, initial actor, schedule 
 84E placement binding records contain no direct references to these20 conditional
 components. That bounded result does not cover dynamic destinations, remote queries
 or transitive scripts; it must not be read as absence of further dependencies.
+
+
+## Bounded mountain-side query audit
+
+The seven named mountain-side context roots use shapes931/959, are nonsolid class14
+IFIX and have storedZ5. The [query discovery](../inventory/mountain-side-query-candidates.json)
+scans all795 original find_nearby/find_nearest/find_object sites with conservative
+shape-argument provenance. No candidate contains a literal931/959 shape argument.
+640 calls resolve to other positive literal shapes without function diagnostics;
+47 positive-literal calls retain function diagnostics, and108 calls have dynamic,
+wildcard or unresolved shape origins. All42 diagnostic-bearing functions remain
+recorded. No direct search absence is promoted to a proof of immutability.
+
+The [reproducer](../tools/audit_context_queries.py) emits candidate IDs/provenance
+only, not original instructions. Its scope excludes other query mechanisms, native
+world updates, dynamic aliases, direct item references and shape/frame mutations.
+Consequently the seven-piece context-copy policy remains open. This audit narrows
+explicit shape-query exposure; it neither approves duplicate logical identities nor
+requires replaying every original quest to discover hypothetical mutations.
+
+
+## Whole-root rule reconciliation
+
+The [reconciliation proposal](../inventory/root-ownership-reconciliation-proposal.json)
+combines existing contact/layer evidence, exact exceptions,32 barge assembly roots
+and691 roots in the two detached scenes. It covers all292817 original world roots
+and3331 true contained descendants. Proposed root maps are161107Map0/131700Map1,
+with10 unresolved. Contained descendants follow their actual roots:1540Map0/1791Map1.
+The full private plan is fingerprinted; no original record distribution is published.
+
+This is not final whole-world selection acceptance.148852 roots have no positive
+selection under these rules and provisionally retain their original Map0 ownership.
+That safe retention does not certify non-stencil scene completeness.362 roots still
+carry conditional aboveground eligibility;26700 have roof-context policy gates,
+691 have detached-scene acceptance gates and8 have explicit context-copy gates.
+Gate counts overlap and must not be summed as independent unresolved records.
+
+The10 unresolved roots are all shape436/frame0 solid snow-mountain IFIX at storedZ15
+in superchunk24. Each contacts both C-04C-370 (retained) and C-049-372 (proposed cave).
+They are one shared roof/context boundary class, not ten unidentified rooms. Their
+original IDs remain in the report for an explicit state/roof policy. Do not choose
+one map solely from anchor proximity, slice their geometry at a floor boundary or
+silently clone them as independent mutable originals. This groups the remaining
+root-owner ambiguity while retaining the separate low shared-terrain context case.

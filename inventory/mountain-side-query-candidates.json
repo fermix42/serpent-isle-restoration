@@ -1,0 +1,1845 @@
+{
+  "schema_version": 1,
+  "source_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "shapes": [
+    931,
+    959
+  ],
+  "scope": "Direct shape-argument provenance for three query intrinsics only; not shape mutation, alias, branch or immutability proof",
+  "counts": {
+    "OTHER_POSITIVE_LITERAL_SHAPE": 640,
+    "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS": 47,
+    "DYNAMIC_WILDCARD_OR_UNRESOLVED": 108
+  },
+  "functions_with_diagnostics": {
+    "0E4": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 0E4"
+    ],
+    "151": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 151"
+    ],
+    "17D": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 17D"
+    ],
+    "1C3": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+    ],
+    "36A": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 36A"
+    ],
+    "403": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 403"
+    ],
+    "40F": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 40F"
+    ],
+    "410": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 410"
+    ],
+    "411": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 411"
+    ],
+    "414": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 414"
+    ],
+    "417": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 417"
+    ],
+    "41A": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41A"
+    ],
+    "41B": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41B"
+    ],
+    "41C": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41C"
+    ],
+    "41F": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+    ],
+    "428": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 428"
+    ],
+    "42A": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42A"
+    ],
+    "42B": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42B"
+    ],
+    "42C": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42C"
+    ],
+    "436": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 436"
+    ],
+    "43B": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43B"
+    ],
+    "43E": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43E"
+    ],
+    "43F": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43F"
+    ],
+    "440": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 440"
+    ],
+    "443": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 443"
+    ],
+    "448": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+    ],
+    "44A": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44A"
+    ],
+    "44B": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44B"
+    ],
+    "44C": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44C"
+    ],
+    "496": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 496"
+    ],
+    "4A8": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4A8"
+    ],
+    "4AA": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4AA"
+    ],
+    "4B2": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B2"
+    ],
+    "4B3": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+    ],
+    "4B4": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B4"
+    ],
+    "4CA": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4CA"
+    ],
+    "4D1": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D1"
+    ],
+    "4D4": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D4"
+    ],
+    "4D5": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D5"
+    ],
+    "526": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 526"
+    ],
+    "625": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+    ],
+    "7FC": [
+      "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 7FC"
+    ]
+  },
+  "review_candidates": [
+    {
+      "id": "0E4:474",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:228"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 0E4"
+      ]
+    },
+    {
+      "id": "0E4:5B9",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:228"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 0E4"
+      ]
+    },
+    {
+      "id": "109:081",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "151:02D",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:337"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 151"
+      ]
+    },
+    {
+      "id": "151:27C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:705"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 151"
+      ]
+    },
+    {
+      "id": "17D:0B9",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:381"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 17D"
+      ]
+    },
+    {
+      "id": "1C3:CBA",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ]
+    },
+    {
+      "id": "1C3:E50",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ]
+    },
+    {
+      "id": "1C3:EB8",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:432"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ]
+    },
+    {
+      "id": "1C3:15A2",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:270"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ]
+    },
+    {
+      "id": "1C3:15B2",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:432"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 1C3"
+      ]
+    },
+    {
+      "id": "1C7:288",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:270",
+        "LITERAL:376",
+        "LITERAL:432",
+        "LITERAL:433",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "266:012",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "266:07B",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "266:0DA",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "266:18E",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "266:230",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "266:29C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "266:2FC",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "280:023",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "32E:AF1",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "334:0C7",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:557",
+        "LITERAL:600",
+        "LITERAL:623",
+        "LITERAL:627",
+        "LITERAL:644",
+        "LITERAL:645",
+        "LITERAL:646",
+        "LITERAL:654",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "347:073",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "36A:09F",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:874"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 36A"
+      ]
+    },
+    {
+      "id": "3F2:025",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "403:09D",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:376"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 403"
+      ]
+    },
+    {
+      "id": "403:0DC",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:270"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 403"
+      ]
+    },
+    {
+      "id": "40F:02A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:739"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 40F"
+      ]
+    },
+    {
+      "id": "410:214",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:583"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 410"
+      ]
+    },
+    {
+      "id": "410:254",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:801"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 410"
+      ]
+    },
+    {
+      "id": "410:2C7",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:607"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 410"
+      ]
+    },
+    {
+      "id": "411:96C",
+      "intrinsic": "find_nearest",
+      "shape_origin_atoms": [
+        "UNRESOLVED_SHAPE"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 411"
+      ]
+    },
+    {
+      "id": "414:323",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:270",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 414"
+      ]
+    },
+    {
+      "id": "417:0E9",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:259"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 417"
+      ]
+    },
+    {
+      "id": "41A:0A1",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:870"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41A"
+      ]
+    },
+    {
+      "id": "41B:06C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:523"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41B"
+      ]
+    },
+    {
+      "id": "41C:31C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:788"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41C"
+      ]
+    },
+    {
+      "id": "41C:7A0",
+      "intrinsic": "find_nearest",
+      "shape_origin_atoms": [
+        "LITERAL:829",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41C"
+      ]
+    },
+    {
+      "id": "41F:12B",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:363"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 41F"
+      ]
+    },
+    {
+      "id": "428:08E",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:607"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 428"
+      ]
+    },
+    {
+      "id": "428:0C9",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:251"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 428"
+      ]
+    },
+    {
+      "id": "428:0E3",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:150"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 428"
+      ]
+    },
+    {
+      "id": "428:0FD",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:961"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 428"
+      ]
+    },
+    {
+      "id": "428:132",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:607"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 428"
+      ]
+    },
+    {
+      "id": "42A:041",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:607"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42A"
+      ]
+    },
+    {
+      "id": "42B:041",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:607"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42B"
+      ]
+    },
+    {
+      "id": "42C:655",
+      "intrinsic": "find_object",
+      "shape_origin_atoms": [
+        "LITERAL:296"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42C"
+      ]
+    },
+    {
+      "id": "42C:CEB",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:768",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 42C"
+      ]
+    },
+    {
+      "id": "436:026",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:249"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 436"
+      ]
+    },
+    {
+      "id": "43B:03A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:381"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43B"
+      ]
+    },
+    {
+      "id": "43B:1C8",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:381"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43B"
+      ]
+    },
+    {
+      "id": "43B:270",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:381"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43B"
+      ]
+    },
+    {
+      "id": "43B:2DB",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:381"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43B"
+      ]
+    },
+    {
+      "id": "43B:3A5",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:381"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43B"
+      ]
+    },
+    {
+      "id": "43E:474",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:894",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43E"
+      ]
+    },
+    {
+      "id": "43E:4EB",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:894",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43E"
+      ]
+    },
+    {
+      "id": "43E:51B",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:894",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43E"
+      ]
+    },
+    {
+      "id": "43F:C07",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "UNRESOLVED_SHAPE"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 43F"
+      ]
+    },
+    {
+      "id": "440:00C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:318"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 440"
+      ]
+    },
+    {
+      "id": "443:22A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:820"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 443"
+      ]
+    },
+    {
+      "id": "448:032",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:897"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 448"
+      ]
+    },
+    {
+      "id": "44A:123",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44A"
+      ]
+    },
+    {
+      "id": "44B:40A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:522",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44B"
+      ]
+    },
+    {
+      "id": "44B:611",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:270",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44B"
+      ]
+    },
+    {
+      "id": "44C:131",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 44C"
+      ]
+    },
+    {
+      "id": "496:CCF",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "UNRESOLVED_SHAPE"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 496"
+      ]
+    },
+    {
+      "id": "4A8:8B0",
+      "intrinsic": "find_nearest",
+      "shape_origin_atoms": [
+        "LITERAL:787",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4A8"
+      ]
+    },
+    {
+      "id": "4A8:8C0",
+      "intrinsic": "find_nearest",
+      "shape_origin_atoms": [
+        "LITERAL:787",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4A8"
+      ]
+    },
+    {
+      "id": "4A8:B4F",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:233",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4A8"
+      ]
+    },
+    {
+      "id": "4AA:09A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:787"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4AA"
+      ]
+    },
+    {
+      "id": "4AA:14D",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:788"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4AA"
+      ]
+    },
+    {
+      "id": "4AA:901",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:787"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4AA"
+      ]
+    },
+    {
+      "id": "4B0:08E",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "4B2:035",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:376"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B2"
+      ]
+    },
+    {
+      "id": "4B2:160",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:864",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B2"
+      ]
+    },
+    {
+      "id": "4B2:2DF",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:864",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B2"
+      ]
+    },
+    {
+      "id": "4B2:3FA",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:864",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B2"
+      ]
+    },
+    {
+      "id": "4B2:4CE",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:864",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B2"
+      ]
+    },
+    {
+      "id": "4B3:0CB",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:270"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ]
+    },
+    {
+      "id": "4B3:24F",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:788",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ]
+    },
+    {
+      "id": "4B3:371",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:652",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ]
+    },
+    {
+      "id": "4B3:3B3",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:376",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ]
+    },
+    {
+      "id": "4B3:600",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:376",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ]
+    },
+    {
+      "id": "4B3:6DB",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:487",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B3"
+      ]
+    },
+    {
+      "id": "4B4:115",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:270"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4B4"
+      ]
+    },
+    {
+      "id": "4CA:1CF",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:788",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4CA"
+      ]
+    },
+    {
+      "id": "4CA:245",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:876",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4CA"
+      ]
+    },
+    {
+      "id": "4CA:272",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:935",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4CA"
+      ]
+    },
+    {
+      "id": "4CA:29C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:788",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4CA"
+      ]
+    },
+    {
+      "id": "4D1:3EB",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:642",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D1"
+      ]
+    },
+    {
+      "id": "4D4:159",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:414"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D4"
+      ]
+    },
+    {
+      "id": "4D5:045",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D5"
+      ]
+    },
+    {
+      "id": "4D5:310",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:998",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D5"
+      ]
+    },
+    {
+      "id": "4D5:573",
+      "intrinsic": "find_nearest",
+      "shape_origin_atoms": [
+        "LITERAL:776",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 4D5"
+      ]
+    },
+    {
+      "id": "526:449",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:243",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 526"
+      ]
+    },
+    {
+      "id": "61E:0A4",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "DERIVED_VALUE",
+        "LITERAL:304",
+        "LITERAL:469",
+        "LITERAL:652",
+        "LITERAL:766",
+        "LITERAL:888",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "625:1E8",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "CONSTANT",
+        "LITERAL:228",
+        "LITERAL:259",
+        "LITERAL:381",
+        "LITERAL:461",
+        "LITERAL:720",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ]
+    },
+    {
+      "id": "625:216",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ]
+    },
+    {
+      "id": "625:297",
+      "intrinsic": "find_object",
+      "shape_origin_atoms": [
+        "LITERAL:797"
+      ],
+      "status": "POSITIVE_LITERAL_WITH_FUNCTION_DIAGNOSTICS",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ]
+    },
+    {
+      "id": "625:2CA",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ]
+    },
+    {
+      "id": "625:3E4",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:828",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 625"
+      ]
+    },
+    {
+      "id": "643:05C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:338",
+        "LITERAL:435",
+        "LITERAL:526",
+        "LITERAL:701",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "644:05C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:336",
+        "LITERAL:481",
+        "LITERAL:595",
+        "LITERAL:889",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "653:070",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:200",
+        "LITERAL:275",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "65A:0B1",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "65D:0FA",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "665:08D",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "667:047",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "66A:06D",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "672:063",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "681:064",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "688:01D",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "6A7:031",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:644",
+        "LITERAL:645",
+        "LITERAL:646",
+        "LITERAL:760",
+        "LITERAL:948",
+        "LITERAL:951",
+        "LITERAL:952",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "6C6:062",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "CONSTANT",
+        "LITERAL:456",
+        "LITERAL:555",
+        "LITERAL:559",
+        "LITERAL:649",
+        "LITERAL:929"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "6DC:01A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "6DC:36A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "71F:2A1",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "720:1A2",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "721:036",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:511",
+        "LITERAL:524",
+        "LITERAL:529",
+        "LITERAL:536",
+        "LITERAL:706",
+        "LITERAL:861",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "721:215",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:511",
+        "LITERAL:524",
+        "LITERAL:529",
+        "LITERAL:536",
+        "LITERAL:706",
+        "LITERAL:861",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "759:01E",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "760:013",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:549"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "77E:196",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "797:012",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "798:018",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "7B1:1C2",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "7EB:05E",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "7FC:16A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 7FC"
+      ]
+    },
+    {
+      "id": "7FC:2F7",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 7FC"
+      ]
+    },
+    {
+      "id": "7FC:5CA",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 7FC"
+      ]
+    },
+    {
+      "id": "7FC:77F",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 7FC"
+      ]
+    },
+    {
+      "id": "7FC:939",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 7FC"
+      ]
+    },
+    {
+      "id": "7FC:B63",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 7FC"
+      ]
+    },
+    {
+      "id": "7FC:CFD",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 7FC"
+      ]
+    },
+    {
+      "id": "7FC:EE9",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:275",
+        "UNKNOWN"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": [
+        "UNSUPPORTED_ANALYSIS: Unbounded/unsupported stack in 7FC"
+      ]
+    },
+    {
+      "id": "7FF:0A6",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "82F:033",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:644",
+        "LITERAL:645",
+        "LITERAL:646",
+        "LITERAL:760",
+        "LITERAL:948",
+        "LITERAL:951",
+        "LITERAL:952",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "87F:089",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "INTRINSIC_RETURN:87F:05A:get_item_shape"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "88D:012",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARGUMENT:0"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "88F:00C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "89D:04B",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "8A1:023",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "8B3:00D",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "UNRESOLVED_SHAPE"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "8DB:21A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "8E2:070",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "8E4:031",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARRAY",
+        "LITERAL:270",
+        "LITERAL:376",
+        "LITERAL:432",
+        "LITERAL:433",
+        "LOOP_ELEMENT"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "902:00C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARGUMENT:0"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "909:01F",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARGUMENT:7"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "913:00F",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "930:00C",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "ARGUMENT:1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "931:378",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "936:161",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "936:4ED",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-1"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "93D:03A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    },
+    {
+      "id": "980:00A",
+      "intrinsic": "find_nearby",
+      "shape_origin_atoms": [
+        "LITERAL:-359"
+      ],
+      "status": "DYNAMIC_WILDCARD_OR_UNRESOLVED",
+      "function_diagnostics": []
+    }
+  ]
+}
