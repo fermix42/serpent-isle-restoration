@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "tested_commit": "ba78abf50bee337c5afed1f564266e728d0073b7",
+  "tested_tree": "3d58cb0d664aa0e84d55852bd0fb8462ab579b8c",
+  "tested_at_utc": "2026-12-06T15:01:33.688863+00:00",
+  "scope": "Structural/provenance and retained private-selector design validation; no native candidate gameplay",
+  "tracked_worktree_clean_before_and_after": true,
+  "preserved_untracked_research": {
+    "paths": [
+      "inventory/owner-directed-context-resolution.json",
+      "tools/context_view_coverage.py",
+      "tools/review_visible_context.py"
+    ],
+    "unchanged": true,
+    "excluded_from_tested_source": true
+  },
+  "pass": true,
+  "checks_total": 178,
+  "checks_passed": 178,
+  "reports": [
+    {
+      "validator": "tools/validate_project.py",
+      "returncode": 0,
+      "pass": true,
+      "stdout_sha256": "9a1c6a91354c19f6a75af866e757ee5e7654515712bf0f6760aac6502272a69b",
+      "checks": [
+        {
+          "check": "regions count",
+          "pass": true
+        },
+        {
+          "check": "regions IDs unique",
+          "pass": true
+        },
+        {
+          "check": "transitions count",
+          "pass": true
+        },
+        {
+          "check": "transitions IDs unique",
+          "pass": true
+        },
+        {
+          "check": "movements count",
+          "pass": true
+        },
+        {
+          "check": "movements IDs unique",
+          "pass": true
+        },
+        {
+          "check": "candidates count",
+          "pass": true
+        },
+        {
+          "check": "candidates IDs unique",
+          "pass": true
+        },
+        {
+          "check": "computed player sites count",
+          "pass": true
+        },
+        {
+          "check": "computed player sites IDs unique",
+          "pass": true
+        },
+        {
+          "check": "moving function count",
+          "pass": true
+        },
+        {
+          "check": "coordinate/marker partition",
+          "pass": true
+        },
+        {
+          "check": "candidate references exist",
+          "pass": true
+        },
+        {
+          "check": "movement function references exist",
+          "pass": true
+        },
+        {
+          "check": "function sites reconcile",
+          "pass": true
+        },
+        {
+          "check": "computed sites reconcile",
+          "pass": true
+        },
+        {
+          "check": "region transition references exist",
+          "pass": true
+        },
+        {
+          "check": "source XYZ ranges",
+          "pass": true
+        },
+        {
+          "check": "all directed transitions have treatment",
+          "pass": true
+        },
+        {
+          "check": "all movement sites have treatment",
+          "pass": true
+        },
+        {
+          "check": "specific computed semantics",
+          "pass": true
+        },
+        {
+          "check": "transition group IDs unique",
+          "pass": true
+        },
+        {
+          "check": "paired sources are distinct and nonduplicated",
+          "pass": true
+        },
+        {
+          "check": "paired sources exist and were observed",
+          "pass": true
+        },
+        {
+          "check": "reciprocal landing relationship matches authored coordinates",
+          "pass": true
+        },
+        {
+          "check": "arrival audit reproducible from all transition records",
+          "pass": true
+        },
+        {
+          "check": "arrival audit IDs reconcile",
+          "pass": true
+        },
+        {
+          "check": "residual features cover197 unique candidates",
+          "pass": true
+        },
+        {
+          "check": "residual terrain counts reconcile",
+          "pass": true
+        },
+        {
+          "check": "all197 residual ownership recommendations reconcile",
+          "pass": true
+        },
+        {
+          "check": "ownership proposals retain approval and boundary gates",
+          "pass": true
+        },
+        {
+          "check": "retained inert geometry has no indexed authored travel or actors",
+          "pass": true
+        },
+        {
+          "check": "ownership proposal context components exist",
+          "pass": true
+        },
+        {
+          "check": "all34 off-envelope transition proposals reconcile",
+          "pass": true
+        },
+        {
+          "check": "off-envelope proposals preserve original directed coordinates",
+          "pass": true
+        },
+        {
+          "check": "intermap proposals correspond to different endpoint maps",
+          "pass": true
+        },
+        {
+          "check": "intrinsic discovery reconciles original function and movement counts",
+          "pass": true
+        },
+        {
+          "check": "intrinsic site IDs unique and counts consistent",
+          "pass": true
+        },
+        {
+          "check": "all263 movement dispositions preserve identities and literal destinations",
+          "pass": true
+        },
+        {
+          "check": "all105 computed origins reconcile with original site coverage",
+          "pass": true
+        },
+        {
+          "check": "computed diagnostics have explicit original-source review",
+          "pass": true
+        },
+        {
+          "check": "movement rules and captured-position references exist",
+          "pass": true
+        },
+        {
+          "check": "computed provenance matches audited original source hash",
+          "pass": true
+        },
+        {
+          "check": "movement dispositions reproduce from curated analysis and reviews",
+          "pass": true
+        },
+        {
+          "check": "every proposed entrance has one low-layer closure audit",
+          "pass": true
+        },
+        {
+          "check": "closure audit matches current semantic cut definitions",
+          "pass": true
+        },
+        {
+          "check": "cut entry and exit planes are separated and reciprocal",
+          "pass": true
+        },
+        {
+          "check": "low-layer selection remains proposed and root hashes recorded",
+          "pass": true
+        },
+        {
+          "check": "collar arrival counts and preservation reconcile",
+          "pass": true
+        },
+        {
+          "check": "typed barrier identities and counts reconcile",
+          "pass": true
+        },
+        {
+          "check": "all original schedule rows reconcile without reactivating unused actors",
+          "pass": true
+        },
+        {
+          "check": "native load and hatch fixup manifest preserves reviewed coverage",
+          "pass": true
+        },
+        {
+          "check": "sector barrier and native fixup records share one input fixture",
+          "pass": true
+        },
+        {
+          "check": "explicit component recommendations cover all1391 original candidates",
+          "pass": true
+        },
+        {
+          "check": "component recommendations reproduce established scope policies",
+          "pass": true
+        },
+        {
+          "check": "global partition audit uses current component policy",
+          "pass": true
+        },
+        {
+          "check": "global assembly audit uses current root rules",
+          "pass": true
+        },
+        {
+          "check": "tiny component recommendations and fixed-anchor coverage reconcile",
+          "pass": true
+        },
+        {
+          "check": "world-root census accounts separately for barge world members",
+          "pass": true
+        },
+        {
+          "check": "upper layer and common-root reports share input and counts",
+          "pass": true
+        },
+        {
+          "check": "all58 upper exception roots have nonduplicated proposed treatment",
+          "pass": true
+        },
+        {
+          "check": "native coverage delta is bounded and fixed-anchor membership unchanged",
+          "pass": true
+        },
+        {
+          "check": "all322 proposed transitions preserve original identities and observations",
+          "pass": true
+        },
+        {
+          "check": "all312 coordinate destinations preserve original XYZ",
+          "pass": true
+        },
+        {
+          "check": "all322 activation criteria distance selector and direction remain explicit",
+          "pass": true
+        },
+        {
+          "check": "coordinate map treatments reconcile without pending numeric endpoints",
+          "pass": true
+        },
+        {
+          "check": "marker proposals preserve eight same-map links and two original no-ops",
+          "pass": true
+        },
+        {
+          "check": "all34 off-envelope proposals and review flags remain represented",
+          "pass": true
+        },
+        {
+          "check": "all26 contextual endpoint reviews applied",
+          "pass": true
+        },
+        {
+          "check": "seven Silver Seed native stair dependencies stay type7 Map1",
+          "pass": true
+        },
+        {
+          "check": "transition policy provenance matches current semantic inputs",
+          "pass": true
+        },
+        {
+          "check": "native crosswalk preserves authored allocations and reconciles roof delta",
+          "pass": true
+        },
+        {
+          "check": "two native XY edge groups retain same-map context",
+          "pass": true
+        },
+        {
+          "check": "quality index covers every original syntactic get/set quality call",
+          "pass": true
+        },
+        {
+          "check": "quality index shares original source and query references resolve",
+          "pass": true
+        },
+        {
+          "check": "quality diagnostics remain explicitly unresolved",
+          "pass": true
+        },
+        {
+          "check": "all14 direct egg receiver queries have bounded source reviews",
+          "pass": true
+        },
+        {
+          "check": "6B6 initial caller separation reproduces from reviewed coordinates",
+          "pass": true
+        },
+        {
+          "check": "all158 literal movement bindings preserve source destinations and identities",
+          "pass": true
+        },
+        {
+          "check": "literal movement bindings reconcile with exact current transition evidence",
+          "pass": true
+        },
+        {
+          "check": "literal bindings have complete proposed point maps with approval pending",
+          "pass": true
+        },
+        {
+          "check": "computed authored binding inputs match reviewed domain and transition policies",
+          "pass": true
+        },
+        {
+          "check": "all468 computed authored points preserve reviewed source facts",
+          "pass": true
+        },
+        {
+          "check": "7E0 table assignments independently match original source",
+          "pass": true
+        },
+        {
+          "check": "NPC placement table preserves81 distinct authored branches and four consumers",
+          "pass": true
+        },
+        {
+          "check": "NPC placement bindings preserve table facts and policy provenance",
+          "pass": true
+        },
+        {
+          "check": "NPC210 scene4 remains explicit sole proposed intermap table placement",
+          "pass": true
+        },
+        {
+          "check": "actor schedule map census preserves full original record coverage and unused status",
+          "pass": true
+        },
+        {
+          "check": "actor schedule map census shares validated inputs and current policy",
+          "pass": true
+        },
+        {
+          "check": "mixed actor domains retain active and unused distinction",
+          "pass": true
+        },
+        {
+          "check": "lava shrine exact proposed selector retains whole-root perimeter closure",
+          "pass": true
+        },
+        {
+          "check": "starfield dais exact selector preserves raised scene and egg dependencies",
+          "pass": true
+        },
+        {
+          "check": "detached scene script contracts retain original site identities and bounded coverage",
+          "pass": true
+        },
+        {
+          "check": "mountain-side query discovery reconciles calls and preserves uncertainty",
+          "pass": true
+        },
+        {
+          "check": "whole-root proposal reconciles original identities without hiding unresolved roots",
+          "pass": true
+        },
+        {
+          "check": "shared snow roof original retention remains conditional and identity-exact",
+          "pass": true
+        },
+        {
+          "check": "whole-root and transition matrices agree on all original teleporter and matched marker identities",
+          "pass": true
+        },
+        {
+          "check": "native fixup map bindings retain candidate identities and absence",
+          "pass": true
+        },
+        {
+          "check": "geographic classifier call dispositions preserve all94 sites and diagnostics",
+          "pass": true
+        },
+        {
+          "check": "all15 camera target-map domains retain source identities and diagnostics",
+          "pass": true
+        },
+        {
+          "check": "all8782 indexed intrinsic sites link to explicit treatment and validation contracts",
+          "pass": true
+        },
+        {
+          "check": "Furnace exchange complete root selector has no raw footprint crossing",
+          "pass": true
+        },
+        {
+          "check": "preserved-cell proposal covers every reviewed Map1 anchor without fill authorization",
+          "pass": true
+        },
+        {
+          "check": "Pothos corridor selector preserves whole inventory and script context",
+          "pass": true
+        },
+        {
+          "check": "Fawn layer review preserves source identities and unapproved envelope scope",
+          "pass": true
+        },
+        {
+          "check": "Fawn detached pod stair and return share proposed whole-room ownership",
+          "pass": true
+        },
+        {
+          "check": "authored void flats have explicit preservation without safety or repair inference",
+          "pass": true
+        },
+        {
+          "check": "transition eligibility includes nested marker destinations",
+          "pass": true
+        },
+        {
+          "check": "mixed actor entry census covers all nine active candidates and original bindings",
+          "pass": true
+        },
+        {
+          "check": "selected runtime replacements preserve operand pairings and policy provenance",
+          "pass": true
+        },
+        {
+          "check": "exact reviewed anchors remain unique pending point assignments",
+          "pass": true
+        },
+        {
+          "check": "remaining anchor roof context retains provenance and bounded scope",
+          "pass": true
+        },
+        {
+          "check": "five exposed gates retain original gate and marker identities",
+          "pass": true
+        },
+        {
+          "check": "additional immediate computed domains match original assignments",
+          "pass": true
+        },
+        {
+          "check": "ten more computed assignment domains preserve source coverage",
+          "pass": true
+        },
+        {
+          "check": "eight further authored domains preserve source table and slot coverage",
+          "pass": true
+        },
+        {
+          "check": "Fawn trial counter spacing derives from original source",
+          "pass": true
+        },
+        {
+          "check": "dispatcher domains retain specific assignment exclusions",
+          "pass": true
+        },
+        {
+          "check": "bounded random authored square derives from original source operands",
+          "pass": true
+        },
+        {
+          "check": "remaining linear formula domains preserve source operands and conservative bounds",
+          "pass": true
+        },
+        {
+          "check": "spatial helper caller index preserves original source and direct coverage",
+          "pass": true
+        },
+        {
+          "check": "spatial helper classifications reproduce without clearing diagnostics",
+          "pass": true
+        },
+        {
+          "check": "dormant formation entry review remains bounded and explicit",
+          "pass": true
+        },
+        {
+          "check": "all47 computed authored caller sites have expanded or bounded entry-domain records",
+          "pass": true
+        },
+        {
+          "check": "reviewed finite helper caller points preserve provenance and source assignments",
+          "pass": true
+        },
+        {
+          "check": "local helper push-block proofs preserve scope and function diagnostics",
+          "pass": true
+        },
+        {
+          "check": "remaining helper value domains retain original capture identities and source",
+          "pass": true
+        },
+        {
+          "check": "random caller formula preserves asymmetric authored offset domain",
+          "pass": true
+        },
+        {
+          "check": "Fawn actual-site retention selector matches common resolver and complete root closure",
+          "pass": true
+        },
+        {
+          "check": "Fawn town retention changes both stair directions without changing source geometry",
+          "pass": true
+        },
+        {
+          "check": "four changing-flat landing proposals retain whole original Map0 contexts",
+          "pass": true
+        },
+        {
+          "check": "T192 reciprocal and T218 travel treatments follow retained contexts",
+          "pass": true
+        },
+        {
+          "check": "linked context proposal preserves canonical counts and exact state-policy provenance",
+          "pass": true
+        },
+        {
+          "check": "conservative Map0 terrain mask covers original points and canonical/context footprints",
+          "pass": true
+        },
+        {
+          "check": "M1 order has unique phases, valid dependencies and no cycles",
+          "pass": true
+        },
+        {
+          "check": "M1 review gates implementation and all candidate launch prerequisites",
+          "pass": true
+        },
+        {
+          "check": "all11 M1 deliverables retain evidence status and explicit remaining work",
+          "pass": true
+        },
+        {
+          "check": "all M1 evidence references resolve inside the public research tree",
+          "pass": true
+        },
+        {
+          "check": "all20 candidate validation requirements have deliverable traceability",
+          "pass": true
+        },
+        {
+          "check": "research order manifest does not claim implementation or candidate acceptance",
+          "pass": true
+        },
+        {
+          "check": "approved Monitor allocation preserves exact source provenance and applied design status",
+          "pass": true
+        },
+        {
+          "check": "native11 recommendation binds all83 coordinate rows without parallel routing",
+          "pass": true
+        },
+        {
+          "check": "native11 bounded review preserves original frame0 and5 and policy provenance",
+          "pass": true
+        },
+        {
+          "check": "native11 representative evidence retains22 passing assertions and original fixture failures",
+          "pass": true
+        },
+        {
+          "check": "owner review readiness does not claim implementation or acceptance",
+          "pass": true
+        },
+        {
+          "check": "permanent geographic gate covers all existing candidates without blanket approval",
+          "pass": true
+        },
+        {
+          "check": "approved33-component Monitor allocation retains complete associated native context",
+          "pass": true
+        },
+        {
+          "check": "Monitor artificial cuts projections and Harnna intermap requirement are eliminated",
+          "pass": true
+        },
+        {
+          "check": "eight linked work packages",
+          "pass": true
+        },
+        {
+          "check": "no original/binary/private payload suffixes",
+          "pass": true
+        },
+        {
+          "check": "no prohibited raw snapshot/disassembly fields",
+          "pass": true
+        },
+        {
+          "check": "local Markdown links resolve",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "validator": "tools/validate_native_two_map_design.py",
+      "returncode": 0,
+      "pass": true,
+      "stdout_sha256": "6eb3202d93d95670483e9a8c035f50413429523e4dd85a0b22f61b3976c99f01",
+      "checks": [
+        {
+          "check": "review does not authorize implementation or claim runtime",
+          "pass": true
+        },
+        {
+          "check": "full original Map01 terrain has no crop",
+          "pass": true
+        },
+        {
+          "check": "initial ocean is WP4 and detailed coast follows campaign acceptance",
+          "pass": true
+        },
+        {
+          "check": "demonstrated prerequisites precede conversion",
+          "pass": true
+        },
+        {
+          "check": "Map01 player sailing prohibited",
+          "pass": true
+        },
+        {
+          "check": "five narrow source-supported dependencies retained",
+          "pass": true
+        },
+        {
+          "check": "speculative rendering transport and overlap requirements retired",
+          "pass": true
+        },
+        {
+          "check": "unchanged exact canonical-root-selectors.json",
+          "pass": true
+        },
+        {
+          "check": "unique valid identities canonical-root-selectors.json",
+          "pass": true
+        },
+        {
+          "check": "retained totals canonical-root-selectors.json",
+          "pass": true
+        },
+        {
+          "check": "unchanged exact contained-selectors.json",
+          "pass": true
+        },
+        {
+          "check": "unique valid identities contained-selectors.json",
+          "pass": true
+        },
+        {
+          "check": "retained totals contained-selectors.json",
+          "pass": true
+        },
+        {
+          "check": "all descendants inherit their canonical root",
+          "pass": true
+        },
+        {
+          "check": "exact ocean selector length and binary encoding",
+          "pass": true
+        },
+        {
+          "check": "exact ocean stencil fingerprint",
+          "pass": true
+        },
+        {
+          "check": "exact ocean stencil count",
+          "pass": true
+        },
+        {
+          "check": "all1920 directed corner cells in initial ocean",
+          "pass": true
+        },
+        {
+          "check": "authentic surface guard retains prior fingerprint",
+          "pass": true
+        },
+        {
+          "check": "ocean respects surface protection except explicit corner override",
+          "pass": true
+        },
+        {
+          "check": "all322 transition identities retained",
+          "pass": true
+        },
+        {
+          "check": "native88 Type11 and224 Type7 retained",
+          "pass": true
+        },
+        {
+          "check": "manifest architecture fingerprint",
+          "pass": true
+        },
+        {
+          "check": "all retained matrix fingerprints match",
+          "pass": true
+        },
+        {
+          "check": "project and owner gates synchronized",
+          "pass": true
+        },
+        {
+          "check": "production packages remain not started",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "architecture_sha256": "e35bbd9ec1dc60ae40424219d7cff81560843ec9d7535cad2903994332883260",
+  "not_tested": [
+    "Map conversion and initial ocean output",
+    "Native rendering/collision/scenery",
+    "Natural opening and access",
+    "NPC/schedule/camera/save runtime",
+    "Original SI and Silver Seed campaigns",
+    "Sailing",
+    "Owner acceptance"
+  ],
+  "receipt_commit_rule": "Receipt-only successor is not the tested source; tested_commit/tree name execution",
+  "historical_evidence": "Prior native and cropped-design receipts retain their original scopes; no envelope research repeated"
+}
