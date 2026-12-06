@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "scope": "Bounded implementation reconciliation under accepted M1; no ownership or ocean stencil change",
+  "bindings": [
+    {
+      "site": "71D:06A",
+      "rule": "AUTHORED_COORDINATES",
+      "destination_map": 1,
+      "xyz_domain": [[1678, 256, 0], [1678, 285, 0]],
+      "basis": "Both original Sunrise staging points are inside the owner-approved complete detached allocation and selected by the exact approved ocean stencil. R1 complete relocation supersedes the earlier aboveground-policy Map0 hypothesis in computed-origin-overrides.json. The generated movement ledger omitted a computed binding here; this receipt supplies it without changing selectors.",
+      "approved_ocean_sha256": "14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd",
+      "required_selected_cells": [[1678, 256], [1678, 285]],
+      "new_owner_decision_required": false
+    }
+  ]
+}
