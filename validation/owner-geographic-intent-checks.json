@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "tested_commit": "ce67dccbe89483886b30190967a4c77ba9773d03",
+  "scope": "Owner intent interpretation and inventory join; not final geometry, gameplay or conversion",
+  "checks_passed": 11,
+  "checks": [
+    "unpainted retention overrides former migration evidence",
+    "O1 overrides paint",
+    "existing surface context protected",
+    "partial paint cannot authorize whole component migration",
+    "investigate does not mean migrate",
+    "supported selected allocation remains candidate",
+    "public report reproduces exactly",
+    "1418 expected component records",
+    "292817 roots accounted once",
+    "component IDs unique",
+    "all final selectors absent and conversion false"
+  ],
+  "original_owner_export_unchanged": true,
+  "private_outputs": "Complete original export, root fixtures and native image overlay retained locally",
+  "not_verified": [
+    "Exact final terrain/roof/context migration selectors",
+    "Purpose or scripted access of amber ocean structure",
+    "Resolution of168 selected geographic-context cases and7 component crossings",
+    "M1 owner acceptance"
+  ]
+}
