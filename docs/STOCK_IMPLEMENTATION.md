@@ -61,6 +61,34 @@ schedules alone do not establish faithful map handoff for these cases. Investiga
 activation-time native scripting rather than declaring an engine requirement or
 moving actors eagerly at future-duty assignment.
 
+## Native startup handoffs and helper returns
+
+Direct preserved-candidate versus baseline observations demonstrated two startup
+map mismatches: Hawk and Ded_Automaton reached correct original duty XYZ on the
+wrong map. Sabrina remained correctly in Wait. The stock initializer now invokes
+a native helper once at the original opening egg's6CB entry. It preserves live
+XYZ, changes only the two duty maps and activates their ordinary schedules.
+A function-owned persisted static prevents reapplication; no new egg, original
+quest flag, actor identity, dialogue branch or future-duty assignment is changed.
+Both actors are far outside the visible opening allocation during initialization.
+This is initialization of original offscreen duties, not a delayed-duty teleport
+at assignment. It remains implemented entirely in conventional mod Usecode.
+
+PrototypeC passes five startup/persistence checks, matching all356 actor identity,
+map, active/unused, party, visibility, placement-validity, shape, inventory-count
+and schedule-state fields against the preserved reference at initialization.
+Opening Avatar XYZ/map and control state match as well. Native save/load is tested
+after the original scene releases control; an earlier attempt was correctly
+refused during owned context and is retained as FAIL, not reclassified as PASS.
+
+The existing shared-helper scenario passes eight checks with native four-argument
+schedules: actual9AC positive/negative-X capture behavior on both maps, equal-XYZ
+map changes, and persisted return maps in both directions while Avatar remains
+on the other map. This synthetic mechanism fixture is not campaign progress.
+The natural opening/storm/physical Shamino reunion scenario was revalidated onC
+and passes eight checks. See `validation/stock-native-startup-and-returns.json`.
+Future duties and remote scene contexts still require their own validation.
+
 ## First implementation checkpoint
 
 The official Windows 1.12.1-1 installer was obtained through the official download

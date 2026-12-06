@@ -147,6 +147,12 @@ def main():
             raise ValueError('Approved position capture does not match native getter')
         ref,owner=slot(fid),slot(fid)
         patches[fid][off]=owner_capture(bytes([op])+data,ref,owner,sorted(map_slots),ids)+capture_tails.get((fid,off),b'')
+    startup=None
+    if a.stock_prototype:
+        from usecode_stock_startup import apply
+        startup=apply(original,ids,helpers,entry_prefixes)
+        # A prefix alone still requires including this function in relocation.
+        patches[0x6cb]
     results=[];rewritten=[]
     for f in functions:
         f=original[f.id]
@@ -171,10 +177,11 @@ def main():
     (output/'usecode-patch').write_bytes(patch_resource)
     report={'schema_version':1,'stage':'MOVEMENT_COMPONENT_ONLY','installable_candidate':False,
             'stock_prototype':a.stock_prototype,
+            'stock_startup':startup,
             'input_sha256':digest(raw),'output_sha256':digest(result),'original_functions':len(functions),
             'patch_sha256':digest(patch_resource),'patch_functions':len(patch_functions),
             'native_builtin_overrides_preserved':[f'{fid:03X}' for fid in sorted(builtin_ids)],
-            'generated_functions':len(helpers),'generated_authored_lookup_functions':len(helpers)-(1 if shared else 0)-(1 if classifier else 0),'movement_sites':len(rows),
+            'generated_functions':len(helpers),'generated_authored_lookup_functions':len(helpers)-(1 if shared else 0)-(1 if classifier else 0)-(1 if startup else 0),'movement_sites':len(rows),
             'applied_sites':sum(r['status'].startswith('APPLIED') for r in rows),
             'preserved_dormant_sites':sum(r['status'].startswith('PRESERVED_DORMANT') for r in rows),
             'unresolved_sites':[r for r in rows if r['status'].startswith('UNRESOLVED')],
