@@ -229,6 +229,19 @@ saved_map already exists; prefer it and ordinary captured-owner maps over anothe
 saved-position subsystem. No pursuit/combat/shared mutable projection engine exists
 in the revised implementation scope.
 
+## Bounded Claw boundary alternative
+
+The whole-allocation proposal is not the only native-compatible partition. The
+previous exact snowy-turret retention volume X752–767/Y864–879 has existing
+coordinate boundaries T-061 and T-067. Retaining that context on Map0 while the
+selected cave rooms migrate uses native Type11 on those two links, not a walking
+seam or cross-map interaction system. Their original frame5/selector255 class is
+already represented in the bounded compatibility evidence. This alternative has
+no demonstrated additional engine requirement. Owner judgment determines whether
+the small snowy site is authentic geography worth retaining; the current proposed
+complete-allocation owners remain unchanged until that judgment. Regenerate the
+whole-root/context and dependent point tables if the alternative is selected.
+
 ## WP4/WP5 sequence and acceptance
 
 1. Owner reviews R1–R5 and records an accepted/amended partition. Freeze exact input,

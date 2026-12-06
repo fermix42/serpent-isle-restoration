@@ -155,6 +155,15 @@ eliminated, reduced, retained and conditional facilities with source reasons.
 | R3: Detached Claw-side snowy turret and cave context | Move the complete selected offshore allocation together, preserving its native layers and gameplay. |
 | R4: M1 design and implementation boundary | Review and accept or amend this specification. Separately state whether WP4/WP5 and the listed prerequisites may begin. No authorization is assumed. |
 
+For R3, retaining just the snowy turret context on Map0 is also technically
+feasible at the existing T-061/T-067 teleport boundaries. It would add two native
+Type11 links relative to the proposed complete Map1 allocation; it would **not**
+require continuous-cut transport or mutable roof projections. The recommendation
+to move the complete allocation rests on its detached offshore storage context,
+not an engine inability to retain the turret. If it represents an authentic islet
+that you want preserved, choose that alternative and regenerate the affected
+selectors and bindings before freeze.
+
 O1, Fawn city retention and provisional amber retention do not need renewed approval. No original save is migrated automatically.
 No game resources, normal configs or saves were modified for this design.
 
