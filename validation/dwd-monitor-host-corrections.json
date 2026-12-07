@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-06",
+  "dwd_source_revision": "05684d4b2b3a35ed2a96f0ad402edfb3f4189175",
+  "executable_sha256": "5595c8dc7b17e27d98e029ecc3d03c90e3265f6f664eb814fd86a2ba407051be",
+  "dwd_issues": [
+    "https://github.com/fermix42/dwd-exult/issues/7",
+    "https://github.com/fermix42/dwd-exult/issues/8"
+  ],
+  "receipt": "https://github.com/fermix42/dwd-exult/blob/codex/monitor-inventory-victory-fix/docs/validation/monitor_inventory_victory.json",
+  "focused_checks": 40,
+  "focused_failures": 0,
+  "installed_host_checks": [
+    {
+      "check": "fresh installed conventional mod Usecode selected",
+      "pass": true
+    },
+    {
+      "check": "fresh fresh Map01 startup",
+      "pass": true
+    },
+    {
+      "check": "fresh normal engine cleanup",
+      "pass": true
+    },
+    {
+      "check": "owner-copy installed conventional mod Usecode selected",
+      "pass": true
+    },
+    {
+      "check": "owner-copy preserved owner fixture resumes Map00",
+      "pass": true
+    },
+    {
+      "check": "owner-copy normal engine cleanup",
+      "pass": true
+    }
+  ],
+  "preservation": {
+    "existing_files_checked": 3126,
+    "unchanged_existing_files": 3124,
+    "changed_existing_files": [
+      "Exult.exe",
+      "local-build.json"
+    ],
+    "unexpected_changes": [],
+    "config_byte_identical": true,
+    "existing_settings_mods_saves_data_dlls_unchanged": true,
+    "prior_executable_and_provenance_backed_up": true,
+    "backup_relative_path": "backups/monitor-inventory-victory-20261206-05684d4b2",
+    "post_installed_smoke_reverified": true
+  },
+  "restoration_mod_payload_changed": false,
+  "restoration_runtime_dependency_added": false,
+  "official_compatibility_policy_unchanged": true,
+  "owner_map_separation_acceptance": "PENDING",
+  "full_campaign_fidelity": "NOT_TESTED",
+  "sailing_and_coastline_gate_unchanged": true
+}

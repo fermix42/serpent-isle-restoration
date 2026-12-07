@@ -13,8 +13,15 @@ Serpent Isle Restoration is installed as a conventional mod in the owner's
 existing DWD installation. Select **Serpent Isle Restoration (Playtest)** from the
 normal Serpent Isle mod list. No separate engine installation or special launcher
 is needed. The installed mod uses all293 native Candidate L resources, identical
-to the tested K/I payloads. The DWD executable, personal configuration and existing
-saves are unchanged; existing graphics settings and Enhanced OPL3 Stereo remain.
+to the tested K/I payloads. The mod installation preserved the prior DWD executable and personal state.
+The subsequent owner-authorized general host correction updates only Exult.exe
+and its build provenance, with the old executable backed up; personal settings,
+mods, saves, graphics choices and Enhanced OPL3 Stereo remain byte-identical.
+[Host correction receipt](../validation/dwd-monitor-host-corrections.json):
+40 focused checks and6 installed-host checks pass for inventory retention,
+native victory playback, fresh mod startup and copied-owner-state resume.
+These are general host bug fixes, not new Restoration engine dependencies.
+Existing ground items are not cleaned from saves.
 
 A fresh game is required. Foreign save imports are unsupported. Ordinary mod save
 isolation is accepted. The mod remains independent of DWD engine enhancements;
