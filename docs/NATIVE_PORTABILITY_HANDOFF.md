@@ -9,27 +9,32 @@ preserved. Accepted O1/R3 geography is unchanged.
 
 ## Concrete local handoff
 
-Native Candidate K reproduces all293 tested Candidate I resources byte-for-byte.
-The latest isolated installation L uses exactly those resources and the unmodified official1.12.1 runtime, with
-clearer save-protection warnings. All293 patch hashes and44 official runtime
-hashes match their inputs. No gameplay launch or owner-save copy was performed.
+Consolidated native Candidate L reproduces all293 tested K/I patch resources byte-for-byte.
+The fresh isolated installation N uses the unmodified official1.12.1 runtime,
+with normal FMOpl music, digital SI sound effects and speech enabled. All293 patch
+hashes and44 official runtime hashes match their inputs; all136 digital SFX
+members decode as nonempty native WAV files. Listening is NOT TESTED.
+
 In the local DWD workspace, the owner launcher is:
 
-`test-output/stock-official-candidate-l/Launch-Native-Restoration.cmd`
+`test-output/stock-official-candidate-n/Launch-Native-Restoration.cmd`
 
-Start a fresh game. Do not import original SI, sirdev, older partition or other
-mod saves. The launcher uses an isolated conventional profile; no existing
-candidate installation is replaced. Audio is disabled for this review profile.
-Native camera composition is now the default; disabling it is an incomplete
-diagnostic profile, not the recommended handoff. Generation and installation commands are in
-[NATIVE_BUILD_AND_PROFILE.md](NATIVE_BUILD_AND_PROFILE.md).
+A fresh game is required. Foreign save imports are unsupported. The owner accepts
+conventional Exult mod/save isolation, including the manually imported same-base
+save limitation; no additional engine guard is authorized. No existing candidate,
+installation or owner save was replaced. Native camera composition remains the
+default. Generation/install commands are in [NATIVE_BUILD_AND_PROFILE.md](NATIVE_BUILD_AND_PROFILE.md).
 
 Official runtime: v1.12.1, commit
 `cacb4f584901dab59ff288c750d3622d3378435b`, x86_64, GCC15.2.0,
 built March27,2026. Executable SHA256:
 `267ae92e56910925af60d06cf3e0b6cfe1f54922f3a008ca39de843be9467ef8`.
 This is a pinned target, not a certified numerical minimum supported release.
-[Installation receipt](../validation/stock-native-default-handoff.json).
+[Consolidation receipt](../validation/stock-native-consolidation.json).
+
+## Consolidated controlled validation
+
+Thirty-nine scoped assertions pass:11 Edrin/Ale camera/control/persistence checks,12 complete-offering checks,10 missing-Eye checks and6 incomplete-offering checks, counting original and candidate comparisons. Thirteen separate reachable-vision side-effect assertions also pass. All152 project structural/privacy/link checks pass. [Controlled results](../validation/stock-native-controlled-mechanisms.json) disclose setup and failed experiments; these are not campaign or official-executable acceptance.
 
 ## Requirement-by-requirement development evidence
 
@@ -46,7 +51,7 @@ and resources; relevant new boundaries were tested separately.
 | Schedules, party and timing | Native ordinary duties; Shamino/Hawk transfer at original activation boundaries; no eager future-duty assignment moves. Six raised holding/clock/save checks and13 real dismissal/rejoin assertions pass. [Deferred/dismissal](../validation/stock-native-deferred-and-dismissal.json), [Hawk boundary](../validation/stock-native-mirror-and-schedule-boundaries.json). Later story release/resurrection contexts are not certified. |
 | Saves on both maps | Native roundtrips and saved return captures pass. Conventional profile discovery and separate save/gamedat paths pass. Strict incompatible-save refusal has a demonstrated residual below. |
 | Environment, collision and Silver Seed | Eighteen scoped terrain/dungeon/static-fix/lever assertions; original lever operation and persistence. New source comparison covers72 static samples:32 blocked and40 clear, with3 dynamic actor centers excluded. [Environment](../validation/stock-native-environment.json), [collision](../validation/stock-native-collision.json). |
-| Remote visions and control/quest state | Original Monitor live route, animation, duration, menu interruption and return; original Map01 mirror toMap00, repeat after save/load;26 helper boundary checks. Native17 mirror destination creations are qualified. [Experience](NATIVE_CAMERA_EXPERIENCE.md). Edrin/Ale eligibility and Sunrise Isle/Balance puzzle activation remain unqualified; no story flags were forced. |
+| Remote visions and control/quest state | Original Monitor live route, animation, duration, menu interruption and return; original Map01 mirror toMap00, repeat after save/load;26 helper boundary checks. Native17 mirror destination creations are qualified. [Experience](NATIVE_CAMERA_EXPERIENCE.md). Controlled Edrin/Ale and Sunrise Isle/Balance/Eye mechanism tests now pass against original SI. Explicit flags/items and Edrin health setup are disclosed in [controlled tests](NATIVE_CONTROLLED_MECHANISMS.md); progression is not certified. |
 | Native source requirements |26 pinned official1.12.1 source checks, with later CLI-host differences explicitly bounded. [API contracts](../validation/stock-official-1.12.1-api-contracts.json). Source inspection is not final official gameplay acceptance. |
 | Reproducibility, publication and tracking | Independent lawful-asset generation, manifest-verified installation, source/tooling/receipts on development branches and issue12. Copyrighted assets, saves and raw captures remain local. No release/default-branch merge is implied. |
 
@@ -54,7 +59,7 @@ The [dependency matrix](OFFICIAL_EXULT_COMPATIBILITY.md) describes the native
 replacement for each earlier engine dependency. No additional engine change or
 upstream proposal is authorized or recommended on the present evidence.
 
-## Demonstrated protection limitation requiring owner review
+## Accepted conventional save policy
 
 Native profile separation prevents ordinary cross-discovery of saves. It does
 not enforce partition compatibility when someone manually copies a foreign save.
@@ -71,20 +76,14 @@ post-load Usecode cannot recreate a guarantee that must act before extraction.
 The ten diagnostic assertions demonstrate these behaviors; they are not a PASS
 for safe incompatible-save loading. [Save limitation receipt](../validation/stock-native-save-identity.json).
 
-This is a concrete owner decision about acceptable native protection, not an
-implicit weakening or an authorization for an engine modification. The preserved
-DWD candidate retains its stricter guard. Keep native imports unsupported and
-the protection review pending until the owner decides.
+The owner explicitly accepts conventional native isolation and this imported-save limitation. A fresh game is required; foreign imports remain unsupported. No engine save-protection modification is authorized. The preserved DWD candidate and guard remain unchanged.
 
 ## Remaining gates and scope boundary
 
 Official-executable gameplay acceptance remains the separate owner manual gate.
 An [initial natural-play review checklist](OFFICIAL_ACCEPTANCE_CHECKLIST.md)
 identifies expected behavior without treating opening success as full acceptance.
-Source/API and CLI-baseline evidence do not substitute for it. Story-dependent
-Edrin/Ale and Sunrise Isle/Balance sequences need appropriate original gameplay
-states; the opening-state probes did not establish them. They are recorded as
-unqualified, not demonstrated engine blockers. The inactive-map IFIX diagnostic
+Source/API and CLI-baseline evidence do not substitute for it. Controlled Edrin/Ale and Balance/Eye function tests are now documented separately from natural progression. Their success does not certify the preceding quests or every later scene. The inactive-map IFIX diagnostic
 failure remains a bounded native loading-context constraint; active destination
 loading and actual selected mechanisms pass.
 

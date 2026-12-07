@@ -10,7 +10,9 @@ additional production engine changes or submit upstream proposals without owner
 authorization. Investigate native mod alternatives and demonstrate any residual
 failure before presenting an engine requirement for owner review.
 Preserve original timing and behavior. Do not replace a later schedule destination
-with an eager NPC move or silently remove strict save compatibility protection.
+with an eager NPC move. The owner accepts conventional native mod/save isolation: a fresh game is required and foreign save imports are unsupported. Do not add engine save protection.
+
+Owner mechanism-test clarification: controlled disposable fixtures may set the flags and other prerequisites required to exercise a function. Record fixture assignments separately from observed results. Do not replay campaign progression solely to unlock a mechanism, and do not report controlled setup as campaign/progression fidelity. Preserve all owner saves and production resources.
 
 Owner camera clarification: relevant Usecode may be restructured if the original
 player-visible experience remains faithful. Compare actual animation, scripted

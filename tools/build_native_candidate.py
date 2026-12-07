@@ -96,7 +96,8 @@ def main():
         'private_runtime_metadata':False,'fork_intrinsic_arguments':False,
         'experimental_native_camera_context':a.native_camera_context,
         'known_failures':([] if a.native_camera_context else ['Original cross-map crystal-ball live view'])+['Inactive-map IFIX dungeon metadata loading'],
-        'pending':['Remaining scene/query and future-duty validation','Save protection residual owner review',
+        'save_policy':{'fresh_game_required':True,'foreign_save_imports_supported':False,'owner_accepts_conventional_isolation':True},
+        'pending':['Unexercised later story and future-duty contexts; not full campaign qualified',
                    'Official executable owner manual acceptance']+(['Remaining native camera site/egg coverage'] if a.native_camera_context else []),
         'excluded':['Full campaign qualification','Coast refinement','Sailing']}
     (target/'candidate-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')

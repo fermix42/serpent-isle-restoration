@@ -1,0 +1,51 @@
+{
+  "scope": "Consolidated isolated native candidate ready for owner official-build playtest; not campaign fidelity acceptance",
+  "official_runtime_files_verified": 44,
+  "native_patch_files_verified": 293,
+  "official_executable_sha256": "267ae92e56910925af60d06cf3e0b6cfe1f54922f3a008ca39de843be9467ef8",
+  "candidate_usecode_sha256": "67d06b717e0eabd0d366d7318c412efb1b80646ada72bedd366bd72fa2f73e72",
+  "audio": {
+    "enabled": true,
+    "native_music_driver": "FMOpl",
+    "sfx_pack_sha256": "17d2bfde896dfd4d64705362693fa2d8ef1a728898a52022e2259df7fe345a53",
+    "valid_nonempty_native_wav_members": 136,
+    "speech_enabled": true,
+    "listening_acceptance": "NOT_TESTED"
+  },
+  "save_policy": "OWNER_ACCEPTED_CONVENTIONAL_ISOLATION_FRESH_GAME_REQUIRED_FOREIGN_IMPORTS_UNSUPPORTED",
+  "owner_saves_copied": false,
+  "controlled_fixture_flags_authorized": true,
+  "campaign_progression_under_test": false,
+  "camera_side_effect_assertions_passed": 13,
+  "remaining_sequences": "Selected controlled mechanisms pass; natural story prerequisites/progression and unexercised contexts NOT TESTED",
+  "official_manual_acceptance": "PENDING",
+  "full_campaign_fidelity": "NOT_TESTED",
+  "complete_Silver_Seed_fidelity": "NOT_TESTED",
+  "coast_and_sailing": "NOT_STARTED_OWNER_GATE_REQUIRED",
+  "candidate": "L",
+  "isolated_installation": "N",
+  "all293_patch_resources_identical_to_tested_K_I": true,
+  "candidate_manifest_sha256": "9fd1ebd68301faf0e3c8338d2c5a123c3a2c7c8539a39053b26d1aa63899e7f3",
+  "installation_manifest_sha256": "0a9dab2fff608c405d1a30f722225fa4f0c94ca89709323a4381a4ce2b759558",
+  "controlled_mechanism_assertions_passed": 39,
+  "controlled_mechanism_receipt": "validation/stock-native-controlled-mechanisms.json",
+  "CLI_only_extensions": [
+    "Read-only actor statistics",
+    "Native drag hotspot aiming",
+    "Scoped native start_speech acknowledgement"
+  ],
+  "CLI_host_executable_sha256": "92f0b65ab6534bd9d9ff97f54a1385015823d5df20ffd009418e56807081b1b5",
+  "consolidated_candidate_ready_for_owner_playtest": true,
+  "restoration_production_engine_changes": false,
+  "CLI_host_source_commit": "19ccfe483",
+  "CLI_scenario_source_commit": "971d70d35",
+  "CLI_build_timing": "Compiled matching source before commit; development artifact, not a clean release build",
+  "project_structural_assertions_passed": 152,
+  "project_files_checked": 322,
+  "CLI_source_sha256": {
+    "cli_driver.cc": "dbff9a156e30f90a2db1def3145c3f0d666df1c09fd510126dbeb554ef4653c7",
+    "cli_driver.h": "201579b32ea1af58bd12f1696b078fb9408ba242f95a122c5d8af452a127629c",
+    "cli_world.cc": "53525ca7f7052de9d7a05b871fd914d675eab2d45704ed4c6d570e27a4769f25",
+    "usecode/intrinsics.cc": "be14bf7bf28d49223c83cb5195c31ae9b6b33bbffa29abb6c966aacb083f2062"
+  }
+}

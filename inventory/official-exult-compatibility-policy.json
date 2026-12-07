@@ -13,7 +13,7 @@
     "Working corrected DWD candidate and owner saves",
     "Accepted geography and canonical identities",
     "Original timing, guards, callbacks, party and Wait/removal semantics",
-    "Strict incompatible-save protection"
+    "Preserved DWD save guard unchanged; native conventional isolation accepted by owner, fresh games only and foreign imports unsupported"
   ],
   "upstream_source_reference": "2326d68dceb10839f2c63f01493736df2953e840",
   "official_stable_reference": "v1.12.1",
@@ -39,10 +39,14 @@
   "audit_scope": "Stock mod implementation authorized under issue12; preserve prior DWD candidate; no new production engine changes or upstream proposals authorized",
   "tracking_issue": "https://github.com/fermix42/serpent-isle-restoration/issues/12",
   "native_save_protection_owner_review": {
-    "status": "PENDING",
+    "status": "ACCEPTED_CONVENTIONAL_ISOLATION",
     "preserved_DWD_guard_unchanged": true,
     "demonstrated_limitation": "Copied same-base SI saves can load without identity warning; native profile isolation is not strict partition/ABI refusal.",
     "receipt": "validation/stock-native-save-identity.json",
-    "no_implicit_waiver": true
+    "no_implicit_waiver": true,
+    "owner_decision_date": "2026-12-06",
+    "fresh_game_required": true,
+    "foreign_save_imports_supported": false,
+    "additional_engine_save_protection_authorized": false
   }
 }

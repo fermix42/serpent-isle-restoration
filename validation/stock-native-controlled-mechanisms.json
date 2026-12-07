@@ -1,0 +1,270 @@
+{
+  "scope": "Controlled function tests, not campaign progression or final official gameplay acceptance",
+  "pass": true,
+  "fixture_setup": {
+    "Edrin": {
+      "global_flags": {
+        "240": 1,
+        "230": 0,
+        "296": 0
+      },
+      "npc16_health_before": 0,
+      "npc16_health_after": 1,
+      "production_actor_data_changed": false
+    },
+    "Balance": {
+      "stage_flags_7_through_10": 0,
+      "complete_eye_created_flag_689": 0,
+      "missing_eye_flag_689": 1,
+      "controlled_native_offerings": [
+        640,
+        638,
+        1004
+      ],
+      "crown_frame": 2,
+      "trigger": "Ordinary physical world-object pickup activates original something-on egg"
+    }
+  },
+  "Edrin_Ale": {
+    "checks": [
+      {
+        "check": "original original crystal-ball view follows actual target map",
+        "pass": true,
+        "avatar_map": 0,
+        "camera_map": 0,
+        "view_map": 0
+      },
+      {
+        "check": "original native timed scene returns view and control",
+        "pass": true,
+        "elapsed": 49.831
+      },
+      {
+        "check": "original Avatar position/map stays fixed throughout visible scene",
+        "pass": true
+      },
+      {
+        "check": "original Avatar flags and companion membership/maps preserved",
+        "pass": true
+      },
+      {
+        "check": "original post-vision actor placement/duty state persists",
+        "pass": true
+      },
+      {
+        "check": "candidate original crystal-ball view follows actual target map",
+        "pass": true,
+        "avatar_map": 0,
+        "camera_map": 0,
+        "view_map": 0
+      },
+      {
+        "check": "candidate native timed scene returns view and control",
+        "pass": true,
+        "elapsed": 49.443
+      },
+      {
+        "check": "candidate Avatar position/map stays fixed throughout visible scene",
+        "pass": true
+      },
+      {
+        "check": "candidate Avatar flags and companion membership/maps preserved",
+        "pass": true
+      },
+      {
+        "check": "candidate post-vision actor placement/duty state persists",
+        "pass": true
+      },
+      {
+        "check": "Original quest flag changes match native candidate",
+        "pass": true
+      }
+    ],
+    "variants": {
+      "original": {
+        "camera_npc_sequence": [
+          16,
+          37,
+          0
+        ],
+        "distinct_rendered_captures": 22,
+        "quest_flag_changes": [
+          {
+            "flag": 296,
+            "before": 0,
+            "after": 1
+          }
+        ]
+      },
+      "candidate": {
+        "camera_npc_sequence": [
+          16,
+          37,
+          0
+        ],
+        "distinct_rendered_captures": 22,
+        "quest_flag_changes": [
+          {
+            "flag": 296,
+            "before": 0,
+            "after": 1
+          }
+        ]
+      }
+    }
+  },
+  "Balance_cases": {
+    "complete": {
+      "checks": [
+        {
+          "check": "original speech rejects unrelated dismissal",
+          "pass": true
+        },
+        {
+          "check": "original native scripted transfer and control release",
+          "pass": true
+        },
+        {
+          "check": "original all three offerings restored",
+          "pass": true
+        },
+        {
+          "check": "original Eye of Order branch matches fixture",
+          "pass": true
+        },
+        {
+          "check": "original native Serpent speech acknowledged",
+          "pass": true
+        },
+        {
+          "check": "original native save/load preserves arrival and control",
+          "pass": true
+        },
+        {
+          "check": "candidate speech rejects unrelated dismissal",
+          "pass": true
+        },
+        {
+          "check": "candidate native scripted transfer and control release",
+          "pass": true
+        },
+        {
+          "check": "candidate all three offerings restored",
+          "pass": true
+        },
+        {
+          "check": "candidate Eye of Order branch matches fixture",
+          "pass": true
+        },
+        {
+          "check": "candidate native Serpent speech acknowledged",
+          "pass": true
+        },
+        {
+          "check": "candidate native save/load preserves arrival and control",
+          "pass": true
+        }
+      ],
+      "completed_eye_inventory_counts": {
+        "original": 1,
+        "candidate": 1
+      }
+    },
+    "missing_eye": {
+      "checks": [
+        {
+          "check": "original native scripted transfer and control release",
+          "pass": true
+        },
+        {
+          "check": "original all three offerings restored",
+          "pass": true
+        },
+        {
+          "check": "original Eye of Order branch matches fixture",
+          "pass": true
+        },
+        {
+          "check": "original native Serpent speech acknowledged",
+          "pass": true
+        },
+        {
+          "check": "original native save/load preserves arrival and control",
+          "pass": true
+        },
+        {
+          "check": "candidate native scripted transfer and control release",
+          "pass": true
+        },
+        {
+          "check": "candidate all three offerings restored",
+          "pass": true
+        },
+        {
+          "check": "candidate Eye of Order branch matches fixture",
+          "pass": true
+        },
+        {
+          "check": "candidate native Serpent speech acknowledged",
+          "pass": true
+        },
+        {
+          "check": "candidate native save/load preserves arrival and control",
+          "pass": true
+        }
+      ],
+      "completed_eye_inventory_counts": {
+        "original": 0,
+        "candidate": 0
+      }
+    },
+    "missing_crown": {
+      "checks": [
+        {
+          "check": "original incomplete offerings do not transfer or lock control",
+          "pass": true
+        },
+        {
+          "check": "original incomplete offerings remain in world",
+          "pass": true
+        },
+        {
+          "check": "original native save/load preserves arrival and control",
+          "pass": true
+        },
+        {
+          "check": "candidate incomplete offerings do not transfer or lock control",
+          "pass": true
+        },
+        {
+          "check": "candidate incomplete offerings remain in world",
+          "pass": true
+        },
+        {
+          "check": "candidate native save/load preserves arrival and control",
+          "pass": true
+        }
+      ],
+      "completed_eye_inventory_counts": {
+        "original": 0,
+        "candidate": 0
+      }
+    }
+  },
+  "limitations": [
+    "Controlled actor/item/flag prerequisites are not natural story progression evidence.",
+    "Zero-health original and candidate Edrin fixtures stall; positive-health setup isolates the camera/patrol function.",
+    "Not all camera contexts, full campaign, full Sunrise/Balance progression or complete Silver Seed fidelity.",
+    "Official executable gameplay/listening and owner map-separation acceptance remain mandatory."
+  ],
+  "failed_setup_experiments_retained_locally": [
+    "Initial incorrect Edrin target-map expectation",
+    "Both variants stalled with zero-health Edrin",
+    "Native object occlusion during pickup",
+    "Offset drop placement before CLI-only hotspot correction",
+    "Exact XYZ persistence assertions invalidated by asynchronous movement in both variants"
+  ],
+  "assertions_passed": 39,
+  "CLI_baseline_executable_sha256": "92f0b65ab6534bd9d9ff97f54a1385015823d5df20ffd009418e56807081b1b5",
+  "CLI_base_commit": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62"
+}

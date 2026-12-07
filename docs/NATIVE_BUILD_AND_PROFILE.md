@@ -24,7 +24,7 @@ From the Restoration repository, reusing the accepted private local inputs:
 
 ```powershell
 python tools/build_native_candidate.py --static 'D:/Games/Ultima 7 - Serpent Isle/static' --private-selectors ../../test-output/si-visible-surroundings-final-20261206 --fixtures ../../test-output/si-readonly-inventory-20261204 --engine-source ../../test-output/official-1.12.1-source --official-source-ref exult/exult@v1.12.1 --native-camera-context --output ../../test-output/NEW-native-candidate
-python tools/install_native_candidate.py --candidate ../../test-output/NEW-native-candidate --official-runtime ../../test-output/stock-exult-baseline/verified-runtime-a --game-path 'D:/Games/Ultima 7 - Serpent Isle' --output ../../test-output/NEW-native-install
+python tools/install_native_candidate.py --candidate ../../test-output/NEW-native-candidate --official-runtime ../../test-output/stock-exult-baseline/verified-runtime-a --game-path 'D:/Games/Ultima 7 - Serpent Isle' --sfx-pack 'D:/Games/DWDExult/data/sqsfxsi.flx' --output ../../test-output/NEW-native-install
 ```
 
 Use fresh output names. The official runtime is independently prepared by
@@ -32,7 +32,7 @@ Use fresh output names. The official runtime is independently prepared by
 version/provenance receipt. Installation does not execute an installer, launch a
 desktop window, copy saves, or write to original game directories. It copies only
 manifest-verified files and writes the conventional `sirnative01` mod/profile and
-a local launcher. Audio is disabled in this disposable review configuration.
+a local launcher. Normal native FMOpl music, digital SI sound effects and speech are enabled in the consolidated review configuration. The existing standard SI digital SFX pack is copied with attribution; no DWD music driver or engine audio feature is required. Listening acceptance remains a manual check.
 
 Source/header compatibility against1.12.1 is not final runtime acceptance. The
 installed official executable/data are retained for later owner manual testing.
@@ -54,17 +54,15 @@ validation before archive extraction. Original SI and this candidate share the
 base-game `SILVER SEED` identity: a manually copied original SI save demonstrably
 loads without a warning and replaces the restored world. A different identity
 reaches the user-overridable "Open anyway" prompt. Do not claim the protection
-guarantees are equivalent or silently migrate saves. This residual limitation requires owner
-review at handoff. No new private metadata guard or production engine changes
+guarantees are equivalent or silently migrate saves. The owner accepts this conventional isolation limitation. A fresh game is required and foreign save imports are unsupported. No new private metadata guard or production engine changes
 are introduced to disguise it.
 
 ## Latest isolated candidate
 
-Candidate K includes the native live-camera profile,17 qualified mirror targets
+Consolidated Candidate L includes the native live-camera profile,17 qualified mirror targets
 and Hawk activation-boundary handoff. It has293 resources; onlyUsecode differs
 from G, specifically original functions3A6 and428. The latest installed review copy is
-`test-output/stock-official-candidate-l` in the local DWD workspace: installation L
-contains all293 unchanged Candidate I resources with clearer save-protection warnings.
+`test-output/stock-official-candidate-n` in the local DWD workspace: installation N contains all293 unchanged tested K/I resources, accepted native save-policy warnings and normal native audio enabled.
 Native camera composition is enabled by default. The explicit
 `--native-camera-context` flag remains valid; `--no-native-camera-context` is only
 for incomplete diagnostic profiles. It preserves
@@ -83,4 +81,4 @@ settings uses the separate native save namespace. The owner launcher sets CWD
 to this isolated root. The conventional CLI negative-save test confirms its
 redirected paths remain inside a fresh run and outside installed mod resources.
 See [the requirement audit and handoff](NATIVE_PORTABILITY_HANDOFF.md), including
-the demonstrated copied-save limitation requiring owner review.
+the accepted copied-save limitation and mandatory fresh-game requirement.

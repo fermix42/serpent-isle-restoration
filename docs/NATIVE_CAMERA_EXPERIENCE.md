@@ -130,3 +130,7 @@ Continue representative camera/query contexts and interruption/egg tests through
 the existing CLI baseline. No desktop control or production engine change is used.
 Native candidates can be generated and installed separately with the conventional
 `sirnative01` identity; final official-executable manual acceptance remains pending.
+
+## Controlled sequence qualification
+
+Owner-authorized disposable flag/item prerequisites now exercise Edrin/Ale and Sunrise Isle/Balance/Eye of Order functions. Edrin requires a disclosed fixture-only health0 to1 adjustment; the original zero-health fixture also stalls. Both variants then complete the Edrin/Ale camera cycle. Balance complete/missing-Eye/incomplete-offering branches compare actual native events and save persistence. See [controlled mechanism scope](NATIVE_CONTROLLED_MECHANISMS.md). These results supersede earlier mechanism eligibility holds, not the natural-progression, unexercised-site or official-executable gates.

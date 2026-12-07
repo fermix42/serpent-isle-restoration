@@ -8,16 +8,16 @@ NOT TESTED on the official executable; CLI results remain separately recorded.
 
 In the local DWD workspace, use:
 
-`test-output/stock-official-candidate-l/Launch-Native-Restoration.cmd`
+`test-output/stock-official-candidate-n/Launch-Native-Restoration.cmd`
 
-This selects `sirnative01` with unmodified official Exult1.12.1 and Candidate K,
+This selects `sirnative01` with unmodified official Exult1.12.1 and consolidated Candidate L,
 whose293 resources match tested Candidate I. Normal saves/gamedat resolve inside
-this isolated installation's save tree, outside mod resources. Audio is disabled.
+this isolated installation's save tree, outside mod resources. Normal music, digital sound effects and speech are enabled; please include listening in the manual review.
 Preserved DWD installations and owner saves are separate.
 
 Start a new game. Do not copy original SI, sirdev, older partition or other mod
 saves into this profile: copied same-base SI saves can load without a warning.
-Acceptance of that protection difference is a separate pending owner decision.
+The owner accepts that conventional save limitation. Fresh game required; foreign imports unsupported.
 
 ## Initial natural-play checks
 
@@ -44,10 +44,9 @@ Silver Seed mechanisms still require official-executable observations.
 Use legitimate gameplay access and appropriate original states. If a mechanism
 is not available within this initial review, record NOT TESTED and defer it.
 Do not start a full campaign, manufacture prerequisites or treat opening success
-as acceptance of all later scenes. Edrin/Ale and Sunrise Isle/Balance puzzle
-activation specifically remain unqualified.
+as acceptance of all later scenes. Controlled Edrin/Ale and Sunrise Isle/Balance/Eye tests pass on the CLI host. Their official-executable and natural progression behavior remain unqualified.
 
 The [handoff audit](NATIVE_PORTABILITY_HANDOFF.md) and
 [source/CLI evidence](OFFICIAL_EXULT_COMPATIBILITY.md) define existing bounds.
 The official acceptance gate and supported release floor remain pending until
-the relevant actual observations and protection decision are recorded.
+the relevant actual observations are recorded.
