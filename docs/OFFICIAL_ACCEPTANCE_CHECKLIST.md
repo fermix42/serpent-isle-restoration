@@ -4,11 +4,13 @@ This is an initial official-executable review, not full campaign qualification.
 The agent does not launch or control the desktop. All entries below are currently
 NOT TESTED on the official executable; CLI results remain separately recorded.
 
-## Prepared installation
+The normal owner playtest uses the existing DWD mod chooser; see [handoff](NATIVE_PORTABILITY_HANDOFF.md). This checklist is the separate future official-executable gate.
+
+## Prepared compatibility installation
 
 In the local DWD workspace, use:
 
-`test-output/stock-official-candidate-n/Launch-Native-Restoration.cmd`
+`test-output/stock-official-candidate-o/Launch-Native-Restoration.cmd`
 
 This selects `sirnative01` with unmodified official Exult1.12.1 and consolidated Candidate L,
 whose293 resources match tested Candidate I. Normal saves/gamedat resolve inside

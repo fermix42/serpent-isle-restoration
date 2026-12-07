@@ -41,6 +41,12 @@ def main():
             if not source.is_relative_to(base.resolve()) or sha(source)!=digest:
                 raise ValueError('Input path/digest mismatch: '+name)
     target.mkdir(parents=True)
+    # Official Exult's U7mkdir defaults to nonrecursive creation. A clean
+    # installation must supply parents before native base/mod path discovery.
+    writable_dirs=('gamedat/serpentisle','saves/serpentisle',
+                   'saves/serpentisle/mods/'+MOD+'/gamedat')
+    for name in writable_dirs:
+        (target/name).mkdir(parents=True,exist_ok=True)
     for name in runtime['files']:
         destination=target/name;destination.parent.mkdir(parents=True,exist_ok=True)
         shutil.copyfile(a.official_runtime/name,destination)
@@ -72,6 +78,8 @@ def main():
         'save_protection':'Native mod/profile isolation only; copied same-base SI saves can load without warning; strict pre-extraction ABI protection not equivalent',
         'installer_tool_sha256':sha(Path(__file__)),
         'patch_copy_policy':'Explicit manifest entries only'}
+    report['writable_directories_created']=list(writable_dirs)
+    report['native_directory_policy']='Precreate full parent hierarchy; official U7mkdir is nonrecursive by default'
     report['audio']={'enabled':True,'music':'Native FMOpl','digital_sfx_sha256':sha(a.sfx_pack),'speech':True,'listening_acceptance':'NOT_TESTED'}
     report['save_policy']='Owner accepted conventional isolation; fresh game required; foreign save imports unsupported'
     (target/'installation-manifest.json').write_text(json.dumps(report,indent=2)+'\n')

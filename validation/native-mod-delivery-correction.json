@@ -1,0 +1,37 @@
+{
+  "installed_mod": "Serpent Isle Restoration (Playtest)",
+  "verified_patch_resources": 293,
+  "engine_and_config_hashes_unchanged": true,
+  "existing_save_file_metadata_unchanged": true,
+  "existing_save_files_checked": 3,
+  "selected_music": "Existing owner OPL3Stereo configuration unchanged",
+  "selected_graphics": "Existing owner configuration unchanged",
+  "desktop_control_used": false,
+  "scope": "Owner delivery corrected to ordinary mod installation in existing DWD; separate official compatibility gate retained",
+  "normal_mod_discovery_and_fresh_native_startup_checks": [
+    {
+      "check": "Installed native mod selected through normal mod descriptor",
+      "pass": true
+    },
+    {
+      "check": "Native fresh Avatar starts on approved Map01",
+      "pass": true
+    }
+  ],
+  "official_startup_failure": {
+    "exception": "Error opening file saves/serpentisle/mods/sirnative01/gamedat/npc.dat",
+    "cause": "Installer omitted parent directories; official U7mkdir does not create parents",
+    "reproduced_on_unmodified_official_1_12_1": true,
+    "broken_reproduction_exit_code": 2,
+    "fix": "Precreate complete base/mod writable hierarchy in standalone compatibility installer",
+    "positive_control": "Native gamedat extraction, Usecode load, actor initialization and original weather-script progression observed with parents present",
+    "observation_seconds": 20,
+    "process_stop": "Bounded owned-process termination; not clean-exit or gameplay completion evidence",
+    "official_manual_gameplay": "NOT_TESTED"
+  },
+  "prior_isolated_installation_preserved": true,
+  "mod_payloads_changed": false,
+  "engine_changes": false,
+  "full_campaign_fidelity": "NOT_TESTED",
+  "native_official_compatibility_policy_unchanged": true
+}

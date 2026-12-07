@@ -4,7 +4,8 @@
 
 Serpent Isle Restoration must become a standalone mod for official Exult. DWD
 Exult is an optional development/reference host, not a permanent runtime
-requirement. Prefer existing native functionality and ordinary mod data/Usecode;
+requirement.
+For owner playtesting, install the conventional mod into the existing DWD mod list and retain the owner's graphics/audio configuration, including Enhanced OPL3 Stereo. Do not deliver a separate engine/application installation or launcher by default. Official Exult compatibility remains a separate validation gate. Disposable automated test runs remain isolated. Prefer existing native functionality and ordinary mod data/Usecode;
 The implementation target is zero required engine modifications. Do not implement
 additional production engine changes or submit upstream proposals without owner
 authorization. Investigate native mod alternatives and demonstrate any residual

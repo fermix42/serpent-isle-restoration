@@ -1,3 +1,18 @@
+## Normal owner mod installation
+
+Use the existing DWD installation and normal mod chooser. Do not replace its
+engine or configuration. The installer refuses an existing target mod and writes
+the descriptor only after all native resources are copied and hash-verified:
+
+```powershell
+python tools/install_native_mod.py --candidate ../../test-output/stock-native-candidate-l --mods 'D:/Games/DWDExult/mods/serpentisle'
+```
+
+The menu entry is **Serpent Isle Restoration (Playtest)**. Existing graphics,
+Enhanced OPL3 Stereo, other mods and saves remain untouched. Start a fresh game;
+foreign save imports are unsupported. The isolated official installations below
+are compatibility development artifacts, not the owner's default playtest path.
+
 # Conventional native compatibility generation and local installation
 
 This produces a development candidate, not release or campaign acceptance. Keep

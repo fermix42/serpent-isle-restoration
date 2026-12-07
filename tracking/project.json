@@ -846,11 +846,16 @@
     "mechanism_test_setup": "Owner explicitly authorizes setting required flags in disposable function-test fixtures; progression is not under test. Record setup separately from outcomes.",
     "controlled_mechanism_receipt": "validation/stock-native-controlled-mechanisms.json",
     "native_candidate": "L",
-    "isolated_official_installation": "N",
+    "isolated_official_installation": "O compatibility development only; not owner default",
     "native_audio_enabled": true,
     "controlled_mechanism_assertions_passed": 39,
     "natural_later_progression": "NOT_TESTED",
     "CLI_host_source_commit": "19ccfe483",
-    "CLI_scenario_source_commit": "971d70d35"
+    "CLI_scenario_source_commit": "971d70d35",
+    "owner_playtest_distribution": "CONVENTIONAL_MOD_IN_EXISTING_DWD_MOD_MENU",
+    "owner_playtest_menu_name": "Serpent Isle Restoration (Playtest)",
+    "delivery_receipt": "validation/native-mod-delivery-correction.json",
+    "official_startup_installer_defect": "FIXED missing writable parent hierarchy; original N preserved",
+    "owner_config_and_enhanced_audio_preserved": true
   }
 }

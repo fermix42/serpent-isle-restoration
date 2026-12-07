@@ -9,21 +9,23 @@ preserved. Accepted O1/R3 geography is unchanged.
 
 ## Concrete local handoff
 
-Consolidated native Candidate L reproduces all293 tested K/I patch resources byte-for-byte.
-The fresh isolated installation N uses the unmodified official1.12.1 runtime,
-with normal FMOpl music, digital SI sound effects and speech enabled. All293 patch
-hashes and44 official runtime hashes match their inputs; all136 digital SFX
-members decode as nonempty native WAV files. Listening is NOT TESTED.
+Serpent Isle Restoration is installed as a conventional mod in the owner's
+existing DWD installation. Select **Serpent Isle Restoration (Playtest)** from the
+normal Serpent Isle mod list. No separate engine installation or special launcher
+is needed. The installed mod uses all293 native Candidate L resources, identical
+to the tested K/I payloads. The DWD executable, personal configuration and existing
+saves are unchanged; existing graphics settings and Enhanced OPL3 Stereo remain.
 
-In the local DWD workspace, the owner launcher is:
+A fresh game is required. Foreign save imports are unsupported. Ordinary mod save
+isolation is accepted. The mod remains independent of DWD engine enhancements;
+official Exult compatibility is a separate validation gate, not a requirement to
+playtest without DWD's graphics/music features.
 
-`test-output/stock-official-candidate-n/Launch-Native-Restoration.cmd`
-
-A fresh game is required. Foreign save imports are unsupported. The owner accepts
-conventional Exult mod/save isolation, including the manually imported same-base
-save limitation; no additional engine guard is authorized. No existing candidate,
-installation or owner save was replaced. Native camera composition remains the
-default. Generation/install commands are in [NATIVE_BUILD_AND_PROFILE.md](NATIVE_BUILD_AND_PROFILE.md).
+The earlier isolated official N handoff failed because its configured writable
+parent directories were missing. That installation is preserved. The installer
+now precreates the complete hierarchy; an official headless control passed native
+extraction/world initialization after that correction. This does not certify
+manual official gameplay. [Delivery/startup receipt](../validation/native-mod-delivery-correction.json).
 
 Official runtime: v1.12.1, commit
 `cacb4f584901dab59ff288c750d3622d3378435b`, x86_64, GCC15.2.0,
