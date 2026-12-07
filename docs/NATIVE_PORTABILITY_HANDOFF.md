@@ -9,11 +9,20 @@ preserved. Accepted O1/R3 geography is unchanged.
 
 ## Concrete local handoff
 
+**Transport correction:** the existing DWD mod now uses Native transport D.
+Load **Transport fix - resume Monitor (slot05)** or start a new game. Original
+slots00–04 remain preserved with their older transport records. The current
+world received only transport-record updates, with a complete prior-world/mod
+backup. Settings and executable are unchanged. See the
+[correction and validation limits](NATIVE_TRANSPORT_CACHE_CORRECTION.md) and
+[receipt](../validation/native-transport-cache-correction.json).
+
 Serpent Isle Restoration is installed as a conventional mod in the owner's
 existing DWD installation. Select **Serpent Isle Restoration (Playtest)** from the
 normal Serpent Isle mod list. No separate engine installation or special launcher
-is needed. The installed mod uses all293 native Candidate L resources, identical
-to the tested K/I payloads. The mod installation preserved the prior DWD executable and personal state.
+is needed. The installed mod uses all293 Native transport D resources; only
+`initgame.dat` and `usecode` differ from Candidate L. The mod installation
+preserved the DWD executable, personal settings and original save archives.
 The subsequent owner-authorized general host correction updates only Exult.exe
 and its build provenance, with the old executable backed up; personal settings,
 mods, saves, graphics choices and Enhanced OPL3 Stereo remain byte-identical.

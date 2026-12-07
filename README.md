@@ -3,6 +3,10 @@
 > working candidate is DWD-validated; stock-engine acceptance is still pending.
 > See the [focused audit and required upstream gate](docs/OFFICIAL_EXULT_COMPATIBILITY.md).
 
+The installed playtest includes the [native Fawn transport crash correction](docs/NATIVE_TRANSPORT_CACHE_CORRECTION.md).
+Use **Transport fix - resume Monitor (slot05)** or start a new game. Original
+save archives and personal settings are preserved; no engine change is required.
+
 > **Native compatibility candidate:** a separate conventional mod now generates
 > from original lawful assets and official1.12.1 headers, without private runtime
 > metadata or extra schedule/query arguments. Focused CLI-baseline checks cover

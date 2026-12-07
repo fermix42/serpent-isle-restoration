@@ -65,6 +65,10 @@ def main():
     ids = intrinsic_ids(a.engine_source)
     table = intrinsic_table(a.engine_source)
     desc = descriptors(a.engine_source)
+    from usecode_native_transports import apply as native_transports
+    transport_stage = native_transports(patch, a.static,
+        json.loads((ROOT/'inventory/owner-directed-transitions.json').read_text(encoding='utf-8'))['rows'],
+        ids, desc)
     calls = []
     for function in read_functions((patch/'usecode').read_bytes()):
         for off,op,data in instructions(function.code,desc):
@@ -77,7 +81,8 @@ def main():
     tools = ['build_native_candidate.py','convert_initial_world.py','convert_terrain_ifix.py',
         'native_resources.py','read_world_records.py','stock_initial_actors.py','stock_static_fixups.py',
         'convert_movement_component.py','native_usecode.py','usecode_shared_helpers.py',
-        'usecode_runtime_schedules.py','usecode_scene_queries.py','usecode_classifier.py','usecode_stock_startup.py','usecode_native_camera.py']
+        'usecode_runtime_schedules.py','usecode_scene_queries.py','usecode_classifier.py','usecode_stock_startup.py','usecode_native_camera.py',
+        'usecode_native_transports.py']
     inventories=set()
     for name in tools:
         inventories.update(re.findall(r"['\"](inventory/[^'\"]+\.json)['\"]",(ROOT/'tools'/name).read_text()))
@@ -95,6 +100,7 @@ def main():
         'native_actors':w['native_actor_conversion'],'native_static_fixups':w['native_static_fixups'],
         'private_runtime_metadata':False,'fork_intrinsic_arguments':False,
         'experimental_native_camera_context':a.native_camera_context,
+        'native_transport_cache_workaround':transport_stage,
         'known_failures':([] if a.native_camera_context else ['Original cross-map crystal-ball live view'])+['Inactive-map IFIX dungeon metadata loading'],
         'save_policy':{'fresh_game_required':True,'foreign_save_imports_supported':False,'owner_accepts_conventional_isolation':True},
         'pending':['Unexercised later story and future-duty contexts; not full campaign qualified',

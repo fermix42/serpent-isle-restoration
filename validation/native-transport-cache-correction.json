@@ -1,0 +1,157 @@
+{
+  "scope": "Fawn owner-crash correction via conventional mod resources; not full campaign acceptance",
+  "date": "2026-12-06",
+  "candidate": "Native transport D",
+  "engine_changes": false,
+  "desktop_control_used": false,
+  "results": [
+    {
+      "name": "baseline Fawn/save-load/road",
+      "assertions": 4,
+      "passed": true,
+      "normal_cleanup": true
+    },
+    {
+      "name": "T138 harder source-cache case",
+      "assertions": 2,
+      "passed": true,
+      "normal_cleanup": true
+    },
+    {
+      "name": "native control comparison control",
+      "assertions": 11,
+      "passed": true,
+      "normal_cleanup": true
+    },
+    {
+      "name": "native control comparison corrected",
+      "assertions": 15,
+      "passed": true,
+      "normal_cleanup": true
+    },
+    {
+      "name": "scripted wrapper 1",
+      "assertions": 5,
+      "passed": true,
+      "normal_cleanup": true
+    },
+    {
+      "name": "scripted wrapper 0",
+      "assertions": 5,
+      "passed": true,
+      "normal_cleanup": true
+    },
+    {
+      "name": "normal mod descriptor fresh",
+      "assertions": 2,
+      "passed": true,
+      "normal_cleanup": true
+    },
+    {
+      "name": "normal mod descriptor resume",
+      "assertions": 3,
+      "passed": true,
+      "normal_cleanup": true
+    },
+    {
+      "name": "installed native mod Fawn/save-load/road",
+      "assertions": 4,
+      "passed": true,
+      "normal_cleanup": true
+    }
+  ],
+  "assertions_passed": 51,
+  "corrected_candidate_assertions_passed": 40,
+  "control_assertions_passed": 11,
+  "all_counted_cases_pass": true,
+  "generation": {
+    "official_source_ref": "cacb4f584901dab59ff288c750d3622d3378435b",
+    "exact_regeneration_of_tested_patch": true,
+    "patch_files": 293,
+    "changed_patch_files_from_L": [
+      "initgame.dat",
+      "usecode"
+    ],
+    "output_sha256": {
+      "initgame.dat": "68f788f8cd09b0b13714efc1b9bfe51e622df2af2e7c9c4e60e8af613f72fd54",
+      "usecode": "5e4a1789eb6c3ba3529e29fcc99a7a8d1322f9829e36f54ef400d9b77ee6b6fc"
+    },
+    "generator_source_sha256": {
+      "build_native_candidate.py": "4f9d1e024f3b61f31a16ebff88a8a9499b79bf1b1661036b5de216a34d884b13",
+      "convert_initial_world.py": "4da2ec79e596df1c58fe6f5ac7ba0d55da7c6fa09d465f5c6e9cd3d37f1c1614",
+      "convert_terrain_ifix.py": "bf5d6f16cedde8f336f4c44b9e8a2aadc39d3d561bb1b3a2f8f15263afbbde5d",
+      "native_resources.py": "8a6d8b59e1f55ddc7f9057f3bc68ad17652146c84345fe0a6b9e6080082226cd",
+      "read_world_records.py": "606c4e4675b686edb5e95d3b79e2ce177e6ef884dae129783abac33c5222a56b",
+      "stock_initial_actors.py": "e969ec71ec768ddc5fa67d54c0fc1203accb859564f6add7384ca1ca2138f8b5",
+      "stock_static_fixups.py": "0be961b4fba2c1cd79c7c3b6a076852733c5bd16e0bcefc7f848982a0fb177cb",
+      "convert_movement_component.py": "a375e6b4d00daaf16c2538a5468851feaa100e3185a81bc5ca18a753f7e2806d",
+      "native_usecode.py": "9802d6624a46e73942d4dc7da815e9c56901845cd88169a313580775504ca809",
+      "usecode_shared_helpers.py": "8a6706252cd80dac9eebfb21e7fa62c5d27120d368d43bfe649793af8d37ee44",
+      "usecode_runtime_schedules.py": "d4254acf31981ed18bc931e55a1a57acbb1d76c5a1e39f885ae2885214c98b80",
+      "usecode_scene_queries.py": "1619e3e6decf366102eb99f11ac6601940062e4290596af690a461b9f0b7ca45",
+      "usecode_classifier.py": "8f7ae5bf834333066c48bf6d57717aba519597e1477b25b800799f373d5d7915",
+      "usecode_stock_startup.py": "941662cb5bff83be00dffae0ad7469a38c64b42c4f97426b34a9132c19e7c26d",
+      "usecode_native_camera.py": "2385f6922cee8943d6aa0635a486f35624c2bb2f2887599033ab7a9c3b24ef49",
+      "usecode_native_transports.py": "3475edd3f0c927c2c2d3e0d963014f5384948e992af9c0a01c422f58a70d9e76"
+    },
+    "migrator_source_sha256": "b7fb93fa93aad56da0f63a894373de2e6de740125bbcdb6ab0ce512761c1877a",
+    "logical_portals": 88,
+    "native_footpad_cells": 2048,
+    "inert_path_markers": 288,
+    "scripted_move_calls": 267,
+    "static_opposite_map_preflight_checked": 88,
+    "static_opposite_map_preflight_hazards": 0,
+    "all88_runtime_traversal_pass_claimed": false
+  },
+  "save_compatibility": {
+    "same_mod_transport_only_upgrade": true,
+    "foreign_import_support": false,
+    "source_untouched": true,
+    "changed_ireg_files": 288,
+    "all_other_gamedat_bytes_preserved": true,
+    "native_save_reload_pass": true,
+    "original_save_slots_preserved": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "corrected_save_slot": 5,
+    "corrected_save_label": "Transport fix - resume Monitor",
+    "unsaved_post_save_progress_recovered": false
+  },
+  "timing_difference": "Native Usecode egg callback queues for next animation frame; no additional helper waits or intermediate presented frame",
+  "install": {
+    "original_save_slots_preserved": 5,
+    "existing_files_byte_and_timestamp_unchanged": 2998,
+    "engine_sha256": "5595c8dc7b17e27d98e029ecc3d03c90e3265f6f664eb814fd86a2ba407051be",
+    "config_sha256": "270da4d089096a9e799181f7414f5474586a04e2cc948c2429515020c869b0cf",
+    "new_save_slot": 5,
+    "existing_directories_preserved": 150,
+    "new_save_label": "Transport fix - resume Monitor",
+    "patch_resources_verified": 293,
+    "engine_changes": false,
+    "backup_relative_path": "backups/restoration-transport-20261206"
+  },
+  "negative_evidence": [
+    "Direct native Usecode transfer retains stale cache references",
+    "Unprotected two-stage T138 arrival retains 173 invalid cache references",
+    "Initial argument-order prototype failed arrival and was corrected before delivery",
+    "Balance reused fixture transfer rejected source_or_destination_not_visible before activating its script; not a new completion test",
+    "Initial native load during owned opening input refused; repeated legally from copied gameplay context and passed",
+    "Initial scripted wrapper probe refused inventory_not_visible before opening backpack; corrected test opens native container and passes"
+  ],
+  "not_tested": [
+    "All88 native links as runtime traversals",
+    "Full campaign and complete Silver Seed fidelity",
+    "Official executable owner gameplay acceptance",
+    "Owner map-separation acceptance",
+    "Fresh Balance completion with this correction; earlier bounded accepted receipt retained"
+  ],
+  "gates": {
+    "coast_refinement": "NOT_STARTED_OWNER_ACCEPTANCE_REQUIRED",
+    "sailing": "NOT_STARTED_OWNER_ACCEPTANCE_REQUIRED",
+    "new_engine_work": "NOT_AUTHORIZED"
+  }
+}

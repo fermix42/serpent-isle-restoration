@@ -10,6 +10,12 @@ or claim a completed portable implementation.
 
 ## Present status and historical audit
 
+The Fawn crash correction is now implemented through native mod resources and
+Usecode, with no additional engine requirement. All required intrinsics exist in
+official1.12.1; older CLI-baseline and installed-DWD checks are distinct from the
+still-pending official-executable/manual acceptance gate. See
+[native transport correction](NATIVE_TRANSPORT_CACHE_CORRECTION.md).
+
 Native candidate K is now generated independently from official1.12.1 headers
 and installed beside an unmodified official1.12.1 runtime. It contains293
 conventional resources, no private metadata and no extra schedule/query arguments.
