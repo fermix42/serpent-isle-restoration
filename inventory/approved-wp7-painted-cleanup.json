@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "authority": "Owner: Okay, finish the approved clean up first",
+  "implementation_authorized": true,
+  "scope": "Reviewed painted cleanup, including one complete dungeon scene on Map01 and ocean on Map00",
+  "proposal_sha256": "7d0ab7239f52e6aae241c2bff197d4e6ecdd6c1d20bb84cbb0b27a6462068786",
+  "owner_selection_sha256": "289f75936b1e6d3ddbec11c0e84b796d3a4a5fca09307cbf8a9bbc9dfaa10bda",
+  "base_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
+  "canonical_root_owner_changes": 72,
+  "reviewed_terrain_cells": 14150,
+  "additional_painted_flat": {"x": 2896, "y": 1434, "shape": 0, "frame": 57, "reason": "Native render exposed a residual patterned flat in the painted dungeon scene; replace with ocean, not a collision-only classification"},
+  "final_terrain_cells": 14151,
+  "preserve_original_XYZ": true,
+  "existing_save_policy": "Preserve original archives and current gamedat. Validate a new same-mod continuation copy changing only the missile trap owner, through native load/save; no foreign-save migration implied.",
+  "northwest_ice_enclosure_included": false,
+  "WP7_accepted": false,
+  "WP8_authorized": false,
+  "production_engine_changes": false
+}
