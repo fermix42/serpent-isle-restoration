@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Bounded WP6 qualification complete; December8 focused investigation closes inactive-map metadata concern as diagnostic-only. Ready for explicit owner acceptance. Official executable gate remains separate; coast/sailing held.",
+  "snapshot": "Owner formally accepts bounded map separation and metadata closure. WP6 complete; WP7 coastline implementation authorized. WP8 remains gated by explicit WP7 acceptance.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -100,7 +100,7 @@
     },
     "WP6": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/7",
-      "status": "READY_FOR_EXPLICIT_OWNER_ACCEPTANCE",
+      "status": "COMPLETE_OWNER_ACCEPTED",
       "dependencies": [
         "WP4",
         "WP5"
@@ -109,7 +109,7 @@
     },
     "WP7": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
-      "status": "NOT_STARTED",
+      "status": "IMPLEMENTATION_AUTHORIZED_IN_PROGRESS",
       "dependencies": [
         "WP4",
         "WP5",
@@ -141,7 +141,7 @@
   "baseline_commit": "93950ba2168a808b4213c4a972203cebdc9b13da",
   "initial_root_commit": "af6907b",
   "current_work_packages": [
-    "WP6"
+    "WP7"
   ],
   "latest_research": {
     "work_packages": [
@@ -877,15 +877,16 @@
   },
   "wp6_policy": "inventory/approved-wp6-targeted-qualification.json",
   "wp6_qualification": {
-    "status": "READY_FOR_EXPLICIT_OWNER_ACCEPTANCE",
+    "status": "COMPLETE_OWNER_ACCEPTED",
     "report": "docs/WP6_MAP_SEPARATION_QUALIFICATION.md",
     "receipt": "validation/wp6-targeted-map-separation.json",
     "new_runtime_assertions_passed": 68,
-    "owner_accepted": false,
+    "owner_accepted": true,
     "metadata_concern": {
       "status": "CLOSED_DIAGNOSTIC_ONLY",
       "receipt": "validation/inactive-map-metadata-resolution.json",
       "additional_runtime_assertions_passed": 74
-    }
+    },
+    "owner_acceptance_date": "2026-12-08"
   }
 }

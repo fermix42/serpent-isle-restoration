@@ -10,8 +10,8 @@
   "production_engine_changes_authorized": false,
   "owner_saves_settings_executable_changes_authorized": false,
   "corrected_mod_install_authorized_if_necessary": true,
-  "owner_map_separation_acceptance": "PENDING_EXPLICIT_OWNER_DECISION",
-  "coastline_and_sailing": "NOT_AUTHORIZED_UNTIL_EXPLICIT_MAP_SEPARATION_ACCEPTANCE",
+  "owner_map_separation_acceptance": "ACCEPTED_2026_12_08",
+  "coastline_and_sailing": "WP7_AUTHORIZED_WP8_HELD_FOR_WP7_ACCEPTANCE",
   "owner_observations": [
     "Opening and companion reunions completed",
     "Knight Test and Banquet completed; Iolo recovered",

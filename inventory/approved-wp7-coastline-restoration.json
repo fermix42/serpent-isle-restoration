@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08",
+  "owner_map_separation_acceptance": true,
+  "WP7_implementation_and_consolidated_install_authorized": true,
+  "approved_geographic_allocation_unchanged": true,
+  "preserve_authentic_land_and_gameplay": true,
+  "substantial_creative_changes_require_owner_input": true,
+  "private_visual_review_required": true,
+  "save_persistence_investigation_required": true,
+  "production_engine_changes_authorized": false,
+  "WP8_sailing_authorized": false,
+  "full_campaign_and_official_certification": "LATER_RELEASE_OBJECTIVES",
+  "owner_ice_fringe_choice": "Add tapered native ice/floe fringe",
+  "owner_climate_clarification": "Ice only makes sense in far north",
+  "implementation_ice_max_y_exclusive": 512,
+  "marsh_swamp_and_glyph_art_excluded": true
+}

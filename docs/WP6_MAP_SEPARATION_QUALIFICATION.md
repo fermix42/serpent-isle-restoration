@@ -1,3 +1,8 @@
+> **Owner acceptance recorded December 8:** map separation is formally accepted
+> under the bounded criteria. WP6 is complete and WP7 is authorized. The following
+> qualification report is retained as the acceptance evidence; its earlier pending
+> language is historical. WP8 awaits explicit WP7 acceptance.
+
 # WP6 targeted map-separation qualification — December 7, 2026
 
 **Recommendation: ready for explicit owner acceptance of map separation, with the

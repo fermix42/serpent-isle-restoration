@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-08",
+  "total_changed_cells": 13924,
+  "categories": {
+    "far_north_native_floe_fringe": {
+      "cells": 4288,
+      "bbox": [
+        1280,
+        146,
+        2102,
+        415
+      ]
+    },
+    "matched_native_shore": {
+      "cells": 175,
+      "bbox": [
+        127,
+        707,
+        2896,
+        3071
+      ]
+    },
+    "native_water_seam": {
+      "cells": 5099,
+      "bbox": [
+        96,
+        308,
+        2639,
+        2845
+      ]
+    },
+    "verified_empty_background_cleanup": {
+      "cells": 4362,
+      "bbox": [
+        2032,
+        0,
+        2303,
+        207
+      ]
+    }
+  },
+  "changed_native_resources": [
+    "u7map",
+    "u7chunks"
+  ],
+  "Map01_and_canonical_gameplay_allocation_unchanged": true,
+  "private_per_tile_artwork_inventory_not_published": true
+}

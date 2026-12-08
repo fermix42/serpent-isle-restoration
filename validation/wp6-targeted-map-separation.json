@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "scope": "Bounded WP6 qualification; not exhaustive campaign or official executable certification",
-  "status": "READY_FOR_EXPLICIT_OWNER_ACCEPTANCE",
-  "owner_acceptance": "PENDING",
+  "status": "COMPLETE_OWNER_ACCEPTED",
+  "owner_acceptance": "ACCEPTED_2026_12_08",
   "new_runtime_assertions_passed": 68,
   "bundles": {
     "silver_seed_lifts": {
@@ -467,7 +467,7 @@
     }
   ],
   "unresolved_demonstrated_P0_P1_gameplay_defects": [],
-  "coastline_sailing": "HELD_UNTIL_EXPLICIT_OWNER_MAP_SEPARATION_ACCEPTANCE",
+  "coastline_sailing": "WP7_AUTHORIZED_WP8_HELD_UNTIL_EXPLICIT_WP7_ACCEPTANCE",
   "private_evidence_policy": "No raw saves, gamedat, original resources, extracted instruction streams, screenshots or private paths published",
   "current_executable_sha256": "5595c8dc7b17e27d98e029ecc3d03c90e3265f6f664eb814fd86a2ba407051be",
   "cli_executable_sha256": "e530ca894d96fc16668f10062a829fc5f9c6b9046741945abbcea41d7dc16902",

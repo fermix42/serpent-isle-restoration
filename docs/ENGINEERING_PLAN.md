@@ -1,3 +1,7 @@
+> **Current milestone, December 8:** owner formally accepted WP6 map separation.
+> WP7 native coastline implementation is authorized; WP8 sailing remains gated
+> by explicit WP7 acceptance. See [WP7 candidate](WP7_COASTLINE_CANDIDATE.md).
+
 > **Current owner direction (December 7):** WP6 is bounded targeted
 > map-separation qualification, not automated end-to-end campaign completion.
 > Initial owner playtest successes are recorded separately from CLI fixtures.

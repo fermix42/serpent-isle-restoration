@@ -1,3 +1,6 @@
+> **Subsequent owner decision, December 8:** map separation is formally accepted,
+> including this diagnostic-only closure. WP6 is complete; WP7 is authorized.
+
 # Inactive-map metadata investigation — December 8, 2026
 
 **Disposition: close the WP6 gameplay concern as diagnostic-only.** The active-map

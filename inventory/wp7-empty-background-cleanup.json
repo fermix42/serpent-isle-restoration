@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-08",
+  "scope": "WP7 correction of demonstrated exposed empty background strip, not canonical allocation change",
+  "seed_xy": [
+    2032,
+    160
+  ],
+  "bbox": [
+    2032,
+    0,
+    2303,
+    207
+  ],
+  "cells": 4540,
+  "selector_sha256": "386e5d7095423f5d4b927d951cdde4f12c47f8ae30896690b74dfdd6c4e335ee",
+  "source_flat_shape": 48,
+  "retained_root_footprint_plus8_intersections": 0,
+  "actor_and_duty_hits": 0,
+  "authored_placement_transition_hits": 0,
+  "disposition": "Replace only this exact unoccupied solid-void component with native ocean; preserve all original land/canonical objects and Map01"
+}
