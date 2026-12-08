@@ -1,3 +1,5 @@
+> **Current review, December 8:** the [northern-ocean continuity proposal](docs/WP7_NORTHERN_CONTINUITY_PROPOSAL.md) is prepared with private native whole-map/close-up comparisons and blocking native iceberg assemblies. Proposal only; not installed. The approved raft-opening installation and saves are unchanged. WP7 remains open; WP8 held.
+
 > **Current status:** the owner-approved full-perimeter opening is installed and validated, retaining the two shore junctions, natural northern ice and original raft/story. [Implementation and validation](docs/WP7_RAFT_OPENING_IMPLEMENTATION.md). Earlier proposal-only text is historical. Saves are preserved; WP7 remains open and WP8 held.
 
 > **Current status, December 8:** the owner-approved cleanup is now installed and validated. See [cleanup report](docs/WP7_APPROVED_CLEANUP.md). Earlier proposal-only statements below are historical for this reviewed scope. WP7 remains open; the northwest ice enclosure is unchanged; WP8 held.

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "scope": "NORTHERN_OCEAN_CONTINUITY_PROPOSAL_ONLY",
+  "implementation_authorized": false,
+  "installed": false,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "installed_baseline_manifest_sha256": "2adc4775898a7daaf42804b03639839c23b768524b5935ace114fb48faf1a127",
+  "proposed_manifest_sha256": "2285a0f7c5dedd1755956a6c3885ac1da8d8cf0d377f77821a94e7d8cfee6ba4",
+  "generator_sha256": "a4ecac5d47423f570c164eeadc5a036529edd73c83724249d96ae836006e5407",
+  "changed_Map00_tiles": 1130331,
+  "blocking_iceberg_groups": 29,
+  "blocking_ice_pieces": 196,
+  "new_ice_max_y_exclusive": 488,
+  "appended_templates": 971,
+  "other_291_resources_unchanged": true,
+  "original_template_prefix_and_Map01_unchanged": true,
+  "native_presence_assertions": 216,
+  "native_presence_failures": 0,
+  "structural_checks": {
+    "only_two_terrain_resources_changed": true,
+    "shared_template_prefix_unchanged": true,
+    "Map01_grid_unchanged": true,
+    "no_preexisting_nonwater_tile_changed": true,
+    "both_shore_junctions_unchanged": true,
+    "raft_story_context_unchanged": true,
+    "complete_native_berg_underlays_copied": true,
+    "all_new_ice_is_far_north": true,
+    "fixture_explicitly_noninstallable": true,
+    "original_raft_handlers_and_all_mutable_resources_unchanged": true
+  },
+  "native_save_load_covered": true,
+  "quest_flags_unchanged": true,
+  "original_raft_ten_members_present": true,
+  "native_export": {
+    "Map00_roofed_pieces": 144,
+    "piece_dimensions": [
+      2048,
+      2048
+    ],
+    "clean_exit": true
+  },
+  "two_independent_outputs_identical": true,
+  "owner_protected_files_bytes_timestamps_unchanged": 616,
+  "installed_payloads_verified_unchanged": 293,
+  "owner_save_unchanged": true,
+  "production_engine_changes": false,
+  "test_setup": "Existing CLI-only compatibility baseline b7d1b71f7; isolated copy of current same-mod save; party teleports with eggs disabled are disclosed fixture setup. No owner desktop control.",
+  "limits": [
+    "No new boarding/story-chain replay or voyage.",
+    "Native swimming/barge footprint, full-height dynamic collision and world-wrap navigation NOT TESTED.",
+    "Blocking classification follows complete native original ice assemblies, solid/nonwater underlays and unchanged native movement rules; actor presence alone is not a collision test.",
+    "Native surface water texture remains original water artwork and movement metadata.",
+    "Images, extracted proprietary resources and raw save fixtures remain private.",
+    "Existing installation and saves retain current compatibility; future proposal installation has not occurred."
+  ]
+}
