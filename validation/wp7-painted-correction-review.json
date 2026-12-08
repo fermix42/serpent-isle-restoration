@@ -1,0 +1,34 @@
+{
+  "status": "OWNER_INTERPRETATION_AND_VISUAL_PROPOSAL_ONLY_NO_GAME_RESOURCES",
+  "owner_selection_sha256": "289f75936b1e6d3ddbec11c0e84b796d3a4a5fca09307cbf8a9bbc9dfaa10bda",
+  "baseline_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
+  "owner_tiles": 19552,
+  "paint_unchanged": true,
+  "terrain_cells_proposed": 14150,
+  "terrain_cells_beyond_paint": 3,
+  "root_moves_proposed": 72,
+  "root_moves_beyond_direct_paint_contact": 4,
+  "root_categories": {
+    "TERRAIN_RLE:chasm": 17,
+    "IFIX:waterfall": 35,
+    "TERRAIN_RLE:wall": 11,
+    "IFIX:wall": 1,
+    "TERRAIN_RLE:mountain": 5,
+    "TERRAIN_RLE:cavern": 2,
+    "IREG:trap": 1
+  },
+  "Map01_terrain_equals_original": true,
+  "proposed_Map01_terrain_changes": 0,
+  "actor_schedule_changes_proposed": 0,
+  "missile_trap": {
+    "id": "u7ireg47:00051B",
+    "type": 6,
+    "native_effect": "Local missile launcher; preserve identity, XYZ, trigger and projectile data on owning Map01, no teleport or Usecode callback rewrite"
+  },
+  "implementation_authorized": false,
+  "native_converted_preview": "NOT_GENERATED_PENDING_BOUNDARY_REVIEW",
+  "installation_changed": false,
+  "report": "docs/WP7_PAINTED_CORRECTION_REVIEW.md",
+  "date": "2026-12-08",
+  "public_receipt_only": true
+}

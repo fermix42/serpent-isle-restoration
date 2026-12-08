@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "WP7 remains open. Owner requests exact geographic painting against current installed WP7 candidate. Further relocations/resources require approval of selections and proposed results. Raft enclosure opening directed; raft/story/natural northern ice preserved. WP8 held.",
+  "snapshot": "WP7 owner exact-tile export received: ten patches, 19552 tiles. Read-only interpretation/visual proposal prepared; owner review and native proposed-result validation pending. No additional game resources changed. WP8 held.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -109,7 +109,7 @@
     },
     "WP7": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
-      "status": "AWAITING_OWNER_EXACT_TILE_SELECTIONS_AND_PROPOSED_RESULT_APPROVAL",
+      "status": "OWNER_PAINT_RECEIVED_CORRECTION_PROPOSAL_REVIEW_PENDING",
       "dependencies": [
         "WP4",
         "WP5",
@@ -895,7 +895,10 @@
     "report": "docs/WP7_COASTLINE_CANDIDATE.md",
     "status": "INSTALLED_READY_FOR_OWNER_ACCEPTANCE",
     "owner_accepted": false,
-    "new_game_required": false
+    "new_game_required": false,
+    "planner_status": "OWNER_EXPORT_RECEIVED_READ_ONLY_PROPOSAL_DELIVERED",
+    "painted_correction_report": "docs/WP7_PAINTED_CORRECTION_REVIEW.md",
+    "painted_correction_receipt": "validation/wp7-painted-correction-review.json"
   },
   "geographic_corrections_gate": {
     "baseline_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
