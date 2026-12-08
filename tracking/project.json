@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Owner formally accepts bounded map separation and metadata closure. WP6 complete; WP7 coastline implementation authorized. WP8 remains gated by explicit WP7 acceptance.",
+  "snapshot": "WP6 formally owner accepted. WP7 native coastline candidate 6fec5c1 installed and verified,100 focused runtime and15 structural assertions pass; native private visual review ready. WP7 acceptance pending; WP8 held.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -109,7 +109,7 @@
     },
     "WP7": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
-      "status": "IMPLEMENTATION_AUTHORIZED_IN_PROGRESS",
+      "status": "INSTALLED_READY_FOR_OWNER_ACCEPTANCE",
       "dependencies": [
         "WP4",
         "WP5",
@@ -888,5 +888,13 @@
       "additional_runtime_assertions_passed": 74
     },
     "owner_acceptance_date": "2026-12-08"
+  },
+  "WP7_coastline": {
+    "source_commit": "6fec5c1a701d626cfd1a42c2ce0d9e4baec2a3da",
+    "receipt": "validation/wp7-coastline-restoration.json",
+    "report": "docs/WP7_COASTLINE_CANDIDATE.md",
+    "status": "INSTALLED_READY_FOR_OWNER_ACCEPTANCE",
+    "owner_accepted": false,
+    "new_game_required": false
   }
 }

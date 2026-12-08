@@ -117,8 +117,16 @@ Executable, configuration, descriptor, audio, saves and current world remain
 untouched. Restart the game to reload terrain resources. The installation and
 existing-host verification are recorded in the [WP7 receipt](../validation/wp7-coastline-restoration.json).
 
+The existing normal executable also passes49 installed-mod native checks using
+its supported observations. Combined with51 baseline checks, this is100 runtime
+assertions; the installed host does not substitute for the baseline356-actor/flag
+observations or separate official-executable certification. Installation verifies
+all293 payloads and320 protected files unchanged, with a complete accepted-mod
+backup at application-relative `backups/restoration-wp7-20261208-6fec5c1`.
+
 ## Exact candidate and recommendation
 
+* Coastline source commit: `6fec5c1a701d626cfd1a42c2ce0d9e4baec2a3da`.
 * Manifest SHA-256: `65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2`.
 * Map00 `u7map`: `b5305fa73c191a196103dfb32d1558b44c6817e05095e5f736ee4a01e8cd06b9`.
 * Append-only `u7chunks`: `02e11d1fee0564deab09505ed5208976e573c6c1f4d42e9939407794dd79125a`.

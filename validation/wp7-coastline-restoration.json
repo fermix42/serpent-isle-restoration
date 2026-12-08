@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "status": "INSTALLED_READY_FOR_WP7_OWNER_REVIEW",
+  "WP6": "COMPLETE_OWNER_ACCEPTED",
+  "WP7_owner_acceptance": "PENDING",
+  "WP8": "NOT_STARTED_OWNER_WP7_ACCEPTANCE_REQUIRED",
+  "report": "docs/WP7_COASTLINE_CANDIDATE.md",
+  "source_commit": "6fec5c1a701d626cfd1a42c2ce0d9e4baec2a3da",
+  "CLI_fixture_commit": "f0f9ea0e6cb99e0b4b65c1ea48375379fe5f7816",
+  "generator_tool_sha256": "ec6273a563f68a4219af9616e2384ef0b69d342b0f99a45c77b0b20815e84a97",
+  "candidate_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
+  "candidate_resource_sha256": {
+    "u7map": "b5305fa73c191a196103dfb32d1558b44c6817e05095e5f736ee4a01e8cd06b9",
+    "u7chunks": "02e11d1fee0564deab09505ed5208976e573c6c1f4d42e9939407794dd79125a",
+    "usecode": "918565e30c869e683d79076b568270225be0a352cb1836ab7b8b7000f1ecdeb5"
+  },
+  "coastline": {
+    "schema_version": 1,
+    "stage": "WP7_NATIVE_WATER_SIDE_COASTLINE_CANDIDATE",
+    "base_manifest_sha256": "eee72a07d2a7e6e4ea83dcc6ce8136cd84077837d2df464684283a89c9a0cd6e",
+    "tool_sha256": "ec6273a563f68a4219af9616e2384ef0b69d342b0f99a45c77b0b20815e84a97",
+    "ocean_mask_sha256": "14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd",
+    "effective_water_edit_mask_sha256": "4ae2a3fb31b3246e6473fe1a628bfffcd04630c058be9637afb3c676d056f8a6",
+    "verified_empty_background_cleanup_cells": 4540,
+    "cleanup_policy_sha256": "a4705506190d80844f358acfedf3391c7ed38647a733da001f0af54bb6d02353",
+    "owner_policy_sha256": "bff9431b9546f40920ec9234646010617fcee5572101cbb585cf2f2014c76a78",
+    "changes": {
+      "verified_empty_background_cleanup": 4362,
+      "far_north_native_floe_fringe": 4288,
+      "native_water_seam": 5099,
+      "matched_native_shore": 175
+    },
+    "changed_tiles": 13924,
+    "unchanged_outside_ocean_and_verified_background_cleanup": true,
+    "original_land_and_canonical_objects_unchanged": true,
+    "all_changed_flats_identical_ocean_TFA": true,
+    "base_template_prefix_unchanged": true,
+    "templates_appended": 216,
+    "Map01_unchanged": true,
+    "scenery_objects_added": 0,
+    "ice_fringe_max_y_exclusive": 512,
+    "ice_fringe_uses_water_flats_only": true,
+    "marsh_swamp_and_glyph_donors_excluded": true,
+    "generator_inputs": {
+      "u7map": "c6d4592f841cb71f4a09b80b2379ff28a8d0a3ffc4729f3d5b0a7787cd2c9488",
+      "u7chunks": "edfb1e095d2da7f0d106763512375cf71bd8c0a399744f8b354cf22728dcd61d",
+      "tfa.dat": "36df7ba7cae42ef9fb1f75ddc0636ecdde445a4273f32875de1edccfc839036a",
+      "shapes.vga": "93d13e4856e1df6de9c6e2b1a707af46fbede4b170c29eaf22bd474eea9419dc",
+      "palettes.flx": "7dd8e62776bcbf5fde74fa48839485d0a574c170aa8a6602fe02860d986c44e5"
+    }
+  },
+  "structural_assertions_passed": 15,
+  "structural_result": {
+    "scope": "Independent native resource and preservation readback for WP7 outputs.",
+    "checks": [
+      {
+        "check": "only Map00 pointers and append-only shared terrain pool changed",
+        "pass": true
+      },
+      {
+        "check": "all293 resources reproduce exactly",
+        "pass": true
+      },
+      {
+        "check": "complete accepted template prefix preserved",
+        "pass": true
+      },
+      {
+        "check": "native unsigned16 terrain capacity respected",
+        "pass": true
+      },
+      {
+        "check": "Map01 pointers and all referenced original templates unchanged",
+        "pass": true
+      },
+      {
+        "check": "every terrain delta confined to ocean or verified empty strip",
+        "pass": true
+      },
+      {
+        "check": "all4540 exact empty-strip cells replaced with ocean",
+        "pass": true
+      },
+      {
+        "check": "every replacement has identical native ocean TFA physical properties",
+        "pass": true
+      },
+      {
+        "check": "private change inventory exactly covers native grid delta",
+        "pass": true
+      },
+      {
+        "check": "added ice/floe art occurs only far north Y<512",
+        "pass": true
+      },
+      {
+        "check": "no marsh swamp or glyph artwork introduced",
+        "pass": true
+      },
+      {
+        "check": "water connectivity cannot shrink: zero water lost and4540 added",
+        "pass": true
+      },
+      {
+        "check": "cleanup avoids every retained object footprint plus8tile guard",
+        "pass": true
+      },
+      {
+        "check": "cleanup avoids all356 actor locations and duty destinations",
+        "pass": true
+      },
+      {
+        "check": "manifest readback verifies every native resource",
+        "pass": true
+      }
+    ],
+    "changed_resources": [
+      "u7chunks",
+      "u7map"
+    ],
+    "changed_tiles": 13924,
+    "water_cells_lost": 0,
+    "water_cells_added": 4540,
+    "counts": {
+      "verified_empty_background_cleanup": 4362,
+      "far_north_native_floe_fringe": 4288,
+      "native_water_seam": 5099,
+      "matched_native_shore": 175
+    },
+    "native_pool_templates": 3363,
+    "future_navigation": "Water/land connectivity and clearance cannot worsen; no new geometry, unchanged existing blockers. Actual ships/docking/progression remain WP8, not tested.",
+    "canonical_initial_world_usecode_IFIX_IREG_unchanged": true
+  },
+  "runtime_assertions_passed": 100,
+  "bundles": {
+    "wp7-coastline-runtime-f": {
+      "raw_receipt_sha256": "729dcd2de0df1eab9ca38caa007f7fbe9260c0e3ab96343afecd1eee25cccbdc",
+      "checks": [
+        {
+          "check": "accepted 0 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 1 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 2 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 3 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 4 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 5 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 6 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 7 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 8 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 9 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 10 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 11 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline current transport-upgraded save retains Avatar state",
+          "pass": true
+        },
+        {
+          "check": "coastline all356 canonical actor maps inventories memberships duties persist",
+          "pass": true
+        },
+        {
+          "check": "coastline all quest flags persist",
+          "pass": true
+        },
+        {
+          "check": "coastline 0 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 0 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 0 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 1 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 1 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 1 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 2 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 2 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 2 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 3 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 3 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 3 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 4 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 4 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 4 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 5 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 5 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 5 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 6 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 6 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 6 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 7 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 7 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 7 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 8 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 8 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 8 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 9 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 9 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 9 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 10 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 10 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 10 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 11 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 11 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 11 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        }
+      ],
+      "passed": 51,
+      "normal_cleanup": true
+    },
+    "wp7-coastline-installed-f": {
+      "raw_receipt_sha256": "5d7575971f2a10a71e49416b683029d06603736947497c5af91dd5d50aeb28a9",
+      "checks": [
+        {
+          "check": "accepted 0 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 1 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 2 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 3 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 4 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 5 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 6 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 7 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 8 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 9 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 10 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "accepted 11 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline current transport-upgraded save retains Avatar state",
+          "pass": true
+        },
+        {
+          "check": "coastline 0 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 0 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 0 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 1 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 1 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 1 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 2 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 2 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 2 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 3 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 3 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 3 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 4 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 4 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 4 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 5 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 5 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 5 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 6 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 6 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 6 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 7 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 7 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 7 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 8 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 8 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 8 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 9 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 9 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 9 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 10 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 10 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 10 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "coastline 11 native ground matches generated resource",
+          "pass": true
+        },
+        {
+          "check": "coastline 11 native collision and resolved lift match accepted ocean",
+          "pass": true
+        },
+        {
+          "check": "coastline 11 existing-save world sees new shoreline through native roundtrip",
+          "pass": true
+        }
+      ],
+      "passed": 49,
+      "normal_cleanup": true
+    }
+  },
+  "retained_WP6_evidence_reused": true,
+  "full_campaign_automation_performed": false,
+  "production_engine_changes": false,
+  "mandatory_DWD_dependency_added": false,
+  "Map01_unchanged": true,
+  "canonical_allocation_changed": false,
+  "new_artwork": false,
+  "original_grass_changed": false,
+  "owner_art_direction": {
+    "ice_floe_fringe": "APPROVED_TAPERED_NATIVE",
+    "climate": "FAR_NORTH_ONLY",
+    "actual_new_ice_Y_range": [
+      146,
+      415
+    ],
+    "hard_max_Y_exclusive": 512,
+    "marsh_swamp_glyph_tiles": "EXCLUDED"
+  },
+  "visual_review": {
+    "native_full_resolution_exports": 288,
+    "baseline_and_candidate_same_renderer_palette_resolution": true,
+    "overview_and_details_private": true,
+    "images_sha256": {
+      "Arctic-shore.png": "6d219a752b2755e65a21e5737027e18ad8a9e9c30b31e84703ac3a361f72ccd2",
+      "Far-north-fringe.png": "2abad2468a54548bbe7b8ea1d063ae6f1f42b7b18b5a90e6b987df48da4bf81d",
+      "Northern-seam.png": "a553c1cd70068f0e6332108b305db7f036d91eec1abcf1ad37049c43d5a48bd4",
+      "Temperate-shore.png": "4aa1d7bf365c4bd681a4aca18add877c5554afb28f3563b3b9554d51eb33ece4",
+      "World.png": "b97068300626892219a10b9d8b64ccfd7464f53ed59d02db3bff6f1271d345f9"
+    },
+    "renderer_source_sha256": "c8d4e9a7ab20b447de10877255b149f96ef5d11f751c7c19008af121f5906bd3",
+    "art_acceptance": "OWNER_PENDING"
+  },
+  "save_compatibility": {
+    "current_transport_upgraded_archive_loads": true,
+    "all356_actor_maps_inventories_memberships_duties_and_flags_survive": true,
+    "new_terrain_visible_in_existing_save_after_load": true,
+    "native_terrain_roundtrip_passes": true,
+    "new_game_required": false,
+    "migration_required": false,
+    "source_reason": "Game_map::init reloads patch u7map; native terrain pool reloads; entire accepted pool prefix retained; no IFIX/IREG changes",
+    "foreign_pretransport_limits": "UNCHANGED"
+  },
+  "installation": {
+    "status": "VERIFIED",
+    "backup_relative_to_application": "backups/restoration-wp7-20261208-6fec5c1",
+    "complete_accepted_candidate_backup_verified": true,
+    "all293_payloads_verified": true,
+    "protected_files_unchanged_bytes_and_mtime": 320,
+    "changed_mod_files": [
+      "candidate-manifest.json",
+      "PLAYTEST.txt",
+      "restoration-install.json",
+      "patch/u7chunks",
+      "patch/u7map"
+    ],
+    "source_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
+    "raw_receipt_sha256": "d2af10944bf95be541713c1b2320f4e2151fd1090c4882324e647a27929e8692",
+    "executable_settings_descriptor_saves_currentworld_unchanged": true,
+    "new_save_created": false,
+    "restart_required_to_reload_resources": true
+  },
+  "preliminary_navigation": "Water/land connectivity and clearance cannot worsen; no new geometry, unchanged existing blockers. Actual ships/docking/progression remain WP8, not tested.",
+  "remaining_limits": [
+    "Owner native visual/ordinary-play acceptance pending",
+    "No actual ships boarding docking or quest sequence-breaking validation; WP8 not started",
+    "Full SI/Silver Seed and actual official executable certification remain later release objectives",
+    "No creative redesign of original coast silhouettes or landmasses"
+  ],
+  "retained_setup_errors": [
+    "Initial test compared encoded flat reflection bit as an independent frame; native flat frames mask bit5. Corrected native expectation and final reruns pass.",
+    "Initial static export outside explicit CLI run guard refused portable ownership. Repeated with marked isolated CLI buildmap context; both144-image exports complete.",
+    "Early mixed-resolution review superseded with full-resolution accepted and candidate native exports."
+  ],
+  "private_asset_policy": "No original assets, extracted tile contents, native screenshots or owner saves published",
+  "hosts": {
+    "baseline": {
+      "base": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+      "CLI_diagnostic_source": "b7d1b71f708709977cae384df8a1c24bd31e18e6",
+      "executable_sha256": "34303678896f5bc8cfe5d553685e74d617f208b810f68542a259707549c14317",
+      "production_Restoration_changes": false
+    },
+    "installed": {
+      "executable_sha256": "5595c8dc7b17e27d98e029ecc3d03c90e3265f6f664eb814fd86a2ba407051be",
+      "executable_replaced": false,
+      "registered_mod": "sirnative01",
+      "newer_registry_diagnostics_available": false
+    }
+  }
+}

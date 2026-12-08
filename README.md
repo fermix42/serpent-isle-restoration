@@ -1,3 +1,10 @@
+> **Current milestone, December 8:** owner formally accepts map separation.
+> WP6 is complete. The [WP7 native coastline candidate](docs/WP7_COASTLINE_CANDIDATE.md)
+> is installed for owner review:100 focused runtime and15 structural checks pass.
+> Existing transport-upgraded saves remain compatible; no new game required.
+> WP7 acceptance is pending and WP8 sailing remains held. This supersedes older
+> pending-WP6/coastline status below.
+
 > **December 8 metadata follow-up:** the inactive-map concern is
 > [closed as diagnostic-only](docs/INACTIVE_MAP_METADATA_RESOLUTION.md), with74 focused runtime assertions.
 > No mod/production engine correction is needed. Map-separation owner acceptance
