@@ -46,16 +46,17 @@ official-executable certification.
 * Earlier structural-only audit claims remain narrowed: inventories do not certify
   physical presence at every site. Demonstrated scene families now have physical
   checks; unexecuted branches remain representative coverage, not blanket PASS.
-* Cold inactive-map metadata remains a diagnostic limitation. Native
-  `Map_chunk::setup_dungeon_levels` consults the active map; forcing foreign chunks
-  through the diagnostic loader is not equivalent to native entry. Active-map
-  tests and remote scene tests pass, but their success does not prove every cold
-  foreign creation path safe. No production engine correction is claimed.
+* The cold inactive-map metadata concern is now closed as diagnostic-only by the
+  [December 8 focused investigation](INACTIVE_MAP_METADATA_RESOLUTION.md). Native
+  cold views/placements/movement load IFIX on the selected map; artificial foreign
+  diagnostic loading can corrupt cached rendering but is not an original SI
+  gameplay loading path. Entry alone is not asserted to repair a retained bad cache.
 
 ## 3. Additional tests and actual results
 
-**68 new runtime assertions pass**, counted once for the selected final runs;
-prior receipt totals are not added because their scopes overlap.
+**68 runtime assertions passed in the initial WP6 qualification**, counted once for the selected final runs;
+prior receipt totals are not added because their scopes overlap. The later
+[metadata investigation](INACTIVE_MAP_METADATA_RESOLUTION.md) records its separate74 checks.
 
 | Final run | Result | Controlled preparation and observed outcome |
 |---|---|---|
@@ -90,7 +91,7 @@ map-separation gameplay defect; P2 is a bounded limitation or residual risk.
 | Severity | Limitation | Practical disposition |
 |---|---|---|
 | P0/P1 | None demonstrated unresolved by this qualification | Tested current saves and representative mechanisms pass. This is not proof that no undiscovered defect exists. |
-| P2 | Inactive foreign-map metadata diagnostic discrepancy | Reproducible diagnostic issue; possible untested cold remote-load paths remain uncertain. Active native entry and tested remote scenes pass. Retain as an explicit residual; a natural reachable failure would become a P1 correction before acceptance/release as appropriate. |
+| Closed | Inactive foreign-map metadata concern | [Focused source/cold-runtime investigation](INACTIVE_MAP_METADATA_RESOLUTION.md): diagnostic-only load can corrupt rendering; reviewed native gameplay does not perform that foreign IFIX load. No mod/engine correction needed. |
 | P2 | Representative rather than exhaustive story/transition coverage | All transition dispositions and spatial sites reconciled; not all 88 links or later quest-state combinations run. Continue owner/community testing; full campaigns are later release work. |
 | P2 | Official executable gameplay not certified | Native API/format/source checks and baseline-host actions support compatibility. Actual official binary gameplay acceptance remains a separate release gate; no minimum official release is newly certified here. |
 | P2 | Save migration and interrupted scripts | Current same-native, transport-upgraded saves pass. Older pre-transport saves, foreign imports and already-broken in-flight scenes are not upgraded/certified by this code-only update. Completed scenes do not replay automatically. |
@@ -130,10 +131,10 @@ publishing private archive names, paths or contents.
 
 The bounded requirements have sufficient source/resource evidence, representative
 native mechanism execution and owner gameplay corroboration to recommend owner
-acceptance of map separation. The known diagnostic residual warrants disclosure
-and continued observation, not full-campaign automation as a new prerequisite.
-If the owner considers that uncertainty unacceptable, the appropriate next work
-is a narrowly scoped cold remote-load investigation, not whole-campaign automation.
+acceptance of map separation. The December 8 investigation closes the specific
+metadata uncertainty with 74 additional runtime assertions, including explicit
+diagnostic negative controls. It does not expand campaign coverage claims or
+remove the separate official-executable gate.
 
 Only the owner's explicit acceptance changes the gate. This report does not start
 coastline or sailing work, close the master project, certify release readiness or

@@ -452,11 +452,6 @@
   "remaining_risks": [
     {
       "severity": "P2",
-      "risk": "Inactive foreign-map metadata diagnostic discrepancy; untested cold remote load paths uncertain",
-      "disposition": "Active native entry and tested remote scenes pass; not claimed fixed; natural gameplay reproduction would require correction"
-    },
-    {
-      "severity": "P2",
       "risk": "Representative sites and states; not all88 links or later story states executed",
       "disposition": "Later owner/community campaign validation"
     },
@@ -476,5 +471,21 @@
   "private_evidence_policy": "No raw saves, gamedat, original resources, extracted instruction streams, screenshots or private paths published",
   "current_executable_sha256": "5595c8dc7b17e27d98e029ecc3d03c90e3265f6f664eb814fd86a2ba407051be",
   "cli_executable_sha256": "e530ca894d96fc16668f10062a829fc5f9c6b9046741945abbcea41d7dc16902",
-  "cli_fixture_commit": "a689faa35a254be08fd2379c3e9ac93095fb2f32"
+  "cli_fixture_commit": "a689faa35a254be08fd2379c3e9ac93095fb2f32",
+  "resolved_risks": [
+    {
+      "date": "2026-12-08",
+      "concern": "Inactive foreign-map metadata initialization",
+      "status": "CLOSED_DIAGNOSTIC_ONLY",
+      "receipt": "validation/inactive-map-metadata-resolution.json",
+      "historical_risk": [
+        {
+          "severity": "P2",
+          "risk": "Inactive foreign-map metadata diagnostic discrepancy; untested cold remote load paths uncertain",
+          "disposition": "Active native entry and tested remote scenes pass; not claimed fixed; natural gameplay reproduction would require correction"
+        }
+      ]
+    }
+  ],
+  "latest_followup": "validation/inactive-map-metadata-resolution.json"
 }

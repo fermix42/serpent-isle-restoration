@@ -1,3 +1,8 @@
+> **December 8 metadata follow-up:** the inactive-map concern is
+> [closed as diagnostic-only](docs/INACTIVE_MAP_METADATA_RESOLUTION.md), with74 focused runtime assertions.
+> No mod/production engine correction is needed. Map-separation owner acceptance
+> remains pending; coastline and sailing remain held.
+
 > **Current WP6 gate (December 7):** bounded map-separation qualification is complete;
 > [68 additional runtime assertions and retained evidence](docs/WP6_MAP_SEPARATION_QUALIFICATION.md)
 > support explicit owner acceptance, which remains pending. Full campaign automation

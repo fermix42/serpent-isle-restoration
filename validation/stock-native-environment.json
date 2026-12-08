@@ -184,5 +184,7 @@
   ],
   "correction": "Earlier absence inference for second instrument was wrong: original692 frame0 is at35,1954,lift2; native XY query ignores Z. PrototypeD removes this source IREG record. Earlier receipts retained as superseded history.",
   "open_constraint": "Inactive IFIX metadata loading differs; active destination loading matches. Remote scene contexts still require investigation.",
-  "desktop_control_used": false
+  "desktop_control_used": false,
+  "open_constraint_status": "CLOSED_DIAGNOSTIC_ONLY_2026_12_08",
+  "open_constraint_resolution": "validation/inactive-map-metadata-resolution.json"
 }
