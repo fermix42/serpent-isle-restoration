@@ -1,3 +1,5 @@
+> **Current status, December 8:** the owner-approved cleanup is now installed and validated. See [cleanup report](WP7_APPROVED_CLEANUP.md). Earlier proposal-only statements below are historical for this reviewed scope. WP7 remains open; the northwest ice enclosure is unchanged; WP8 held.
+
 # WP7 geographic correction planner â€” December 8, 2026
 
 WP7 remains open. The owner is generally pleased with the restored map and requests

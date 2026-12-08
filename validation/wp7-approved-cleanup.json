@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-08",
+  "status": "APPROVED_CLEANUP_INSTALLED_WP7_OPEN",
+  "report": "docs/WP7_APPROVED_CLEANUP.md",
+  "restoration_source_commit": "4557905",
+  "cli_source_commit": "65a9e6c49",
+  "cli_baseline_commit": "b7d1b71f708709977cae384df8a1c24bd31e18e6",
+  "baseline_ancestor": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+  "production_engine_changes": false,
+  "candidate_manifest_sha256": "8ae98ecd716d0a51ade8c0bdc96ed18e2067197c368685b413cda0fb62e9c397",
+  "cleanup": {
+    "scope": "OWNER_APPROVED_PAINTED_CLEANUP; ICE_ENCLOSURE_AND_SAILING_EXCLUDED",
+    "base_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
+    "proposal_sha256": "7d0ab7239f52e6aae241c2bff197d4e6ecdd6c1d20bb84cbb0b27a6462068786",
+    "moved_canonical_roots": 72,
+    "terrain_cells": 14151,
+    "painted_non_ocean_art_with_water_TFA": [
+      2896,
+      1434,
+      0,
+      57
+    ],
+    "terrain": {
+      "original_templates": 3363,
+      "derived_templates": 5,
+      "total_templates": 3368,
+      "native_capacity": 65536,
+      "changed_map00_chunks": 68,
+      "ocean_cells": 14151,
+      "ocean_reference_xy": [
+        64,
+        2304
+      ],
+      "ocean_native_shape_frame_word": 8200,
+      "complete_map01_pointer_bytes_unchanged": true,
+      "original_template_bytes_unchanged": true,
+      "outputs": {
+        "u7chunks": "f1e010b44f116b32d502dae98950e7db74cad819996de4ba63a9f325457462f4",
+        "u7map": "c138c9ed366a3e05cc5ad9a023d36f2110225f90ab5aaa8bc0a7537d71881174",
+        "map01/u7map": "b5305fa73c191a196103dfb32d1558b44c6817e05095e5f736ee4a01e8cd06b9"
+      }
+    },
+    "changed_resources": [
+      "initgame.dat",
+      "map01/u7ifix07",
+      "map01/u7ifix11",
+      "map01/u7ifix13",
+      "map01/u7ifix14",
+      "map01/u7ifix47",
+      "u7chunks",
+      "u7ifix07",
+      "u7ifix11",
+      "u7ifix13",
+      "u7ifix14",
+      "u7ifix47",
+      "u7map"
+    ],
+    "Usecode_unchanged": true,
+    "Map01_pointer_grid_unchanged": true,
+    "moved_missile_traps": 1,
+    "all_other_resource_bytes_unchanged": true,
+    "native_runtime_validation": "PASS_AS_RECORDED_ABOVE",
+    "owner_original_save_archives_changed": false
+  },
+  "qualification": {
+    "total_checks": 101,
+    "native_engine_assertions": 100,
+    "native_result": "PASS",
+    "physical_IFIX_roots": 36,
+    "physical_IREG_roots": 1,
+    "both_maps_checked": true,
+    "actor_registry_count": 356,
+    "all_quest_flags_preserved": true,
+    "structural_resource_checks": 12,
+    "installed_mod_smoke_assertions": 6,
+    "installed_mod_result": "PASS",
+    "native_export_pieces": 576,
+    "complete_dungeon_Map00_native_image_only_ocean": true,
+    "new_planner_verified_images": 864,
+    "new_planner_dataset": "8cc958fe290e07cf455351909ff499b6a7ecfc82083e70863bf2bd1c7a0a17df"
+  },
+  "installation": {
+    "payloads_verified": 293,
+    "previous_mod_backed_up": true,
+    "all_existing_saves_and_active_gamedat_unchanged": true,
+    "settings_executable_audio_untouched": true,
+    "new_continuation_slot": 13,
+    "new_game_required": false,
+    "non_mod_protected_files_plus_unchanged_mod_files": 602,
+    "expected_existing_mod_files_changed": 14
+  },
+  "save_compatibility": "Use the new same-mod continuation copy for the saved missile-egg owner correction. Older original archives are preserved and loadable but retain that saved old owner until explicitly upgraded as copies. Foreign saves are not newly supported.",
+  "coverage_limits": [
+    "No new full campaign/official-executable certification",
+    "Missile trajectory/damage timing not separately exercised; original egg bytes and physical persistence verified",
+    "Fixture approaches use disclosed native party teleports with egg activation suppressed"
+  ],
+  "ice_enclosure_changed": false,
+  "WP7_owner_accepted": false,
+  "WP8_authorized": false,
+  "source_tool_sha256": "92323dc5949cf75696bfb354ba7c34919af4aa578911be8fa21cc914d6e55737"
+}

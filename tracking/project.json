@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "WP7 remains open. Owner requests one complete dungeon scene on Map01 and only ocean on Map00. Revised whole-scene visual proposal delivered; no geographic resource implementation. Owner result review pending; WP8 held.",
+  "snapshot": "Owner-approved painted cleanup installed and native-qualified. Complete dungeon preserved on Map01; recovered Map00 ocean. Previous mod and original saves/current world preserved; new validated continuation slot13 provided. Northwest ice enclosure untouched. WP7 remains open; WP8 held.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -109,7 +109,7 @@
     },
     "WP7": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
-      "status": "OWNER_PAINT_RECEIVED_CORRECTION_PROPOSAL_REVIEW_PENDING",
+      "status": "APPROVED_CLEANUP_INSTALLED_OWNER_WP7_ACCEPTANCE_PENDING",
       "dependencies": [
         "WP4",
         "WP5",
@@ -893,22 +893,29 @@
     "source_commit": "6fec5c1a701d626cfd1a42c2ce0d9e4baec2a3da",
     "receipt": "validation/wp7-coastline-restoration.json",
     "report": "docs/WP7_COASTLINE_CANDIDATE.md",
-    "status": "INSTALLED_READY_FOR_OWNER_ACCEPTANCE",
+    "status": "APPROVED_CLEANUP_INSTALLED_WP7_OPEN",
     "owner_accepted": false,
     "new_game_required": false,
-    "planner_status": "COMPLETE_DUNGEON_SCENE_PROPOSAL_AWAITING_OWNER_REVIEW",
+    "planner_status": "REFRESHED_TO_INSTALLED_CLEANUP_CANDIDATE",
     "painted_correction_report": "docs/WP7_PAINTED_CORRECTION_REVIEW.md",
     "painted_correction_receipt": "validation/wp7-painted-correction-review.json",
-    "whole_dungeon_scene_proposal": "validation/wp7-whole-dungeon-scene-proposal.json"
+    "whole_dungeon_scene_proposal": "validation/wp7-whole-dungeon-scene-proposal.json",
+    "cleanup_source_commit": "4557905",
+    "cleanup_report": "docs/WP7_APPROVED_CLEANUP.md",
+    "cleanup_receipt": "validation/wp7-approved-cleanup.json",
+    "continuation_save_slot": 13
   },
   "geographic_corrections_gate": {
-    "baseline_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
+    "baseline_manifest_sha256": "8ae98ecd716d0a51ade8c0bdc96ed18e2067197c368685b413cda0fb62e9c397",
     "selection_and_proposed_result_approval_required": true,
-    "additional_relocations_implemented": false,
+    "additional_relocations_implemented": true,
     "raft_decision": "inventory/owner-northwest-raft-enclosure-decision.json",
     "planner_report": "docs/WP7_GEOGRAPHIC_CORRECTION_PLANNER.md",
     "planner_receipt": "validation/wp7-geographic-planner.json",
-    "planner_status": "READY_FOR_OWNER_PAINTING",
-    "automated_planner_checks_passed": 50
+    "planner_status": "CURRENT_INSTALLED_CLEANUP_BASELINE_READY",
+    "automated_planner_checks_passed": 50,
+    "approved_cleanup_authorized": true,
+    "approved_cleanup_only": true,
+    "other_geographic_changes_require_owner_review": true
   }
 }

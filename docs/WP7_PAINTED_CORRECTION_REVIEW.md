@@ -1,3 +1,5 @@
+> **Current status, December 8:** the owner-approved cleanup is now installed and validated. See [cleanup report](WP7_APPROVED_CLEANUP.md). Earlier proposal-only statements below are historical for this reviewed scope. WP7 remains open; the northwest ice enclosure is unchanged; WP8 held.
+
 # WP7 painted correction review — December 8, 2026
 
 > **Current revision:** the owner directs treating the three dungeon paint

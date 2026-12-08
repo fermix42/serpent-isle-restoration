@@ -50,7 +50,7 @@ present exactly once at original XYZ/frame/lift on Map01, all ten paint location
 native ocean/collision and save/load, the final patterned-flat correction,356 NPC
 identities/maps/membership/inventory counts/duties and all quest flags. Teleports
 are disclosed disposable fixture setup with egg activation suppressed; they are
-not natural campaign progression. Eleven independent resource/preservation checks
+not natural campaign progression. Twelve independent resource/preservation checks
 and six final named-continuation checks also pass. Do not add overlapping retained
 runs to these totals as independent campaign coverage.
 
@@ -87,3 +87,19 @@ native egg type, data, trigger/probability and XYZ are unchanged, and physical
 ownership/persistence are verified. Official-executable/manual acceptance remains
 a separate gate. No production engine changes, new native Usecode, settings/audio
 changes, ice removal, sailing implementation, release or default-branch merge.
+
+## Installed handoff
+
+The verified consolidated mod is installed with all293 payload hashes checked.
+The complete previous mod is backed up. Only the thirteen approved payloads and
+its manifest change among the protected existing files;602 other recorded files
+retain bytes/timestamps. All original archives, active gamedat, settings, audio
+and executable are unchanged. A new native continuation is available in slot13.
+Load that copy to receive the saved missile-trap ownership correction; using
+Continue on the untouched old active world does not migrate its saved egg.
+No new game is required. Six additional registered-installed-mod load/save and
+physical-trap assertions PASS in a fresh CLI run.
+
+The refreshed planner uses the installed manifest above, dataset
+`8cc958fe290e07cf455351909ff499b6a7ecfc82083e70863bf2bd1c7a0a17df`.
+Original drafts remain preserved under their old baseline identity.
