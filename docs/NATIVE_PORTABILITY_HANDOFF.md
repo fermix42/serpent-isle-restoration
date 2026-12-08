@@ -9,6 +9,16 @@ preserved. Accepted O1/R3 geography is unchanged.
 
 ## Concrete local handoff
 
+**December7 spatial-script candidate:** missing physical Batlin corrected at
+unchanged XYZ through native Usecode;485 creation/placement sites reconciled,
+including shared constructors and callbacks.77 runtime assertions,10 comparative
+checks and166 structural/privacy/provenance checks pass. The independently rebuilt
+candidate changes only `usecode`;292 resources match Native transport D.
+[Coverage and compatibility](SPATIAL_SCRIPT_RECONCILIATION.md) ·
+[receipt and installation status](../validation/native-spatial-script-reconciliation.json).
+Existing transport-upgraded native saves remain compatible; no new game is needed
+for this update. Earlier transport warnings below still apply to old archives.
+
 **Transport correction:** the existing DWD mod now uses Native transport D.
 Load **Transport fix - resume Monitor (slot05)** or start a new game. Original
 slots00–04 remain preserved with their older transport records. The current

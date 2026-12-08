@@ -3,6 +3,13 @@
 > working candidate is DWD-validated; stock-engine acceptance is still pending.
 > See the [focused audit and required upstream gate](docs/OFFICIAL_EXULT_COMPATIBILITY.md).
 
+The tested spatial-script candidate corrects the missing Batlin vision actor and
+reconciles all485 original creation/placement sites through native Usecode.
+See the [physical scene audit, coverage and save compatibility](docs/SPATIAL_SCRIPT_RECONCILIATION.md)
+and [validation receipt](validation/native-spatial-script-reconciliation.json).
+Existing transport-upgraded native playtest saves remain compatible; no fresh
+game is needed for this script update. Full campaign/official acceptance remains pending.
+
 The installed playtest includes the [native Fawn transport crash correction](docs/NATIVE_TRANSPORT_CACHE_CORRECTION.md).
 Use **Transport fix - resume Monitor (slot05)** or start a new game. Original
 save archives and personal settings are preserved; no engine change is required.

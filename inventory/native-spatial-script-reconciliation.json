@@ -1,0 +1,3886 @@
+{
+  "schema_version": 1,
+  "scope": "Source reconciliation of native spatial script families; runtime evidence is representative mechanisms, not every story branch",
+  "original_usecode_sha256": "87a86e47767630f6dddb94dd28982a628553b65e4d5cf8014b78ed38607026c4",
+  "approved_allocation_sha256": "14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd",
+  "existing_dependency_site_count": 8782,
+  "existing_dependency_inventory": "inventory/owner-directed-spatial-dependencies.json",
+  "previous_structural_closure_is_not_physical_presence_proof": true,
+  "placement_dispositions": {
+    "CAPTURED_OWNER_MAP": 326,
+    "APPROVED_AUTHORED_ALLOCATION": 115,
+    "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL": 9,
+    "PRESERVED_NATIVE_CLICK_VIEW_CONTEXT": 7,
+    "EXISTING_EXPLICIT_MAP_BINDING": 22,
+    "NATIVE_MAP_FORWARDED_BY_REVIEWED_CALLERS_SCALARS_PRESERVED": 5,
+    "PRESERVED_UNREACHABLE_AFTER_ORIGINAL_ABORT": 1
+  },
+  "placements": [
+    {
+      "site": "0D1:17C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "0D1:154"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "0D2:0B0",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "0D2:068"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "0E6:AE4",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "0E6:1571",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "0F3:108",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "0F3:0EB"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "0F3:188",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "0F3:16B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "0F3:21A",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "0F3:1FD"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "102:088",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "102:02B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "105:0EA",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "105:0C0"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "109:2F4",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "109:591",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "109:4D9"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "112:102",
+      "intrinsic": "create_new_object2",
+      "disposition": "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL"
+    },
+    {
+      "site": "124:138",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "12F:07B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "12F:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "146:0BB",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "146:058"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "151:3CD",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "151:392"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "154:1FC",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_CLICK_VIEW_CONTEXT"
+    },
+    {
+      "site": "175:080",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "175:00F"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "175:09A",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "175:00F"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "19C:122",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "19C:058"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "1B2:088",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "1B2:02B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "1C3:160D",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "1C3:1651",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "1D0:040",
+      "intrinsic": "create_new_object2",
+      "disposition": "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL"
+    },
+    {
+      "site": "1D3:0AF",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "1D3:08F"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "1D6:11C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "1D6:0A8"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "1DF:0BD",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "1DF:077"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "207:0BE",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "247:044",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "247:010"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "25F:1CC",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "25F:09E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "269:0C2",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "269:048"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "273:0A4",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "273:0A0"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "289:346",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "289:2BC"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "28B:10A",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "28B:0E0"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "28C:0C5",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "28C:0C1"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "296:0A1",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "296:052"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "2C0:29B",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "2C0:2D5",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "2C0:302",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "2C0:32F",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "2CF:0FB",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "2CF:068"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "2E5:109",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "2E5:068"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "2F7:1AC",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "2F7:1D9",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "2F7:206",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "2F7:233",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "2F7:260",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "320:213",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "320:024"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "320:2BC",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "320:024"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "320:306",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "320:024"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "32C:1BF",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "32C:19B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "32E:3DE",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "32E:3BD"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "32E:482",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "32E:461"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "32E:4EC",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "32E:4CC"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "32E:58A",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "32E:569"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "32E:5F4",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "32E:5D4"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "32E:740",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "32E:720"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "334:B2C",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "334:B08"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "346:03F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "346:035"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "355:02F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "355:009"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "35F:0E6",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "35F:024"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "35F:1C4",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "35F:193"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "35F:256",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "35F:206"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "36C:07B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "36C:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "379:085",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "379:04A"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "3A6:029",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:064",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:084",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:0A4",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:0C4",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:0E4",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:104",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:124",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:144",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:167",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:187",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:1A7",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:1C7",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:1E7",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:207",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:227",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A6:247",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "3A7:07B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "3A7:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "3A8:07B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "3A8:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "3F2:085",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "3F2:045"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "3F2:13E",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "3F2:0CA"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "400:198",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "400:16E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "400:1C2",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "400:16E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "400:1EC",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "400:16E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "400:A85",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "400:AB5",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "410:2EB",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "410:076",
+        "410:0D7",
+        "410:141",
+        "410:19B"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "410:377",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "410:343"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "41B:0CF",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "41B:0A8"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "41B:4D3",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "41B:4A6"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "41C:80C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "41C:7CA"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "41F:602",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "41F:5BE"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "41F:825",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "41F:81B"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "422:145",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "422:11A"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "422:2C4",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "422:11A"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "422:31D",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "422:11A"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "428:346",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "428:38A",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "437:6D0",
+      "intrinsic": "create_new_object2",
+      "disposition": "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL"
+    },
+    {
+      "site": "43F:BB9",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "43F:B6E"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "445:100",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "445:0D9"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "445:127",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "445:0D9"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "44B:470",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "44B:46C"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "44C:59F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "44C:595"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "450:238",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "450:282",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "464:408",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "464:66E",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "496:C81",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "496:C36"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "4A0:11F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "4A0:0DD"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "4A0:199",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "4A0:157"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "4A0:3D7",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "4A0:364"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "4A3:6B5",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "4A3:67D"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "4A9:3C8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "4A9:356"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "4B2:070",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "4B2:045"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "4B3:106",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "4B3:0DB"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "4B4:179",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "4B4:14E"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "605:0B9",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "605:047"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "60B:13B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "60B:11A"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "60B:273",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "60B:252"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "60B:3EB",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "60B:3CA"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "60E:207",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "60E:1E6"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "611:058",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "611:02E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "612:12C",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "618:091",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "618:138",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "618:1DD",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "618:20A",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "618:237",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "618:264",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "626:483",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "626:454"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "626:569",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "626:565"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "628:0F3",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "628:02C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "629:0F3",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "629:02C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "62B:0A4",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "62B:01C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "62B:0E3",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "62B:01C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "62B:122",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "62B:01C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "62B:169",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "62B:01C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "62D:04B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "62D:022"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "62E:04B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "62E:022"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "632:08A",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "635:0BC",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "635:06C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "640:0AC",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "640:071"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "649:08C",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL"
+    },
+    {
+      "site": "64A:0FD",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "64A:09F"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "65B:0C6",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "65B:0A4"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "661:08A",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL"
+    },
+    {
+      "site": "666:12D",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "666:120"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "666:248",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "66B:08D",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_CLICK_VIEW_CONTEXT"
+    },
+    {
+      "site": "66C:14F",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_CLICK_VIEW_CONTEXT"
+    },
+    {
+      "site": "66C:1C7",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL"
+    },
+    {
+      "site": "66C:1EB",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "66C:1AF"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "66D:099",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "66D:055"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "66E:138",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "66E:0E9"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "670:092",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_CLICK_VIEW_CONTEXT"
+    },
+    {
+      "site": "674:097",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_CLICK_VIEW_CONTEXT"
+    },
+    {
+      "site": "676:0EB",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "676:0E1"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "676:112",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "676:0E1"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "676:139",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "676:0E1"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "676:160",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "676:0E1"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "676:187",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "676:0E1"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "678:088",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_CLICK_VIEW_CONTEXT"
+    },
+    {
+      "site": "67A:06E",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_CLICK_VIEW_CONTEXT"
+    },
+    {
+      "site": "67B:079",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "67B:075"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "688:16F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "688:079",
+        "688:0E0"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "6A7:0B6",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "6B5:03C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6B5:032"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6B6:249",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6B6:092"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6B7:0AB",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6B7:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6B8:092",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6B8:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6B8:0DF",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6B8:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6BC:1AA",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6BC:190"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6C3:0BC",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6C3:03C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6C3:0F9",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "6C3:112",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "6C3:159",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6C3:03C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6C4:14C",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6C4:12F"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6C7:050",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6C7:013"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6C9:072",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6C9:010"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6C9:0B3",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6C9:010"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6C9:0F4",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6C9:010"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6C9:12D",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6C9:010"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CA:2A9",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CA:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CA:2EF",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CA:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CA:394",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CA:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CA:3DA",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CA:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CA:47F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CA:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CA:4C5",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CA:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CA:56A",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CA:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CA:5B0",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CA:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CC:016",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CC:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CD:02F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CD:02B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CE:0BA",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CE:0A7"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CE:180",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CE:16D"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CE:246",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CE:233"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6CE:312",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6CE:2FF"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D2:04E",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D2:019"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D3:02E",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D3:021"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D5:061",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D5:026"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D5:085",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D5:026"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D5:0BF",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "6D6:083",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:040"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:0C6",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:040"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:109",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:040"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:14C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:040"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:18F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:040"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:1D2",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:040"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:215",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:040"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:258",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:040"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:2C5",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:282"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:308",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:282"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:34B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:282"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:38E",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:282"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:3D1",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:282"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:414",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:282"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:457",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:282"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:49A",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:282"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:4DD",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:282"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:54A",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:507"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:583",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:507"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:757",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "6D6:801",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "6D6:8D8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:820"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:99D",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:820"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:A4B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:820"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D6:AE8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D6:A9F"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D7:08F",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D7:029"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6D9:22F",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D9:01F"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "6D9:272",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6D9:01F"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "6DC:2D3",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6DC:27E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6DE:02D",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6DE:020"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6E1:05F",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6E1:042"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6E2:024",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "6E3:262",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6E3:255"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6E3:330",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6E3:323"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6E6:634",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6E6:61A"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6E9:0D9",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6E9:05C"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "6E9:10D",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6E9:05C"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "6E9:1D9",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6E9:139"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "6F3:049",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6F3:03C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6F6:058",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6F6:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6F6:099",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6F6:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6F6:103",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6F6:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6FC:030",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "6FC:029"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "6FE:09C",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "701:064",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "701:093",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "701:0C2",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "701:0F1",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "701:107",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "702:061",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "703:016",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "703:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "705:139",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "705:0EE"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "70E:02C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "70E:022"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "710:106",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "710:0E2"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "711:02C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "711:022"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "711:0E4",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "714:048",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "714:041"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "718:0A7",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "718:07C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "718:0CE",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "718:07C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "718:0F5",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "718:07C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "718:11C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "718:07C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "718:143",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "718:07C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "71D:16B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "71D:158"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "71D:2F6",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "71D:2E3"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "71F:1B5",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "71F:17C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "71F:2F8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "71F:2C4"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "720:32F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "720:2FB"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "721:2F3",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "721:1B1",
+        "721:22B",
+        "721:2E3"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "722:090",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "722:11F",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "722:1C0",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "722:24F",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "723:064",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "723:032"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "723:1B1",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "723:14C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "723:2F7",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "723:328",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "723:359",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "724:135",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "724:04B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "724:24B",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "724:314",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "724:3CB",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "724:470",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "724:4CA",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "724:504",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "724:574",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "724:519"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "727:024",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "727:017"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "728:09D",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "728:016"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "728:0ED",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "728:016"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "728:149",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "728:016"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "729:024",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "729:017"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "72B:5F9",
+      "intrinsic": "update_last_created",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "72D:051",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "72D:01D"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "72F:060",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "72F:056"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "730:0E6",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "730:0DC"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "731:016",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "731:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "733:05D",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "733:09C",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "734:024",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "734:017"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "737:069",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "737:039"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73A:0BA",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73A:0F3",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:044",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:021"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:3D0",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:38E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:405",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:38E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:454",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:38E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:489",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:38E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:4BE",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:38E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:4F3",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:38E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:528",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:38E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:55D",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:38E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:578",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:38E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:87B",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:83B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:919",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:8D9"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:9B7",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:977"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:AD2",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:A8C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:AEC",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:B06",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:B20",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:B3A",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:BC5",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:B7F"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:BDF",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:BF9",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:C13",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:C2D",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:CB8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73B:C72"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "73B:CD2",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:CEC",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:D06",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73B:D20",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "73D:038",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "73D:00D"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "745:061",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "745:054"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "75E:079",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "760:0A0",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "761:0DF",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "762:081",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "762:009"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "764:034",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "765:090",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "765:032"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "765:133",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "765:032"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "765:1D6",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "765:032"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "765:279",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "765:032"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "766:149",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "767:452",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "767:608",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "767:C9A",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "768:066",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "769:017",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "76A:025",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "76A:018"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "77E:3CE",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "77E:185"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "780:0A9",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "780:047"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "780:1D7",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "795:155",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "795:151"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7A1:050",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7A1:03C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7AF:12D",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7AF:09B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7AF:154",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7AF:09B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7AF:17B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7AF:09B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7AF:1A2",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7AF:09B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7AF:1C9",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7AF:09B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7B0:025",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7B0:021"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7B2:0A6",
+      "intrinsic": "update_last_created",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "7B2:14F",
+      "intrinsic": "update_last_created",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "7B3:0DB",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "7B3:11F",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "7B3:163",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "7D9:047",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7D9:023"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7DB:13F",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7DB:12B"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7DF:1ED",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7DF:1E0"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7E2:218",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7E2:1F8"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7E9:107",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7E9:08E",
+        "7E9:0CC"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "7E9:1E4",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7E9:026"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7E9:211",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7E9:026"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7E9:23E",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7E9:026"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7EA:156",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7EA:077"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "7EC:1E2",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7EC:1DE"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7ED:118",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7ED:03C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7ED:18A",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7ED:160"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7EE:0C8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7EE:0C4"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7EE:1E9",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7EE:1E5"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7F9:06C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7F9:048"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7F9:282",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7F9:25E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7FA:166",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7FA:153"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7FA:209",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7FA:1F6"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "7FA:2AB",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "7FA:298"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "813:073",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "813:06F"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "813:08C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "813:088"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "833:159",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "833:136"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "848:0B8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "848:0AE"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "855:14F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "855:12C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "856:03D",
+      "intrinsic": "create_new_object2",
+      "disposition": "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL"
+    },
+    {
+      "site": "862:061",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "862:016"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "862:088",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "862:016"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "862:0AF",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "862:016"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "862:0D6",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "862:016"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "862:0FD",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "862:016"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "87D:0A1",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "87D:126",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "882:029",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "882:003"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "884:0C1",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "884:07A"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "887:050",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "887:011"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "888:064",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "888:040"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "88C:047",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "88C:01C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8A1:0E9",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8A1:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8A1:110",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8A1:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8A1:137",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8A1:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8A1:15E",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8A1:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8A1:181",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8A1:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8A1:18B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8A1:001"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8A3:064",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8A3:037"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8AF:0BB",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8AF:04C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8AF:0F4",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8AF:0E4"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8AF:104",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8AF:0E4"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8AF:131",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8AF:121"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8AF:141",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8AF:121"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8AF:176",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8AF:04C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8B1:069",
+      "intrinsic": "update_last_created",
+      "disposition": "NATIVE_MAP_FORWARDED_BY_REVIEWED_CALLERS_SCALARS_PRESERVED"
+    },
+    {
+      "site": "8B1:17B",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8B1:171"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8B1:18F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8B1:185"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8B3:06B",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_UNREACHABLE_AFTER_ORIGINAL_ABORT"
+    },
+    {
+      "site": "8B8:76A",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8B8:B92",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8B8:D48",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8B8:D7A",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8BB:037",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8BB:015"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8BF:1E9",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8BF:198"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8BF:286",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8BF:259"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8BF:320",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8BF:2F3"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8BF:3BA",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8BF:38D"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8C3:03E",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8C3:031"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8C4:0C7",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8C4:08F"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8C9:29D",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8C9:275"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8CA:36B",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8CA:34E"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8CD:27C",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8CD:1E4"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8CD:2B8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8CD:1E4"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8D0:183",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8D0:061"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8D1:072",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8D1:030"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8D5:097",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8D5:055"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8D7:0F5",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8D7:087"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8D7:1BC",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8D7:141"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8DA:10F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8DA:0EB"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8DD:05F",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8DD:003"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8DF:048",
+      "intrinsic": "create_new_object2",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8DF:003"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8DF:0C8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8DF:003"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8E2:15D",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8E2:153"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8E2:421",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "8E2:051"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "8E5:035",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:04F",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:069",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:083",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:09D",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:0B7",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:0D1",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:0EB",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:105",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:11F",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8E5:139",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "8EE:0AF",
+      "intrinsic": "update_last_created",
+      "disposition": "NATIVE_MAP_FORWARDED_BY_REVIEWED_CALLERS_SCALARS_PRESERVED"
+    },
+    {
+      "site": "901:047",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "908:04A",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "908:016"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "910:11A",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "910:056"
+      ],
+      "branch_review": true
+    },
+    {
+      "site": "919:084",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "925:144",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "925:10A"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "925:168",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "925:10A"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "926:107",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "939:0B0",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "939:143",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "93E:079",
+      "intrinsic": "update_last_created",
+      "disposition": "NATIVE_MAP_FORWARDED_BY_REVIEWED_CALLERS_SCALARS_PRESERVED"
+    },
+    {
+      "site": "93F:0D9",
+      "intrinsic": "update_last_created",
+      "disposition": "NATIVE_MAP_FORWARDED_BY_REVIEWED_CALLERS_SCALARS_PRESERVED"
+    },
+    {
+      "site": "972:093",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "972:089"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "996:087",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "996:083"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "998:1B8",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "998:0E7"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "998:1C5",
+      "intrinsic": "update_last_created",
+      "disposition": "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL"
+    },
+    {
+      "site": "9A1:00F",
+      "intrinsic": "create_new_object2",
+      "disposition": "PRESERVED_NATIVE_SCALAR_OR_ONE_ELEMENT_SENTINEL"
+    },
+    {
+      "site": "9AB:069",
+      "intrinsic": "update_last_created",
+      "disposition": "NATIVE_MAP_FORWARDED_BY_REVIEWED_CALLERS_SCALARS_PRESERVED"
+    },
+    {
+      "site": "9AB:086",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "9AB:07C"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "9B5:0A3",
+      "intrinsic": "create_new_object2",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    },
+    {
+      "site": "9B6:06A",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "9B6:09C",
+      "intrinsic": "create_new_object2",
+      "disposition": "EXISTING_EXPLICIT_MAP_BINDING"
+    },
+    {
+      "site": "9B7:147",
+      "intrinsic": "update_last_created",
+      "disposition": "CAPTURED_OWNER_MAP",
+      "capture_sites": [
+        "9B7:061"
+      ],
+      "branch_review": false
+    },
+    {
+      "site": "9BF:082",
+      "intrinsic": "update_last_created",
+      "disposition": "APPROVED_AUTHORED_ALLOCATION"
+    }
+  ],
+  "constructor_callers": [
+    {
+      "site": "2C0:0C9",
+      "callee": "9AB",
+      "capture": "2C0:09E",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "2C0:0F3",
+      "callee": "9AB",
+      "capture": "2C0:09E",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "2C0:15C",
+      "callee": "9AB",
+      "capture": "2C0:11E",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "2C0:199",
+      "callee": "9AB",
+      "capture": "2C0:11E",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "2E4:19A",
+      "callee": "9AB",
+      "capture": null,
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "334:B01",
+      "callee": "9AB",
+      "capture": null,
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "6B7:0E5",
+      "callee": "8EE",
+      "capture": "6B7:009",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "6B8:19A",
+      "callee": "8EE",
+      "capture": "6B8:009",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "6BC:126",
+      "callee": "93E",
+      "capture": "6BC:0D4",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "6D9:470",
+      "callee": "9AB",
+      "capture": "6D9:37F",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "739:121",
+      "callee": "9AB",
+      "capture": "739:0FF",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "739:1CB",
+      "callee": "9AB",
+      "capture": "739:1A9",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "7AC:09A",
+      "callee": "93E",
+      "capture": "7AC:001",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "7AC:174",
+      "callee": "93F",
+      "capture": "7AC:118",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "7AD:04C",
+      "callee": "93E",
+      "capture": "7AD:001",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "87A:078",
+      "callee": "9AB",
+      "capture": "87A:05B",
+      "native_signature_unchanged": true
+    },
+    {
+      "site": "8AF:189",
+      "callee": "8B1",
+      "capture": "8AF:04C",
+      "native_signature_unchanged": true
+    }
+  ],
+  "constructor_coordinate_guard": "9AB:062 accepts size3 or4; preserves scalar/object and size5 target arms",
+  "family_counts": {
+    "move_object": 263,
+    "create_new_object": 305,
+    "create_new_object2": 107,
+    "update_last_created": 378,
+    "set_new_schedules": 104,
+    "modify_schedule": 2,
+    "run_schedule": 215,
+    "path_run_usecode": 5,
+    "si_path_run_usecode": 159,
+    "execute_usecode_array": 859,
+    "delayed_execute_usecode_array": 719,
+    "set_camera": 15,
+    "summon": 7,
+    "resurrect": 4
+  },
+  "retained_source_contracts": {
+    "moves": "263 identities:261 corrected; dormant8F2 pair unchanged;113 shared9AC callers retain explicit authored/captured maps and original timing",
+    "schedules": "Native actor-owner semantics. Preserve104 assignments,215 activation calls and two Fawn NPC53 modifications; existing Shamino/Hawk activation handoffs retained. Wait/party/dead state is not authority for eager geographic movement. Assignment alone does not move an NPC.",
+    "paths": "164 original path calls retain actor-map pathfinding, route, callbacks and failure dispatch. Literal cross-owner candidates NPC20/29/59/203/272 are entered through corrected original movements (0E6,7DC,17D/6C0,6FB,510). No cross-map walker or eager destination teleport.",
+    "callbacks": "1578 attached immediate/delayed arrays retain original receiver/event/delay/instructions. Native steps operate on the receiver map. Every indexed creation/placement inside callbacks is covered above; dialogue/dispatch alone is not a runtime assertion.",
+    "remote_scenes": "All15 original camera calls retain native composition. Accepted A101/A102/A103 and all17 mirror creation sites remain byte-identical. Original crystal-ball branches have explicit physical presence checks.",
+    "unplaced_and_identity_operations": "305 unplaced constructors have no final world location; native container/identity operations remain native. Seven Avatar-local summons and four corpse resurrection calls retain local native contracts; broader story entry contexts are not played."
+  },
+  "runtime_limit": "See validation/native-spatial-script-reconciliation.json; unexecuted story contexts and official-executable acceptance remain NOT TESTED."
+}

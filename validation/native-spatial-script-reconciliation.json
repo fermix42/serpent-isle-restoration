@@ -1,0 +1,543 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/14",
+  "scope": "Mod-only spatial source reconciliation and controlled physical scene mechanisms; not full campaign or final official-executable acceptance",
+  "pass": true,
+  "native_runtime_assertions_passed": 77,
+  "comparative_evidence_checks_passed": 10,
+  "structural_privacy_provenance_checks_passed": 166,
+  "bundles": {
+    "spatial-cantra-final": {
+      "scope": "cantra",
+      "variants": {
+        "original": {
+          "checks": [
+            {
+              "check": "remote scene reached",
+              "pass": true
+            },
+            {
+              "check": "temporary actor physically shares approved scene map and lift",
+              "pass": true
+            },
+            {
+              "check": "original scene returns control without replacement timer",
+              "pass": true
+            },
+            {
+              "check": "Avatar XYZ and owning map remain fixed during remote view",
+              "pass": true
+            },
+            {
+              "check": "Cantra physically animates on approved map",
+              "pass": true
+            },
+            {
+              "check": "post-scene actor maps XYZ duties persist",
+              "pass": true
+            }
+          ],
+          "elapsed_seconds": 31.748,
+          "normal_cleanup": true,
+          "Cantra_distinct_frames": 16
+        },
+        "candidate": {
+          "checks": [
+            {
+              "check": "remote scene reached",
+              "pass": true
+            },
+            {
+              "check": "temporary actor physically shares approved scene map and lift",
+              "pass": true
+            },
+            {
+              "check": "original scene returns control without replacement timer",
+              "pass": true
+            },
+            {
+              "check": "Avatar XYZ and owning map remain fixed during remote view",
+              "pass": true
+            },
+            {
+              "check": "Cantra physically animates on approved map",
+              "pass": true
+            },
+            {
+              "check": "post-scene actor maps XYZ duties persist",
+              "pass": true
+            }
+          ],
+          "elapsed_seconds": 32.273,
+          "normal_cleanup": true,
+          "Cantra_distinct_frames": 16
+        }
+      }
+    },
+    "spatial-reverse-fixture-final-b": {
+      "scope": "default",
+      "variants": {
+        "original": {
+          "checks": [
+            {
+              "check": "remote scene reached",
+              "pass": true
+            },
+            {
+              "check": "temporary actor physically shares approved scene map and lift",
+              "pass": true
+            },
+            {
+              "check": "original scene returns control without replacement timer",
+              "pass": true
+            },
+            {
+              "check": "post-scene actor maps XYZ duties persist",
+              "pass": true
+            }
+          ],
+          "elapsed_seconds": 28.125,
+          "normal_cleanup": true,
+          "Cantra_distinct_frames": 0
+        },
+        "candidate": {
+          "checks": [
+            {
+              "check": "remote scene reached",
+              "pass": true
+            },
+            {
+              "check": "temporary actor physically shares approved scene map and lift",
+              "pass": true
+            },
+            {
+              "check": "original scene returns control without replacement timer",
+              "pass": true
+            },
+            {
+              "check": "post-scene actor maps XYZ duties persist",
+              "pass": true
+            }
+          ],
+          "elapsed_seconds": 27.849,
+          "normal_cleanup": true,
+          "Cantra_distinct_frames": 0
+        }
+      }
+    },
+    "spatial-hounds-healthy-final-b": {
+      "scope": "default",
+      "variants": {
+        "original": {
+          "checks": [
+            {
+              "check": "remote scene reached",
+              "pass": true
+            },
+            {
+              "check": "temporary actor physically shares approved scene map and lift",
+              "pass": true
+            },
+            {
+              "check": "original scene returns control without replacement timer",
+              "pass": true
+            },
+            {
+              "check": "Avatar XYZ and owning map remain fixed during remote view",
+              "pass": true
+            },
+            {
+              "check": "post-scene actor maps XYZ duties persist",
+              "pass": true
+            }
+          ],
+          "elapsed_seconds": 31.844,
+          "normal_cleanup": true,
+          "Cantra_distinct_frames": 0
+        },
+        "candidate": {
+          "checks": [
+            {
+              "check": "remote scene reached",
+              "pass": true
+            },
+            {
+              "check": "temporary actor physically shares approved scene map and lift",
+              "pass": true
+            },
+            {
+              "check": "original scene returns control without replacement timer",
+              "pass": true
+            },
+            {
+              "check": "Avatar XYZ and owning map remain fixed during remote view",
+              "pass": true
+            },
+            {
+              "check": "post-scene actor maps XYZ duties persist",
+              "pass": true
+            }
+          ],
+          "elapsed_seconds": 31.214,
+          "normal_cleanup": true,
+          "Cantra_distinct_frames": 0
+        }
+      },
+      "actor_frame_counts": {
+        "original": {
+          "262": 2,
+          "263": 2,
+          "264": 10
+        },
+        "candidate": {
+          "262": 2,
+          "263": 2,
+          "264": 10
+        }
+      }
+    },
+    "spatial-edrin-final-b": {
+      "checks": [
+        {
+          "check": "original original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "original native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 49.14
+        },
+        {
+          "check": "original Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "original Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "original post-vision actor placement/duty state persists",
+          "pass": true
+        },
+        {
+          "check": "candidate original crystal-ball view follows actual target map",
+          "pass": true,
+          "avatar_map": 0,
+          "camera_map": 0,
+          "view_map": 0
+        },
+        {
+          "check": "candidate native timed scene returns view and control",
+          "pass": true,
+          "elapsed": 49.753
+        },
+        {
+          "check": "candidate Avatar position/map stays fixed throughout visible scene",
+          "pass": true
+        },
+        {
+          "check": "candidate Avatar flags and companion membership/maps preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate post-vision actor placement/duty state persists",
+          "pass": true
+        },
+        {
+          "check": "Original quest flag changes match native candidate",
+          "pass": true
+        }
+      ],
+      "normal_cleanup": true,
+      "elapsed_seconds": {
+        "original": 48.912,
+        "candidate": 49.489
+      }
+    },
+    "spatial-placement-boundaries-final-a": {
+      "checks": [
+        {
+          "check": "authored-create actual object on intended map with unchanged XYZ",
+          "pass": true
+        },
+        {
+          "check": "authored-create does not create an equal-XYZ opposite-map duplicate",
+          "pass": true
+        },
+        {
+          "check": "authored-create retains Avatar owning map and releases input",
+          "pass": true
+        },
+        {
+          "check": "authored-create persists through native save/load",
+          "pass": true
+        },
+        {
+          "check": "captured-create actual object on intended map with unchanged XYZ",
+          "pass": true
+        },
+        {
+          "check": "captured-create does not create an equal-XYZ opposite-map duplicate",
+          "pass": true
+        },
+        {
+          "check": "captured-create retains Avatar owning map and releases input",
+          "pass": true
+        },
+        {
+          "check": "captured-create persists through native save/load",
+          "pass": true
+        },
+        {
+          "check": "captured-placement actual object on intended map with unchanged XYZ",
+          "pass": true
+        },
+        {
+          "check": "captured-placement does not create an equal-XYZ opposite-map duplicate",
+          "pass": true
+        },
+        {
+          "check": "captured-placement retains Avatar owning map and releases input",
+          "pass": true
+        },
+        {
+          "check": "captured-placement persists through native save/load",
+          "pass": true
+        },
+        {
+          "check": "click-context actual object on intended map with unchanged XYZ",
+          "pass": true
+        },
+        {
+          "check": "click-context does not create an equal-XYZ opposite-map duplicate",
+          "pass": true
+        },
+        {
+          "check": "click-context retains Avatar owning map and releases input",
+          "pass": true
+        },
+        {
+          "check": "click-context persists through native save/load",
+          "pass": true
+        },
+        {
+          "check": "two-coordinate-placement actual object on intended map with unchanged XYZ",
+          "pass": true
+        },
+        {
+          "check": "two-coordinate-placement does not create an equal-XYZ opposite-map duplicate",
+          "pass": true
+        },
+        {
+          "check": "two-coordinate-placement retains Avatar owning map and releases input",
+          "pass": true
+        },
+        {
+          "check": "two-coordinate-placement persists through native save/load",
+          "pass": true
+        },
+        {
+          "check": "forwarded-constructor actual object on intended map with unchanged XYZ",
+          "pass": true
+        },
+        {
+          "check": "forwarded-constructor does not create an equal-XYZ opposite-map duplicate",
+          "pass": true
+        },
+        {
+          "check": "forwarded-constructor retains Avatar owning map and releases input",
+          "pass": true
+        },
+        {
+          "check": "forwarded-constructor persists through native save/load",
+          "pass": true
+        }
+      ],
+      "normal_cleanup": true
+    },
+    "spatial-natural-reunion-final-a": {
+      "checks": [
+        {
+          "check": "All original initial companions share the opening stage map",
+          "pass": true
+        },
+        {
+          "check": "Natural storm reaches genuine Map00 shoreline",
+          "pass": true
+        },
+        {
+          "check": "Original storm removes Dupre without placing him at a fake landing",
+          "pass": true
+        },
+        {
+          "check": "Shamino storm duty targets the genuine Map00 reunion location",
+          "pass": true
+        },
+        {
+          "check": "Iolo storm placement and authored duty belong on Map00",
+          "pass": true
+        },
+        {
+          "check": "Shamino physically reunites through original dialogue and party logic",
+          "pass": true
+        },
+        {
+          "check": "Shamino remains physically present at owner-reported bow area",
+          "pass": true
+        },
+        {
+          "check": "Reunion party/map/visibility persist through native save load",
+          "pass": true
+        }
+      ],
+      "normal_cleanup": true
+    },
+    "spatial-owner-save-compat-final-c": {
+      "checks": [
+        {
+          "check": "existing native playtest save loads under corrected conventional resources",
+          "pass": true
+        },
+        {
+          "check": "Avatar map XYZ health and inventory survive native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "all actor identities maps memberships and duty arrays survive",
+          "pass": true
+        },
+        {
+          "check": "quest flags survive without forced progress",
+          "pass": true
+        }
+      ],
+      "normal_cleanup": true,
+      "protected_owner_files": 14,
+      "protected_owner_files_unchanged": true
+    }
+  },
+  "comparative_checks": [
+    {
+      "check": "spatial-cantra-final dialogue sequence matches reference",
+      "pass": true
+    },
+    {
+      "check": "spatial-cantra-final original timing within bounded native comparison",
+      "pass": true
+    },
+    {
+      "check": "spatial-reverse-fixture-final-b dialogue sequence matches reference",
+      "pass": true
+    },
+    {
+      "check": "spatial-reverse-fixture-final-b original timing within bounded native comparison",
+      "pass": true
+    },
+    {
+      "check": "spatial-hounds-healthy-final-b dialogue sequence matches reference",
+      "pass": true
+    },
+    {
+      "check": "spatial-hounds-healthy-final-b original timing within bounded native comparison",
+      "pass": true
+    },
+    {
+      "check": "Banes all three canonical actors physically present on approved scene map",
+      "pass": true
+    },
+    {
+      "check": "Banes original2/2/10 frame diversity matches",
+      "pass": true
+    },
+    {
+      "check": "Edrin deliberate actor duty/map changes match original reference",
+      "pass": true
+    },
+    {
+      "check": "Edrin original timing retained",
+      "pass": true
+    }
+  ],
+  "candidate_usecode_sha256": "918565e30c869e683d79076b568270225be0a352cb1836ab7b8b7000f1ecdeb5",
+  "candidate_manifest_sha256": "eee72a07d2a7e6e4ea83dcc6ce8136cd84077837d2df464684283a89c9a0cd6e",
+  "generator_source_sha256": {
+    "build_native_candidate.py": "e1381b2d827cabd2689f5bf22ea942d3599e54a9366d3e75bbcf7808373c5bca",
+    "convert_initial_world.py": "4da2ec79e596df1c58fe6f5ac7ba0d55da7c6fa09d465f5c6e9cd3d37f1c1614",
+    "convert_terrain_ifix.py": "bf5d6f16cedde8f336f4c44b9e8a2aadc39d3d561bb1b3a2f8f15263afbbde5d",
+    "native_resources.py": "8a6d8b59e1f55ddc7f9057f3bc68ad17652146c84345fe0a6b9e6080082226cd",
+    "read_world_records.py": "606c4e4675b686edb5e95d3b79e2ce177e6ef884dae129783abac33c5222a56b",
+    "stock_initial_actors.py": "e969ec71ec768ddc5fa67d54c0fc1203accb859564f6add7384ca1ca2138f8b5",
+    "stock_static_fixups.py": "0be961b4fba2c1cd79c7c3b6a076852733c5bd16e0bcefc7f848982a0fb177cb",
+    "convert_movement_component.py": "af75ce5adc1a82c56f4cf4af0089ef33fea8855c26248bb32025cca357a10760",
+    "native_usecode.py": "9802d6624a46e73942d4dc7da815e9c56901845cd88169a313580775504ca809",
+    "usecode_shared_helpers.py": "8a6706252cd80dac9eebfb21e7fa62c5d27120d368d43bfe649793af8d37ee44",
+    "usecode_runtime_schedules.py": "d4254acf31981ed18bc931e55a1a57acbb1d76c5a1e39f885ae2885214c98b80",
+    "usecode_scene_queries.py": "1619e3e6decf366102eb99f11ac6601940062e4290596af690a461b9f0b7ca45",
+    "usecode_classifier.py": "8f7ae5bf834333066c48bf6d57717aba519597e1477b25b800799f373d5d7915",
+    "usecode_stock_startup.py": "941662cb5bff83be00dffae0ad7469a38c64b42c4f97426b34a9132c19e7c26d",
+    "usecode_native_camera.py": "2385f6922cee8943d6aa0635a486f35624c2bb2f2887599033ab7a9c3b24ef49",
+    "usecode_native_transports.py": "3475edd3f0c927c2c2d3e0d963014f5384948e992af9c0a01c422f58a70d9e76",
+    "usecode_spatial_placements.py": "e50afe57d9cf0c7f5907402f3a2a83f8df11b4d84dfc27bfed5c94f4f74fd7fc",
+    "audit_computed_origins.py": "20debaa24e10bb476b05b6844baaf139918da1dc704b591c7512d61c7467b5fc",
+    "audit_spatial_intrinsics.py": "fa98dd51b21d923643a60df9167b7551855359866522ea4e3456973bcf1f387b"
+  },
+  "changed_resources": [
+    "usecode"
+  ],
+  "unchanged_non_usecode_resources": 292,
+  "host": {
+    "baseline": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "diagnostic_source_commit": "76c1b1ea9",
+    "build_banner_parent": "19ccfe483",
+    "compiled_before_diagnostic_checkin": true,
+    "cli_map_source_sha256": "9fbc67f95adec410a256269530fa74c87c226bbba2c871155c5688170ab44bbc",
+    "executable_sha256": "e530ca894d96fc16668f10062a829fc5f9c6b9046741945abbcea41d7dc16902",
+    "configuration": "ordinary Release/x64; link /DEBUG:NONE avoids local MSPDB140 failure",
+    "production_Restoration_engine_behavior": false,
+    "CLI_only_delta_files": [
+      "cli_driver.cc",
+      "cli_driver.h",
+      "cli_map.cc",
+      "cli_world.cc",
+      "cli_world.h",
+      "msvcstuff/vs2019/Exult.vcxproj",
+      "usecode/intrinsics.cc"
+    ]
+  },
+  "fixture_prerequisites": {
+    "Cantra": "149=1,738=0,42/139/140=0 in copied flaginit; no actor health edit",
+    "default_reverse": "4=0,591/592=0,42=0; reverse test places a native Moon Eye in a disposable Map01 origin resource only",
+    "Banes": "4=1,557/211/212/213/42=0; copied Anti_Sham264 health0 to1 because the original patrol also stalls at0;262/263 unchanged",
+    "Edrin": "240=1,230/296=0; existing copied16 health0 to1",
+    "natural_reunion": "No checkpoint, teleports, flags, items or party mutation",
+    "owner_save": "Actual archive copied, renamed only inside disposable save directory to CLI slot9, explicitly loaded, independently saved/reloaded; source unchanged"
+  },
+  "retained_nonpassing_attempts": {
+    "MSPDB140": "Ordinary link failed locally; ordinary Release/x64 completed with linker debug symbols disabled. Owner executable never replaced.",
+    "CLI_actor_id": "Initial unsigned-byte actor ID output was invalid JSON; cast to integer and rebuild. No gameplay outcome claimed.",
+    "initial_world_validator": "Older DWD metadata/readback validator rejects the native resource profile; use native readback and exact unchanged world hashes.",
+    "default_Map01_expectation": "Retained default scene correctly belongs Map00; expectation corrected.",
+    "decorative_ball_200_1474": "No scene through tested original interaction; not a PASS.",
+    "empty_original_patch_fixture": "Invalid empty Usecode fixture stalled initialization; replaced with valid no-op high-ID resource.",
+    "Edrin_all_actors_unchanged": "Original legitimately changes16 map/placement and37 schedule; comparison and corrected scoped rerun pass.",
+    "moving_NPC_positions": "Unrelated203 moved one tile during a save observation; compare identities/maps/duties and scene actors rather than require global motion freeze.",
+    "Banes_zero_health": "Both original/candidate stall with copied264 health0; not a production correction or progression pass.",
+    "owner_archive_setup": "Initial checkpoint option only copied archive; explicit load and a supported disposable slot were required. Fresh opening state was not reported as save restoration."
+  },
+  "save_compatibility": "Existing same-native-partition saves remain compatible; no owner save patched, no new game needed for this code-only update. Completed or already-broken in-flight scenes are not retroactively replayed/repaired. Foreign imports remain unsupported.",
+  "installation": "PREPARED_TESTED_NOT_YET_INSTALLED",
+  "remaining_NOT_TESTED": [
+    "Every later story/callback/release/resurrection branch",
+    "In-flight broken-scene recovery",
+    "Complete Silver Seed and campaign fidelity",
+    "Final owner gameplay on official executable",
+    "Coast refinement and sailing"
+  ],
+  "production_engine_changes": false,
+  "desktop_control_used": false,
+  "source_inventory": "inventory/native-spatial-script-reconciliation.json"
+}

@@ -72,6 +72,10 @@ def main():
     if digest(raw)!=expected:raise ValueError('Original Usecode fingerprint mismatch')
     functions=read_functions(raw);original={f.id:f for f in functions};desc=descriptors(a.engine_source);ids=intrinsic_ids(a.engine_source)
     ops={f.id:{off:(op,data) for off,op,data in instructions(f.code,desc)} for f in functions}
+    placement_observations = None
+    if a.stock_prototype:
+        from usecode_spatial_placements import provenance
+        placement_observations, placement_diagnostics = provenance(original, ops, a.engine_source)
     contracts=read('inventory/owner-directed-movement-contracts.json')['rows']
     dispositions={r['id']:r for r in read('inventory/movement-dispositions.json')['sites']}
     computed={r['site']:r for r in read('inventory/owner-directed-computed-destinations.json')['rows']}
@@ -143,6 +147,13 @@ def main():
     if a.include_scene_queries:
         from usecode_scene_queries import apply
         scene_queries=apply(read,ops,ids,patches,capture_maps,entry_prefixes,slot,stock=a.stock_prototype)
+    spatial_placements = None
+    if a.stock_prototype:
+        if not a.include_classifiers:
+            raise ValueError('Native placements require the approved allocation lookup')
+        from usecode_spatial_placements import apply
+        spatial_placements = apply(placement_observations, original, ops, ids, patches, capture_maps, entry_prefixes, slot)
+        spatial_placements['provenance_diagnostics'] = placement_diagnostics
     for (fid,off),map_slots in capture_maps.items():
         op,data=ops[fid][off]
         if op!=0x38 or int.from_bytes(data[:2],'little')!=ids['get_object_position'] or data[2]!=1:
@@ -183,7 +194,7 @@ def main():
     (output/'usecode-patch').write_bytes(patch_resource)
     report={'schema_version':1,'stage':'MOVEMENT_COMPONENT_ONLY','installable_candidate':False,
             'stock_prototype':a.stock_prototype,
-            'stock_startup':startup,
+            'stock_startup':startup, 'spatial_placements':spatial_placements,
             'native_camera_context':camera,
             'input_sha256':digest(raw),'output_sha256':digest(result),'original_functions':len(functions),
             'patch_sha256':digest(patch_resource),'patch_functions':len(patch_functions),

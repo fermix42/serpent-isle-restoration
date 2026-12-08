@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Preserved corrected DWD candidate unchanged. Separate native Candidate K generated and installed with official1.12.1 runtime in fresh installation L; focused CLI-baseline fidelity mechanisms validated. Official executable acceptance, explicit save-protection residual review and story-dependent qualification remain pending. Accepted geography unchanged; no full WP6/WP7/WP8 or release.",
+  "snapshot": "December7 mod-only spatial reconciliation: missing physical Batlin corrected;485 creation/placement sites and17 constructor callers qualified.77 runtime assertions,10 comparative checks and166 structural/privacy/provenance checks PASS. Independent rebuild changes only Usecode;292 resources unchanged. Latest owner archive copy loads/roundtrips; original saves/config unchanged. Official acceptance/full campaign remain pending.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -95,11 +95,12 @@
         "WP3",
         "WP4"
       ],
-      "implementation_progress": "Engine prerequisites implemented;263 movement sites accounted (261 corrected,two dormant preserved),113 shared callers, classifiers, reviewed schedules and scene queries/creation. Natural opening4, travel/identity8, environment8 and installed save guard3 native assertions PASS; ordinary BG8/SI10. Final exact artifact adds8 arrival/save/identity checks. WP6 full branches remain unqualified. Owner regression11 corrected: original8/corrected8 natural companion reunion assertions pass;59 structural checks. Earlier shore-only opening coverage was insufficient for reunion."
+      "implementation_progress": "Engine prerequisites implemented;263 movement sites accounted (261 corrected,two dormant preserved),113 shared callers, classifiers, reviewed schedules and scene queries/creation. Natural opening4, travel/identity8, environment8 and installed save guard3 native assertions PASS; ordinary BG8/SI10. Final exact artifact adds8 arrival/save/identity checks. WP6 full branches remain unqualified. Owner regression11 corrected: original8/corrected8 natural companion reunion assertions pass;59 structural checks. Earlier shore-only opening coverage was insufficient for reunion.",
+      "spatial_script_reconciliation": "SOURCE_RECONCILED_CONTROLLED_PHYSICAL_SCENES_VALIDATED"
     },
     "WP6": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/7",
-      "status": "NOT_STARTED",
+      "status": "FOCUSED_SPATIAL_CHECKS_COMPLETE_FULL_CAMPAIGN_NOT_STARTED",
       "dependencies": [
         "WP4",
         "WP5"
@@ -862,5 +863,13 @@
     "engine_changes_for_transport_correction": false,
     "corrected_owner_save_slot": 5,
     "original_owner_saves_preserved": true
+  },
+  "spatial_script_reconciliation": {
+    "issue": 14,
+    "inventory": "inventory/native-spatial-script-reconciliation.json",
+    "receipt": "validation/native-spatial-script-reconciliation.json",
+    "documentation": "docs/SPATIAL_SCRIPT_RECONCILIATION.md",
+    "production_engine_changes": false,
+    "full_campaign_qualified": false
   }
 }

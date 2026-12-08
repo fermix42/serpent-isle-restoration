@@ -82,7 +82,8 @@ def main():
         'native_resources.py','read_world_records.py','stock_initial_actors.py','stock_static_fixups.py',
         'convert_movement_component.py','native_usecode.py','usecode_shared_helpers.py',
         'usecode_runtime_schedules.py','usecode_scene_queries.py','usecode_classifier.py','usecode_stock_startup.py','usecode_native_camera.py',
-        'usecode_native_transports.py']
+        'usecode_native_transports.py','usecode_spatial_placements.py',
+        'audit_computed_origins.py','audit_spatial_intrinsics.py']
     inventories=set()
     for name in tools:
         inventories.update(re.findall(r"['\"](inventory/[^'\"]+\.json)['\"]",(ROOT/'tools'/name).read_text()))
