@@ -1,0 +1,221 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-08",
+  "status": "READY_FOR_OWNER_GEOGRAPHIC_PAINTING_WP7_OPEN",
+  "report": "docs/WP7_GEOGRAPHIC_CORRECTION_PLANNER.md",
+  "current_WP7_baseline_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
+  "planner_datasetId": "a0f38e7e9657920d4f2b33c8951290f35d75182f34696ed16a15e20d64073ad1",
+  "bundle_manifest_sha256": "81417cb48939d332792d5cbc8d96a773c490ce64048a995c1e57c32879ec07f6",
+  "application_sha256": {
+    "index.html": "cb2d72fd9c2b0dd9f2e4809f414af2fcb727fd8ee62cb2b651affbd512487141",
+    "planner.css": "32dc08b6f91b9035947cc027e26e88b25387ad8cfde506ca52ac705dc005d491",
+    "core.js": "9d4f3c2e3cea4e5a20dc3b4435f48ea9b43e4c81701883dc713a2aa3a2ef3f12",
+    "planner.js": "cf7620d08e10cb85f3684d0f0422a183763968dca08a72522d78b05b83b4809a"
+  },
+  "verified_native_image_pieces": 864,
+  "native_coordinate_contract": "2048 native pixels /256 world tiles; tile index12*sy+sx; exact1-tile intent; no snapping/expansion",
+  "source_views": [
+    "original",
+    "current_Map00",
+    "current_Map01"
+  ],
+  "layers": [
+    "roofed",
+    "roofless"
+  ],
+  "automatic_paint_expansion": false,
+  "exact_span_schema_version": 2,
+  "advisory_structure_groups": 178208,
+  "story_person_anchors": 6359,
+  "tests": {
+    "geometry_and_schema_passed": 14,
+    "browser_assertions_passed": 27,
+    "reconciliation_and_mixed_shared_terrain_passed": 9,
+    "total_automated_checks_passed": 50,
+    "browser_receipt_sha256": "aafc10bc62c4120168b01f636f5d0683af7695e5d19c6a0b1145a925f25cd041",
+    "browser_checks": [
+      {
+        "name": "current WP7 baseline is pinned and new painting starts empty",
+        "pass": true
+      },
+      {
+        "name": "browser autosave is available in standalone file mode",
+        "pass": true
+      },
+      {
+        "name": "real one-tile pointer painting does not snap at16tile boundaries",
+        "pass": true
+      },
+      {
+        "name": "Protect overlap preserves both explicit instructions and highlights conflict",
+        "pass": true
+      },
+      {
+        "name": "undo restores exact prior brush instruction",
+        "pass": true
+      },
+      {
+        "name": "redo restores both overlapping intentions",
+        "pass": true
+      },
+      {
+        "name": "Erase explicitly clears only painted tile",
+        "pass": true
+      },
+      {
+        "name": "fast drag paints every crossed game tile precisely",
+        "pass": true
+      },
+      {
+        "name": "original imagery switch keeps coordinates zoom and paint",
+        "pass": true
+      },
+      {
+        "name": "map1 imagery switch keeps coordinates zoom and paint",
+        "pass": true
+      },
+      {
+        "name": "map0 imagery switch keeps coordinates zoom and paint",
+        "pass": true
+      },
+      {
+        "name": "cutaway switch preserves exact viewport",
+        "pass": true
+      },
+      {
+        "name": "proposed preview is visibly labeled and does not alter paint",
+        "pass": true
+      },
+      {
+        "name": "precise cursor-anchored zoom preserves world coordinate",
+        "pass": true
+      },
+      {
+        "name": "Space pan with Move brush adds no accidental paint",
+        "pass": true
+      },
+      {
+        "name": "reload restores exact selections and baseline viewport",
+        "pass": true
+      },
+      {
+        "name": "download exports exact spans with baseline and no image payload",
+        "pass": true
+      },
+      {
+        "name": "high-DPI world-edge click remains one exact final game tile",
+        "pass": true
+      },
+      {
+        "name": "JSON file import roundtrips precise paint",
+        "pass": true
+      },
+      {
+        "name": "import replacement is undoable",
+        "pass": true
+      },
+      {
+        "name": "wrong baseline import is refused without draft loss",
+        "pass": true
+      },
+      {
+        "name": "raft focus preserves paint and approved standing direction",
+        "pass": true
+      },
+      {
+        "name": "raft protection is visually flagged without overriding painted intent",
+        "pass": true
+      },
+      {
+        "name": "visible ambiguity list focuses conflict without expanding paint",
+        "pass": true
+      },
+      {
+        "name": "partial landscape selection stays exactly one tile with visible ambiguity",
+        "pass": true
+      },
+      {
+        "name": "proposed preview changes actual rendered tile and restores baseline exactly",
+        "pass": true
+      },
+      {
+        "name": "no uncaught browser exceptions",
+        "pass": true
+      }
+    ],
+    "isolated_headless_profile": true,
+    "owner_desktop_control": false,
+    "native_image_same_coordinate_check": {
+      "current_Map01_matches_original_at_relocated_dungeon": true,
+      "world_tile": [
+        647,
+        873
+      ],
+      "original_differs_from_current_Map00": true
+    },
+    "actual_export_readback": {
+      "selected_game_tiles": 4,
+      "precision": 1,
+      "generation_authorized": false,
+      "exact_spans_preserved": true,
+      "raw_receipt_sha256": "6af42c482c72fa4fa0a0e00fbce4b9bdc0d7244790968de0e231e99b51e67668"
+    }
+  },
+  "preview": {
+    "kind": "EXACT_TILE_ILLUSTRATION_WITH_VISIBLE_AMBIGUITIES",
+    "actual_rendered_pixel_change_and_exact_reversion_verified": true,
+    "native_whole_scene_proposed_result": "REQUIRED_AFTER_OWNER_EXPORT_AND_BEFORE_IMPLEMENTATION",
+    "Map01_restore_objects": "Departure/reconciliation visibly flagged; background remains; not falsely rendered as converted"
+  },
+  "artifact_findings": {
+    "old_selection_precision": "16x16 base cells, origin-aligned16/32/64/256 brushes; one-tile intent was impossible",
+    "mixed_terrain": "Existing per-instance native template generation supports exact1tile changes and preserves shared pool andMap01; verified synthetic native-format readback",
+    "grouping": "Complete structures/roof coverage/contained roots require conflict review, not silent paint expansion",
+    "earlier_ocean_artifacts": "Uniform water seams and exact4540cell exposed background treatment were documented terrain-context issues, not proof of shared-template corruption",
+    "interpretation": "Old original-only migration/retain focus differs from precise Restore against currentMap01; no blanket attribution of historical differences",
+    "dynamic_DPI": "Backing-store mismatch reproduced and fixed; not asserted as cause of owner historical selections"
+  },
+  "raft_decision": "inventory/owner-northwest-raft-enclosure-decision.json",
+  "raft_original_xyz": [
+    975,
+    638,
+    0
+  ],
+  "raft_assembly_dimensions": [
+    12,
+    12
+  ],
+  "raft_barrier_removed": false,
+  "natural_northern_ice_protected": true,
+  "approval_gate": {
+    "selections_review_required": true,
+    "proposed_results_review_required": true,
+    "additional_relocations_implemented": false,
+    "WP7": "OPEN",
+    "WP8": "HELD"
+  },
+  "preservation": {
+    "recorded_owner_files_unchanged_bytes_and_mtime": 616,
+    "installed_resources_changed": false,
+    "engine_changed": false,
+    "saves_or_settings_changed": false,
+    "old_planner_bundle_and_autosave_namespace_preserved": true,
+    "proprietary_images_and_data_published": false
+  },
+  "retained_nonpassing_setup_and_test_attempts": [
+    "Initial poster subprocess used restricted legacy PowerShell execution policy; scoped current PowerShell preparation succeeded without machine policy changes",
+    "Initial loopback browser connection failed under restricted execution; isolated local browser tests succeeded with authorized loopback access",
+    "Space pan after a checkbox focus exposed an input-focus bug; corrected and actual pointer test passes",
+    "Dynamic-DPI rendered-preview test exposed backing-store mismatch; corrected, actual proposed/base pixel comparison passes",
+    "Initial preview pixel probe used a static vision tile with identical original/current imagery; final meaningful probe uses relocated dungeon647,873",
+    "Transient DevToolsActivePort startup sharing lock; existing browser harness now retries ENOENT/EBUSY before connecting"
+  ],
+  "source_sha256": {
+    "tools/prepare_geographic_planner.py": "3588ece54e52db56d7d2706f0c02d0a3adec2f2c2d62da859d2f84f7ccc7907f",
+    "tools/reconcile_geographic_intent.py": "825c913eec7380b375ea3b39c38bacb49791aabe72d533e25323a5b13d1ad0b9",
+    "tools/create_planner_poster.ps1": "efd0a27d47349d48a915a32aa236f1e3cf5dbcd7ce37824fd453550da2493d4a",
+    "planner/tests/core.test.js": "75b88a035393fe5e7e55b3392190cef36e8c76589ed5656b240a83eeebb091cb",
+    "planner/tests/browser.test.js": "07f23d66b8102fbde7ab8a4717aa41211d3fa1ec167151e37f09599467437919",
+    "planner/tests/test_intent_reconciliation.py": "be7e44d92df0d0ddb113eb32396bd0f7340d7156ae85110801f561f0a1789fe6"
+  }
+}

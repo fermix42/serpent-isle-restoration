@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "authority": "Explicit owner geographic decision during WP7 review",
+  "decision": "Remove the artificial rectangular ice enclosure around the original northwest raft area; open it to the restored ocean",
+  "preserve": [
+    "Original raft and complete assembly",
+    "Original storyline functionality and dependencies",
+    "Natural northern ice scenery"
+  ],
+  "raft_reference": {
+    "source_root": "u7ireg1b:00011E",
+    "original_xyz": [
+      975,
+      638,
+      0
+    ],
+    "basis": "Existing overworld ice-raft assembly research"
+  },
+  "exact_enclosure_removal_tiles": "PENDING_OWNER_PAINT_AND_PROPOSED_RESULT_REVIEW",
+  "implementation_status": "NOT_IMPLEMENTED",
+  "WP7": "OPEN_ADDITIONAL_GEOGRAPHIC_CORRECTIONS",
+  "WP8": "HELD_UNTIL_WP7_ACCEPTANCE"
+}

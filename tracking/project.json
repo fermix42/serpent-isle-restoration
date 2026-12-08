@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "WP6 formally owner accepted. WP7 native coastline candidate 6fec5c1 installed and verified,100 focused runtime and15 structural assertions pass; native private visual review ready. WP7 acceptance pending; WP8 held.",
+  "snapshot": "WP7 remains open. Owner requests exact geographic painting against current installed WP7 candidate. Further relocations/resources require approval of selections and proposed results. Raft enclosure opening directed; raft/story/natural northern ice preserved. WP8 held.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -109,7 +109,7 @@
     },
     "WP7": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
-      "status": "INSTALLED_READY_FOR_OWNER_ACCEPTANCE",
+      "status": "AWAITING_OWNER_EXACT_TILE_SELECTIONS_AND_PROPOSED_RESULT_APPROVAL",
       "dependencies": [
         "WP4",
         "WP5",
@@ -896,5 +896,15 @@
     "status": "INSTALLED_READY_FOR_OWNER_ACCEPTANCE",
     "owner_accepted": false,
     "new_game_required": false
+  },
+  "geographic_corrections_gate": {
+    "baseline_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
+    "selection_and_proposed_result_approval_required": true,
+    "additional_relocations_implemented": false,
+    "raft_decision": "inventory/owner-northwest-raft-enclosure-decision.json",
+    "planner_report": "docs/WP7_GEOGRAPHIC_CORRECTION_PLANNER.md",
+    "planner_receipt": "validation/wp7-geographic-planner.json",
+    "planner_status": "READY_FOR_OWNER_PAINTING",
+    "automated_planner_checks_passed": 50
   }
 }

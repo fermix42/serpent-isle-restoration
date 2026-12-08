@@ -1,89 +1,76 @@
-# Owner-directed geographic planner
+# Tile-accurate geographic planner
 
-This standalone local browser application records geographic intent, not final
-migration cuts. Unselected geography remains unclassified. M1 is awaiting owner
-selections; no conversion is authorized by using this tool.
+This is the existing local planner updated for WP7 corrections. It starts from the
+installed WP7 candidate, with Original / Current Map00 / Current Map01 views and
+roofs/cutaway layers. It changes only a local draft, never the game.
 
-## Prepare and open
+## Paint and review
 
-From the restoration checkout, using the retained local research:
+Open the prepared private `index.html` in Edge or Chrome. Choose Move (pink),
+Restore (green) or Protect (blue), set a brush width and paint. Width1 means one
+game tile. Unpainted areas keep the current baseline. Overlapping instructions are
+kept and marked amber; explicitly Erase before replacing an unwanted instruction.
 
-```powershell
-python tools/prepare_geographic_planner.py --exports ../../test-output/si-readonly-inventory-20261204/runs --inventory ../../test-output/si-readonly-inventory-20261204/inventory-v2.json --game-static "D:/Games/Ultima 7 - Serpent Isle/static" --output ../../test-output/si-geographic-planner
-```
+Wheel zooms around the cursor. Space/middle-drag pans with any brush. Pan is also
+a separate tool. Go X/Y centers precisely on a tile. Undo/redo applies to strokes
+and imported paint. Use roofs/cutaway and map selection without losing the view.
 
-Open the generated `index.html` in Edge. No server, installation, network service
-or game process is needed. The bundle contains copyrighted imagery and private
-research selectors: keep the entire generated bundle local. Only original
-application source, tests and documentation belong in this repository.
+Enable Proposed tile preview to inspect exact painted artwork. Turn Show paint off
+to see its imagery clearly. Review ambiguous areas focuses marked structure/story
+conflicts. Amber bounds are advisory extents, never automatically added selections.
+Map01 retains original background terrain: Restore cannot pretend that removing a
+building/story object is already solved by a flat image. Those cases are flagged
+for the later complete-scene proposed-result review.
 
-## Operate
+Export selections saves a JSON backup for review. Browser autosave is convenient,
+but keep an exported copy. Imports require the same current WP7 baseline and are
+undoable. Old version1 drafts remain untouched; their16-tile format cannot recover
+one-tile intent and is not silently reinterpreted as a current-baseline draft.
 
-- Wheel to zoom around the cursor; drag with Pan. Hold Space to pan while selecting.
-- Toggle Roofed/Roofless without moving the viewport. World and Monitor buttons
-  provide useful starting views.
-- Choose a category, editing grid and Square, Rectangle or Paint tool. Eraser
-  returns cells to unclassified. Undo/redo operate on whole strokes and imports.
-- Create a region to attach a name and notes. Painting replaces prior intent in
-  the painted cells; use separate named regions where their meaning differs.
-- Reference overlays show components, previous proposed ownership and original
-  teleport locations. Previous proposals are evidence, never owner approval.
-- Approved Monitor O1 remains a separate exact, immutable retention footprint.
-  Conflicting new intent is flagged rather than silently overriding that decision.
-- Progress autosaves in this browser for this local dataset. Export JSON regularly
-  as a portable backup and supply that file when your geographic review is ready.
-  Import validates the dataset and replaces the draft; Undo restores the prior one.
+## Approval gate
 
-## Coordinate and persistence contract
+The live preview is an exact-tile illustration, not a converted world or approval.
+After receiving the export, engineering must reconcile complete structures and
+contents, people/duties, transport and spatial scripts, and provide a native
+proposed result plus visual alternatives for conflicts. The owner must approve the
+selections and proposed results before implementation. Painting never authorizes
+silent boundary expansion, structure slicing or automatic resource changes.
 
-The original world is 3072 by 3072 tiles, origin at the upper left; X increases
-right and Y down. Each native 2048-square export represents 256 world tiles at
-8 pixels per tile. Native section index is `12 * sectionY + sectionX` in hexadecimal.
-Preparation verifies all 288 native tile hashes and dimensions against retained
-Exult export manifests. Overview imagery is used only at distant zoom.
+The northwest raft decision is recorded: open its artificial rectangular ice
+barrier while preserving the complete raft/story and natural northern ice. The
+Raft area button locates it, with its protected assembly marked. No removal has
+been implemented; exact barrier tiles still require review. WP7 is open; WP8 held.
 
-Editing grids are 16, 32, 64 and 256 world tiles, aligned to world origin. Exported
-intent is a sparse array of 16-tile base cells `[column,row,regionId]`; changing
-editing granularity never resamples existing intent. Canvas display pixels and
-device pixel ratio do not change world coordinates. Exact Monitor floor spans
-remain independent of this coarse owner intent grid.
+## Coordinates and preservation
 
-The version-1 JSON includes dataset identity, regions/categories/notes, sparse
-cells, standing directives and approved decision references. Missing cells mean
-unclassified. Imports reject unknown datasets, malformed categories, duplicate or
-out-of-world cells and files over 8 MiB. Approved references come from the trusted
-local seed, not imported claims. Local storage can be cleared by browser settings;
-JSON exports are the durable interchange format. No imagery is exported.
+The world is3072 by3072 game tiles; X east, Y south. Native images are2048 pixels
+per256 world tiles (8 pixels/tile). Brush footprints are integer game tiles, with
+no alignment to larger blocks. Exports store sorted exact row spans and overlapping
+intent bits; they never resample the draft. Dataset identity binds original inputs
+and the full current-candidate resource fingerprints. Independent original/current
+native imagery is verified before bundling. High-DPI backing-store dimensions are
+checked on rendering so scale changes cannot misalign the picture and paint.
 
-## Reconciliation after owner review
+Mixed terrain templates are handled by the existing deterministic converter:
+append custom per-instance terrain, preserve shared originals and other-map
+pointers. The read-only reconciliation tool supports v2 exact spans alongside its
+historical v1 analysis, keeps the exact mask, flags conflicts and never authorizes
+generation or assigns ownership on the owner's behalf.
 
-`tools/reconcile_geographic_intent.py` validates owner JSON and produces a fresh
-private read-only reconciliation report against retained component/root data.
-Run `python tools/reconcile_geographic_intent.py --help` for inputs. It flags
-crossing components, conflicting categories, partial selections and O1 conflicts;
-it never assigns final maps or edits game resources. Whole objects, contents,
-terrain, roof context, NPCs, schedules, transitions and usecode dependencies must
-be reconciled before exact migration selectors are approved. A rectangle alone
-cannot authorize cutting a component, and no selection authorizes conversion.
+## Prepare and verify
 
-## Verification
+`python tools/prepare_geographic_planner.py --help` describes retained inventory,
+current candidate, original atlas and four current native export inputs. Every
+current export needs its private capture manifest (candidate/map/layer/piece
+hashes). Outputs must be a fresh ignored test-output bundle. Native pixels and
+private selectors stay local; only app/tooling/docs/tests are public.
 
-```powershell
+```text
 node planner/tests/core.test.js
-python planner/tests/test_intent_reconciliation.py
-node planner/tests/browser.test.js ../../test-output/si-geographic-planner ../../test-output/si-planner-browser-NEW
+python -m unittest discover -s planner/tests -p "test_*.py"
+node planner/tests/browser.test.js PRIVATE_BUNDLE FRESH_PRIVATE_TEST_OUTPUT
 ```
 
-Browser tests use installed Edge headlessly with a fresh disposable profile,
-actual canvas/DOM input, isolated storage and downloads. Supply a new output
-directory each time. Screenshots, exports and browser profiles remain private.
-
-## Interpretation of the received December 5 export
-
-The application default remains unclassified for general planning. For the received
-owner export, subsequent explicit chat direction establishes retention on Map0 for
-unpainted geography. Record that clarification separately; do not rewrite the
-original JSON or infer that all future exports have this override. Use
-`tools/reconcile_owner_geography.py` with its explicit owner-confirmed retention
-option for this inventory join. Paint remains approximate and cannot move authentic
-mainland. See [current reconciliation](../docs/OWNER_GEOGRAPHIC_RECONCILIATION.md).
+The browser harness reuses isolated installed Edge headless with a fresh profile;
+it does not manipulate the owner's desktop or normal browser. The source includes
+no general-purpose object/chunk editor, game-writing service or engine dependency.

@@ -1,26 +1,19 @@
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.PlannerCore=api;})(typeof globalThis!=='undefined'?globalThis:this,()=>{
- 'use strict';
- const WORLD=3072,BASE=16,SIDE=WORLD/BASE,CATEGORIES=['migration','retain','investigate'];
- function key(x,y){return y*SIDE+x;}
- function unkey(k){return [k%SIDE,Math.floor(k/SIDE)];}
- function screenToWorld(p,v){return {x:(p.x-v.tx)/v.scale,y:(p.y-v.ty)/v.scale};}
- function worldToScreen(p,v){return {x:p.x*v.scale+v.tx,y:p.y*v.scale+v.ty};}
- function inside(p){return p.x>=0&&p.y>=0&&p.x<WORLD&&p.y<WORLD;}
- function clamp(p){return {x:Math.max(0,Math.min(WORLD-1e-7,p.x)),y:Math.max(0,Math.min(WORLD-1e-7,p.y))};}
- function rect(a,b,grid){a=clamp(a);b=clamp(b);return {x0:Math.floor(Math.min(a.x,b.x)/grid)*grid,y0:Math.floor(Math.min(a.y,b.y)/grid)*grid,x1:Math.min(WORLD,(Math.floor(Math.max(a.x,b.x)/grid)+1)*grid),y1:Math.min(WORLD,(Math.floor(Math.max(a.y,b.y)/grid)+1)*grid)};}
- function rectKeys(r){const out=[];for(let y=r.y0/BASE;y<r.y1/BASE;y++)for(let x=r.x0/BASE;x<r.x1/BASE;x++)out.push(key(x,y));return out;}
- function stroke(a,b,grid){a=clamp(a);b=clamp(b);const n=Math.max(1,Math.ceil(Math.max(Math.abs(b.x-a.x),Math.abs(b.y-a.y))/(grid/3))),out=new Set();for(let i=0;i<=n;i++){const p={x:a.x+(b.x-a.x)*i/n,y:a.y+(b.y-a.y)*i/n};for(const k of rectKeys(rect(p,p,grid)))out.add(k);}return [...out];}
- function empty(dataset){return {schema:'serpent-isle-geographic-intent',version:1,datasetId:dataset,world:{width:WORLD,height:WORLD,unit:'world_tile',xDirection:'east',yDirection:'south'},baseGrid:BASE,defaultCategory:'unclassified',regions:[],cells:[],revision:0,createdAt:new Date().toISOString()};}
- function validate(input,dataset){
-  if(!input||input.schema!=='serpent-isle-geographic-intent'||input.version!==1)throw Error('Unsupported geographic selection format/version.');
-  if(input.datasetId!==dataset)throw Error('This selection belongs to a different original map dataset; no coordinates were imported.');
-  if(input.world?.width!==WORLD||input.world?.height!==WORLD||input.world?.unit!=='world_tile'||input.world?.xDirection!=='east'||input.world?.yDirection!=='south'||input.baseGrid!==BASE||input.defaultCategory!=='unclassified')throw Error('World coordinate/grid contract differs.');
-  if(!Array.isArray(input.regions)||input.regions.length>512||!Array.isArray(input.cells)||input.cells.length>SIDE*SIDE)throw Error('Invalid region/cell collection.');
-  const ids=new Set(),regions=input.regions.map(r=>{if(!r||typeof r.id!=='string'||!/^[-\w]{1,80}$/.test(r.id)||ids.has(r.id)||!CATEGORIES.includes(r.category)||typeof r.name!=='string'||r.name.length>160||typeof r.notes!=='string'||r.notes.length>4000)throw Error('Invalid or duplicate region metadata.');ids.add(r.id);return {id:r.id,category:r.category,name:r.name,notes:r.notes};});
-  const used=new Set(),cells=input.cells.map(c=>{if(!Array.isArray(c)||c.length!==3||!Number.isInteger(c[0])||!Number.isInteger(c[1])||c[0]<0||c[1]<0||c[0]>=SIDE||c[1]>=SIDE||!ids.has(c[2])||used.has(key(c[0],c[1])))throw Error('Invalid, duplicate or out-of-world intent cell.');used.add(key(c[0],c[1]));return [...c];}).sort((a,b)=>a[1]-b[1]||a[0]-b[0]);
-  return {...empty(dataset),regions,cells,revision:Number.isSafeInteger(input.revision)&&input.revision>=0?input.revision:0,createdAt:typeof input.createdAt==='string'?input.createdAt:undefined};
- }
- function monitorBlocks(spans){const out=new Map();for(const [y,lo,hi]of spans)for(let x=lo;x<=hi;x++){const k=key(Math.floor(x/BASE),Math.floor(y/BASE));out.set(k,(out.get(k)||0)+1);}return out;}
- function conflicts(cells,regions,blocks){const cats=new Map(regions.map(r=>[r.id,r.category]));return cells.filter(c=>cats.get(c[2])==='migration'&&blocks.has(key(c[0],c[1]))).map(c=>({x:c[0]*BASE,y:c[1]*BASE,width:BASE,height:BASE,approvedDecision:'O1',overlapFloorTiles:blocks.get(key(c[0],c[1])),status:'OWNER_INTENT_CONFLICT; REQUIRES_RECONCILIATION'}));}
- return {WORLD,BASE,SIDE,CATEGORIES,key,unkey,screenToWorld,worldToScreen,inside,clamp,rect,rectKeys,stroke,empty,validate,monitorBlocks,conflicts};
+'use strict';
+const WORLD=3072,BASE=1,SIDE=WORLD,BITS={move:1,restore:2,protect:4};
+const key=(x,y)=>y*WORLD+x,unkey=k=>[k%WORLD,Math.floor(k/WORLD)];
+const screenToWorld=(p,v)=>({x:(p.x-v.tx)/v.scale,y:(p.y-v.ty)/v.scale});
+const worldToScreen=(p,v)=>({x:p.x*v.scale+v.tx,y:p.y*v.scale+v.ty});
+const inside=p=>p.x>=0&&p.y>=0&&p.x<WORLD&&p.y<WORLD;
+function brush(p,size){if(!inside(p))return[];const x=Math.floor(p.x)-Math.floor((size-1)/2),y=Math.floor(p.y)-Math.floor((size-1)/2),out=[];for(let yy=Math.max(0,y);yy<Math.min(WORLD,y+size);yy++)for(let xx=Math.max(0,x);xx<Math.min(WORLD,x+size);xx++)out.push(key(xx,yy));return out;}
+function stroke(a,b,size){const out=new Set();let x=Math.floor(a.x),y=Math.floor(a.y),tx=Math.floor(b.x),ty=Math.floor(b.y),dx=Math.abs(tx-x),sx=x<tx?1:-1,dy=-Math.abs(ty-y),sy=y<ty?1:-1,err=dx+dy;for(;;){for(const k of brush({x:x+.5,y:y+.5},size))out.add(k);if(x===tx&&y===ty)break;const e=2*err;if(e>=dy){err+=dy;x+=sx;}if(e<=dx){err+=dx;y+=sy;}}return [...out];}
+const ambiguous=m=>Boolean((m&1)&&(m&2)||(m&4)&&(m&3));
+function spans(cells){const out=[];for(const [k,m]of [...cells].sort((a,b)=>a[0]-b[0])){const [x,y]=unkey(k),last=out.at(-1);if(last&&last[0]===y&&last[2]+1===x&&last[3]===m)last[2]=x;else out.push([y,x,x,m]);}return out;}
+function project(cells,datasetId,notes=''){return {schema:'serpent-isle-geographic-intent',version:2,datasetId,world:{width:WORLD,height:WORLD,unit:'world_tile',xDirection:'east',yDirection:'south'},precision:1,interpretation:'EXACT_OWNER_TILES_NO_EXPANSION; PROPOSAL_REQUIRES_REVIEW',spans:spans(cells),notes};}
+function validate(d,datasetId){if(d?.version===1)throw Error('Legacy selections use16-tile blocks. Keep the original file; it cannot recover one-tile intent. Repaint against the current WP7 baseline.');if(d?.schema!=='serpent-isle-geographic-intent'||d.version!==2||d.datasetId!==datasetId||d.precision!==1||d.world?.width!==WORLD||d.world?.height!==WORLD||d.world?.unit!=='world_tile'||d.world?.xDirection!=='east'||d.world?.yDirection!=='south'||!Array.isArray(d.spans)||d.spans.length>WORLD*WORLD||typeof d.notes!=='string'||d.notes.length>12000)throw Error('Wrong baseline or invalid exact-tile selection format.');const cells=new Map();let last=-1;for(const s of d.spans){if(!Array.isArray(s)||s.length!==4||!s.every(Number.isInteger)||s[0]<0||s[0]>=WORLD||s[1]<0||s[2]<s[1]||s[2]>=WORLD||s[3]<1||s[3]>7||key(s[1],s[0])<=last)throw Error('Invalid, overlapping, unsorted or out-of-world spans.');for(let x=s[1];x<=s[2];x++)cells.set(key(x,s[0]),s[3]);last=key(s[2],s[0]);}return cells;}
+function analyse(cells,groups,anchors){if(!cells.size)return [];let minX=WORLD,minY=WORLD,maxX=0,maxY=0;const conflicts=[],rows=new Map();for(const [k,m]of cells){const [x,y]=unkey(k);minX=Math.min(minX,x);minY=Math.min(minY,y);maxX=Math.max(maxX,x);maxY=Math.max(maxY,y);if(!rows.has(y))rows.set(y,[]);rows.get(y).push([x,m]);}for(const [k,m]of cells)if(ambiguous(m))conflicts.push({kind:'overlap',bounds:[...unkey(k),...unkey(k)],message:'Overlapping directions: erase the unwanted paint or clarify.'});
+for(const g of groups){if(g.bounds[2]<minX||g.bounds[0]>maxX||g.bounds[3]<minY||g.bounds[1]>maxY)continue;let n=0;const masks=new Set();for(const [y,a,b]of g.spans){for(const [x,m]of rows.get(y)||[])if(x>=a&&x<=b&&m&3){n++;masks.add(m&3);}}if(n&&g.protectedRaft)conflicts.push({kind:'raft',id:g.id,bounds:g.bounds,message:'The raft and its storyline are protected. This paint crosses the raft assembly; review the enclosure-only boundary.'});else if(n&&(n<g.area||masks.size>1))conflicts.push({kind:'structure',id:g.id,bounds:g.bounds,message:'A connected structure crosses your selection. Paint is preserved exactly; the complete-structure proposal needs review.'});else if(n&&masks.has(2))conflicts.push({kind:'departure',id:g.id,bounds:g.bounds,message:'A complete structure is being restored to Map00. Its departure from Map01 needs a native proposed-result review.'});}
+for(const a of anchors){const m=cells.get(key(a.x,a.y))||0;if(m&3)conflicts.push({kind:'story',id:a.id,bounds:[a.x,a.y,a.x,a.y],message:'A person, transport or story dependency is here. Reconciliation is required before implementation.'});}
+return [...new Map(conflicts.map(c=>[c.kind+':'+c.bounds.join(','),c])).values()];}
+return {WORLD,BASE,SIDE,BITS,key,unkey,inside,screenToWorld,worldToScreen,brush,stroke,ambiguous,spans,project,validate,analyse};
 });

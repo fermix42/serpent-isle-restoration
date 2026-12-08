@@ -1,3 +1,8 @@
+> **Current owner direction, December 8:** WP7 remains open for geographic
+> corrections. The [exact-tile planner](WP7_GEOGRAPHIC_CORRECTION_PLANNER.md) is ready.
+> Further relocations and enclosure removal require reviewed/approved selections
+> and proposed results; the currently installed candidate is unchanged. WP8 held.
+
 # WP7 native coastline restoration candidate — December 8, 2026
 
 The owner formally accepts WP6 map separation, including the final diagnostic-only

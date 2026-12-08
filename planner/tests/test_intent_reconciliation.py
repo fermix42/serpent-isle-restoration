@@ -58,4 +58,45 @@ class Reconciliation(unittest.TestCase):
             with self.assertRaises(ValueError):validate_intent({**d,**change},'test')
 
 
+class ExactReconciliation(unittest.TestCase):
+    def document(self,spans):
+        return {'schema':'serpent-isle-geographic-intent','version':2,'datasetId':'wp7','precision':1,'world':{'width':3072,'height':3072,'unit':'world_tile','xDirection':'east','yDirection':'south'},'notes':'','spans':spans}
+
+    def test_single_tile_stays_single_during_full_component_review(self):
+        d=self.document([[0,15,15,1]])
+        p=preview(d,'wp7',{'chambers':[{'id':'building','floor_spans':[[0,0,31]]}]})
+        self.assertEqual(p['components'][0]['tile_counts'],{'unclassified':31,'migration':1})
+        self.assertEqual(p['original_spans_preserved'],d['spans'])
+        self.assertFalse(p['owner_tiles_expanded']);self.assertFalse(p['generation_authorized'])
+
+    def test_whole_root_and_protect_are_reported_without_choosing_map(self):
+        d=self.document([[0,15,15,1],[0,16,16,4]])
+        root={'id':'root','parent_id':None,'root_id':'root','world_xyz':[16,0,0],'dimensions_xy':[2,1],'shape':1,'shape_class':1}
+        p=preview(d,'wp7',{'chambers':[]},[root])
+        self.assertIn('ROOT_CROSSES_PROTECTED_PAINT; OWNER_DECISION_REQUIRED',p['world_roots'][0]['flags'])
+        self.assertIsNone(p['world_roots'][0]['assigned_map'])
+        q=preview(self.document([[0,15,15,5]]),'wp7',{'chambers':[{'id':'building','floor_spans':[[0,15,15]]}]})
+        self.assertIn('EXPLICIT_OWNER_INSTRUCTIONS_OVERLAP; PAINT_PRESERVED',q['components'][0]['flags'])
+
+    def test_exact_bad_spans_are_rejected(self):
+        for spans in [[[0,1,2,1],[0,2,3,4]],[[3072,0,0,1]],[[0,0,0,0]]]:
+            with self.assertRaises(ValueError):validate_intent(self.document(spans),'wp7')
+
+    def test_mixed_shared_terrain_gets_one_tile_custom_template(self):
+        import struct
+        from native_resources import ocean_terrain
+        pointers=bytearray(36864*2);struct.pack_into('<H',pointers,(108*256+4)*2,1)
+        chunks=struct.pack('<H',12)*256+struct.pack('<H',8200)*256
+        mask=bytearray(3072**2);mask[16*3072+15]=1
+        outputs,report=ocean_terrain(bytes(pointers),chunks,mask)
+        again,_=ocean_terrain(bytes(pointers),chunks,mask)
+        self.assertEqual(outputs,again);self.assertEqual(outputs['map01/u7map'],bytes(pointers))
+        self.assertEqual(outputs['u7chunks'][:1024],chunks)
+        selected=struct.unpack_from('<H',outputs['u7map'],16*2)[0]
+        neighbor=struct.unpack_from('<H',outputs['u7map'],17*2)[0]
+        tile=struct.unpack_from('<256H',outputs['u7chunks'],selected*512)
+        self.assertEqual(neighbor,0);self.assertEqual(tile[15],8200)
+        self.assertEqual(sum(v!=12 for v in tile),1)
+
+
 if __name__=='__main__':unittest.main()
