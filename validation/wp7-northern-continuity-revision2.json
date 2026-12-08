@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "scope": "REVISED_NORTHERN_CONTINUITY_PROPOSAL_ONLY",
+  "owner_direction": "Retain liked water blend; remove inherited unnatural water markings; scatter varied blocking iceberg groups throughout northern icy waters without crowding sailing routes; erase the old enclosure water rectangle. Custom chunks explicitly encouraged.",
+  "installed": false,
+  "implementation_authorized": false,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "proposed_manifest_sha256": "a6e012f73856c1686fa73332865b8198d8aef085c5f604618b3a5c8a866f7a28",
+  "generator_sha256": "390b5567d85d57dad0a6c5158a5cab4564ff961f1f1b7adf524c517704f7e1db",
+  "unchanged_installed_manifest_sha256": "2adc4775898a7daaf42804b03639839c23b768524b5935ace114fb48faf1a127",
+  "changed_Map00_tiles": 1738944,
+  "templates_appended": 1932,
+  "original_templates_preserved": 3475,
+  "new_iceberg_groups": 62,
+  "new_native_234_pieces": 440,
+  "distinct_original_donor_assemblies": 32,
+  "donor_rectangle_sizes": [
+    [
+      13,
+      13
+    ],
+    [
+      21,
+      21
+    ],
+    [
+      29,
+      21
+    ]
+  ],
+  "new_ice_max_Y_exclusive": 687,
+  "native_orientation_method": "Vary complete original authored assemblies; arbitrary terrain reflection rejected after native failed prototype.",
+  "artifact_trace": {
+    "region_inclusive": [
+      96,
+      784,
+      127,
+      815
+    ],
+    "original_source": "All1024 cells native icy-water shapes3/6.",
+    "previous_installed_treatment": "908 cells plain ocean,114 selected original water fragments; repeated isolated fragments produced markings.",
+    "origin": "Earlier WP7 coastline native_water_seam pass, before northern proposal. Not relocated dungeon/object remnants.",
+    "revised_sample_cells_changed": 1024,
+    "northern_old_partial_seam_sites_changed": 3155
+  },
+  "native_assertions": 468,
+  "native_failures": 0,
+  "native_setup": "Retained b7d1b71f7 CLI-only baseline, same unchanged ordinary executable. Disposable current same-mod save copy; party teleports with eggs disabled; no quest flags forced and no owner desktop control.",
+  "native_coverage": [
+    "All440 new iceberg pieces physically on active Map00 at correct frames/XYZ/owner.",
+    "All ten original raft members remain present.",
+    "Quest flags unchanged and native save/load persistence.",
+    "Sixteen distributed iceberg persistence samples after save/load."
+  ],
+  "structural_checks": {
+    "only_two_terrain_resources_changed": true,
+    "shared_template_prefix_unchanged": true,
+    "Map01_complete_grid_unchanged": true,
+    "all_existing_nonwater_cells_unchanged": true,
+    "all_existing_terrain_ice_unchanged": true,
+    "shore_junctions_unchanged": true,
+    "raft_story_context_unchanged": true,
+    "complete_original_group_underlays_and_frames": true,
+    "new_ice_inside_northern_icy_sea": true,
+    "noninstallable": true,
+    "all_new_ice_has_complete_12x12_clear_terrain_ring": true
+  },
+  "static_clearance": {
+    "groups_with_complete_12x12_terrain_clear_ring": 62,
+    "groups_tested": 62,
+    "terrain_anchor_positions_tested": 7216,
+    "classification": "TERRAIN_FOOTPRINT_MODEL_NOT_NATIVE_SAILING",
+    "all_pass": true
+  },
+  "prototype_history": {
+    "first_reflected_terrain_prototype": "FAIL: first attempted frame33 loads as1; terrain format masks to five bits.25 assertions,1 failure. Ordinary shutdown.",
+    "resolution": "Remove unsupported whole-assembly reflection. Final original-authored assemblies pass468 native assertions. No engine change."
+  },
+  "final_native_render": {
+    "roofed_Map00_png_pieces": 144,
+    "piece_dimensions": [
+      2048,
+      2048
+    ],
+    "exit_code": 0
+  },
+  "independent_outputs_identical": true,
+  "protected_files_unchanged_bytes_and_timestamps": 619,
+  "production_engine_modified": false,
+  "save_files_or_installation_modified": false,
+  "limits": [
+    "No native raft swimming/full-height/dynamic collision or world-wrap voyage certification.",
+    "Static complete clearance rings support passage around new groups but are not actual boat movement.",
+    "No boarding or complete raft story-chain replay. Original resources and story locality are unchanged.",
+    "Proposal imagery and raw fixture resources/saves remain private.",
+    "Owner visual review and approval precede implementation; no installed planner baseline advance."
+  ]
+}

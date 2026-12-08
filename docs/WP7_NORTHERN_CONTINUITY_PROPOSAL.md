@@ -1,3 +1,106 @@
+# Revised northern continuity — owner review, December 8, 2026
+
+**Proposal only: not installed. WP7 remains open; WP8 held.** The owner likes
+the water blend, rejects the inherited water markings, requests modest varied
+blocking icebergs throughout icy waters and asks to dissolve the old cleared
+rectangle. Custom chunks are expressly encouraged. This revises the previous
+proposal below; it does not authorize geographic installation.
+
+## Demonstrated inherited artifact
+
+Exact tile trace at X96–127/Y784–815 finds 1,024 original icy-water cells
+(shapes 3/6). The installed coastline treatment instead contains 908 plain
+water cells and 114 selected original water cells. The earlier
+`native_water_seam` ledger identifies the retained fragments. Partial water-art
+selection created repeated dark markings: these are neither relocated dungeon
+objects nor artifacts first introduced by the latest proposal. The initial chat
+explanation attributing them to the latest blend was wrong and was corrected
+once the original and installed grids and the older conversion ledger were
+compared. The entire 1,024-cell sample is reconciled in this revision.
+
+## Revised native result
+
+Normalize complete ocean-water patterns on both sides of the old rectangular
+allocation, using the same native icy-water patches and blue-ripple blend style
+the owner likes. Ocean connectivity confines the operation to sea water rather
+than indiscriminately painting inland pools. A rounded, gently irregular
+coast-following field joins the northern latitude field, removing the old
+straight water boundaries. Existing nonwater geography is preserved.
+3,155 previously selected northern seam cells change as part of the complete
+patterns; water pixels that happen to retain the same original tile word are
+not inferred to be isolated fragments.
+
+Propose **62 scattered iceberg groups / 440 native ice pieces**, using
+32 complete original assemblies in three sizes and varied authored forms.
+All new ice lies in the northern icy sea above Y687; the southern taper and
+curved crossing bands retain open water. This replaces the earlier proposal's
+29-group distribution. Existing natural ice and both shore junctions remain
+unchanged; no new enclosing wall or shifted natural shore is introduced.
+
+An attempted reflected-assembly prototype **failed** native inspection: expected
+frame 33 loaded as frame 1. The ordinary terrain loader masks to five frame
+bits (`objs/chunkter.cc:155`); generic object reflection support is not terrain
+reflection support. That prototype stopped at 25 assertions with one failure,
+exited normally and was never installed. The unsupported transformation is
+removed. The final proposal uses complete original authored orientations and
+underlays; no arbitrary bitmap rotation, invented frame or engine workaround.
+The earlier report's interpretation of high encoded bits as terrain reflection
+must not be relied on. Original encoded template bytes remain preserved.
+
+The existing custom-terrain generator appends **1,932 new templates** while
+preserving all 3,475 current templates. The proposal changes 1,738,944 exact
+Map00 tiles. Map01's complete grid and all other 291 native payloads remain
+unchanged. No owner selection is rounded to chunk boundaries. The problem was
+selection/composition logic, not a native inability to create custom chunks.
+
+## Qualification and review handoff
+
+- **468 final native assertions PASS**, zero failures: all 440 new pieces
+  physically present on active Map00 at correct XYZ/frame/owner; all ten
+  original raft members present; quest flags unchanged; native save/load and
+  sixteen distributed new-ice persistence samples.
+- **11 structural checks PASS**, including unchanged nonwater terrain, all
+  preexisting terrain ice, shore junctions, raft/story locality, shared templates,
+  Map01, complete original assemblies and the noninstallable fixture marker.
+- All **62 groups have complete terrain-clear rings for a 12×12 footprint**:
+  7,216 anchor positions checked. This is a terrain model, not native raft
+  collision/navigation certification. Full-height, dynamic and world-wrap
+  collision, boarding/story replay and an actual voyage remain NOT TESTED.
+- Two independent native-resource outputs reproduce the manifest and all 293
+  resource hashes. One final native roofed Map00 export yields 144 verified
+  2048-square PNGs and a clean exit.
+- All **619 protected owner files retain bytes and timestamps**, including the
+  current installed candidate, saves, active gamedat, settings, audio and
+  executable. No save conversion or new game is introduced by proposal work.
+
+Private review reuses the existing comparison interface: whole-map previous
+proposal/revised comparison; northern panorama; aligned slider with previous
+proposal or installed reference; iceberg/clearance highlighting; and coordinate
+close-ups of inherited markings, scattered ice, the water transition and the
+unchanged raft context. Original/Map00/Map01 remain in the unchanged existing
+planner. No editor framework or production engine change.
+
+The retained authorized b7d1b71f7 CLI-only compatibility host and ordinary
+executable are unchanged. Fixture setup copies the current same-mod save and
+uses native party teleports with eggs disabled; it does not force quest flags,
+control the owner desktop or automate a preceding campaign chain. The failed
+prototype and final evidence are retained privately; source, findings and the
+[curated revised receipt](../validation/wp7-northern-continuity-revision2.json)
+are public engineering material. Proprietary imagery/resources and raw saves
+remain private.
+
+Recommendation: review the complete revised northern result before any
+implementation. Current installed saves retain their existing compatibility;
+no future installation or native sailing result is implied. **WP7 open; WP8
+held.**
+
+---
+
+## Previous proposal retained as history
+
+The following records the preceding proposal. Counts, distribution and the
+reflection interpretation are superseded by the revision above.
+
 # Northern-ocean continuity proposal â€” December 8, 2026
 
 Prepared for owner visual review. **Not approved for implementation and not
