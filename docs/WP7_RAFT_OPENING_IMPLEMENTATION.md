@@ -75,3 +75,19 @@ collision sweep, world-wrap route or voyage. No boarding/story chain or sailing
 voyage was replayed; original boarding/story inputs and physical assembly are
 preserved. No sailing controls or engine rules are implemented. WP7 remains open
 for further owner review; WP8 remains gated by explicit WP7 acceptance.
+
+## Installed handoff
+
+All293 installed payloads are verified against manifest
+`2adc4775898a7daaf42804b03639839c23b768524b5935ace114fb48faf1a127`.
+A complete previous-mod backup is retained. Only the two terrain payloads and
+the mod manifest change among619 recorded existing files;616 retain bytes and
+timestamps. All original saves, active gamedat, settings, audio and executable
+are untouched. Nine registered-installed-mod assertions PASS, including saved
+Avatar/quest retention, physical retained shore junctions/raft and save/load.
+No new save slot, conversion or new game is needed.
+
+Four complete native exports provide576 verified pieces; the refreshed planner
+uses864 original/current native pieces and dataset
+`106bcf40eb1fd50cb83aa2496277443b539cea215e873fcf2f51f816d86683e8`.
+Old planner bundles and owner drafts remain preserved.

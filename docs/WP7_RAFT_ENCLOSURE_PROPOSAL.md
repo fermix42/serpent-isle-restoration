@@ -1,3 +1,5 @@
+> **Current status:** the owner-approved full-perimeter opening is installed and validated, retaining the two shore junctions, natural northern ice and original raft/story. [Implementation and validation](WP7_RAFT_OPENING_IMPLEMENTATION.md). Earlier proposal-only text is historical. Saves are preserved; WP7 remains open and WP8 held.
+
 # Northwest raft enclosure — proposed geographic opening
 
 **Owner result review pending. No enclosure implementation or installation.**

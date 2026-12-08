@@ -17,7 +17,7 @@
     "basis": "Existing overworld ice-raft assembly research"
   },
   "exact_enclosure_removal_tiles": "APPROVED_EXACT_FULL_PERIMETER_MASK; TWO_SHORE_JUNCTIONS_RETAINED",
-  "implementation_status": "APPROVED_IMPLEMENTATION_IN_PROGRESS",
+  "implementation_status": "INSTALLED_VALIDATED_WP7_OPEN",
   "WP7": "OPEN_ADDITIONAL_GEOGRAPHIC_CORRECTIONS",
   "WP8": "HELD_UNTIL_WP7_ACCEPTANCE",
   "proposal_report": "docs/WP7_RAFT_ENCLOSURE_PROPOSAL.md",
@@ -33,5 +33,8 @@
   "approved_render_terrain_sha256": {
     "u7map": "03d9b1bc02e1e7b261423f0d7f921b65f114088d3c9ca09a8a63a098447ccdde",
     "u7chunks": "483e6ae9120c0bcc99b36046729f23f8f58a1a4659e3dfd57ad470b40af2e628"
-  }
+  },
+  "implementation_receipt": "validation/wp7-raft-opening.json",
+  "implementation_report": "docs/WP7_RAFT_OPENING_IMPLEMENTATION.md",
+  "installed_manifest_sha256": "2adc4775898a7daaf42804b03639839c23b768524b5935ace114fb48faf1a127"
 }
