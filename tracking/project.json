@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Owner-approved painted cleanup installed and native-qualified. Complete dungeon preserved on Map01; recovered Map00 ocean. Previous mod and original saves/current world preserved; new validated continuation slot13 provided. Northwest ice enclosure untouched. WP7 remains open; WP8 held.",
+  "snapshot": "Approved cleanup remains installed. Northwest raft enclosure full-perimeter and smaller-opening native proposals ready for owner result review; natural shores/raft/story data preserved. No enclosure implementation or installed changes. WP7 open; WP8 held.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -109,7 +109,7 @@
     },
     "WP7": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
-      "status": "APPROVED_CLEANUP_INSTALLED_OWNER_WP7_ACCEPTANCE_PENDING",
+      "status": "CLEANUP_INSTALLED_RAFT_ENCLOSURE_PROPOSAL_REVIEW_PENDING",
       "dependencies": [
         "WP4",
         "WP5",
@@ -916,6 +916,8 @@
     "automated_planner_checks_passed": 50,
     "approved_cleanup_authorized": true,
     "approved_cleanup_only": true,
-    "other_geographic_changes_require_owner_review": true
+    "other_geographic_changes_require_owner_review": true,
+    "raft_proposal": "validation/wp7-raft-enclosure-proposal.json",
+    "raft_implementation_authorized": false
   }
 }

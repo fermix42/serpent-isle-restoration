@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-08",
+  "status": "NATIVE_PROPOSALS_READY_OWNER_REVIEW_PENDING",
+  "baseline_manifest_sha256": "8ae98ecd716d0a51ade8c0bdc96ed18e2067197c368685b413cda0fb62e9c397",
+  "report": "docs/WP7_RAFT_ENCLOSURE_PROPOSAL.md",
+  "implementation_authorized": false,
+  "installed_resources_changed": false,
+  "full_perimeter": {
+    "terrain_ice_instances": 1840,
+    "complete_floe_groups": 195,
+    "terrain_cells": 27754,
+    "native_templates_appended_in_preview": 107,
+    "mask_sha256": "b07c0978768d42ae7cfa1c7974505f475a2d8927d043bd0def22dcee861e16f2",
+    "selected_root_ids_sha256": "70f2e68416eec7b3e621a76e5757b68d836c86e96b811a8acdcd9740c457ce8e",
+    "other_terrain_ice_instances_preserved_in_context": 6371,
+    "other_world_root_footprint_conflicts": 0
+  },
+  "smaller_west_south": {
+    "terrain_ice_instances": 822,
+    "terrain_cells": 12087,
+    "mask_sha256": "8e6e701653cbcd26d909dd4dcfe4a0869de7f053c419ec4db7ea29216288b966"
+  },
+  "protected_natural_land_cells_changed": 0,
+  "retained_mixed_shore_contact_groups": 2,
+  "retained_contact_group_ice_pieces": 8,
+  "native_map0_exports": {
+    "variants": 2,
+    "complete_png_pieces": 288,
+    "pixels_per_piece": [
+      2048,
+      2048
+    ],
+    "exit_codes": [
+      0,
+      0
+    ],
+    "roofed": true,
+    "engine_baseline": "b7d1b71f708709977cae384df8a1c24bd31e18e6",
+    "classification": "NATIVE_RENDER_ONLY_NOT_NATIVE_SAILING_QUALIFICATION"
+  },
+  "preservation": {
+    "raft_original_xyz": [
+      975,
+      638,
+      0
+    ],
+    "raft_assembly_members": 10,
+    "raft_original_bounds_tiles": [
+      12,
+      12
+    ],
+    "all_IFIX_IREG_Usecode_actors_schedules_byte_identical": true,
+    "native_1F8_90D_original_fallback_retained": true,
+    "existing_template_pool_prefix_unchanged": true,
+    "Map01_unchanged": true,
+    "all_other_291_resource_payloads_unchanged": true,
+    "protected_existing_files_byte_timestamp_unchanged": 602,
+    "installed293_resources_verified_unchanged": true,
+    "new_continuation_save_verified_unchanged": true
+  },
+  "spatial_inventory_hit_disposition": {
+    "id": "person:245",
+    "name": "Kreg",
+    "affected_point": [
+      333,
+      309
+    ],
+    "type": "Legacy dormant schedule point",
+    "original_unused": true,
+    "current_actor_map": -1,
+    "current_position_invalid": true,
+    "original_handler_4F5_present": false,
+    "treatment": "Retain original inactive actor and all schedules without activation or editing; no active quest actor occupies removal"
+  },
+  "static_footprint_model": {
+    "size_tiles": [
+      12,
+      12
+    ],
+    "bounds": [
+      0,
+      0,
+      1407,
+      1023
+    ],
+    "before_connected": false,
+    "full_connected": true,
+    "smaller_connected": true,
+    "native_height_sweep_dynamic_actors_world_wrap_not_certified": true
+  },
+  "remaining": [
+    "Owner approves or revises native proposed result and two retained shore contacts",
+    "No new native boarding/story replay or sailing voyage performed",
+    "Native changed-area collision and same-save load/persistence checks required after geographic implementation approval",
+    "WP7 owner acceptance and separate WP8 sailing gate remain"
+  ],
+  "preview_installable_candidate": false,
+  "production_engine_changes": false,
+  "WP7_owner_accepted": false,
+  "WP8_authorized": false
+}

@@ -16,8 +16,13 @@
     ],
     "basis": "Existing overworld ice-raft assembly research"
   },
-  "exact_enclosure_removal_tiles": "PENDING_OWNER_PAINT_AND_PROPOSED_RESULT_REVIEW",
+  "exact_enclosure_removal_tiles": "PROPOSED_EXACT_MASK_AND_WHOLE_FLOES; OWNER_RESULT_REVIEW_PENDING",
   "implementation_status": "NOT_IMPLEMENTED",
   "WP7": "OPEN_ADDITIONAL_GEOGRAPHIC_CORRECTIONS",
-  "WP8": "HELD_UNTIL_WP7_ACCEPTANCE"
+  "WP8": "HELD_UNTIL_WP7_ACCEPTANCE",
+  "proposal_report": "docs/WP7_RAFT_ENCLOSURE_PROPOSAL.md",
+  "proposal_receipt": "validation/wp7-raft-enclosure-proposal.json",
+  "recommended_option": "FULL_ARTIFICIAL_PERIMETER_REMOVAL_WITH_NATURAL_SHORE_JUNCTIONS_RETAINED",
+  "recommended_mask_sha256": "b07c0978768d42ae7cfa1c7974505f475a2d8927d043bd0def22dcee861e16f2",
+  "implementation_authorized": false
 }
