@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "scope": "Bounded WP6 qualification; not exhaustive campaign or official executable certification",
+  "status": "READY_FOR_EXPLICIT_OWNER_ACCEPTANCE",
+  "owner_acceptance": "PENDING",
+  "new_runtime_assertions_passed": 68,
+  "bundles": {
+    "silver_seed_lifts": {
+      "run": "wp6-seed-lifts-b",
+      "raw_receipt_sha256": "bb4b32269df9521c6a057c1c9bb10d6702ce366831049e6de2a494196ac0c6c8",
+      "checks": [
+        {
+          "check": "original upper descent actual native destination and control return",
+          "pass": true
+        },
+        {
+          "check": "original upper descent original Up/Down choice activated",
+          "pass": true
+        },
+        {
+          "check": "original upper descent eligible party physically shares destination map",
+          "pass": true
+        },
+        {
+          "check": "original upper descent memberships and inventories preserved",
+          "pass": true
+        },
+        {
+          "check": "original upper descent native save/load persists arrival",
+          "pass": true
+        },
+        {
+          "check": "original middle up actual native destination and control return",
+          "pass": true
+        },
+        {
+          "check": "original middle up original Up/Down choice activated",
+          "pass": true
+        },
+        {
+          "check": "original middle up eligible party physically shares destination map",
+          "pass": true
+        },
+        {
+          "check": "original middle up memberships and inventories preserved",
+          "pass": true
+        },
+        {
+          "check": "original middle up native save/load persists arrival",
+          "pass": true
+        },
+        {
+          "check": "original middle down actual native destination and control return",
+          "pass": true
+        },
+        {
+          "check": "original middle down original Up/Down choice activated",
+          "pass": true
+        },
+        {
+          "check": "original middle down eligible party physically shares destination map",
+          "pass": true
+        },
+        {
+          "check": "original middle down memberships and inventories preserved",
+          "pass": true
+        },
+        {
+          "check": "original middle down native save/load persists arrival",
+          "pass": true
+        },
+        {
+          "check": "original lower ascent actual native destination and control return",
+          "pass": true
+        },
+        {
+          "check": "original lower ascent original Up/Down choice activated",
+          "pass": true
+        },
+        {
+          "check": "original lower ascent eligible party physically shares destination map",
+          "pass": true
+        },
+        {
+          "check": "original lower ascent memberships and inventories preserved",
+          "pass": true
+        },
+        {
+          "check": "original lower ascent native save/load persists arrival",
+          "pass": true
+        },
+        {
+          "check": "candidate upper descent actual native destination and control return",
+          "pass": true
+        },
+        {
+          "check": "candidate upper descent original Up/Down choice activated",
+          "pass": true
+        },
+        {
+          "check": "candidate upper descent eligible party physically shares destination map",
+          "pass": true
+        },
+        {
+          "check": "candidate upper descent memberships and inventories preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate upper descent native save/load persists arrival",
+          "pass": true
+        },
+        {
+          "check": "candidate middle up actual native destination and control return",
+          "pass": true
+        },
+        {
+          "check": "candidate middle up original Up/Down choice activated",
+          "pass": true
+        },
+        {
+          "check": "candidate middle up eligible party physically shares destination map",
+          "pass": true
+        },
+        {
+          "check": "candidate middle up memberships and inventories preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate middle up native save/load persists arrival",
+          "pass": true
+        },
+        {
+          "check": "candidate middle down actual native destination and control return",
+          "pass": true
+        },
+        {
+          "check": "candidate middle down original Up/Down choice activated",
+          "pass": true
+        },
+        {
+          "check": "candidate middle down eligible party physically shares destination map",
+          "pass": true
+        },
+        {
+          "check": "candidate middle down memberships and inventories preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate middle down native save/load persists arrival",
+          "pass": true
+        },
+        {
+          "check": "candidate lower ascent actual native destination and control return",
+          "pass": true
+        },
+        {
+          "check": "candidate lower ascent original Up/Down choice activated",
+          "pass": true
+        },
+        {
+          "check": "candidate lower ascent eligible party physically shares destination map",
+          "pass": true
+        },
+        {
+          "check": "candidate lower ascent memberships and inventories preserved",
+          "pass": true
+        },
+        {
+          "check": "candidate lower ascent native save/load persists arrival",
+          "pass": true
+        }
+      ],
+      "passed": 40,
+      "normal_cleanup": true
+    },
+    "resurrection": {
+      "run": "wp6-resurrection-e",
+      "raw_receipt_sha256": "28eb8daf1aa7e460f9dc266c2b5577b069e066585c974cef15c1416667bc137d",
+      "checks": [
+        {
+          "check": "original-local native death creates a dead canonical party actor",
+          "pass": true
+        },
+        {
+          "check": "original-local dead actor persists before resurrection",
+          "pass": true
+        },
+        {
+          "check": "original-local original96B callback actually revives actor",
+          "pass": true
+        },
+        {
+          "check": "original-local revived actor physically owns corpse destination map",
+          "pass": true
+        },
+        {
+          "check": "original-local native chunk contains the actual revived actor",
+          "pass": true
+        },
+        {
+          "check": "original-local original callback restores inventory and leaves party rejoin pending",
+          "pass": true
+        },
+        {
+          "check": "original-local revival identity map party persist",
+          "pass": true
+        },
+        {
+          "check": "candidate-local native death creates a dead canonical party actor",
+          "pass": true
+        },
+        {
+          "check": "candidate-local dead actor persists before resurrection",
+          "pass": true
+        },
+        {
+          "check": "candidate-local original96B callback actually revives actor",
+          "pass": true
+        },
+        {
+          "check": "candidate-local revived actor physically owns corpse destination map",
+          "pass": true
+        },
+        {
+          "check": "candidate-local native chunk contains the actual revived actor",
+          "pass": true
+        },
+        {
+          "check": "candidate-local original callback restores inventory and leaves party rejoin pending",
+          "pass": true
+        },
+        {
+          "check": "candidate-local revival identity map party persist",
+          "pass": true
+        },
+        {
+          "check": "candidate-carried native death creates a dead canonical party actor",
+          "pass": true
+        },
+        {
+          "check": "candidate-carried dead actor persists before resurrection",
+          "pass": true
+        },
+        {
+          "check": "candidate-carried original96B callback actually revives actor",
+          "pass": true
+        },
+        {
+          "check": "candidate-carried revived actor physically owns corpse destination map",
+          "pass": true
+        },
+        {
+          "check": "candidate-carried native chunk contains the actual revived actor",
+          "pass": true
+        },
+        {
+          "check": "candidate-carried original callback restores inventory and leaves party rejoin pending",
+          "pass": true
+        },
+        {
+          "check": "candidate-carried revival identity map party persist",
+          "pass": true
+        }
+      ],
+      "passed": 21,
+      "normal_cleanup": true
+    },
+    "transport_stress": {
+      "run": "wp6-transport-stress-c",
+      "raw_receipt_sha256": "f4ec181205b72392a696032620771b098c32a9603e9563163a31dda5482e43cb",
+      "checks": [
+        {
+          "check": "Four actual native transport destinations observed",
+          "pass": true
+        },
+        {
+          "check": "North-road destination and subsequent trigger region reached after save/load",
+          "pass": true
+        },
+        {
+          "check": "Gameplay input returned",
+          "pass": true
+        }
+      ],
+      "passed": 3,
+      "normal_cleanup": true
+    },
+    "current_save": {
+      "run": "wp6-owner-save-current-a",
+      "raw_receipt_sha256": "077721a641266761cd54908cc5e5b969f91453704877cd22b8ddcd4339f04f74",
+      "checks": [
+        {
+          "check": "existing native playtest save loads under corrected conventional resources",
+          "pass": true
+        },
+        {
+          "check": "Avatar map XYZ health and inventory survive native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "all actor identities maps memberships and duty arrays survive",
+          "pass": true
+        },
+        {
+          "check": "quest flags survive without forced progress",
+          "pass": true
+        }
+      ],
+      "passed": 4,
+      "normal_cleanup": true,
+      "owner_files_unchanged": true
+    }
+  },
+  "candidate_continuity": {
+    "resource_files": 293,
+    "unchanged_non_usecode": 292,
+    "installed_mismatches": [],
+    "usecode_sha256": "918565e30c869e683d79076b568270225be0a352cb1836ab7b8b7000f1ecdeb5",
+    "transport_functions_identical": {
+      "7400": true,
+      "7401": true,
+      "7402": true,
+      "7403": true,
+      "7404": true,
+      "7405": true,
+      "7406": true,
+      "7407": true,
+      "7408": true,
+      "7409": true,
+      "740A": true,
+      "740B": true,
+      "740C": true,
+      "740D": true,
+      "740E": true,
+      "740F": true,
+      "7410": true,
+      "7411": true,
+      "7412": true,
+      "7413": true,
+      "7414": true,
+      "7415": true,
+      "7416": true,
+      "7417": true,
+      "7418": true,
+      "7419": true,
+      "741A": true,
+      "741B": true,
+      "741C": true,
+      "741D": true,
+      "741E": true,
+      "741F": true,
+      "7420": true,
+      "7421": true,
+      "7422": true,
+      "7423": true,
+      "7424": true,
+      "7425": true,
+      "7426": true,
+      "7427": true,
+      "7428": true,
+      "7429": true,
+      "742A": true,
+      "742B": true,
+      "742C": true,
+      "742D": true,
+      "742E": true,
+      "742F": true,
+      "7430": true,
+      "7431": true,
+      "7432": true,
+      "7433": true,
+      "7434": true,
+      "7435": true,
+      "7436": true,
+      "7437": true,
+      "7438": true,
+      "7439": true,
+      "743A": true,
+      "743B": true,
+      "743C": true,
+      "743D": true,
+      "743E": true,
+      "743F": true,
+      "7440": true,
+      "7441": true,
+      "7442": true,
+      "7443": true,
+      "7444": true,
+      "7445": true,
+      "7446": true,
+      "7447": true,
+      "7448": true,
+      "7449": true,
+      "744A": true,
+      "744B": true,
+      "744C": true,
+      "744D": true,
+      "744E": true,
+      "744F": true,
+      "7450": true,
+      "7451": true,
+      "7452": true,
+      "7453": true,
+      "7454": true,
+      "7455": true,
+      "7456": true,
+      "7457": true,
+      "A104": true,
+      "A109": true
+    },
+    "portal_count": 88
+  },
+  "candidate_generator_commit": "ee4da46564d86c5ed0dbf9b0b1d5486f53166550",
+  "candidate_manifest_sha256": "eee72a07d2a7e6e4ea83dcc6ce8136cd84077837d2df464684283a89c9a0cd6e",
+  "baseline": {
+    "base": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "diagnostic_source": "76c1b1ea9",
+    "executable_sha256": "e530ca894d96fc16668f10062a829fc5f9c6b9046741945abbcea41d7dc16902"
+  },
+  "production_engine_changes": false,
+  "new_candidate_changes": false,
+  "new_install_required": false,
+  "desktop_control_used": false,
+  "owner_files_modified": false,
+  "report": "docs/WP6_MAP_SEPARATION_QUALIFICATION.md",
+  "policy": "inventory/approved-wp6-targeted-qualification.json",
+  "existing_evidence_reused": [
+    "companion-reunion-correction.json",
+    "stock-native-collision.json",
+    "stock-native-environment.json",
+    "stock-native-startup-and-returns.json",
+    "stock-native-deferred-and-dismissal.json",
+    "stock-native-mirror-and-schedule-boundaries.json",
+    "stock-native-camera-contexts.json",
+    "stock-native-controlled-mechanisms.json",
+    "stock-official-1.12.1-api-contracts.json",
+    "native-transport-cache-correction.json",
+    "native-spatial-script-reconciliation.json"
+  ],
+  "new_fixture_preparation": {
+    "lifts": "Disposable access flag767=true, synthetic approaches, original menu/actions; no inventory or party edit",
+    "resurrection": "Native fixture-only controls kill party NPC2, find real corpse, invoke original96B with3args; one case transports only corpse toMap01; zero refund arguments; original callback does not auto-rejoin",
+    "transport": "Copied upgraded fixture, synthetic Fawn setup, two native roundtrips, native save/load then road/trigger region",
+    "save": "Latest owner archive read-only copy; explicit slot9 load then native roundtrip, full356 observations; raw archive names/paths/state private"
+  },
+  "retained_nonpassing_setup_attempts": [
+    "Lift fixture missing original access prerequisite; both variants refuse",
+    "Resurrection wrong callback arity, unserviced acknowledgement, unsuitable dead_party lookup",
+    "Resurrection incorrect party-auto-rejoin assertion; corrected against original behavior"
+  ],
+  "remaining_risks": [
+    {
+      "severity": "P2",
+      "risk": "Inactive foreign-map metadata diagnostic discrepancy; untested cold remote load paths uncertain",
+      "disposition": "Active native entry and tested remote scenes pass; not claimed fixed; natural gameplay reproduction would require correction"
+    },
+    {
+      "severity": "P2",
+      "risk": "Representative sites and states; not all88 links or later story states executed",
+      "disposition": "Later owner/community campaign validation"
+    },
+    {
+      "severity": "P2",
+      "risk": "Official executable gameplay certification pending",
+      "disposition": "Separate release compatibility gate"
+    },
+    {
+      "severity": "P2",
+      "risk": "Old pre-transport/foreign/imported or broken in-flight state not certified",
+      "disposition": "Current same-native upgraded save passes; no migration or replay promised"
+    }
+  ],
+  "unresolved_demonstrated_P0_P1_gameplay_defects": [],
+  "coastline_sailing": "HELD_UNTIL_EXPLICIT_OWNER_MAP_SEPARATION_ACCEPTANCE",
+  "private_evidence_policy": "No raw saves, gamedat, original resources, extracted instruction streams, screenshots or private paths published",
+  "current_executable_sha256": "5595c8dc7b17e27d98e029ecc3d03c90e3265f6f664eb814fd86a2ba407051be",
+  "cli_executable_sha256": "e530ca894d96fc16668f10062a829fc5f9c6b9046741945abbcea41d7dc16902",
+  "cli_fixture_commit": "a689faa35a254be08fd2379c3e9ac93095fb2f32"
+}

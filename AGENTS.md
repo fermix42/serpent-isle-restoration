@@ -166,3 +166,40 @@ demonstrated DWD prerequisites using approved native two-map architecture/select
 Preserve the three preexisting untracked research files. Stop at isolated integrated
 candidate handoff before full WP6 campaigns, WP7/WP8 or release. No campaign or
 owner gameplay acceptance implied. Authority: inventory/approved-m1-implementation.json.
+
+
+## Owner-directed bounded WP6 qualification — December 7
+
+The owner completed initial manual playtesting: opening/companion reunions,
+Knight's Test/Banquet and Iolo recovery, stated Fawn errands/equipment/letter/map
+progress, Fawn Tower after the native transport correction, and replay of the
+Cantra vision with physical Batlin confirmed. These are owner-observed successes,
+not full campaign certification.
+
+WP6 now qualifies map separation through a bounded, risk-based practical report.
+Automated end-to-end Serpent Isle or Silver Seed playthrough is NOT a prerequisite
+for map-separation acceptance. Full campaign/expansion fidelity remains a later
+release objective supported by owner/community testing. Reuse valid inventories,
+source audits and runtime receipts; repeat only invalidated or materially missing
+evidence. Representative runtime coverage may satisfy sites sharing a proven
+contract. Prioritize world integrity, every transition disposition, spatial
+Usecode, physical NPC presence, party behavior, transport/cache stability,
+affected Silver Seed mechanisms and current native-save persistence.
+
+Direct quest flags, actor states, items and positions are authorized only in
+controlled disposable fixtures, with preparation separate from outcomes. Use the
+existing unified CLI and native actions; dialogue, loading or structural closure
+alone is not physical fidelity. No new production engine dependency, accepted
+geography reopening without a demonstrated defect, owner save/config/executable
+changes or private/proprietary publication. Install a corrected conventional mod
+candidate into the existing normal DWD mod only if implementation changes are
+necessary; preserve settings/saves and retain the previous candidate.
+
+Deliver a consolidated requirements/evidence matrix, gap dispositions, actual new
+results, corrected regressions, severity/gameplay-risk limitations, dependency
+confirmation, exact provenance/save compatibility and justified readiness
+recommendation. An agent recommendation is not owner acceptance. Coast refinement
+and sailing remain prohibited until the owner explicitly accepts map separation.
+Official-executable/release certification remains separately recorded; neither
+CLI mechanisms nor this bounded gate establish full campaign certification.
+This direction supersedes earlier full-campaign prerequisites and WP6 stop clauses.

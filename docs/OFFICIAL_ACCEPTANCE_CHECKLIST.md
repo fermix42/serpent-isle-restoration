@@ -1,3 +1,10 @@
+> **December 7 scope clarification:** this remains the separate official-executable
+> compatibility/release checklist. Bounded WP6 map-separation acceptance reuses owner
+> DWD playtest observations and targeted CLI mechanisms; it does not require an
+> automated full SI/Silver Seed campaign. Official results below remain NOT TESTED
+> unless explicitly recorded on that executable. See the
+> [current owner policy](../inventory/approved-wp6-targeted-qualification.json).
+
 # Owner official-build review
 
 This is an initial official-executable review, not full campaign qualification.

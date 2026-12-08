@@ -1,3 +1,11 @@
+> **Current owner direction (December 7):** WP6 is bounded targeted
+> map-separation qualification, not automated end-to-end campaign completion.
+> Initial owner playtest successes are recorded separately from CLI fixtures.
+> Full SI/Silver Seed fidelity remains a later release objective. Only explicit
+> owner acceptance of map separation unlocks coastline and sailing work.
+> See [current policy](../inventory/approved-wp6-targeted-qualification.json).
+> Earlier M1/implementation stops and campaign prerequisites below are historical.
+
 > **Permanent owner objective:** deliver a standalone official Exult mod.
 > [Compatibility strategy](OFFICIAL_EXULT_COMPATIBILITY.md) prioritizes native
 > APIs and ordinary mod data before generic upstream engine proposals. Preserve
@@ -178,38 +186,37 @@ Validation:
 
 - Smallest relevant structural/native regression checks plus bidirectional transition and save/load tests.
 
-## WP6 — Original campaign fidelity and regression validation
+## WP6 - Targeted map-separation qualification and owner acceptance
 
-[Issue](https://github.com/fermix42/serpent-isle-restoration/issues/7) · Milestone: M3 — Original campaign fidelity
+[Issue](https://github.com/fermix42/serpent-isle-restoration/issues/7) | M3 - Map-separation qualification
 
-Validate separated-world fidelity before sailing. Existing original-map observations are reference evidence, not certification of a converted campaign.
+Qualify risks introduced by map separation using retained source/structural/runtime
+and owner evidence plus bounded new mechanism tests. Dependencies: WP4/WP5.
+Automated end-to-end SI or Silver Seed playthrough is not an acceptance prerequisite.
+Full campaign/expansion fidelity is a later release objective.
 
-Dependencies: WP4, WP5.
+Deliver one consolidated report covering existing evidence, substantive gaps and
+dispositions, actual additional tests, corrected regressions, severity/practical
+risk, dependency audit, exact candidate/save compatibility and a justified readiness
+recommendation. Every transition needs a disposition; shared contracts may use
+representative runtime coverage. Physical actor presence, actual arrival, original
+timing/control and persistence must be observed rather than inferred from dialogue.
 
-Completed research:
+Controlled disposable flags, actor states, inventory and positions are authorized;
+record preparation separately from outcomes. Do not automate unrelated prerequisite
+chains. Reuse still-valid evidence and retain nonpassing attempts. A corrected
+conventional candidate may be installed only when necessary, preserving the owner's
+saves, settings and executable. No mandatory fork behavior or production engine work.
 
-- Original-world targeted transition, lock, voyage, arrest and travel evidence retained as partial reference coverage.
-
-Deliverables:
-
-- Coverage matrix, automated structural/gameplay results, practical SI/Silver Seed campaign report and owner acceptance record.
-
-Acceptance:
-
-- All affected transitions, companions, schedules, scenes, quests, interactions and save/load checked against reference.
-- Practical campaign validation completed and owner explicitly accepts gameplay.
-- Loading or isolated entrance PASS never substitutes for fidelity or release readiness.
-
-Validation:
-
-- Automated structural and targeted CLI comparisons, then practical campaign-level checks.
-- Final owner acceptance is a genuine gate.
+Acceptance requires a complete bounded report and **explicit owner map-separation
+acceptance**. Agent readiness recommendation does not unlock WP7/WP8. Official
+executable/release and full-campaign certification remain separately recorded.
 
 ## WP7 — Detailed coastline refinement
 
 [Issue](https://github.com/fermix42/serpent-isle-restoration/issues/8) · Milestone: M4 — Ocean and coastline restoration
 
-Refine localized coastline details after WP6 and owner gameplay acceptance. Initial native ocean replacement is mandatory in WP4, not deferred here. Preserve original landmasses; no new land or major redesign without owner approval.
+Refine localized coastline details only after WP6 and explicit owner map-separation acceptance. Initial native ocean replacement is mandatory in WP4, not deferred here. Preserve original landmasses; no new land or major redesign without owner approval.
 
 Dependencies: WP4, WP5, WP6.
 
@@ -267,7 +274,7 @@ Prefer data/usecode map qualification. Add a narrowly scoped engine enhancement
 only when engine behavior prevents correct semantics; track it in DWD Exult.
 Do not reimplement normal movement, story rules or transport for tests.
 
-M0 baseline → M1 approved simplified design → demonstrated engine prerequisites → M2 two-map candidate with initial ocean and map-aware corrections → M3 SI/Silver Seed fidelity and owner acceptance → M4 detailed coastline refinement → M5 Map00 sailing. Milestone readiness requires its work-package
+M0 baseline → M1 approved simplified design → demonstrated engine prerequisites → M2 two-map candidate with initial ocean and map-aware corrections → M3 targeted map-separation qualification and explicit owner acceptance → M4 detailed coastline refinement → M5 Map00 sailing. Milestone readiness requires its work-package
 acceptance criteria, not merely an implementation commit. No dates are promised.
 
 Do not restart accepted research just to populate this plan. Reopen a finding

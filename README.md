@@ -1,3 +1,9 @@
+> **Current WP6 gate (December 7):** bounded map-separation qualification is complete;
+> [68 additional runtime assertions and retained evidence](docs/WP6_MAP_SEPARATION_QUALIFICATION.md)
+> support explicit owner acceptance, which remains pending. Full campaign automation
+> is a later release objective. Official-executable certification remains separate;
+> coastline and sailing remain held. This supersedes older campaign-gate/status text below.
+
 > **Permanent compatibility objective:** Restoration targets official Exult as a
 > standalone mod. DWD is an optional development/reference host. The preserved
 > working candidate is DWD-validated; stock-engine acceptance is still pending.

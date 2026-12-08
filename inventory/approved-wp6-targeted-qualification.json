@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "authority": "Explicit owner request: WP6 Targeted Map-Separation Qualification",
+  "end_to_end_automation_required_for_map_acceptance": false,
+  "full_campaign_validation": "LATER_RELEASE_OBJECTIVE",
+  "controlled_fixture_prerequisites_authorized": true,
+  "representative_mechanism_coverage_authorized": true,
+  "reuse_existing_valid_evidence": true,
+  "production_engine_changes_authorized": false,
+  "owner_saves_settings_executable_changes_authorized": false,
+  "corrected_mod_install_authorized_if_necessary": true,
+  "owner_map_separation_acceptance": "PENDING_EXPLICIT_OWNER_DECISION",
+  "coastline_and_sailing": "NOT_AUTHORIZED_UNTIL_EXPLICIT_MAP_SEPARATION_ACCEPTANCE",
+  "owner_observations": [
+    "Opening and companion reunions completed",
+    "Knight Test and Banquet completed; Iolo recovered",
+    "Fawn visited; Varo leaves obtained; Alyssand equipment exchange; Ruggs letter; Scots met and map obtained",
+    "Fawn Tower liberated without further crash after native transport correction",
+    "Cantra vision replayed; physical Batlin correction personally confirmed"
+  ],
+  "owner_observation_host": "Existing normal DWD playtest, not asserted as official-executable validation",
+  "required_report_sections": [
+    "existing evidence",
+    "coverage gaps and disposition",
+    "additional actual tests",
+    "corrected regressions",
+    "severity and practical risk",
+    "engine dependencies",
+    "exact provenance and save compatibility",
+    "owner acceptance readiness recommendation"
+  ]
+}

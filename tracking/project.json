@@ -21,7 +21,7 @@
     "3": {
       "number": 4,
       "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/4",
-      "title": "M3 \u2014 Original campaign fidelity"
+      "title": "M3 - Targeted map-separation qualification"
     },
     "4": {
       "number": 5,
@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "December7 mod-only spatial reconciliation: missing physical Batlin corrected;485 creation/placement sites and17 constructor callers qualified.80 runtime assertions,10 comparative checks and166 structural/privacy/provenance checks PASS. Independent rebuild changes only Usecode;292 resources unchanged. Latest owner archive copy loads/roundtrips; original saves/config unchanged. Official acceptance/full campaign remain pending.",
+  "snapshot": "Bounded WP6 qualification complete:68 additional runtime assertions pass with retained prior evidence; ready for explicit owner map-separation acceptance. Full SI/Silver Seed campaigns remain later release work; official executable gate separate; coast and sailing held.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -100,11 +100,12 @@
     },
     "WP6": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/7",
-      "status": "FOCUSED_SPATIAL_CHECKS_COMPLETE_FULL_CAMPAIGN_NOT_STARTED",
+      "status": "READY_FOR_EXPLICIT_OWNER_ACCEPTANCE",
       "dependencies": [
         "WP4",
         "WP5"
-      ]
+      ],
+      "scope": "Bounded targeted map-separation qualification and owner-acceptance recommendation; full campaign deferred to release validation"
     },
     "WP7": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
@@ -139,7 +140,9 @@
   },
   "baseline_commit": "93950ba2168a808b4213c4a972203cebdc9b13da",
   "initial_root_commit": "af6907b",
-  "current_work_packages": [],
+  "current_work_packages": [
+    "WP6"
+  ],
   "latest_research": {
     "work_packages": [
       "WP2",
@@ -838,15 +841,15 @@
     "native_deferred_dismissal_receipt": "validation/stock-native-deferred-and-dismissal.json",
     "strict_save_protection_residual": "OWNER ACCEPTED: conventional native isolation; manually imported same-base SI saves may load without warning. Fresh game required; foreign imports unsupported. No extra engine guard authorized.",
     "native_handoff": "docs/NATIVE_PORTABILITY_HANDOFF.md",
-    "latest_install_receipt": "validation/native-transport-cache-correction.json",
+    "latest_install_receipt": "validation/native-spatial-script-reconciliation.json",
     "save_identity_limitation_receipt": "validation/stock-native-save-identity.json",
     "collision_receipt": "validation/stock-native-collision.json",
     "owner_official_review_checklist": "docs/OFFICIAL_ACCEPTANCE_CHECKLIST.md",
     "native_save_policy": "OWNER_ACCEPTED_CONVENTIONAL_ISOLATION_FRESH_GAME_REQUIRED_FOREIGN_IMPORTS_UNSUPPORTED",
-    "consolidated_candidate_status": "MOD_ONLY_FAWN_CORRECTION_INSTALLED_OWNER_PLAYTEST_PENDING",
+    "consolidated_candidate_status": "SPATIAL_CORRECTION_OWNER_CONFIRMED_WP6_QUALIFIED_ACCEPTANCE_PENDING",
     "mechanism_test_setup": "Owner explicitly authorizes setting required flags in disposable function-test fixtures; progression is not under test. Record setup separately from outcomes.",
     "controlled_mechanism_receipt": "validation/stock-native-controlled-mechanisms.json",
-    "native_candidate": "Native transport D",
+    "native_candidate": "Spatial native candidate ee4da46",
     "isolated_official_installation": "O compatibility development only; not owner default",
     "native_audio_enabled": true,
     "controlled_mechanism_assertions_passed": 39,
@@ -871,5 +874,13 @@
     "documentation": "docs/SPATIAL_SCRIPT_RECONCILIATION.md",
     "production_engine_changes": false,
     "full_campaign_qualified": false
+  },
+  "wp6_policy": "inventory/approved-wp6-targeted-qualification.json",
+  "wp6_qualification": {
+    "status": "READY_FOR_EXPLICIT_OWNER_ACCEPTANCE",
+    "report": "docs/WP6_MAP_SEPARATION_QUALIFICATION.md",
+    "receipt": "validation/wp6-targeted-map-separation.json",
+    "new_runtime_assertions_passed": 68,
+    "owner_accepted": false
   }
 }

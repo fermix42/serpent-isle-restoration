@@ -1,3 +1,9 @@
+> **Current WP6 gate (December 7):** bounded map-separation qualification is complete;
+> [68 additional runtime assertions and retained evidence](WP6_MAP_SEPARATION_QUALIFICATION.md)
+> support explicit owner acceptance, which remains pending. Full campaign automation
+> is a later release objective. Official-executable certification remains separate;
+> coastline and sailing remain held. This supersedes older campaign-gate/status text below.
+
 > **Superseded installation:** owner playtesting found a companion reunion defect
 > in the initial candidate described below. The [focused correction and current
 > candidate](COMPANION_REUNION_REGRESSION.md) replace its launch/source/artifact
