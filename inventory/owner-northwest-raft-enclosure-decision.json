@@ -16,13 +16,22 @@
     ],
     "basis": "Existing overworld ice-raft assembly research"
   },
-  "exact_enclosure_removal_tiles": "PROPOSED_EXACT_MASK_AND_WHOLE_FLOES; OWNER_RESULT_REVIEW_PENDING",
-  "implementation_status": "NOT_IMPLEMENTED",
+  "exact_enclosure_removal_tiles": "APPROVED_EXACT_FULL_PERIMETER_MASK; TWO_SHORE_JUNCTIONS_RETAINED",
+  "implementation_status": "APPROVED_IMPLEMENTATION_IN_PROGRESS",
   "WP7": "OPEN_ADDITIONAL_GEOGRAPHIC_CORRECTIONS",
   "WP8": "HELD_UNTIL_WP7_ACCEPTANCE",
   "proposal_report": "docs/WP7_RAFT_ENCLOSURE_PROPOSAL.md",
   "proposal_receipt": "validation/wp7-raft-enclosure-proposal.json",
   "recommended_option": "FULL_ARTIFICIAL_PERIMETER_REMOVAL_WITH_NATURAL_SHORE_JUNCTIONS_RETAINED",
   "recommended_mask_sha256": "b07c0978768d42ae7cfa1c7974505f475a2d8927d043bd0def22dcee861e16f2",
-  "implementation_authorized": false
+  "implementation_authorized": true,
+  "approved_option": "FULL_PERIMETER",
+  "approval_authority": "Owner: I approve the full-perimeter proposal. Implement and validate it, keeping the two shore junctions, natural northern ice and the raft storyline intact. Preserve saves and keep WP7 open.",
+  "approved_base_manifest_sha256": "8ae98ecd716d0a51ade8c0bdc96ed18e2067197c368685b413cda0fb62e9c397",
+  "approved_root_ids_sha256": "70f2e68416eec7b3e621a76e5757b68d836c86e96b811a8acdcd9740c457ce8e",
+  "retained_junction_ids_sha256": "e814c63d2d1c0adf86a8c75d387b1dff41e5555210d3a65154dcb116ec1a4a3a",
+  "approved_render_terrain_sha256": {
+    "u7map": "03d9b1bc02e1e7b261423f0d7f921b65f114088d3c9ca09a8a63a098447ccdde",
+    "u7chunks": "483e6ae9120c0bcc99b36046729f23f8f58a1a4659e3dfd57ad470b40af2e628"
+  }
 }
