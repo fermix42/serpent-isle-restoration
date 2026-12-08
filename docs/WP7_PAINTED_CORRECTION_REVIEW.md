@@ -82,3 +82,15 @@ The raft enclosure is a separate recorded direction, not painted in this export
 and not silently added here. Preserve it pending its explicit removal proposal.
 WP7 remains open and WP8 remains gated. Owner installation, settings and saves
 remain unchanged; no new save compatibility result is claimed.
+
+## Owner-reported preview mountain fringe
+
+The owner correctly identified mountain artwork remaining at the bottom of the
+amber-structure illustration. All five mountain roots were already included in
+the proposed removal. The illustration's artwork masks used `tile*8` anchors;
+native `gamewin.cc:Get_shape_location` uses `(tile+1)*8-1-4*lift`, a seven-pixel
+offset on both axes. Correcting those preview anchors removes the residual fringe.
+All ten illustrations were regenerated, and the previous review is retained
+privately. The exact owner paint, proposed terrain cells, root owners and Map01
+preservation are unchanged. This fixes a demonstrated preview error, not native
+game resources. Native converted-world review/runtime qualification remain pending.

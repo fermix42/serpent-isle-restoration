@@ -30,5 +30,18 @@
   "installation_changed": false,
   "report": "docs/WP7_PAINTED_CORRECTION_REVIEW.md",
   "date": "2026-12-08",
-  "public_receipt_only": true
+  "public_receipt_only": true,
+  "preview_art_anchor_correction": {
+    "reported_by_owner": true,
+    "cause": "Read-only illustration used tile*8 instead of native (tile+1)*8-1 for object artwork anchors",
+    "corrected_shift_pixels": [
+      7,
+      7
+    ],
+    "all_ten_previews_regenerated": true,
+    "five_mountain_roots_already_in_proposal": true,
+    "geographic_selector_changed": false,
+    "no_game_resource_changes": true,
+    "native_converted_preview_still_pending": true
+  }
 }
