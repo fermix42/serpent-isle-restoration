@@ -1,0 +1,61 @@
+{
+  "status": "ONE_COMPLETE_SCENE_PROPOSAL_NOT_IMPLEMENTED",
+  "supersedes": [
+    "previous areas 5,6,7 as independent review units"
+  ],
+  "review_bounds": [
+    2816,
+    1392,
+    3007,
+    1535
+  ],
+  "wider_root_scan_bounds": [
+    2816,
+    1280,
+    3071,
+    1535
+  ],
+  "architectural_scene_bounds": [
+    2848,
+    1408,
+    2975,
+    1519
+  ],
+  "bounds_are_review_frames_not_blanket_selection": true,
+  "scene_root_counts": {
+    "IFIX": 960,
+    "IREG": 303,
+    "TERRAIN_RLE": 443
+  },
+  "scene_root_count": 1706,
+  "contained_descendants": 8,
+  "scene_roots_already_Map01": 1691,
+  "remaining_Map00_roots": 15,
+  "proposed_terrain_change_count": 19,
+  "post_proposal_Map00_scene_objects": 0,
+  "native_runtime_assertion": false,
+  "Map01_terrain_changes": 0,
+  "actor_owner_changes": 0,
+  "existing_actor_owners": {
+    "181": 1,
+    "277": 1
+  },
+  "existing_schedule_row447_owner": 1,
+  "paint_preserved_unchanged": true,
+  "owner_paint_sha256": "289f75936b1e6d3ddbec11c0e84b796d3a4a5fca09307cbf8a9bbc9dfaa10bda",
+  "Map01_reference": "Original native scene captures show intended complete source scene. Current Map01 still requires the two canonical IFIX/IREG pieces; terrain scenery already has original background on Map01. No duplication intended.",
+  "no_game_resources_generated": true,
+  "native_converted_render_and_gameplay_validation": "PENDING_BEFORE_INSTALLATION",
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "wider_nonwater_terrain_count": 19,
+  "wider_scan_all_remaining_terrain_accounted_for": true,
+  "date": "2026-12-08",
+  "report": "docs/WP7_PAINTED_CORRECTION_REVIEW.md",
+  "visual_checks": {
+    "roofed_only_native_ocean_pixels": true,
+    "roofless_only_native_ocean_pixels": true,
+    "comparison_sha256": "fdca764f1aa42c52b0d0b69dab09bc37e3538cb77e1559d6b6bd7f46130a1233"
+  },
+  "protected_files_unchanged": 616
+}

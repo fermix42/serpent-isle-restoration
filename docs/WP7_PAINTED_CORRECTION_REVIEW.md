@@ -1,5 +1,10 @@
 # WP7 painted correction review — December 8, 2026
 
+> **Current revision:** the owner directs treating the three dungeon paint
+> patches as one complete scene on Map01, leaving only ocean on Map00. Their
+> separate entries below are historical paint locations, not independent
+> relocation choices. See the complete-scene revision at the end of this report.
+
 The owner's exact-tile export identifies ten disconnected Move patches, totaling
 19,552 tiles, against current WP7 dataset
 `a0f38e7e9657920d4f2b33c8951290f35d75182f34696ed16a15e20d64073ad1`.
@@ -94,3 +99,44 @@ All ten illustrations were regenerated, and the previous review is retained
 privately. The exact owner paint, proposed terrain cells, root owners and Map01
 preservation are unchanged. This fixes a demonstrated preview error, not native
 game resources. Native converted-world review/runtime qualification remain pending.
+
+## Complete dungeon scene revision
+
+The owner explicitly clarified the intended unit: the entire enclosed dungeon,
+including every room/corridor, perimeter, roof, cave context, object/contents,
+trap and associated person, remains together on Map01 at original XYZ. No scene
+fragment is retained in the Map00 ocean. The original exact paint remains intact
+as input evidence; ten paint patches now produce eight human review units.
+
+The revised private review shows the whole complex in one comparison, with
+interior and roof/mountain-top views: current native Map00, proposed ocean-only
+Map00 illustration, and complete original native scenery as the Map01 target.
+The latter is explicitly a target reference, not a new converted-world capture.
+The three former fragment cards are superseded, with no separate fragment choices.
+
+The architectural review frame X2848–2975/Y1408–1519 contains 1,706 original
+canonical roots and eight contained descendants; 1,691 roots already belong to
+Map01. A wider X2816–3071/Y1280–1535 source-root and terrain scan confirms that
+the remaining 15 Map00 roots are the same eleven terrain walls, two cavern
+instances, one raised IFIX wall and one IREG missile trap. These must follow
+their complete scene intact. No additional unpainted retained roots were found
+in this wider frame. All 19 remaining nonwater terrain cells in that frame are
+included in the proposal; there are no unaccounted terrain remnants in the wider
+scan. Review frames are not rectangular implementation selectors.
+
+Map01 terrain already equals the complete original terrain grid. NPC181 and
+NPC277, and NPC181's authored schedule row447, already bind Map01; no new actor,
+schedule or terrain copies are proposed. The missile trap retains original type6
+local behavior and data. Contained identities follow their original whole roots.
+Other existing scripted scene contracts remain subject to the retained audit and
+targeted native validation; this revision does not claim new campaign coverage.
+
+Both roofed and roofless Map00 proposal illustrations were checked across their
+entire review image and contain only native ocean pixels. This is visual proposal
+verification, not an engine runtime assertion. The proposed canonical readback is
+1,706/1,706 scene roots on Map01 and zero on Map00. Native converted rendering,
+physical actor/scenery presence, trap/collision behavior and save/load remain
+pending before installation. No mod resources were generated or implemented.
+All 616 protected installed game/config/save files retain bytes and timestamps.
+WP7 remains open; WP8 remains held. The owner must review the revised result under
+the existing approval gate before geographic implementation.

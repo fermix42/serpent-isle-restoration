@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "WP7 owner exact-tile export received: ten patches, 19552 tiles. Read-only interpretation/visual proposal prepared; owner review and native proposed-result validation pending. No additional game resources changed. WP8 held.",
+  "snapshot": "WP7 remains open. Owner requests one complete dungeon scene on Map01 and only ocean on Map00. Revised whole-scene visual proposal delivered; no geographic resource implementation. Owner result review pending; WP8 held.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -896,9 +896,10 @@
     "status": "INSTALLED_READY_FOR_OWNER_ACCEPTANCE",
     "owner_accepted": false,
     "new_game_required": false,
-    "planner_status": "OWNER_EXPORT_RECEIVED_READ_ONLY_PROPOSAL_DELIVERED",
+    "planner_status": "COMPLETE_DUNGEON_SCENE_PROPOSAL_AWAITING_OWNER_REVIEW",
     "painted_correction_report": "docs/WP7_PAINTED_CORRECTION_REVIEW.md",
-    "painted_correction_receipt": "validation/wp7-painted-correction-review.json"
+    "painted_correction_receipt": "validation/wp7-painted-correction-review.json",
+    "whole_dungeon_scene_proposal": "validation/wp7-whole-dungeon-scene-proposal.json"
   },
   "geographic_corrections_gate": {
     "baseline_manifest_sha256": "65ea77524678b7c52bc28e635c01bd0f0d3c934a2daab3bc7dfe26c9d36024b2",
