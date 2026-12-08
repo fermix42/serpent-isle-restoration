@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-08",
+  "scope": "THREE_ROTATED_ICEBERG_ARTWORK_VARIANTS_FOR_REVIEW_ONLY",
+  "installed": false,
+  "geographic_proposal_changed": false,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "variants": [
+    {
+      "id": "A",
+      "clockwise_degrees": 90,
+      "footprint_tiles": [
+        8,
+        8
+      ],
+      "native_piece_footprint_tiles": [
+        4,
+        4
+      ],
+      "original_nonwater_base_cells": 47,
+      "rotated_nonwater_base_cells": 47,
+      "footprint_inverse_permutation_pass": true,
+      "palette_histogram_preserved": true,
+      "native_RLE_roundtrip_pass": true
+    },
+    {
+      "id": "B",
+      "clockwise_degrees": 180,
+      "footprint_tiles": [
+        8,
+        8
+      ],
+      "native_piece_footprint_tiles": [
+        4,
+        4
+      ],
+      "original_nonwater_base_cells": 33,
+      "rotated_nonwater_base_cells": 33,
+      "footprint_inverse_permutation_pass": true,
+      "palette_histogram_preserved": true,
+      "native_RLE_roundtrip_pass": true
+    },
+    {
+      "id": "C",
+      "clockwise_degrees": 270,
+      "footprint_tiles": [
+        8,
+        8
+      ],
+      "native_piece_footprint_tiles": [
+        4,
+        4
+      ],
+      "original_nonwater_base_cells": 26,
+      "rotated_nonwater_base_cells": 26,
+      "footprint_inverse_permutation_pass": true,
+      "palette_histogram_preserved": true,
+      "native_RLE_roundtrip_pass": true
+    }
+  ],
+  "artwork_method": "Exact integer quarter-turns of original native indexed sprite data, four new4x4 RLE frames per complete8x8 assembly; no interpolation, resynthesis or palette editing.",
+  "AI_method": "Built-in image_gen tried for relit previews, outputs rejected because they altered original pixels; no AI output used in delivered native review assets. Prompt log retained privately.",
+  "lighting_limit": "Baked original highlights/shadows rotate with pixels. Relighting and perspective correction are not certified; owner visual review pending.",
+  "native_frame_format": {
+    "original_shape234_frames": 26,
+    "unassigned_review_shape_frames": 12,
+    "fits_five_bit_terrain_frame_indices": true,
+    "existing_original_graphics_modified": false,
+    "new_shape_assignment_or_game_integration": false
+  },
+  "blocking_limit": "Exact original native nonwater-base mask is rotated as a constraint, with invariant area and inverse recovery. It has not been installed/materialized in a game map; runtime collision and swim/height behavior NOT TESTED. Artwork approval does not imply native integration approval.",
+  "protected_owner_files_unchanged_bytes_and_timestamps": 619,
+  "production_engine_modified": false,
+  "source_shape234_sha256": "1fd2b115340a56a8899381e649a122a2023f2df5e173f1635f6f76c315b83568",
+  "unassigned_review_shape_sha256": "2412e99a869b1cb5602bb7ef95eb1c82ee3aeb3ef3da4524f893e7454d74a3a7",
+  "source_and_artifacts": "Original pixels, native shape files, raw footprint grids and images remain private/local.",
+  "local_private_tool_hashes": {
+    "export_originals.py": "ff5bcbf9b55695c473ae8dc128a8742b3c54a579369f744a9dcc1313a924975a",
+    "prepare_native_frames.py": "9a66cad9cc3d403629b1e8d55d4a9b07bf6af0e88c59e9ad0ddd89b03e4789f8",
+    "prepare_footprints.py": "558ea5e47936f0123afdd4a58fc539d3a6cbe160b2e9d9925f59b532a5864700"
+  }
+}
