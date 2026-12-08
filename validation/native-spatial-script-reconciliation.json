@@ -4,7 +4,7 @@
   "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/14",
   "scope": "Mod-only spatial source reconciliation and controlled physical scene mechanisms; not full campaign or final official-executable acceptance",
   "pass": true,
-  "native_runtime_assertions_passed": 77,
+  "native_runtime_assertions_passed": 80,
   "comparative_evidence_checks_passed": 10,
   "structural_privacy_provenance_checks_passed": 166,
   "bundles": {
@@ -418,6 +418,26 @@
       "normal_cleanup": true,
       "protected_owner_files": 14,
       "protected_owner_files_unchanged": true
+    },
+    "spatial-installed-owner-save-final-c": {
+      "checks": [
+        {
+          "check": "existing native playtest save loads under corrected conventional resources",
+          "pass": true
+        },
+        {
+          "check": "Avatar map XYZ health and inventory survive native roundtrip",
+          "pass": true
+        },
+        {
+          "check": "quest flags survive without forced progress",
+          "pass": true
+        }
+      ],
+      "normal_cleanup": true,
+      "owner_files_unchanged": true,
+      "registry_observation_available": false,
+      "flag_comparison": "Native copied flaginit before/after save; owner host lacks newer read-only registry/flag CLI commands; full356 registry check uses authorized baseline"
     }
   },
   "comparative_checks": [
@@ -526,10 +546,29 @@
     "Edrin_all_actors_unchanged": "Original legitimately changes16 map/placement and37 schedule; comparison and corrected scoped rerun pass.",
     "moving_NPC_positions": "Unrelated203 moved one tile during a save observation; compare identities/maps/duties and scene actors rather than require global motion freeze.",
     "Banes_zero_health": "Both original/candidate stall with copied264 health0; not a production correction or progression pass.",
-    "owner_archive_setup": "Initial checkpoint option only copied archive; explicit load and a supported disposable slot were required. Fresh opening state was not reported as save restoration."
+    "owner_archive_setup": "Initial checkpoint option only copied archive; explicit load and a supported disposable slot were required. Fresh opening state was not reported as save restoration.",
+    "installed_host_diagnostics": "Existing owner executable lacks newer read-only registry/flag observations. Adapted installed-host roundtrip checks pass without changing that executable; full356 actor observations remain baseline evidence."
   },
   "save_compatibility": "Existing same-native-partition saves remain compatible; no owner save patched, no new game needed for this code-only update. Completed or already-broken in-flight scenes are not retroactively replayed/repaired. Foreign imports remain unsupported.",
-  "installation": "PREPARED_TESTED_NOT_YET_INSTALLED",
+  "installation": {
+    "status": "INSTALLED_VERIFIED",
+    "source_commit": "ee4da46564d86c5ed0dbf9b0b1d5486f53166550",
+    "mod": "Serpent Isle Restoration (Playtest)",
+    "backup_relative_to_application": "backups/restoration-spatial-20261207-ee4da46",
+    "backup_complete_verified": true,
+    "all293_payloads_verified": true,
+    "protected_files": 319,
+    "engine_config_descriptor_saves_current_world_bytes_and_timestamps_unchanged": true,
+    "changed_mod_files": [
+      "candidate-manifest.json",
+      "PLAYTEST.txt",
+      "restoration-install.json",
+      "patch/usecode"
+    ],
+    "new_save_created": false,
+    "restart_required_to_reload_Usecode": true,
+    "installed_executable_sha256": "5595c8dc7b17e27d98e029ecc3d03c90e3265f6f664eb814fd86a2ba407051be"
+  },
   "remaining_NOT_TESTED": [
     "Every later story/callback/release/resurrection branch",
     "In-flight broken-scene recovery",
@@ -539,5 +578,7 @@
   ],
   "production_engine_changes": false,
   "desktop_control_used": false,
-  "source_inventory": "inventory/native-spatial-script-reconciliation.json"
+  "source_inventory": "inventory/native-spatial-script-reconciliation.json",
+  "native_baseline_runtime_assertions_passed": 77,
+  "installed_host_runtime_assertions_passed": 3
 }

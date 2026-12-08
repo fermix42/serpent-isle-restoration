@@ -97,7 +97,16 @@ Later release/resurrection contexts, interrupted in-flight scenes, complete
 Silver Seed/campaign fidelity and final official-executable acceptance remain
 NOT TESTED. No coastline, sailing, combat experiment or engine work is resumed.
 
-## Existing playtest saves
+## Installed handoff and existing playtest saves
+
+The correction is installed in **Serpent Isle Restoration (Playtest)**. Restart
+the mod and load your existing transport-upgraded save to load the new Usecode.
+The complete previous mod is backed up beneath
+`backups/restoration-spatial-20261207-ee4da46` in the application root.
+All293 payloads verify;319 protected engine/configuration/descriptor/save/current-world
+files retain bytes and timestamps. Three additional copied-save checks pass on
+the unchanged installed executable. Its older CLI lacks the new read-only registry
+observation; full356-actor validation uses the authorized compatibility host.
 
 This update changes only `usecode`; all292 other accepted resources match exactly.
 No world/actor/transport format, function identity or persistent helper storage is

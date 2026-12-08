@@ -3,7 +3,7 @@
 > working candidate is DWD-validated; stock-engine acceptance is still pending.
 > See the [focused audit and required upstream gate](docs/OFFICIAL_EXULT_COMPATIBILITY.md).
 
-The tested spatial-script candidate corrects the missing Batlin vision actor and
+The installed spatial-script update restores Batlin in the vision and
 reconciles all485 original creation/placement sites through native Usecode.
 See the [physical scene audit, coverage and save compatibility](docs/SPATIAL_SCRIPT_RECONCILIATION.md)
 and [validation receipt](validation/native-spatial-script-reconciliation.json).

@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "December7 mod-only spatial reconciliation: missing physical Batlin corrected;485 creation/placement sites and17 constructor callers qualified.77 runtime assertions,10 comparative checks and166 structural/privacy/provenance checks PASS. Independent rebuild changes only Usecode;292 resources unchanged. Latest owner archive copy loads/roundtrips; original saves/config unchanged. Official acceptance/full campaign remain pending.",
+  "snapshot": "December7 mod-only spatial reconciliation: missing physical Batlin corrected;485 creation/placement sites and17 constructor callers qualified.80 runtime assertions,10 comparative checks and166 structural/privacy/provenance checks PASS. Independent rebuild changes only Usecode;292 resources unchanged. Latest owner archive copy loads/roundtrips; original saves/config unchanged. Official acceptance/full campaign remain pending.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
