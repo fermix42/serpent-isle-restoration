@@ -1,3 +1,5 @@
+> **Subsequent silhouette finding:** the southern water-fill correction removed black pixels but left the original cliff profile incomplete. A [native cap restoration is prepared for review](WP7_CLIFF_PROFILE_REVIEW.md), not installed. The earlier black-pixel/collision results are bounded and do not establish complete coastline appearance.
+
 # Full Map00 black-gap audit — December 8, 2026
 
 The preceding floor-remnant correction was limited to the former barrier corridor

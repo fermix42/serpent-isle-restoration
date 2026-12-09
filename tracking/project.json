@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Whole-Map00 roofed/roofless black-gap audit completed;84 exact terrain cells corrected and installed (78 northern strips,6 newly exposed cliff floors).85 before,169 candidate and414 registered installed assertions pass. Five unchanged original scene edges flagged in updated planner. Owner saves preserved. WP7 OPEN; WP8 HELD.",
+  "snapshot": "Owner identifies incomplete cliff profile left by southern black-gap water fill. Native original coast-cap proposal prepared (25 CLI checks), canonical Map01 scene unchanged. Owner visual/geographic review pending; nothing further installed. Saves preserved. WP7 OPEN; WP8 HELD.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -936,6 +936,13 @@
     "report": "docs/WP7_FULL_MAP_BLACK_GAP_AUDIT.md",
     "receipt": "validation/wp7-full-map-black-gap-audit.json",
     "unchanged_scene_edge_review_cases": 5,
+    "WP7": "OPEN",
+    "WP8": "HELD"
+  },
+  "WP7_cliff_profile_review": {
+    "status": "CLIFF_PROFILE_CORRECTION_PROPOSAL_NOT_INSTALLED_OWNER_REVIEW_PENDING",
+    "report": "docs/WP7_CLIFF_PROFILE_REVIEW.md",
+    "receipt": "validation/wp7-cliff-profile-review.json",
     "WP7": "OPEN",
     "WP8": "HELD"
   }

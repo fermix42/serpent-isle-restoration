@@ -1,3 +1,5 @@
+> **Cliff profile review, December 8:** the black-gap water fill left a missing coastal cap. [Original native cliff profile restoration](docs/WP7_CLIFF_PROFILE_REVIEW.md) is prepared and physically checked for owner review, not installed. Installed candidate and saves remain unchanged. WP7 OPEN; WP8 HELD.
+
 > **Full overworld black-gap audit, December 8:** [whole-Map00 scan and installed correction](docs/WP7_FULL_MAP_BLACK_GAP_AUDIT.md) covers both native render layers. Three northern black strips and one newly exposed cliff patch are corrected; five unchanged original scene edges are flagged in the planner. Saves preserved. WP7 OPEN; WP8 HELD. Earlier floor-remnant coverage was narrower.
 
 > **Playtest defect corrected, December 8:** [exposed ocean-floor squares and flashing](docs/WP7_EXPOSED_ICE_FLOOR_CORRECTION.md) are corrected and installed.2,077 native water checks and246 registered-mod assertions pass. Restart Exult; existing saves remain compatible and untouched. The planner baseline is refreshed. WP7 OPEN; WP8 HELD.

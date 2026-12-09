@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "status": "CLIFF_PROFILE_CORRECTION_PROPOSAL_NOT_INSTALLED_OWNER_REVIEW_PENDING",
+  "finding": "Water replacement removed black pixels but left a visibly incomplete original cliff profile. Black-pixel and collision checks were insufficient for cliff silhouette acceptance.",
+  "installed_baseline_manifest_sha256": "9b9c29a29215ca5de55552e6fe9ebf294e5e01e0685885f32a0ec3f2f2fb691b",
+  "private_proposal_manifest_sha256": "d2c8163646ffc766709175ce9fa607a9473f902ac3542af14dada720c20297e3",
+  "proposed_native_coastal_cap": {
+    "map": 0,
+    "xyz": [
+      1987,
+      2559,
+      0
+    ],
+    "shape": 195,
+    "frame": 2,
+    "shape_class": 0,
+    "original_native_blocking_tiles": [
+      4,
+      4
+    ],
+    "native_height": 5,
+    "new_static_coast_scenery_instances": 1
+  },
+  "canonical_Map01_piece_stays_at_original_allocation": true,
+  "all_Map01_resources_and_existing_template_prefix_unchanged": true,
+  "original_sprites_unchanged": true,
+  "edited_Map00_terrain_anchors": 1,
+  "appended_custom_templates": 1,
+  "other_payloads_unchanged": 292,
+  "native_assertions_pass": 25,
+  "native_failures": 0,
+  "native_qualifications": [
+    "Physical Map00 cap present once at originalXYZ.",
+    "All16 native4x4 cap tiles block swimming and walking.",
+    "Six previously exposed cliff-floor tiles remain blocked.",
+    "Cap persists through disposable save/load.",
+    "Quest flags unchanged."
+  ],
+  "native_roofed_export_pieces": 144,
+  "live_renderer_comparison_prepared": true,
+  "installed_baseline_and_all294_payloads_unchanged": true,
+  "other622_existing_files_bytes_timestamps_still_unchanged": true,
+  "owner_saves_gamedat_settings_audio_executable_untouched": true,
+  "production_engine_changes": false,
+  "proprietary_art_and_fixtures_private": true,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "limits": [
+    "Owner visual/geographic review is pending; this proposal is not installed or accepted.",
+    "The new cap restores original coastal art and its original native blocking footprint; it is not a duplicate NPC, scripted actor or replacement of the canonical Map01 scene.",
+    "Controlled same-mod disposable save fixture and native teleports with eggs disabled; no campaign or voyage claimed."
+  ]
+}

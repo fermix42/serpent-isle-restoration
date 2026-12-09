@@ -111,5 +111,10 @@
     "Unchanged original cliff/interior/wall edge cases are flagged for geographic review and preserved. Original darkness is not automatically reclassified as ocean.",
     "Native full-map atlas exports complement disposable live renderer/collision/save-load checks; they are not full campaign or general whole-world visual acceptance.",
     "Actual raft voyage, boarding/control/pathfinding/world-wrap and official-executable owner acceptance remain separate gates."
-  ]
+  ],
+  "subsequent_cliff_profile_finding": {
+    "status": "PROPOSAL_PREPARED_NOT_INSTALLED",
+    "receipt": "wp7-cliff-profile-review.json",
+    "black_gap_checks_not_complete_cliff_silhouette_qualification": true
+  }
 }
