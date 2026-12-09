@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "WP7 remains accepted/closed. WP8 maritime follow-up installed: full Map00 ice-family scan,10 affected assemblies/136 original interior floors and one native cliff cap corrected;3456 native checks PASS; saves preserved.",
+  "snapshot": "WP7 accepted/closed. WP8 owner batch: nine demonstrated reports corrected and installed;2185 native checks PASS. Water seams reconciled throughout connected temperate ocean, four complete cliff joins repaired, cold fleck and four decorative roof remnants removed. One iceberg-edge clarification remains open; saves/settings preserved.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -1045,9 +1045,20 @@
     "production_engine_modifications_authorized": false
   },
   "WP8_native_raft": {
-    "status": "INVESTIGATION_ACTIVE",
+    "status": "PLAYTEST_READY_NATIVE_RAFT",
     "issue": 9,
     "accepted_geographic_baseline": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
-    "ship_phase": "DEFERRED_UNTIL_RAFT_MILESTONE"
+    "ship_phase": "DEFERRED_UNTIL_RAFT_MILESTONE",
+    "latest_geographic_correction": "validation/wp8-maritime-issue-batch.json"
+  },
+  "WP8_maritime_issue_batch": {
+    "status": "NINE_REPORTS_CORRECTED_INSTALLED_ONE_EDGE_CLARIFICATION_PENDING",
+    "issue": 9,
+    "report": "docs/WP8_MARITIME_ISSUE_BATCH.md",
+    "receipt": "validation/wp8-maritime-issue-batch.json",
+    "installed_manifest": "695e1a1e1577c3fa1e293697f6e216673dcc0b04641849e655ea38ecd2cc9dfe",
+    "reported": 10,
+    "corrected": 9,
+    "edge_clarifications_pending": 1
   }
 }

@@ -1,3 +1,5 @@
+> **Owner maritime batch, December 9:** [nine reported defects corrected and installed](docs/WP8_MARITIME_ISSUE_BATCH.md): continuous temperate water, complete cliff faces, one cold-water fleck and four decorative roof remnants.2,185 native checks PASS; existing saves/display/audio settings preserved. One iceberg-edge clarification remains open. WP7 stays accepted/closed; WP8 remains open.
+
 > **Maritime visual fixes installed, December 9:** [iceberg interiors and cliff end cap](docs/WP8_ICEBERG_INTERIOR_CORRECTION.md). The whole Map00 ice family was scanned;10 affected assemblies/136 original floor tiles and the missing native corner are corrected.3,456 native checks pass. Existing saves compatible; restart Exult. WP7 stays accepted/closed.
 
 > **WP8 native raft playtest ready, December 9:** [practical raft qualification](docs/WP8_NATIVE_RAFT.md) preserves the original raft and scripts in the accepted installed geography. Actual ocean travel, companions, collision, disembarkation and persistence pass; saves/settings/executable remain unchanged. WP7 CLOSED_ACCEPTED; WP8 open, phase2 ships pending.

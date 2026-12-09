@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-09",
+  "status": "NINE_REPORTS_CORRECTED_INSTALLED_ONE_EDGE_CLARIFICATION_PENDING",
+  "WP7": "CLOSED_OWNER_ACCEPTED",
+  "WP8": "OPEN_OWNER_MARITIME_PLAYTEST",
+  "source_commit": "4dda19b9b3c39710f70a179f73ce10eb5a57e2eb",
+  "CLI_fixture_commit": "16389baca1e7659565280c7eea1297d8505e3bb3",
+  "installed_manifest_sha256": "695e1a1e1577c3fa1e293697f6e216673dcc0b04641849e655ea38ecd2cc9dfe",
+  "previous_installed_manifest_sha256": "3be341f7c1543548b0ff98ef340bcc0ad22b57423303585a71c221be41f7a809",
+  "accepted_WP7_manifest_retained_historically": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+  "reports": [
+    {
+      "report": 1,
+      "avatar": {
+        "map": 0,
+        "x": 1862,
+        "y": 2845,
+        "z": 1
+      },
+      "family": "water-transition",
+      "status": "INSTALLED_NATIVE_VALIDATED"
+    },
+    {
+      "report": 2,
+      "avatar": {
+        "map": 0,
+        "x": 2111,
+        "y": 2751,
+        "z": 1
+      },
+      "family": "water-transition",
+      "status": "INSTALLED_NATIVE_VALIDATED"
+    },
+    {
+      "report": 3,
+      "avatar": {
+        "map": 0,
+        "x": 2039,
+        "y": 2509,
+        "z": 1
+      },
+      "family": "unidentified-white-pixel",
+      "status": "INSTALLED_NATIVE_VALIDATED"
+    },
+    {
+      "report": 4,
+      "avatar": {
+        "map": 0,
+        "x": 1895,
+        "y": 2292,
+        "z": 1
+      },
+      "family": "cliff-cap",
+      "status": "INSTALLED_NATIVE_VALIDATED"
+    },
+    {
+      "report": 5,
+      "avatar": {
+        "map": 0,
+        "x": 1381,
+        "y": 2124,
+        "z": 1
+      },
+      "family": "cliff-cap",
+      "status": "INSTALLED_NATIVE_VALIDATED"
+    },
+    {
+      "report": 6,
+      "avatar": {
+        "map": 0,
+        "x": 1830,
+        "y": 1733,
+        "z": 1
+      },
+      "family": "water-transition",
+      "status": "INSTALLED_NATIVE_VALIDATED"
+    },
+    {
+      "report": 7,
+      "avatar": {
+        "map": 0,
+        "x": 2174,
+        "y": 1232,
+        "z": 1
+      },
+      "family": "cliff-cap",
+      "status": "INSTALLED_NATIVE_VALIDATED"
+    },
+    {
+      "report": 8,
+      "avatar": {
+        "map": 0,
+        "x": 2014,
+        "y": 1237,
+        "z": 1
+      },
+      "family": "cliff-cap",
+      "status": "INSTALLED_NATIVE_VALIDATED"
+    },
+    {
+      "report": 9,
+      "avatar": {
+        "map": 0,
+        "x": 2229,
+        "y": 1001,
+        "z": 1
+      },
+      "family": "isolated-mountain",
+      "status": "INSTALLED_NATIVE_VALIDATED"
+    },
+    {
+      "report": 10,
+      "avatar": {
+        "map": 0,
+        "x": 518,
+        "y": 614,
+        "z": 1
+      },
+      "family": "iceberg-clipping",
+      "status": "NO_MISSING_BODY_DEMONSTRATED_OWNER_EDGE_CLARIFICATION_PENDING"
+    }
+  ],
+  "water": {
+    "cause": "The earlier recovered-water-mask/context join retained open geometric source boundaries. Its chamfer distance also favored straight steps. An enclosed-rectangle-only audit missed these open boundaries.",
+    "method": "Connected temperate ocean receives one exact Euclidean coast-distance field, world-coordinate shoreline variation, and original native transition flats. No chunk or recovered-mask selection boundaries.",
+    "tiles_changed": 686688,
+    "all_changed_words_preserve_exact_native_TFA": true,
+    "northern_terrain_Y_below1400_unchanged": true,
+    "northern_join": "Smooth water-only blend over Y1400..1528. Original northern cold scenery and water retained.",
+    "southern_cold_tiles_reviewed": 52,
+    "cold_tiles_in_connected_temperate_ocean_corrected": 1,
+    "non_ocean_cold_tiles_preserved": 51
+  },
+  "cliffs": {
+    "whole_Map00_native_roofed_pieces_scanned": 144,
+    "final_roofless_pieces_reviewed": 144,
+    "confirmed_matching_gaps": 4,
+    "remaining_matching_gaps": 0,
+    "completed_black_and_cycling_water_pixels": 2556,
+    "roofed_and_roofless_gap_pixel_checks": 8,
+    "remaining_gap_pixels_both_layers": 0,
+    "tiny_original_outline_preserved": {
+      "bounds": [
+        1998,
+        2189,
+        1999,
+        2189
+      ],
+      "pixels": 27,
+      "reason": "No fully blank tile; dark native outline, not the reported open-face pattern."
+    },
+    "new_native_frames": {
+      "shape": 195,
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "original_frames0_through11_preserved_exactly": true,
+      "source": "Native cliff rock pixels; transparent outside complete gap masks."
+    },
+    "infill_anchors_wholly_inside_existing_solid_mountain_footprints": true,
+    "lift_and_origin": "New infill at lift1 with compensated native frame origins; exact world-pixel alignment, top lift6 matching native roof caps. Original objects and XYZ unchanged.",
+    "native_outer_navigation_unchanged": true,
+    "initial_black_only_preview_rejected_for_remaining_blue_slivers": true
+  },
+  "floating_roof": {
+    "native_elevated_mountain_IFIX_records_scanned": 14093,
+    "matching_over_ocean_records": 4,
+    "records_removed_from_Map00": 4,
+    "also_existed_in_original_water": true,
+    "not_attributed_to_map_separation": true,
+    "nearby_original_monster_egg_preserved": true,
+    "original_scripts_unchanged": true,
+    "source_review": "No shape969/983 activation handlers; relevant literal candidates resolve to coordinates elsewhere. This supports the decorative disposition, not a general proof about arbitrary computed references."
+  },
+  "iceberg_report": {
+    "status": "OWNER_EDGE_CLARIFICATION_PENDING",
+    "original_eight_terrain_pieces_physically_present": true,
+    "icy_waters_and_shape234_graphics_unchanged": true,
+    "original_raft504_graphics_and_script_unchanged": true,
+    "reported_region_native_pixel_samples": 9216,
+    "compared_native_ice_body_pixels": 4946,
+    "missing_body_pixels_outside_cursor_with_one_native_pixel_scaling_tolerance": 0,
+    "method_limits": "Comparison accounts for recorded camera scroll, display scaling, cropped guard band and green cursor overlay; small isolated animated water glints excluded from the ice-body component. It does not choose a preferred artistic contour.",
+    "owner_clarification": "Straight vertical edge beside raft or area beneath cursor?",
+    "not_claimed_fixed": true
+  },
+  "resources": {
+    "changed_payloads": [
+      "shapes.vga",
+      "u7chunks",
+      "u7ifix2c",
+      "u7ifix37",
+      "u7ifix38",
+      "u7ifix65",
+      "u7ifix67",
+      "u7map"
+    ],
+    "other_payloads_unchanged": 286,
+    "shared_terrain_prefix_immutable": true,
+    "appended_templates": 1419,
+    "only_edited_map_pointers_changed": 5259,
+    "Map01_resources_original_sprites_Usecode_IREG_NPC_schedules_preserved": true,
+    "new_terrain_artwork": false,
+    "production_engine_changes": false,
+    "mandatory_DWD_dependency": false,
+    "independent_final_source_reproduces_manifest_and_all294_payloads": true
+  },
+  "native_validation": {
+    "assertions": 2185,
+    "failures": 0,
+    "final_candidate_before_after": 1068,
+    "final_registered_before_after": 1068,
+    "native_raft_lifecycle_collision": 49,
+    "raft_evidence_reused_after_art_only_completion": "Raft49 checks qualified the identical terrain/IFIX/Usecode/resources before final cliff mask completion. Final change affects only added mountain artwork, outside the tested northern raft area.",
+    "all_sessions_normal_PASS": true,
+    "all2048_quest_flags_preserved": true,
+    "all356_actor_identity_map_inventory_duty_summaries_preserved": true,
+    "setup": "Read-only same-mod continuation copies; native egg-disabled scene entry and distant party parking. No quest flag assignments or fabricated voyage completion.",
+    "limitations": [
+      "Representative native water collision samples plus exhaustive TFA equality for686688 water changes, not native traversal of every ocean tile.",
+      "No full campaign replay or new official-executable owner acceptance claimed.",
+      "Discarded partial-art candidates and diagnostic sessions with zero assertions are excluded from final PASS totals."
+    ]
+  },
+  "preservation": {
+    "protected_existing_files": 663,
+    "intended_existing_changes": 9,
+    "other_existing_files_bytes_and_timestamps_unchanged": 654,
+    "save_archives_preserved": 14,
+    "owner_report_files_preserved": 20,
+    "current_gamedat_audio_executable_F12_and_display_configuration_preserved": true,
+    "full_previous_mod_backup_verified": true,
+    "interim_installation_backup_retained": true,
+    "same_mod_saves_compatible": true,
+    "new_game_or_conversion_required": false,
+    "restart_Exult_required": true
+  },
+  "private_evidence_sha256": {
+    "candidate_native": "748305c80722470558b3152b59303e1bd8a454aa5c6a55bd1fec8c1b64223fff",
+    "installed_native": "7a23b148510ad7e624bc517c2a3c0acf110a08039200b5d964957d8175f813ab",
+    "complete_gap_render_validation": "a96320695b2413aef814bff1c36e4a5d5fdeffbcdca0429e2a63b2c840b99c4f",
+    "iceberg_pixel_comparison": "07be568d92d062bae9f835407b3b9b587ea10fdee5e04352491a694eba124050"
+  },
+  "privacy": "Original graphics, screenshots, saves, full original records and raw fixtures remain local/private. Public content is recipes, findings and sanitized receipts."
+}

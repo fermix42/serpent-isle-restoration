@@ -1,9 +1,9 @@
 {
   "date": "2026-12-09",
   "accepted_WP7_baseline": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
-  "current_installed_manifest": "3be341f7c1543548b0ff98ef340bcc0ad22b57423303585a71c221be41f7a809",
-  "correction_source_commit": "437b3c4c03d687dbb72c54720c5aa41055a4cd40",
-  "receipt": "validation/wp8-iceberg-interior-correction.json",
+  "current_installed_manifest": "695e1a1e1577c3fa1e293697f6e216673dcc0b04641849e655ea38ecd2cc9dfe",
+  "correction_source_commit": "4dda19b9b3c39710f70a179f73ce10eb5a57e2eb",
+  "receipt": "validation/wp8-maritime-issue-batch.json",
   "WP7": "CLOSED_OWNER_ACCEPTED",
-  "reason": "Owner-authorized local post-acceptance maritime defect corrections; no geographic reallocation."
+  "reason": "Owner-authorized post-acceptance maritime visual repairs. Map01 and gameplay resources preserved; one iceberg-edge clarification pending."
 }
