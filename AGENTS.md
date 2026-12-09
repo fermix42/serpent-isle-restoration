@@ -260,3 +260,19 @@ Use exact reviewed terrain masks, conventional resources and the existing CLI;
 back up the previous mod before installation. This authorizes the enclosure
 opening only, not sailing implementation or WP7 acceptance. Keep WP7 open and
 WP8 held. Earlier proposal-only holds are satisfied for this approved mask.
+
+
+## WP7 acceptance and WP8 authorization - December 9, 2026
+
+The owner formally accepts WP7 coastline restoration and closes WP7 at installed
+manifest8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace.
+Minor coastline refinements during maritime exploration do not reopen full geographic
+qualification. WP8 is now authorized: complete the original native SI raft milestone
+first, preserving acquisition/story, companions, collision, disembarkation and saves.
+Deliver a practically validated conventional-mod candidate in the existing DWD mod
+installation; no production engine changes or mandatory DWD dependencies. Sailing
+occurs on Map00; preserve the accepted two-map architecture and critical progression.
+Use the existing CLI and controlled disposable prerequisites, not campaign automation.
+Trust unchanged originals unless a regression is demonstrated. Significant ship
+acquisition/NPC/quest/dialogue/economy decisions require consultation; ship proposal
+follows practical raft completion. Earlier WP8-held instructions are superseded.

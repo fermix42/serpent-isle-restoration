@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Dock-side cliff tips researched and completed in private native preview.12 exact cap-anchor edits, unchanged192-cell ground collision/roof-light context, intact egg/platform/dock and four clear raft-sized approaches.16 before/237 proposal checks pass. All queued geographic installation remains held; original installed resources/saves unchanged. WP7 OPEN; WP8 HELD.",
+  "snapshot": "WP7 formally owner accepted; installed geographic baseline8102f6f frozen. WP7 complete. WP8 active: original native raft implementation/practical validation first, ships proposal later.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -109,21 +109,23 @@
     },
     "WP7": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
-      "status": "CLEANUP_AND_APPROVED_RAFT_OPENING_INSTALLED_WP7_OPEN",
+      "status": "COMPLETE_OWNER_ACCEPTED",
       "dependencies": [
         "WP4",
         "WP5",
         "WP6"
       ],
-      "scope": "Detailed localized coastline refinement after campaign/owner acceptance; initial ocean belongs to WP4"
+      "scope": "Detailed localized coastline refinement after campaign/owner acceptance; initial ocean belongs to WP4",
+      "acceptance_receipt": "validation/wp7-owner-acceptance.json"
     },
     "WP8": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/9",
-      "status": "NOT_STARTED",
+      "status": "ACTIVE_PHASE1_NATIVE_RAFT",
       "dependencies": [
         "WP6",
         "WP7"
-      ]
+      ],
+      "scope": "Conventional native raft milestone first; ship-sailing proposal later; preserve story and Map00-only architecture"
     }
   },
   "engine": {
@@ -141,7 +143,7 @@
   "baseline_commit": "93950ba2168a808b4213c4a972203cebdc9b13da",
   "initial_root_commit": "af6907b",
   "current_work_packages": [
-    "WP7"
+    "WP8"
   ],
   "latest_research": {
     "work_packages": [
@@ -1014,5 +1016,28 @@
     "receipt": "validation/wp7-approved-water-blending.json",
     "WP7": "OPEN",
     "WP8": "HELD"
+  },
+  "WP7_owner_acceptance": {
+    "date": "2026-12-09",
+    "status": "WP7_COMPLETE_OWNER_ACCEPTED",
+    "owner_decision": "Formal WP7 coastline restoration acceptance based on latest native imagery and completed engineering validation. Minor maritime geographic refinements may be addressed later without reopening geographic qualification.",
+    "accepted_geographic_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+    "accepted_payloads": 294,
+    "source_installation_report": "docs/WP7_APPROVED_WATER_BLENDING.md",
+    "source_installation_receipt": "validation/wp7-approved-water-blending.json",
+    "accepted_source_commit": "b812f27",
+    "native_registered_assertions": 749,
+    "owner_visual_acceptance": true,
+    "installed_assets_settings_saves_unchanged_by_acceptance": true,
+    "WP7": "CLOSED_ACCEPTED",
+    "WP8": "ACTIVE_PHASE1_NATIVE_RAFT",
+    "architecture": "Accepted two-map architecture; sailing on Map00 only",
+    "production_engine_modifications_authorized": false
+  },
+  "WP8_native_raft": {
+    "status": "INVESTIGATION_ACTIVE",
+    "issue": 9,
+    "accepted_geographic_baseline": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+    "ship_phase": "DEFERRED_UNTIL_RAFT_MILESTONE"
   }
 }

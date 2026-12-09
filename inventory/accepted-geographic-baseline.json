@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "status": "WP7_COMPLETE_OWNER_ACCEPTED",
+  "owner_decision": "Formal WP7 coastline restoration acceptance based on latest native imagery and completed engineering validation. Minor maritime geographic refinements may be addressed later without reopening geographic qualification.",
+  "accepted_geographic_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+  "accepted_payloads": 294,
+  "source_installation_report": "docs/WP7_APPROVED_WATER_BLENDING.md",
+  "source_installation_receipt": "validation/wp7-approved-water-blending.json",
+  "accepted_source_commit": "b812f27",
+  "native_registered_assertions": 749,
+  "owner_visual_acceptance": true,
+  "installed_assets_settings_saves_unchanged_by_acceptance": true,
+  "WP7": "CLOSED_ACCEPTED",
+  "WP8": "ACTIVE_PHASE1_NATIVE_RAFT",
+  "architecture": "Accepted two-map architecture; sailing on Map00 only",
+  "production_engine_modifications_authorized": false
+}
