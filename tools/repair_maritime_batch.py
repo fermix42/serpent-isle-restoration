@@ -203,13 +203,25 @@ def main():
  assert sample is not None
  newframes=[];infill=[]
  for k,hole in enumerate(holes):
-  x0,y0,x1,y1=hole['bounds'];width=(x1-x0+1)*8;height=(y1-y0+1)*8;pix=bytearray([255])*(width*height);images={};painted=0
+  x0,y0,x1,y1=hole['bounds'];black_bounds=list(hole['bounds']);sc=y0//256*12+x0//256
+  iw,ih,ip=png_indexed(a.native_images/f'u7map{sc:02x}.png');assert(iw,ih)==(2048,2048)
+  seed=next((yy%2048)*2048+xx%2048 for yy in range(y0*8,(y1+1)*8)for xx in range(x0*8,(x1+1)*8)if ip[(yy%2048)*2048+xx%2048]==0)
+  component={seed};pending=deque([seed]);gap_colors={0}|set(range(73,83))|set(range(224,232))
+  while pending and len(component)<10000:
+   at=pending.popleft();xx=at%2048;yy=at//2048
+   for j in(at-1 if xx else at,at+1 if xx<2047 else at,at-2048 if yy else at,at+2048 if yy<2047 else at):
+    if ip[j]in gap_colors and j not in component:component.add(j);pending.append(j)
+  closed=len(component)<4096 and not pending
+  if closed:
+   bx=sc%12*256;by=sc//12*256;x0=bx+min(i%2048 for i in component)//8;x1=bx+max(i%2048 for i in component)//8;y0=by+min(i//2048 for i in component)//8;y1=by+max(i//2048 for i in component)//8
+  else:component={(yy%2048)*2048+xx%2048 for yy in range(y0*8,(y1+1)*8)for xx in range(x0*8,(x1+1)*8)if ip[(yy%2048)*2048+xx%2048]==0}
+  width=(x1-x0+1)*8;height=(y1-y0+1)*8;pix=bytearray([255])*(width*height);images={sc:ip};painted=0
   for y in range(height):
    for x in range(width):
     wx=x0*8+x;wy=y0*8+y;sc=wy//2048*12+wx//2048
     if sc not in images:
      iw,ih,ip=png_indexed(a.native_images/f'u7map{sc:02x}.png');assert(iw,ih)==(2048,2048);images[sc]=ip
-    if images[sc][wy%2048*2048+wx%2048]==0:
+    if wy%2048*2048+wx%2048 in component:
      pix[y*width+x]=sample[((wy%8)*8)+(wx%8)];painted+=1
   safe=[(xx,yy)for yy in range(max(3,y1-12),min(W,y1+13))for xx in range(max(3,x1-12),min(W,x1+13))if xx%4==3 and yy%4==3 and all(mountain_body[j*W+i]for j in range(yy-3,yy+1)for i in range(xx-3,xx+1))];assert safe
   # Keep the collision footprint wholly inside existing solid mountain bodies.
@@ -219,7 +231,7 @@ def main():
   if n not in ifix_changes:
    b=(a.base/'patch'/n).read_bytes();ifix_changes[n]=(read_flex(b),b[:128])
   members,_=ifix_changes[n];ci=ay%256//16*16+ax%256//16;record=bytes([(ax%16)*16+ay%16,1,195,frame<<2]);assert record not in [members[ci][i:i+4]for i in range(0,len(members[ci]),4)];members[ci]+=record
-  infill.append({**hole,'anchor':[ax,ay,1],'shape':195,'frame':frame,'painted_pixels':painted})
+  infill.append({**hole,'bounds':[x0,y0,x1,y1],'source_black_bounds':black_bounds,'closed_black_and_water_gap':closed,'source_gap_palette_counts':dict(Counter(ip[i]for i in component)),'anchor':[ax,ay,1],'shape':195,'frame':frame,'painted_pixels':painted})
  patchsh[195]=pack_frames(original_frames+newframes);assert frames(patchsh[195])[:12]==original_frames
  # Preserve every unedited map pointer, including byte-identical duplicate IDs.
  pool=[chunks[i:i+512]for i in range(0,len(chunks),512)];lookup={}
