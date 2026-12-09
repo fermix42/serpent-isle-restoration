@@ -1,3 +1,5 @@
+> **Maritime visual fixes installed, December 9:** [iceberg interiors and cliff end cap](docs/WP8_ICEBERG_INTERIOR_CORRECTION.md). The whole Map00 ice family was scanned;10 affected assemblies/136 original floor tiles and the missing native corner are corrected.3,456 native checks pass. Existing saves compatible; restart Exult. WP7 stays accepted/closed.
+
 > **WP8 native raft playtest ready, December 9:** [practical raft qualification](docs/WP8_NATIVE_RAFT.md) preserves the original raft and scripts in the accepted installed geography. Actual ocean travel, companions, collision, disembarkation and persistence pass; saves/settings/executable remain unchanged. WP7 CLOSED_ACCEPTED; WP8 open, phase2 ships pending.
 
 > **WP7 accepted; WP8 active, December 9:** the owner [formally accepts coastline restoration](docs/WP7_OWNER_ACCEPTANCE.md). Installed manifest8102f6f is the accepted geographic baseline. WP7 is complete. WP8 begins with the original native raft, preserving acquisition/story, saves/settings and the two-map architecture. Ship design follows the raft milestone. Earlier WP7-open/WP8-held entries are historical.
@@ -144,14 +146,14 @@ uploaded. [Publication boundaries](docs/PROVENANCE.md) separate public engineeri
 
 ## Work packages
 
-- [WP1 — Research consolidation and project baseline](https://github.com/fermix42/serpent-isle-restoration/issues/2): baseline complete; remote references verified
-- [WP2 — World geography and transition inventory](https://github.com/fermix42/serpent-isle-restoration/issues/3): research partial
-- [WP3 — Spatial dependency audit](https://github.com/fermix42/serpent-isle-restoration/issues/4): research partial
-- [WP4 — Reproducible map separation tooling](https://github.com/fermix42/serpent-isle-restoration/issues/5): implementation not started
-- [WP5 — Usecode, NPC and engine integration](https://github.com/fermix42/serpent-isle-restoration/issues/6): implementation not started
-- [WP6 — Original campaign fidelity and regression validation](https://github.com/fermix42/serpent-isle-restoration/issues/7): implementation not started
-- [WP7 — Ocean and coastline restoration](https://github.com/fermix42/serpent-isle-restoration/issues/8): implementation not started
-- [WP8 — Sailing and maritime exploration](https://github.com/fermix42/serpent-isle-restoration/issues/9): implementation not started
+- [WP1 â€” Research consolidation and project baseline](https://github.com/fermix42/serpent-isle-restoration/issues/2): baseline complete; remote references verified
+- [WP2 â€” World geography and transition inventory](https://github.com/fermix42/serpent-isle-restoration/issues/3): research partial
+- [WP3 â€” Spatial dependency audit](https://github.com/fermix42/serpent-isle-restoration/issues/4): research partial
+- [WP4 â€” Reproducible map separation tooling](https://github.com/fermix42/serpent-isle-restoration/issues/5): implementation not started
+- [WP5 â€” Usecode, NPC and engine integration](https://github.com/fermix42/serpent-isle-restoration/issues/6): implementation not started
+- [WP6 â€” Original campaign fidelity and regression validation](https://github.com/fermix42/serpent-isle-restoration/issues/7): implementation not started
+- [WP7 â€” Ocean and coastline restoration](https://github.com/fermix42/serpent-isle-restoration/issues/8): implementation not started
+- [WP8 â€” Sailing and maritime exploration](https://github.com/fermix42/serpent-isle-restoration/issues/9): implementation not started
 
 No full campaign fidelity or release readiness is claimed. The owner performs
 final gameplay acceptance. This independent fan project is not an official Exult

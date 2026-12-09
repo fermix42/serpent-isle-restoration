@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "OWNER_REPORT_BATCH_CAPTURE_READY",
+  "status": "SUPERSEDED_COORDINATE_CORRECTION_AND_INSTALLED_REPAIR",
   "WP7": "CLOSED_OWNER_ACCEPTED",
   "WP8": "OPEN_OWNER_MARITIME_PLAYTEST",
   "accepted_geographic_manifest_unchanged": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
@@ -53,5 +53,7 @@
     "receipt": "https://github.com/fermix42/dwd-exult/blob/e822b0cc8/docs/in_game_issue_reports_validation.json",
     "mandatory_mod_dependency": false
   },
-  "privacy": "Owner screenshot pairs and raw report batches retained locally; no original graphics/saves/raw validation published."
+  "privacy": "Owner screenshot pairs and raw report batches retained locally; no original graphics/saves/raw validation published.",
+  "coordinate_transcription_valid": false,
+  "superseded_by": "validation/wp8-iceberg-interior-correction.json"
 }

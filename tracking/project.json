@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "WP7 CLOSED_OWNER_ACCEPTED at manifest8102f6f; original native raft practically qualified in unchanged installation. WP8 open: phase1 playtest ready, phase2 ships pending owner milestone review.",
+  "snapshot": "WP7 remains accepted/closed. WP8 maritime follow-up installed: full Map00 ice-family scan,10 affected assemblies/136 original interior floors and one native cliff cap corrected;3456 native checks PASS; saves preserved.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -130,10 +130,11 @@
       "phase1_report": "docs/WP8_NATIVE_RAFT.md",
       "phase2": "NOT_STARTED_PENDING_RAFT_MILESTONE_REVIEW",
       "owner_visual_followups": {
-        "status": "CAPTURED_AWAITING_OWNER_BATCH_REVIEW",
-        "distinct_reports": 4,
-        "receipt": "validation/wp8-owner-issue-capture.json",
-        "geography_unchanged": true
+        "status": "FIXED_INSTALLED_NATIVE_VALIDATED",
+        "reported_cases": 4,
+        "affected_assemblies_repaired": 10,
+        "receipt": "validation/wp8-iceberg-interior-correction.json",
+        "current_installed_geographic_manifest": "3be341f7c1543548b0ff98ef340bcc0ad22b57423303585a71c221be41f7a809"
       }
     }
   },

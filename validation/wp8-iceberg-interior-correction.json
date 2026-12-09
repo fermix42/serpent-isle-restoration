@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-09",
+  "status": "INSTALLED_NATIVE_VALIDATED",
+  "WP7": "CLOSED_OWNER_ACCEPTED",
+  "WP8": "OPEN_OWNER_MARITIME_PLAYTEST",
+  "owner_authorization": "Fix reported cliff end cap and iceberg gaps; scan all icy waters for the same cause and correct every confirmed case.",
+  "source_commit": "437b3c4c03d687dbb72c54720c5aa41055a4cd40",
+  "CLI_fixture_commit": "051045441",
+  "installed_manifest_sha256": "3be341f7c1543548b0ff98ef340bcc0ad22b57423303585a71c221be41f7a809",
+  "accepted_WP7_manifest_retained_historically": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+  "corrected_reported_avatar_coordinates": [
+    [
+      795,
+      1168,
+      1
+    ],
+    [
+      660,
+      791,
+      1
+    ],
+    [
+      400,
+      533,
+      1
+    ],
+    [
+      320,
+      501,
+      1
+    ]
+  ],
+  "coordinate_note": "Earlier manually transcribed worklists were inaccurate and are superseded. Full-resolution screenshot glyphs and actual native scene reproduction establish these locations.",
+  "root_cause": "Exposed-floor cleanup protected individual iceberg sprite bounds but omitted enclosed interior flat floors belonging to complete iceberg assemblies. Legitimate native snow/ice floor tiles became ocean.",
+  "whole_Map00_census": {
+    "terrain_and_IFIX_ice_pieces": 10685,
+    "connected_footprint_assemblies": 514,
+    "enclosed_core_assemblies": 138,
+    "core_tiles_checked": 209152,
+    "confirmed_affected_assemblies": 10,
+    "restored_original_and_donor_floor_tiles": 136,
+    "unexplained_additional_precleanup_core_losses": 0,
+    "remaining_same_pattern_core_losses": 0
+  },
+  "correction": {
+    "new_cliff_cap": {
+      "shape": 195,
+      "frame": 2,
+      "map": 0,
+      "xyz": [
+        835,
+        1183,
+        0
+      ],
+      "preserved_original_low_ice_at_same_anchor": true,
+      "native_northeast_corner_references": 29
+    },
+    "terrain_templates_appended": 1,
+    "unchanged_templates_preserved_byte_for_byte": true,
+    "map_pointers_changed_only_in_edited_chunks": 13,
+    "existing_static_records_preserved": true,
+    "added_IFIX_records": 1,
+    "changed_payloads": [
+      "u7chunks",
+      "u7ifix33",
+      "u7map"
+    ],
+    "other_payloads_unchanged": 291,
+    "Map01_graphics_Usecode_IREG_NPC_schedules_unchanged": true,
+    "production_engine_changes": false,
+    "mandatory_DWD_dependency": false,
+    "restored_flats_have_no_palette_indices224_through255": true
+  },
+  "regeneration_safeguard": {
+    "tool": "tools/preview_exposed_ice_floors.py",
+    "whole_assembly_core_protection_added": true,
+    "actual_cleanup_replay_removals_before": 2077,
+    "actual_cleanup_replay_removals_after": 1941,
+    "all136_valid_cores_preserved": true,
+    "exact1941_intended_exterior_edits_retained": true,
+    "ambiguous_components": 0,
+    "independent_candidate_reproduces_all294_payload_hashes": true
+  },
+  "native_validation": {
+    "assertions": 3456,
+    "failures": 0,
+    "before_original_reference_after_checks": 3154,
+    "native_raft_lifecycle_checks": 24,
+    "registered_installed_checks": 278,
+    "all_sessions": "PASS_NORMAL_COMPLETION",
+    "scope": [
+      "All136 repaired floor coordinates and native owning map",
+      "Collision matches original pre-cleanup reference",
+      "Surrounding native12x12 raft clearance unchanged for all10 affected assemblies",
+      "Physical native cliff corner and original ice coexist on Map00",
+      "Native save/load retains all136 floors and added cap",
+      "All356 actor identities, map ownership and inventories retained",
+      "All2048 quest flags unchanged",
+      "Actual native raft boarding/steering, physical companions, disembarkation and reboarding",
+      "Native runtime images for all10 affected assemblies and the reported scenes"
+    ],
+    "setup": "Read-only current same-mod continuation copies; disclosed egg-disabled entry/parking teleports, not campaign or voyage completion. Original quests not forced.",
+    "limitations": [
+      "Untouched geometry is qualified by exhaustive same-pattern data comparison, not a new full-world campaign playthrough.",
+      "Earlier discarded pointer-renumbering preview and incorrectly transcribed-location probes are excluded from final PASS totals."
+    ]
+  },
+  "preservation": {
+    "full_previous_mod_backup_verified": true,
+    "protected_existing_files": 643,
+    "expected_existing_changes": 4,
+    "other_existing_files_bytes_and_timestamps_unchanged": 639,
+    "original_save_archives_preserved": 14,
+    "current_gamedat_settings_audio_executable_F12_workflow_preserved": true,
+    "current_same_mod_save_compatible": true,
+    "new_game_or_conversion_required": false,
+    "restart_engine_required": true
+  },
+  "privacy": "Original resources, native imagery, owner screenshots/saves and raw fixtures remain private. Only recipes, summaries and sanitized receipts public.",
+  "private_evidence_sha256": {
+    "before_after": "13a7551094719e54d280d7869a62acc1d9daaedd97ed7829b4ddde2cf5a1a99a",
+    "raft": "d1648123657fc41f787e5de66a8a5c25566b6f1dc68ca54e292315aa046a81ec",
+    "installed": "9acc4432b7c724504454177ac250764912abbf831107a5b9af089ea65f8ada5f"
+  }
+}
