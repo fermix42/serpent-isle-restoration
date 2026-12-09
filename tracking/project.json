@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Ice-cliff exterior researched. Owner-selected upper/middle preserved; bottom revised to a continuous bank without a water channel.4 before/995 native proposal checks pass; two conversions reproduce294 payloads. Southern cap visually accepted but installation explicitly held. All installed resources/saves unchanged. WP7 OPEN; WP8 HELD.",
+  "snapshot": "Dock-side cliff tips researched and completed in private native preview.12 exact cap-anchor edits, unchanged192-cell ground collision/roof-light context, intact egg/platform/dock and four clear raft-sized approaches.16 before/237 proposal checks pass. All queued geographic installation remains held; original installed resources/saves unchanged. WP7 OPEN; WP8 HELD.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -940,19 +940,37 @@
     "WP8": "HELD"
   },
   "WP7_cliff_profile_review": {
-    "status": "OWNER_ACCEPTED_IMPLEMENTATION_EXPLICITLY_HELD_NOT_INSTALLED",
+    "status": "OWNER_APPROVED_INSTALLED_VALIDATED",
     "report": "docs/WP7_CLIFF_PROFILE_REVIEW.md",
     "receipt": "validation/wp7-cliff-profile-review.json",
     "WP7": "OPEN",
-    "WP8": "HELD"
+    "WP8": "HELD",
+    "install_authorized": true,
+    "installation_receipt": "validation/wp7-approved-geography-batch.json"
   },
-  "WP7_geographic_implementation_hold": true,
+  "WP7_geographic_implementation_hold": false,
   "WP7_ice_cliff_review": {
-    "status": "OWNER_SELECTED_BASELINE_BOTTOM_REVISED_REVIEW_ONLY_IMPLEMENTATION_HELD",
+    "status": "OWNER_APPROVED_INSTALLED_VALIDATED",
     "report": "docs/WP7_ICE_CLIFF_REVIEW.md",
     "receipt": "validation/wp7-ice-cliff-review.json",
     "queue": "inventory/wp7-held-geographic-corrections.json",
-    "install_authorized": false,
+    "install_authorized": true,
+    "WP7": "OPEN",
+    "WP8": "HELD",
+    "installation_receipt": "validation/wp7-approved-geography-batch.json"
+  },
+  "WP7_dock_cliff_review": {
+    "status": "OWNER_APPROVED_INSTALLED_VALIDATED",
+    "report": "docs/WP7_DOCK_CLIFF_REVIEW.md",
+    "receipt": "validation/wp7-dock-cliff-review.json",
+    "install_authorized": true,
+    "WP7": "OPEN",
+    "WP8": "HELD",
+    "installation_receipt": "validation/wp7-approved-geography-batch.json"
+  },
+  "WP7_approved_geography_batch": {
+    "status": "INSTALLED_VALIDATED",
+    "receipt": "validation/wp7-approved-geography-batch.json",
     "WP7": "OPEN",
     "WP8": "HELD"
   }

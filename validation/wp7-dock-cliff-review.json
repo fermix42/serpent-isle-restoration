@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "status": "NATIVE_DOCK_CLIFF_ENDCAP_PROPOSAL_READY_IMPLEMENTATION_HELD_NOT_INSTALLED",
+  "research_location": [
+    2110,
+    1247,
+    0
+  ],
+  "finding": "Both original and restored maps retain tops/side faces but lack closing front/corner forms at two dock-side tips. This is inherited unfinished scenery, not a missing Map01 actor or relocated cap.",
+  "cap_anchor_starts": [
+    [
+      2063,
+      1247,
+      0
+    ],
+    [
+      2111,
+      1247,
+      0
+    ]
+  ],
+  "native_front_corner_sequence": [
+    [
+      195,
+      7
+    ],
+    [
+      395,
+      4
+    ],
+    [
+      395,
+      5
+    ],
+    [
+      395,
+      4
+    ],
+    [
+      395,
+      5
+    ],
+    [
+      195,
+      4
+    ]
+  ],
+  "exact_anchor_changes": 12,
+  "end_segments_replaced_in_place": 4,
+  "front_faces_added_at_blank_anchors": 8,
+  "native_cap_properties": {
+    "solid": true,
+    "footprint": [
+      4,
+      4
+    ],
+    "height": 5,
+    "shape_class": 0
+  },
+  "cap_ground_collision_cells_compared": 192,
+  "ground_swim_walk_and_roof_light_metadata_unchanged": true,
+  "original_roof_objects_and_room_contents_unchanged": true,
+  "native_before_assertions": 16,
+  "native_proposed_assertions": 237,
+  "native_failures": 0,
+  "physical_cap_instances": 12,
+  "duplicate_cap_instances": 0,
+  "native_guard_objects": 11,
+  "native_guard_object_kinds": [
+    "Teleport egg",
+    "Platform",
+    "Seven dock floor sections",
+    "Two dock posts"
+  ],
+  "native_raft_sized_clear_approach_anchors": [
+    [
+      2095,
+      1264
+    ],
+    [
+      2095,
+      1278
+    ],
+    [
+      2080,
+      1280
+    ],
+    [
+      2107,
+      1280
+    ]
+  ],
+  "raft_query_footprint": [
+    12,
+    12
+  ],
+  "raft_query_height": 4,
+  "approach_clear_before_after_and_save_load": true,
+  "original_teleport_inventory_reference": {
+    "id": "T-094",
+    "source_xyz": [
+      2071,
+      1237,
+      1
+    ],
+    "original_coordinate_destination": [
+      813,
+      526,
+      0
+    ],
+    "treatment": "Existing current IREG/Usecode mechanism and physical egg/platform retained. No mechanism activation or campaign progress claimed."
+  },
+  "save_load_caps_verified": true,
+  "quest_flags_unchanged": true,
+  "native_render_pieces": 144,
+  "rendered_cap_footprints_before_fully_black_tiles": 70,
+  "rendered_cap_footprints_after_black_pixels": 0,
+  "exposed_palette_cycling_pixels_after": 0,
+  "changed_payloads": [
+    "u7map",
+    "u7chunks"
+  ],
+  "other292_payloads_unchanged": true,
+  "graphics_scripts_IREG_IFIX_actors_schedules_unchanged": true,
+  "Map01_resources_and_old_shared_terrain_unchanged": true,
+  "appended_custom_templates": 5,
+  "independent_conversions_identical_payloads": 294,
+  "installed_baseline_manifest_sha256": "9b9c29a29215ca5de55552e6fe9ebf294e5e01e0685885f32a0ec3f2f2fb691b",
+  "private_proposal_manifest_sha256": "27c531bff8526bb404610b8c4d096bb5efaea19a1ffea932cb696e77db16d0e5",
+  "installed_all294_payloads_unchanged": true,
+  "other622_protected_files_bytes_timestamps_unchanged": true,
+  "saves_gamedat_settings_audio_executable_untouched": true,
+  "proprietary_resources_and_fixtures_private": true,
+  "production_engine_changes": false,
+  "install_authorized": true,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "limits": [
+    "Owner visual/geographic review pending; the global installation hold remains in force.",
+    "Fixed-lift native collision and roof/light metadata, physical objects, raster appearance and save/load are demonstrated; no full room-sequence or teleport activation replay.",
+    "Raft-sized static approach clearance is not boarding, control, a voyage or WP8 acceptance.",
+    "This independent review layer must be composed with other accepted layers after the owner releases the hold; do not overwrite another candidate."
+  ],
+  "latest_status": "OWNER_APPROVED_INSTALLED_VALIDATED",
+  "implementation_hold": false,
+  "installation_receipt": "validation/wp7-approved-geography-batch.json"
+}

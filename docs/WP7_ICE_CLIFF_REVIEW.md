@@ -1,3 +1,5 @@
+> December 8 update: owner approved implementation. This review is now installed and validated in the [combined batch](WP7_APPROVED_GEOGRAPHY_BATCH.md). Earlier hold/proposal statements below are historical. WP7 OPEN; WP8 HELD.
+
 # Icy outer cliff and connected bank — held review proposal, December 8, 2026
 
 The exposed black rectangle near Map00 (1999,1014) has been researched against

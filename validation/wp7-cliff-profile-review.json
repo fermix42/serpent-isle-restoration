@@ -52,5 +52,8 @@
     "Controlled same-mod disposable save fixture and native teleports with eggs disabled; no campaign or voyage claimed."
   ],
   "owner_visual_approval": true,
-  "install_authorized": false
+  "install_authorized": true,
+  "latest_status": "OWNER_APPROVED_INSTALLED_VALIDATED",
+  "implementation_hold": false,
+  "installation_receipt": "validation/wp7-approved-geography-batch.json"
 }

@@ -121,5 +121,10 @@
     "status": "OWNER_SELECTED_BASELINE_BOTTOM_REVISED_REVIEW_ONLY_IMPLEMENTATION_HELD",
     "receipt": "wp7-ice-cliff-review.json",
     "implementation_held": true
+  },
+  "dock_cliff_followup": {
+    "status": "NATIVE_DOCK_CLIFF_ENDCAP_PROPOSAL_READY_IMPLEMENTATION_HELD_NOT_INSTALLED",
+    "receipt": "wp7-dock-cliff-review.json",
+    "implementation_held": true
   }
 }

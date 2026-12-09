@@ -1,0 +1,40 @@
+{
+  "status": "INSTALLED_VERIFIED",
+  "date": "2026-12-08",
+  "installed_manifest_sha256": "a75bed3f894017bb386a784eb6cecf50bcd424cccbc81137a7e3dad5a2c9b7e4",
+  "previous_manifest_sha256": "9b9c29a29215ca5de55552e6fe9ebf294e5e01e0685885f32a0ec3f2f2fb691b",
+  "changed_payloads": [
+    "shapes.vga",
+    "u7chunks",
+    "u7map"
+  ],
+  "verified_payloads": 294,
+  "protected_existing_files": 626,
+  "expected_existing_changes": 4,
+  "other_existing_files_bytes_and_timestamps_unchanged": 622,
+  "combined_native_assertions": 1277,
+  "exact_tile_changes": 781,
+  "approved_layers": 3,
+  "save_conversion_required": false,
+  "saves_current_gamedat_config_audio_executable_untouched": true,
+  "restart_engine": true,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "registered_installed_assertions": 897,
+  "registered_installed_failures": 0,
+  "post_test_protected_files_unchanged": 622,
+  "planner": {
+    "entry": "D:\\Codex Projects\\dwd-exult\\test-output\\si-geographic-planner-wp7-approved-batch-20261208\\index.html",
+    "dataset": "302f3be75e92d36d65a5dfd016aa08ff3f0a55ae3fe854f96fdb79a3d9239d0f",
+    "images": 864,
+    "new_native_images": 288,
+    "painted_intent_modified": false,
+    "historical_advisories_retained_conservatively": true
+  },
+  "limitations": [
+    "Owner visual gameplay acceptance remains pending; WP7 stays open.",
+    "No full campaign replay or sailing qualification performed.",
+    "Historical planner scene-edge advisories retained conservatively, including separate unreviewed dock-adjacent corner."
+  ],
+  "backup": "Complete previous installed mod retained locally under the DWD backup directory."
+}

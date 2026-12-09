@@ -1,3 +1,5 @@
+> December 8 update: owner approved implementation. This review is now installed and validated in the [combined batch](WP7_APPROVED_GEOGRAPHY_BATCH.md). Earlier hold/proposal statements below are historical. WP7 OPEN; WP8 HELD.
+
 > **Owner decision:** visual correction accepted; installation explicitly held while further areas are reviewed. See the [held correction queue](../inventory/wp7-held-geographic-corrections.json). Nothing restored yet. Earlier review-pending wording below is historical.
 
 # Missing coastal cliff cap — review proposal, December 8, 2026

@@ -90,7 +90,7 @@
   "other622_preexisting_files_bytes_timestamps_still_unchanged": true,
   "owner_saves_gamedat_settings_audio_executable_untouched": true,
   "production_engine_changes": false,
-  "install_authorized": false,
+  "install_authorized": true,
   "prior_accepted_cliff_cap_still_held_not_applied_to_this_preview": true,
   "WP7": "OPEN",
   "WP8": "HELD",
@@ -100,5 +100,8 @@
     "A controlled copied same-mod save, native teleports with eggs disabled and normal elapsed time were used; no quest flags were assigned.",
     "No full campaign, quest-boundary traversal or raft voyage is claimed. Existing interior/upper mountain voids are not being cleared.",
     "Native partial shore tiles use normal whole-tile land collision; mixed blue pixels do not create a navigable water channel."
-  ]
+  ],
+  "latest_status": "OWNER_APPROVED_INSTALLED_VALIDATED",
+  "implementation_hold": false,
+  "installation_receipt": "validation/wp7-approved-geography-batch.json"
 }

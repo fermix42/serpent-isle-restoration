@@ -1,3 +1,7 @@
+> **Approved geographic batch installed, December 8:** all three reviewed cliff corrections are installed and validated: southern cap, connected icy bank and both dock end caps. [Report and limitations](docs/WP7_APPROVED_GEOGRAPHY_BATCH.md). Restart Exult and load the existing compatible save; no conversion. Saves/settings preserved. Earlier hold/proposal entries are historical. WP7 OPEN; WP8 HELD.
+
+> **Dock/cliff review, December 8:** [native end-cap proposal](docs/WP7_DOCK_CLIFF_REVIEW.md) closes both cut tips without expanding their collision footprints or changing the dock/platform. Native presence, clearance and save/load checks pass. All geographic implementation remains explicitly held; installed mod and saves are unchanged. WP7 OPEN; WP8 HELD.
+
 > **Held geographic review, December 8:** [icy mountain-face and connected-bank proposal](docs/WP7_ICE_CLIFF_REVIEW.md) preserves the selected upper/middle and corrects only its lower pocket. Native collision/save-load checks pass. The southern cliff cap is visually accepted; all implementation is explicitly held. Installed mod and saves remain unchanged. WP7 OPEN; WP8 HELD.
 
 > **Cliff profile review, December 8:** the black-gap water fill left a missing coastal cap. [Original native cliff profile restoration](docs/WP7_CLIFF_PROFILE_REVIEW.md) is prepared and physically checked for owner review, not installed. Installed candidate and saves remain unchanged. WP7 OPEN; WP8 HELD.
