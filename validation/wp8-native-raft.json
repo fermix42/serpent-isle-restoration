@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-09",
+  "status": "PHASE1_NATIVE_RAFT_PLAYTEST_READY",
+  "WP7": "CLOSED_OWNER_ACCEPTED",
+  "WP8": "OPEN_PHASE1_PLAYTEST_READY_PHASE2_PENDING",
+  "accepted_geographic_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+  "verified_installed_payloads": 294,
+  "mod_resources_changed": 0,
+  "usecode_overrides_added": 0,
+  "production_engine_changes": false,
+  "mandatory_DWD_dependency": false,
+  "sailing_map": 0,
+  "native_functions_retained": [
+    "01F8",
+    "090D"
+  ],
+  "native_functions_absent_from_patch": true,
+  "host": {
+    "authorized_base": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "cli_diagnostic_commit": "ea83ebc364e63260b5eb34ff7168ec6bec33a302",
+    "frontend_test_commit": "4cdbe0fed4e81f258b4079bdf73efc18044f4a28",
+    "binary_sha256": "fad1fc6b32a49c2a3696256dc2d188e7e9bf52bdaeb6326395911f6762ecc28f",
+    "restoration_runtime_commit_is_ancestor": false,
+    "official_upstream_comparison": "97984e9e0cbb4ccacaab0249da9c51b533818f74",
+    "barge_cc_h_and_mouse_movement_methods_identical_upstream": true,
+    "build": "Existing ordinary Release/x64 workflow and existing isolated output; CLI adapters only"
+  },
+  "qualification": {
+    "run": "wp8-raft-qualified-native-c",
+    "assertions": 675,
+    "failures": 0,
+    "result": "PASS",
+    "exit_code": 0,
+    "termination": "normal",
+    "explicit_completed": true,
+    "raw_trace_sha256": "6dfa4742c6bcffcbc193aaa28b9deeed19acf6b362dc58c554476e3d564ec465",
+    "driver_result_sha256": "ac5340cadd1ea7130ebf8ad3906eacd07476864865889a3151449e1365cd4e52",
+    "route_sha256": "4412e202417edddd1182f1b7ffa5da7b7feacc717b53728418ee31788894f25a",
+    "route_waypoints": 313,
+    "party": "Avatar and two living current-continuation companions",
+    "quest_flags_compared": 2048,
+    "coverage": [
+      "Original interaction-driven approach/boarding, original12x12 vessel and Map00",
+      "All-cardinal actual steering and per-waypoint physical passenger translation",
+      "Approved removed-perimeter crossing, northern connected ocean and restored temperate water at100,1200",
+      "Retained native ice obstruction, leading-edge collision, stop and recovery",
+      "Afloat save/load at100,960 and100,1200 with physical vessel and party persistence",
+      "Return of all nine original sections, frames0-8 and original XYZ offsets",
+      "Original control release, native mouse walking to dry shore, companion disembarkation",
+      "Shore native save/load, original quest flag/party inventory retention, reboarding and resumed travel"
+    ]
+  },
+  "encounter_investigation": {
+    "narrow_return_route": "Native hostile frost serpent shape832, height7,4x4 footprint physically blocked leading edge; inspected object identity and collision",
+    "resolution": "Preserve creature and collision; use wider native route. No suppression, teleport or engine fix.",
+    "private_diagnostic_sha256": "bd45187fb5d122abae39fc27aa02e0c21032b22f3158fe6feffeda0e50cefa59",
+    "earlier_failed_or_unregistered_attempts_excluded_from_PASS": true
+  },
+  "protection": {
+    "existing_files": 628,
+    "changed_bytes_or_timestamps": 0,
+    "save_archives_preserved": 14,
+    "current_gamedat_settings_executable_and_installed_mod_preserved": true,
+    "same_mod_continuation_compatible": true,
+    "new_game_or_conversion_required": false
+  },
+  "limitations": [
+    "Natural acquisition and full SI/Silver Seed campaigns not replayed",
+    "Current continuation party tested; every roster, shore and ocean tile not individually certified",
+    "Continuous world-wrap voyage and later critical sequence variants not newly certified",
+    "Final owner manual acceptance on official executable separate from CLI compatibility evidence",
+    "Phase2 ships/acquisition design not begun; significant creative decisions require owner consultation"
+  ],
+  "privacy": "Original graphics/resources/usecode disassembly/saves/raw fixtures/full traces remain private; only sanitized engineering source and receipts public"
+}
