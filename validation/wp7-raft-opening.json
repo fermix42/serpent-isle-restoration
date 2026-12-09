@@ -61,5 +61,10 @@
   ],
   "WP7_owner_accepted": false,
   "WP7": "OPEN",
-  "WP8": "HELD"
+  "WP8": "HELD",
+  "subsequent_playtest_visual_defect": {
+    "status": "DEMONSTRATED_AND_CORRECTED",
+    "receipt": "wp7-exposed-ice-floor-correction.json",
+    "prior_results_bounded_not_comprehensive_visual_acceptance": true
+  }
 }

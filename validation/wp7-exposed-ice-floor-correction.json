@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "status": "DEMONSTRATED_EXPOSED_FLOOR_DEFECT_CORRECTED_INSTALLED",
+  "installed_manifest_sha256": "6a72b9eea8875af70ca9dfac8e4e62ab9393f5bc61277bf178754f7cdea4981a",
+  "previous_manifest_sha256": "1f6f04575b948f0de3fb8bc958d1c0be55aa5957b4420212dba1a6d928d402bf",
+  "reported_map00_avatar_sites": [
+    [
+      1758,
+      376,
+      0
+    ],
+    [
+      652,
+      806,
+      0
+    ],
+    [
+      529,
+      760,
+      0
+    ]
+  ],
+  "demonstrated_causes": [
+    "Donor-envelope copying included floor cells outside the complete selected iceberg graphic bounds.",
+    "Previous barrier cleanup filtered floor shapes and left exposed snow/land floor fragments.",
+    "Exposed native shape12/frame0 is64 pixels of palette index226; normal palette cycling produces the flashing."
+  ],
+  "changed_exact_tiles": 2077,
+  "former_barrier_tiles": 1894,
+  "new_donor_tiles": 183,
+  "removed_floor_shape_counts": {
+    "31": 814,
+    "11": 484,
+    "16": 592,
+    "25": 140,
+    "12": 47
+  },
+  "changed_payloads": [
+    "u7map",
+    "u7chunks"
+  ],
+  "all_other_payloads_unchanged": 292,
+  "shared_terrain_prefix_unchanged": true,
+  "appended_terrain_templates": 70,
+  "retained_ice_graphic_bounding_tiles_and_all_iceberg_anchors_unchanged": true,
+  "raft_story_guard_and_nonterrain_object_footprints_unchanged": true,
+  "ambiguous_components": 0,
+  "native_corrected_tile_swim_assertions": 2077,
+  "registered_installed_mod_assertions": 246,
+  "native_failures": 0,
+  "live_capture_sites": 3,
+  "real_time_frames_per_site_before_and_after": 4,
+  "save_load_corrected_sites_captured": 3,
+  "palette_cycling_square_rgb_samples": [
+    [
+      178,
+      214,
+      242
+    ],
+    [
+      113,
+      174,
+      230
+    ],
+    [
+      255,
+      255,
+      255
+    ]
+  ],
+  "fresh_native_map00_images": 288,
+  "planner_dataset": "b8f971699c41790bd936c121838d487d9de89646179aa3b71791826de71a141a",
+  "planner_images": 864,
+  "Map01_image_reuse_resource_proven": true,
+  "protected_existing_files": 624,
+  "expected_existing_file_changes": 3,
+  "other_existing_files_bytes_timestamps_unchanged": 621,
+  "original_saves_gamedat_config_audio_executable_untouched": true,
+  "backup_complete_previous_mod": true,
+  "save_conversion_required": false,
+  "new_game_required": false,
+  "restart_engine": true,
+  "production_engine_changes": false,
+  "private_art_assets_and_fixtures_not_published": true,
+  "implementation_tool_sha256": "6aab74e68921749e52f89f378927ffc36bbfc99595e735af0a67319032ecc33f",
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "previous_validation_gap": "Prior collision/presence/structure receipts did not establish absence of exposed flat floor artwork or normal-time palette flashing. Their bounded results remain historical; they are not comprehensive visual acceptance.",
+  "limits": [
+    "Scoped to the known former northwest enclosure and all62 proposed iceberg placements; no whole-world visual acceptance claimed.",
+    "Original floor components larger than1024 tiles or touching nonterrain object/story footprints are skipped and reported for clarification; no such ambiguous candidates occurred.",
+    "Controlled native teleports with eggs disabled and copied existing same-mod save; no campaign progression or actual voyage claimed.",
+    "Official-executable manual acceptance and WP8 boarding/control/pathfinding/world-wrap/story replay remain gated.",
+    "One initial registered-mod fixture stopped before assertions because of a local Python name error; final fresh completed run alone supplies the246 count."
+  ],
+  "independent_conversions_identical_payloads": 294,
+  "compatibility_host_source": "e1060ecb57790d766d50ab6f94086138ed86e9a5",
+  "compatibility_host_engine_runtime_unchanged": true
+}

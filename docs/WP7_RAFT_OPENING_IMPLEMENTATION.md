@@ -1,3 +1,5 @@
+> **Subsequent playtest defect corrected, December 8:** exposed floor rectangles and palette flashing were missed by the earlier bounded checks. See [demonstrated correction and validation](WP7_EXPOSED_ICE_FLOOR_CORRECTION.md). WP7 remains open.
+
 # Approved full-perimeter opening — December 8, 2026
 
 The owner approves implementing and validating the reviewed full-perimeter

@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Owner-approved full-perimeter raft enclosure opening installed and validated; both shore junctions/natural northern ice/original raft and story preserved.153 native checks,13 structural checks and9 registered-mod smoke checks pass. Original saves/active world/settings/executable unchanged; no conversion/new game. WP7 OPEN; WP8 held.",
+  "snapshot": "WP7 exposed ocean-floor rectangles and palette flashing demonstrated and corrected; installed terrain-only correction.2077 native water checks and246 registered-mod assertions pass. Saves preserved; corrected planner ready. WP7 OPEN; WP8 HELD.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -923,5 +923,12 @@
     "raft_proposal": "validation/wp7-raft-enclosure-proposal.json",
     "raft_implementation_authorized": true,
     "raft_opening_implemented": true
+  },
+  "WP7_exposed_ice_floor_correction": {
+    "status": "DEMONSTRATED_EXPOSED_FLOOR_DEFECT_CORRECTED_INSTALLED",
+    "report": "docs/WP7_EXPOSED_ICE_FLOOR_CORRECTION.md",
+    "receipt": "validation/wp7-exposed-ice-floor-correction.json",
+    "WP7": "OPEN",
+    "WP8": "HELD"
   }
 }

@@ -35,5 +35,10 @@
     "Actual boarded voyage, controls/pathfinding/world-wrap and full story replay remain unperformed; WP8 stays gated.",
     "Native render captures are recorded independently; full PNG byte identity across runs is not claimed.",
     "This geographic approval/installation is not full WP7 acceptance or a release."
-  ]
+  ],
+  "subsequent_playtest_visual_defect": {
+    "status": "DEMONSTRATED_AND_CORRECTED",
+    "receipt": "wp7-exposed-ice-floor-correction.json",
+    "prior_results_bounded_not_comprehensive_visual_acceptance": true
+  }
 }

@@ -1,3 +1,5 @@
+> **Playtest defect corrected, December 8:** [exposed ocean-floor squares and flashing](docs/WP7_EXPOSED_ICE_FLOOR_CORRECTION.md) are corrected and installed.2,077 native water checks and246 registered-mod assertions pass. Restart Exult; existing saves remain compatible and untouched. The planner baseline is refreshed. WP7 OPEN; WP8 HELD.
+
 > **Installed, December 8:** the owner-approved [mixed northern-ocean correction](docs/WP7_MIXED_ICE_INSTALLED.md) is installed and verified. Restart Exult and load the existing compatible save; no new game or conversion. Saves/settings/audio/executable are untouched. WP7 remains open; WP8 held. Earlier proposal-only text is historical.
 
 > **Mixed-ice WP7 review, December 8:** the [updated northern proposal](docs/WP7_MIXED_ROTATED_ICE_PROPOSAL.md) mixes 41 original-form groups and 21 approved rotations. 8,229 native assertions verify blocking, raft-sized clearance and persistence. Updated native maps are ready privately. Nothing installed; saves unchanged. WP7 open; WP8 held.

@@ -139,8 +139,13 @@ def main():
             result[y*W+x] = word
             water_changes += word != before[y*W+x]
     # Deterministic irregular placements, not rows or a new enclosing wall.
-    # Native donor rectangles include the complete 234 assembly and 11/12 base.
+    # A donor rectangle is a search envelope, not ownership of every floor in it.
+    # Native floor12/frame0 is a palette-cycling placeholder: copying its exposed
+    # neighbours produced the owner-reported flashing squares. Keep floor cells
+    # only beneath the complete selected assembly's actual graphic bounds.
     water_before_ice = result.tobytes()
+    ice_offset,ice_size=struct.unpack_from('<II',shapes,128+234*8)
+    ice=shapes[ice_offset:ice_offset+ice_size]
     donors = []
     for g in json.loads(a.groups.read_text()):
         xs = [r['world_xyz'][0] for r in g]; ys = [r['world_xyz'][1] for r in g]
@@ -160,6 +165,13 @@ def main():
         if any((x-q['x'])**2+(y-q['y'])**2 < 90**2 for q in placements): continue
         g,x0,y0,x1,y1,cells = donors[rng.randrange(len(donors))]
         w,h = x1-x0+1,y1-y0+1
+        assembly_floor=set()
+        for r in g:
+            ax,ay,_=r['world_xyz'];fo=struct.unpack_from('<I',ice,4+r['frame']*4)[0]
+            right,left,above,below=struct.unpack_from('<4h',ice,fo)
+            assembly_floor.update((xx-x0,yy-y0)
+                for yy in range((ay*8+7-above)//8,(ay*8+7+below)//8+1)
+                for xx in range((ax*8+7-left)//8,(ax*8+7+right)//8+1))
         # Terrain resources retain five frame bits. Generic object reflection
         # is not a supported terrain rotation: the first native prototype
         # demonstrated its loss at load. Vary complete authored orientations.
@@ -172,7 +184,8 @@ def main():
             for dx in range(w):
                 v=cells[dy*w+dx]
                 # Surrounding donor water is matched to the new cold sea.
-                if v&1023 in (11,12,234): result[(y+dy)*W+x+dx]=v
+                if v&1023 == 234 or (v&1023 in (11,12) and (dx,dy) in assembly_floor):
+                    result[(y+dy)*W+x+dx]=v
         anchors=[[x+r['world_xyz'][0]-x0,y+r['world_xyz'][1]-y0,r['frame']] for r in g]
         placements.append({'x':x,'y':y,'width':w,'height':h,
             'source_bounds':[x0,y0,x1,y1], 'pieces':len(g),
