@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "scope": "MIX_APPROVED_ROTATED_ART_IN_NORTHERN_PROPOSAL_AND_VERIFY_NATIVE_BLOCKING",
+  "installed": false,
+  "map_implementation_approved": false,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "mixed_manifest_sha256": "abb58ba3279713551bf8f4f7a3763eb041fc3fffa234f41f5485490428f7d360",
+  "reviewed_previous_manifest_sha256": "a6e012f73856c1686fa73332865b8198d8aef085c5f604618b3a5c8a866f7a28",
+  "unchanged_installed_manifest_sha256": "2adc4775898a7daaf42804b03639839c23b768524b5935ace114fb48faf1a127",
+  "groups": {
+    "total": 62,
+    "original_form": 41,
+    "rotated": 21,
+    "each_rotation": 7,
+    "original_form_terrain_pieces": 272,
+    "rotated_static_IFIX_pieces": 84
+  },
+  "native_qualification": {
+    "completed": true,
+    "assertions": 8229,
+    "failures": 0,
+    "before_assertions": 3,
+    "mixed_assertions": 8226,
+    "original_source_references": 3,
+    "rotated_footprint_cells_checked_for_native_swim_AND_walk": 1344,
+    "native_swim_height": 4,
+    "native_walk_height": 3,
+    "raft_footprint": [
+      12,
+      12,
+      4
+    ],
+    "raft_lift": 0,
+    "raft_max_rise_drop": 0,
+    "raft_clearance_groups": 62,
+    "native_raft_clearance_anchor_positions": 6212,
+    "native_raft_footprint_blocked_across_all21_ice_groups": true,
+    "all84_rotated_IFIX_frames_present_at_correct_Map00_XYZ_frame": true,
+    "all272_remaining_original_form_pieces_present_and_swim_blocking": true,
+    "all356_actor_maps_membership_inventory_counts_duties_unchanged": true,
+    "all_original_quest_flags_unchanged": true,
+    "all_ten_original_raft_members_present": true,
+    "native_save_load_all84_new_static_pieces_persist": true,
+    "native_save_load_full64_cell_masks_for_each3_variant_persist": true,
+    "normal_native_shutdown": true,
+    "before_seconds": 4.93,
+    "mixed_seconds": 84.24
+  },
+  "native_fixture_setup": "Isolated copy of current same-mod continuation save. Native party teleports with eggs disabled are disclosed setup; no quest flags forced, no preceding campaign chain or owner desktop control. All collision calls use already-loaded active Map00; missing owning regions prepared through native entry. Observer parked outside every tested footprint.",
+  "host": {
+    "authorized_baseline_parent": "b7d1b71f708709977cae384df8a1c24bd31e18e6",
+    "CLI_only_source_successor": "e1060ecb5",
+    "published_matching_CLI_adapter": "3fb6e62ce",
+    "source_delta": "23 lines in cli_map.cc; no normal-gameplay or Restoration engine behavior",
+    "ancestor": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "ordinary_same_Exult_executable": true,
+    "executable_sha256": "b674b4d818021c04cc8e43410335c87cd8e2be041a9df5904128c3c21ecbf8df",
+    "compiled_cli_map_sha256": "f38bb928f7a690b42788f02a908f8bb45a70b1c80e5cce69e29ed6141407d5dc",
+    "build": "Existing Release/x64 ordinary output/object tree, v143 Hostx64, /Z7 /DPORTABLE_EXULT_WIN32. Existing dependency paths resolved; no duplicate framework/build tree.",
+    "production_engine_modified": false
+  },
+  "graphics": {
+    "format": "Native sparse shapes.vga FLEX; only shape234 populated; other game artwork falls back to original files.",
+    "sparse_bytes": 71447,
+    "original_frame_payloads_unchanged": [
+      0,
+      25
+    ],
+    "original_virtual_reflections_preserved": [
+      32,
+      57
+    ],
+    "new_explicit_frames": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "native_total_frame_count": 64,
+    "classic_IFIX_six_bit_frames_used": true,
+    "no_terrain_reflection_flag": true,
+    "shape_numbers_and_TFA_dimensions_metadata_files_unchanged": true,
+    "source_original_graphics_remain_private": true,
+    "AI_pixels_used": false
+  },
+  "terrain": {
+    "base_templates": 5407,
+    "mixed_templates": 5449
+  },
+  "structural_checks": {
+    "graphics_archive_contains_only_ice_shape234": true,
+    "all26_original_frame_payloads_byte_identical": true,
+    "all12_approved_rotations_byte_identical": true,
+    "all26_existing_virtual_reflections_preserved": true,
+    "64_frames_supported_by_classic_IFIX": true,
+    "existing_resource_changes_only_map_chunks_and14_IFIX": true,
+    "sole_new_resource_is_sparse_graphics": true,
+    "all_existing_IFIX_records_preserved": true,
+    "exactly84_new_static_IFIX_pieces": true,
+    "all_IREG_initgame_Usecode_actors_schedules_metadata_unchanged": true,
+    "all_existing_shared_templates_byte_identical": true,
+    "Map01_complete_grid_unchanged": true,
+    "zero_terrain_changes_outside_selected21_proposed_groups": true,
+    "all_preexisting_canonical_northern_ice_unchanged": true,
+    "raft_story_locality_unchanged": true,
+    "balanced_41_original21_rotated_groups": true,
+    "candidate_noninstallable": true
+  },
+  "structural_passed": 17,
+  "original_IFIX_records_and_Map01_unchanged": true,
+  "other_existing_resource_payloads_unchanged": 277,
+  "two_independent_outputs_reproduced": true,
+  "final_native_render": {
+    "map": 0,
+    "roofed_pieces": 144,
+    "piece_dimensions": [
+      2048,
+      2048
+    ],
+    "clean_exit": true
+  },
+  "preserved_owner_files_bytes_and_timestamps": 619,
+  "source_save_archive_unchanged": true,
+  "prototype_history": [
+    "Unloaded footprint returned null at a superchunk boundary: fixture prerequisite issue, not collision failure. Native owning-map entry used before retry.",
+    "A parked observer intersected a larger12x12 clearance query and was correctly detected as a dynamic blocker. Observer moved outside all tested bounds.",
+    "An observer staging coordinate exceeded world bounds and native teleport refused it. Staging bounded to valid coordinates. Incomplete prototypes retained and excluded from PASS totals.",
+    "Initial ordinary host rebuild encountered local PDB/dependency-path failures. Same normal build succeeded with /Z7, resolved installed dependencies and matching Hostx64 compiler/linker; no production code workaround."
+  ],
+  "limits": [
+    "Native static placement/height collision and clearance are demonstrated; an actual boarded voyage, pathfinding/control and world-wrap sailing remain NOT TESTED.",
+    "No new boarding/full raft story-chain replay or campaign-wide/official-executable certification. Original story resources/locality are unchanged.",
+    "New static-scenery IFIX integration uses existing native resources only. Graphics and raw fixtures are local/private, not released.",
+    "Owner reviews the mixed map before any installation. Current installed saves and mod remain unchanged."
+  ]
+}

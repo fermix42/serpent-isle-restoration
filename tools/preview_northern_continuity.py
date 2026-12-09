@@ -140,6 +140,7 @@ def main():
             water_changes += word != before[y*W+x]
     # Deterministic irregular placements, not rows or a new enclosing wall.
     # Native donor rectangles include the complete 234 assembly and 11/12 base.
+    water_before_ice = result.tobytes()
     donors = []
     for g in json.loads(a.groups.read_text()):
         xs = [r['world_xyz'][0] for r in g]; ys = [r['world_xyz'][1] for r in g]
@@ -210,6 +211,7 @@ def main():
     (a.output/'candidate-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     (a.output/'.incomplete').write_text('PROPOSAL ONLY - DO NOT INSTALL\n')
     (a.output/'private-placements.json').write_text(json.dumps(placements,indent=2)+'\n')
+    (a.output/'private-water-before-ice.bin').write_bytes(water_before_ice)
     (a.output/'proposal-receipt.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps(report))
 

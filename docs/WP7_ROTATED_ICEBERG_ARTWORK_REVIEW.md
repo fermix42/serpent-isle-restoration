@@ -1,3 +1,5 @@
+> **Subsequent owner approval:** the three artwork variants are approved for mixing into the [private northern proposal](WP7_MIXED_ROTATED_ICE_PROPOSAL.md). Native blocking/persistence is now qualified there; the artwork-only limitations below record the earlier stage. Nothing is installed.
+
 # Rotated iceberg artwork review — December 8, 2026
 
 Owner authorizes a few rotated variants using original graphics and blocking
