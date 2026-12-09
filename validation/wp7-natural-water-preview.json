@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "status": "NATIVE_QUALIFIED_OWNER_VISUAL_REVIEW_REQUIRED_NOT_INSTALLED",
+  "status": "SUPERSEDED_BY_OWNER_APPROVED_INSTALLED_COMBINED_WATER",
   "assertions": 7166,
   "failures": 0,
   "source_pattern_rectangles_before": 49,
@@ -113,7 +113,7 @@
     "audit_temperate_water_geometry.py": "8340380308916035595e84b97b17b27a1b33662559971bb0ebc6edac90e3076c"
   },
   "installed_planner_baseline_advanced": false,
-  "implementation_authorized": false,
+  "implementation_authorized": true,
   "native_compatibility_host": "e1060ecb57790d766d50ab6f94086138ed86e9a5",
   "limitations": [
     "Owner visual approval is pending; no revised mod payload installed.",
@@ -123,5 +123,9 @@
     "No campaign replay or sailing qualification."
   ],
   "latest_local_visual_finding": "MOONSHADE_OFFSHORE_EDIT_BOUNDARY_REMNANTS",
-  "local_followup": "validation/wp7-moonshade-water-review.json"
+  "local_followup": "validation/wp7-moonshade-water-review.json",
+  "review_stage_status": "NATIVE_QUALIFIED_OWNER_VISUAL_REVIEW_REQUIRED_NOT_INSTALLED",
+  "owner_visual_approval_pending": false,
+  "approved_installed_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+  "installation_receipt": "validation/wp7-approved-water-blending.json"
 }

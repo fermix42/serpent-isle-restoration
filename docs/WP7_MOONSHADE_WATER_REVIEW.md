@@ -1,3 +1,5 @@
+> December 9 installation update: the owner approved the combined revised water blending and Moonshade correction. The exact reviewed candidate is now [installed and validated](WP7_APPROVED_WATER_BLENDING.md); earlier preview/hold statements below are historical. Saves/settings preserved. WP7 OPEN; WP8 HELD.
+
 # Moonshade southern/southeastern water review - December 9, 2026
 
 The owner identified irregular offshore strips and patches in the pending natural-water preview, south and southeast of Moonshade. A local revision is prepared and natively checked. **Review only; not installed. WP7 OPEN; WP8 HELD.** The installed mod and planner baseline remain unchanged.

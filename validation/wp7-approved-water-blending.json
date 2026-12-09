@@ -1,0 +1,63 @@
+{
+  "status": "INSTALLED_VERIFIED",
+  "date": "2026-12-09",
+  "installed_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+  "previous_manifest_sha256": "6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b",
+  "backup": "Complete preceding mod and descriptor retained locally in the DWD backup directory.",
+  "changed_payloads": [
+    "u7chunks",
+    "u7map"
+  ],
+  "verified_payloads": 294,
+  "protected_existing_files": 628,
+  "expected_existing_changes": 3,
+  "other_existing_files_bytes_and_timestamps_unchanged": 625,
+  "native_before_after_assertions": 8521,
+  "changed_temperate_water_tiles": 910676,
+  "appended_templates": 2127,
+  "cold_water_and_existing_transitions_unchanged": true,
+  "save_conversion_required": false,
+  "saves_current_gamedat_config_audio_executable_untouched": true,
+  "restart_engine": true,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "owner_approval_date": "2026-12-09",
+  "owner_approved_scope": "Revised continuous water blending including the Moonshade correction; WP7 remains open.",
+  "final_validation": {
+    "completed": true,
+    "installed_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+    "all294_installed_payload_hashes_verified": true,
+    "registered_mod_without_patch_override": true,
+    "registered_assertions": 749,
+    "registered_failures": 0,
+    "coverage": {
+      "replacement_words": 93,
+      "prior_rectangle_centers": 49,
+      "moonshade_samples": 418,
+      "unique_initial_samples": 560
+    },
+    "registered_water_animation_blue_pixels": 6660,
+    "owner_existing_files_unchanged_except_three_authorized_replacements": 625,
+    "save_archives_current_gamedat_settings_audio_executable_untouched": true,
+    "compatible_same_mod_save_loaded_saved_reloaded_disposably": true,
+    "planner": {
+      "dataset": "e3f9f3b29f2670a71d6e29411c67bfe1051ede4f6af0684cc767ef83da210699",
+      "images": 864,
+      "new_native_images": 288,
+      "painted_intent_modified": false,
+      "historical_advisories_retained_conservatively": true
+    },
+    "WP7": "OPEN",
+    "WP8": "HELD"
+  },
+  "earlier_validation_reused": {
+    "global_native_assertions": 7166,
+    "local_moonshade_assertions": 1355,
+    "failures": 0
+  },
+  "limitations": [
+    "WP7 overall geographic acceptance remains open; WP8 sailing remains held.",
+    "No full campaign replay or unrelated mechanics audit was performed.",
+    "Same-mod save continuation was tested with disposable copies; no foreign-save import qualification."
+  ]
+}

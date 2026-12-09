@@ -1,3 +1,5 @@
+> December 9 installation update: the owner approved the combined revised water blending and Moonshade correction. The exact reviewed candidate is now [installed and validated](WP7_APPROVED_WATER_BLENDING.md); earlier preview/hold statements below are historical. Saves/settings preserved. WP7 OPEN; WP8 HELD.
+
 > December 9 follow-up: the owner identified detached water strips south/southeast of Moonshade. The [local Moonshade join revision](WP7_MOONSHADE_WATER_REVIEW.md) fixes that editing-boundary remnant while preserving the previous preview elsewhere. Both remain review-only; nothing new installed.
 
 # WP7 natural water revision - December 8, 2026

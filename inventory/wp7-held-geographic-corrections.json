@@ -27,6 +27,7 @@
   ],
   "batch_rule": "Compose accepted exact-tile layers over one verified baseline after the owner releases the hold; never replace one review candidate with another.",
   "batch_receipt": "validation/wp7-approved-geography-batch.json",
-  "current_installed_manifest_sha256": "6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b",
-  "subsequent_temperate_water_receipt": "validation/wp7-temperate-ocean.json"
+  "current_installed_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+  "subsequent_temperate_water_receipt": "validation/wp7-temperate-ocean.json",
+  "subsequent_approved_water_receipt": "validation/wp7-approved-water-blending.json"
 }

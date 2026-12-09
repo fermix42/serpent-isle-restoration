@@ -124,5 +124,6 @@
   "latest_owner_visual_review": "REJECTED_RECTANGULAR_PATTERN",
   "visual_followup": "validation/wp7-natural-water-preview.json",
   "previous_distance_interpretation": "WITHDRAWN_NONWATER_WAVE_SCENERY_WAS_INCORRECTLY_TREATED_AS_COAST",
-  "runtime_validation_does_not_establish_visual_acceptance": true
+  "runtime_validation_does_not_establish_visual_acceptance": true,
+  "approved_correction_installation": "validation/wp7-approved-water-blending.json"
 }

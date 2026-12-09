@@ -909,13 +909,13 @@
     "raft_opening_receipt": "validation/wp7-raft-opening.json"
   },
   "geographic_corrections_gate": {
-    "baseline_manifest_sha256": "6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b",
+    "baseline_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
     "selection_and_proposed_result_approval_required": true,
     "additional_relocations_implemented": true,
     "raft_decision": "inventory/owner-northwest-raft-enclosure-decision.json",
     "planner_report": "docs/WP7_GEOGRAPHIC_CORRECTION_PLANNER.md",
     "planner_receipt": "validation/wp7-geographic-planner.json",
-    "planner_status": "CURRENT_TEMPERATE_OCEAN_INSTALLED_BASELINE_READY",
+    "planner_status": "CURRENT_APPROVED_WATER_INSTALLED_BASELINE_READY",
     "automated_planner_checks_passed": 50,
     "approved_cleanup_authorized": true,
     "approved_cleanup_only": true,
@@ -923,7 +923,7 @@
     "raft_proposal": "validation/wp7-raft-enclosure-proposal.json",
     "raft_implementation_authorized": true,
     "raft_opening_implemented": true,
-    "planner_dataset": "de256f3403d4982da9594171d8d97f1f3918bdf6931774e44303b8b57a74b6d1"
+    "planner_dataset": "e3f9f3b29f2670a71d6e29411c67bfe1051ede4f6af0684cc767ef83da210699"
   },
   "WP7_exposed_ice_floor_correction": {
     "status": "DEMONSTRATED_EXPOSED_FLOOR_DEFECT_CORRECTED_INSTALLED",
@@ -982,24 +982,36 @@
     "WP7": "OPEN",
     "WP8": "HELD",
     "visual_acceptance": "OWNER_REJECTED_RECTANGULAR_PATTERN",
-    "followup": "validation/wp7-natural-water-preview.json"
+    "followup": "validation/wp7-natural-water-preview.json",
+    "approved_correction_installation": "validation/wp7-approved-water-blending.json"
   },
   "WP7_natural_water_preview": {
-    "status": "NATIVE_QUALIFIED_OWNER_VISUAL_REVIEW_REQUIRED_NOT_INSTALLED",
+    "status": "OWNER_APPROVED_COMBINED_WATER_INSTALLED_VALIDATED",
     "report": "docs/WP7_NATURAL_WATER_PREVIEW.md",
     "receipt": "validation/wp7-natural-water-preview.json",
-    "implementation_authorized": false,
-    "installed_baseline_unchanged": true,
+    "implementation_authorized": true,
+    "installed_baseline_unchanged": false,
     "WP7": "OPEN",
     "WP8": "HELD",
-    "local_followup": "validation/wp7-moonshade-water-review.json"
+    "local_followup": "validation/wp7-moonshade-water-review.json",
+    "owner_visual_approval_pending": false,
+    "installation_receipt": "validation/wp7-approved-water-blending.json"
   },
   "WP7_moonshade_water_review": {
-    "status": "NATIVE_QUALIFIED_LOCAL_PREVIEW_NOT_INSTALLED",
+    "status": "OWNER_APPROVED_COMBINED_WATER_INSTALLED_VALIDATED",
     "report": "docs/WP7_MOONSHADE_WATER_REVIEW.md",
     "receipt": "validation/wp7-moonshade-water-review.json",
-    "owner_visual_approval_pending": true,
-    "installed_baseline_unchanged": true,
+    "owner_visual_approval_pending": false,
+    "installed_baseline_unchanged": false,
+    "WP7": "OPEN",
+    "WP8": "HELD",
+    "implementation_authorized": true,
+    "installation_receipt": "validation/wp7-approved-water-blending.json"
+  },
+  "WP7_approved_water_blending": {
+    "status": "OWNER_APPROVED_INSTALLED_VALIDATED",
+    "report": "docs/WP7_APPROVED_WATER_BLENDING.md",
+    "receipt": "validation/wp7-approved-water-blending.json",
     "WP7": "OPEN",
     "WP8": "HELD"
   }
