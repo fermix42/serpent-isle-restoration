@@ -96,5 +96,9 @@
   ],
   "independent_conversions_identical_payloads": 294,
   "compatibility_host_source": "e1060ecb57790d766d50ab6f94086138ed86e9a5",
-  "compatibility_host_engine_runtime_unchanged": true
+  "compatibility_host_engine_runtime_unchanged": true,
+  "followup_full_map_black_gap_audit": {
+    "receipt": "wp7-full-map-black-gap-audit.json",
+    "previous_pass_not_whole_map_black_gap_qualification": true
+  }
 }

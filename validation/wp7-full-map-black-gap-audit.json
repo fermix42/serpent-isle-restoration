@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "status": "FULL_MAP00_BLACK_GAP_AUDIT_COMPLETE_DEMONSTRATED_DEFECTS_CORRECTED_INSTALLED",
+  "scope": "Entire3072x3072 Map00, roofed and roofless; original, before and corrected native exports. Black/void terrain, visible black exposure and native frame references; not general visual/campaign acceptance.",
+  "map00_tiles_per_layer": 9437184,
+  "native_pixels_per_layer": 603979776,
+  "native_images_per_state": 288,
+  "native_states": [
+    "original",
+    "previous_installed",
+    "corrected"
+  ],
+  "raw_black_or_transparent_floor_components_before": 960,
+  "raw_black_or_transparent_floor_tiles_before": 750637,
+  "original_or_patch_graphics_distinct_terrain_words_checked": 7429,
+  "invalid_native_terrain_frame_references": 0,
+  "visible_black_floor_ocean_edge_candidate_components_before": 9,
+  "corrected_northern_components": 3,
+  "corrected_northern_tiles": 78,
+  "newly_exposed_cliff_component": 1,
+  "corrected_cliff_tiles": 6,
+  "unchanged_original_scene_edge_review_cases": [
+    {
+      "name": "Ice-cliff void edge",
+      "world_context": [
+        1999,
+        1014
+      ],
+      "classification": "UNCHANGED_ORIGINAL_SCENE_EDGE_PRESERVED_FOR_GEOGRAPHIC_REVIEW"
+    },
+    {
+      "name": "Small western cliff details",
+      "world_context": [
+        830,
+        1180
+      ],
+      "classification": "UNCHANGED_ORIGINAL_SCENE_EDGE_PRESERVED_FOR_GEOGRAPHIC_REVIEW"
+    },
+    {
+      "name": "Dock and cliff boundary",
+      "world_context": [
+        2110,
+        1247
+      ],
+      "classification": "UNCHANGED_ORIGINAL_SCENE_EDGE_PRESERVED_FOR_GEOGRAPHIC_REVIEW"
+    },
+    {
+      "name": "Small eastern cliff detail",
+      "world_context": [
+        2030,
+        1288
+      ],
+      "classification": "UNCHANGED_ORIGINAL_SCENE_EDGE_PRESERVED_FOR_GEOGRAPHIC_REVIEW"
+    },
+    {
+      "name": "Southern wall edge",
+      "world_context": [
+        1428,
+        2013
+      ],
+      "classification": "UNCHANGED_ORIGINAL_SCENE_EDGE_PRESERVED_FOR_GEOGRAPHIC_REVIEW"
+    }
+  ],
+  "unchanged_original_scene_edge_review_tiles": 80,
+  "new_entirely_black_tiles_against_original_before": 1,
+  "new_entirely_black_tiles_against_original_after": 0,
+  "newly_exposed_void_floor_tiles_both_layers_before": 6,
+  "corrected_northern_tiles_zero_black_pixels_both_layers_after": 78,
+  "corrected_cliff_black_pixel_counts_no_greater_than_original_both_layers": true,
+  "exact_changed_tiles": 84,
+  "changed_payloads": [
+    "u7map",
+    "u7chunks"
+  ],
+  "other_payloads_unchanged": 292,
+  "shared_terrain_prefix_unchanged": true,
+  "appended_templates": 5,
+  "independent_conversions_identical_payloads": 294,
+  "native_before_assertions": 85,
+  "native_candidate_assertions": 169,
+  "registered_installed_mod_assertions": 414,
+  "native_failures": 0,
+  "same_native_cliff_swim_walk_masks_at_all_six_tiles": true,
+  "save_load_persistence": true,
+  "quest_flags_unchanged": true,
+  "retained_ice_original_raft_story_and_shore_junctions_unchanged": true,
+  "installed_manifest_sha256": "9b9c29a29215ca5de55552e6fe9ebf294e5e01e0685885f32a0ec3f2f2fb691b",
+  "previous_manifest_sha256": "6a72b9eea8875af70ca9dfac8e4e62ab9393f5bc61277bf178754f7cdea4981a",
+  "exact_ledger_sha256": "d49182651b0daabdb21afcdeee9d1a37a62330304a8b02ddd0283ca45b133a22",
+  "protected_existing_files": 625,
+  "expected_existing_file_changes": 3,
+  "other_existing_files_bytes_timestamps_unchanged": 622,
+  "complete_previous_mod_backup": true,
+  "saves_gamedat_config_audio_executable_untouched": true,
+  "save_conversion_required": false,
+  "new_game_required": false,
+  "restart_engine": true,
+  "planner_dataset": "492f8f22b83693bfbbfb3aabcdd77c1a19fa62b2f04ec8bc41b7f80cf45fec44",
+  "planner_images": 864,
+  "fresh_corrected_Map00_images": 288,
+  "original_Map01_images_retained_with_resource_proof": true,
+  "planner_scene_edge_review_overlays": 5,
+  "painted_intent_modified": false,
+  "production_engine_changes": false,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "qualification_correction": "The previous exposed-floor pass was corridor/placement scoped. It did not perform this whole-map black-gap scan and did not reach the Y832-833 strips.",
+  "limits": [
+    "Map00 black/void exposure and terrain-frame audit; Map01 dungeon black interiors are not cleared or newly qualified.",
+    "Unchanged original cliff/interior/wall edge cases are flagged for geographic review and preserved. Original darkness is not automatically reclassified as ocean.",
+    "Native full-map atlas exports complement disposable live renderer/collision/save-load checks; they are not full campaign or general whole-world visual acceptance.",
+    "Actual raft voyage, boarding/control/pathfinding/world-wrap and official-executable owner acceptance remain separate gates."
+  ]
+}

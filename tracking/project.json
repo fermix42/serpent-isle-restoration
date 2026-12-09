@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "WP7 exposed ocean-floor rectangles and palette flashing demonstrated and corrected; installed terrain-only correction.2077 native water checks and246 registered-mod assertions pass. Saves preserved; corrected planner ready. WP7 OPEN; WP8 HELD.",
+  "snapshot": "Whole-Map00 roofed/roofless black-gap audit completed;84 exact terrain cells corrected and installed (78 northern strips,6 newly exposed cliff floors).85 before,169 candidate and414 registered installed assertions pass. Five unchanged original scene edges flagged in updated planner. Owner saves preserved. WP7 OPEN; WP8 HELD.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -928,6 +928,14 @@
     "status": "DEMONSTRATED_EXPOSED_FLOOR_DEFECT_CORRECTED_INSTALLED",
     "report": "docs/WP7_EXPOSED_ICE_FLOOR_CORRECTION.md",
     "receipt": "validation/wp7-exposed-ice-floor-correction.json",
+    "WP7": "OPEN",
+    "WP8": "HELD"
+  },
+  "WP7_full_map_black_gap_audit": {
+    "status": "FULL_MAP00_BLACK_GAP_AUDIT_COMPLETE_DEMONSTRATED_DEFECTS_CORRECTED_INSTALLED",
+    "report": "docs/WP7_FULL_MAP_BLACK_GAP_AUDIT.md",
+    "receipt": "validation/wp7-full-map-black-gap-audit.json",
+    "unchanged_scene_edge_review_cases": 5,
     "WP7": "OPEN",
     "WP8": "HELD"
   }

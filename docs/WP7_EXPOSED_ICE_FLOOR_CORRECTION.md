@@ -1,3 +1,5 @@
+> **Follow-up full-map audit:** this earlier corridor/placement pass did not reach the black strips at Y832–833. See [whole-Map00 black-gap coverage and correction](WP7_FULL_MAP_BLACK_GAP_AUDIT.md).
+
 # Exposed ice-floor correction â€” December 8, 2026
 
 The owner's normal playtest demonstrated square and rectangular ocean remnants,
