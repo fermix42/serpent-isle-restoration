@@ -68,6 +68,11 @@ def main():
             continue
         x0, y0, x1, y1 = bounds(i%W, i//W, (word>>10)&31, True)
         covered.update(yy*W+xx for yy in range(y0, y1+1) for xx in range(x0, x1+1))
+    # Whole rings require interior flat artwork even where every individual
+    # sprite is transparent. Sprite bounds alone are not assembly protection.
+    from iceberg_assemblies import assemblies
+    for group in assemblies({(i%W,i//W) for i,v in enumerate(before) if v&1023 == 234}):
+        covered.update(y*W+x for x,y in group['core'])
     placements = json.loads(a.placements.read_text())
     for q in json.loads(a.rotated.read_text()):
         covered.update(yy*W+xx for yy in range(q['y'], q['y']+q['height'])
