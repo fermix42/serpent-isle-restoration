@@ -1,3 +1,5 @@
+> **Temperate ocean updated, December 8:** [original-data analysis and installed correction](docs/WP7_TEMPERATE_OCEAN.md) extend native coastal ripples into recovered ocean, retaining offshore plain water and northern ice. 2,225 before/after and267 registered-mod assertions pass. Saves/settings preserved; restart Exult. WP7 OPEN; WP8 HELD.
+
 > **Approved geographic batch installed, December 8:** all three reviewed cliff corrections are installed and validated: southern cap, connected icy bank and both dock end caps. [Report and limitations](docs/WP7_APPROVED_GEOGRAPHY_BATCH.md). Restart Exult and load the existing compatible save; no conversion. Saves/settings preserved. Earlier hold/proposal entries are historical. WP7 OPEN; WP8 HELD.
 
 > **Dock/cliff review, December 8:** [native end-cap proposal](docs/WP7_DOCK_CLIFF_REVIEW.md) closes both cut tips without expanding their collision footprints or changing the dock/platform. Native presence, clearance and save/load checks pass. All geographic implementation remains explicitly held; installed mod and saves are unchanged. WP7 OPEN; WP8 HELD.

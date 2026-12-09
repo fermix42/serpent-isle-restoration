@@ -909,20 +909,21 @@
     "raft_opening_receipt": "validation/wp7-raft-opening.json"
   },
   "geographic_corrections_gate": {
-    "baseline_manifest_sha256": "2adc4775898a7daaf42804b03639839c23b768524b5935ace114fb48faf1a127",
+    "baseline_manifest_sha256": "6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b",
     "selection_and_proposed_result_approval_required": true,
     "additional_relocations_implemented": true,
     "raft_decision": "inventory/owner-northwest-raft-enclosure-decision.json",
     "planner_report": "docs/WP7_GEOGRAPHIC_CORRECTION_PLANNER.md",
     "planner_receipt": "validation/wp7-geographic-planner.json",
-    "planner_status": "CURRENT_INSTALLED_CLEANUP_BASELINE_READY",
+    "planner_status": "CURRENT_TEMPERATE_OCEAN_INSTALLED_BASELINE_READY",
     "automated_planner_checks_passed": 50,
     "approved_cleanup_authorized": true,
     "approved_cleanup_only": true,
     "other_geographic_changes_require_owner_review": true,
     "raft_proposal": "validation/wp7-raft-enclosure-proposal.json",
     "raft_implementation_authorized": true,
-    "raft_opening_implemented": true
+    "raft_opening_implemented": true,
+    "planner_dataset": "de256f3403d4982da9594171d8d97f1f3918bdf6931774e44303b8b57a74b6d1"
   },
   "WP7_exposed_ice_floor_correction": {
     "status": "DEMONSTRATED_EXPOSED_FLOOR_DEFECT_CORRECTED_INSTALLED",
@@ -971,6 +972,13 @@
   "WP7_approved_geography_batch": {
     "status": "INSTALLED_VALIDATED",
     "receipt": "validation/wp7-approved-geography-batch.json",
+    "WP7": "OPEN",
+    "WP8": "HELD"
+  },
+  "WP7_temperate_ocean": {
+    "status": "INSTALLED_VALIDATED_OWNER_VISUAL_ACCEPTANCE_PENDING",
+    "report": "docs/WP7_TEMPERATE_OCEAN.md",
+    "receipt": "validation/wp7-temperate-ocean.json",
     "WP7": "OPEN",
     "WP8": "HELD"
   }

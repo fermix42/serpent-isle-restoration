@@ -1,0 +1,124 @@
+{
+  "status": "INSTALLED_VERIFIED",
+  "date": "2026-12-08",
+  "installed_manifest_sha256": "6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b",
+  "previous_manifest_sha256": "a75bed3f894017bb386a784eb6cecf50bcd424cccbc81137a7e3dad5a2c9b7e4",
+  "changed_payloads": [
+    "u7chunks",
+    "u7map"
+  ],
+  "verified_payloads": 294,
+  "protected_existing_files": 627,
+  "expected_existing_changes": 3,
+  "other_existing_files_bytes_and_timestamps_unchanged": 624,
+  "native_before_after_assertions": 2225,
+  "changed_temperate_water_tiles": 108009,
+  "appended_templates": 79,
+  "cold_water_and_existing_transitions_unchanged": true,
+  "save_conversion_required": false,
+  "saves_current_gamedat_config_audio_executable_untouched": true,
+  "restart_engine": true,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "backup": "Complete preceding mod and descriptor retained in local DWD backup directory.",
+  "registered_installed_assertions": 267,
+  "registered_installed_failures": 0,
+  "post_test_protected_files_unchanged": 624,
+  "qualification": {
+    "completed": true,
+    "assertions": 2225,
+    "failures": 0,
+    "native_samples": 692,
+    "water_words": 224,
+    "changed_regions": 473,
+    "native_render_images": 288,
+    "normal_palette_animation_blue_pixels": 276,
+    "all294_payloads_independently_reproduced": true,
+    "all_protected_files_unchanged_before_install": true,
+    "installed_manifest_sha256": "6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b"
+  },
+  "terrain": {
+    "status": "TEMPERATE_OCEAN_NATIVE_QUALIFICATION_REQUIRED",
+    "baseline_manifest_sha256": "a75bed3f894017bb386a784eb6cecf50bcd424cccbc81137a7e3dad5a2c9b7e4",
+    "changed_tiles": 108009,
+    "appended_templates": 79,
+    "donor_patches": 981,
+    "used_donors": 236,
+    "cold_guard_tiles_skipped": 538,
+    "minimum_y": 934,
+    "maximum_coast_distance": 91,
+    "coast_distance_metric": "four-neighbor water-path distance; cap112, full native donor patterns selected by four-point distance profile",
+    "cold_policy": "Y<900 unchanged; existing cold/transition words unchanged; at least96 water-path tiles from northern ice/cold texture",
+    "original_recovery_mask_sha256": "14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd",
+    "unchanged_original_plain_water_outside_recovery": true,
+    "all_changed_cells_identical_water_TFA": true,
+    "shared_terrain_prefix_unchanged": true,
+    "other292_payloads_unchanged": true,
+    "WP7": "OPEN",
+    "WP8": "HELD",
+    "source_sha256": {
+      "u7map": "c6d4592f841cb71f4a09b80b2379ff28a8d0a3ffc4729f3d5b0a7787cd2c9488",
+      "u7chunks": "edfb1e095d2da7f0d106763512375cf71bd8c0a399744f8b354cf22728dcd61d",
+      "tfa.dat": "36df7ba7cae42ef9fb1f75ddc0636ecdde445a4273f32875de1edccfc839036a",
+      "shapes.vga": "93d13e4856e1df6de9c6e2b1a707af46fbede4b170c29eaf22bd474eea9419dc"
+    }
+  },
+  "planner": {
+    "dataset": "de256f3403d4982da9594171d8d97f1f3918bdf6931774e44303b8b57a74b6d1",
+    "images": 864,
+    "new_native_images": 288,
+    "painted_intent_modified": false,
+    "historical_advisories_retained_conservatively": true
+  },
+  "original_coastal_statistics": {
+    "2": {
+      "ripple": 58709,
+      "plain": 52551
+    },
+    "1": {
+      "ripple": 189471,
+      "plain": 43194
+    },
+    "0": {
+      "ripple": 200477,
+      "plain": 135182
+    },
+    "3": {
+      "ripple": 14841,
+      "plain": 63348
+    },
+    "4": {
+      "plain": 61629,
+      "ripple": 3763
+    },
+    "5": {
+      "plain": 55998,
+      "ripple": 380
+    },
+    "6": {
+      "plain": 52100,
+      "ripple": 2
+    },
+    "7": {
+      "plain": 48141
+    },
+    "8": {
+      "plain": 45152
+    },
+    "9": {
+      "plain": 42248
+    },
+    "10": {
+      "plain": 2587
+    },
+    "11": {
+      "plain": 368256
+    }
+  },
+  "limitations": [
+    "Coastal-distance pattern is inferred from original authored terrain, not an engine water-depth algorithm.",
+    "Representative runtime sampling covers every new shape/frame and changed 16-tile region; not every changed world tile queried individually.",
+    "Owner visual acceptance and WP8 sailing remain pending.",
+    "No full campaign replay or unrelated script/mechanics audit."
+  ]
+}
