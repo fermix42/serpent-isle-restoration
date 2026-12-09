@@ -991,6 +991,16 @@
     "implementation_authorized": false,
     "installed_baseline_unchanged": true,
     "WP7": "OPEN",
+    "WP8": "HELD",
+    "local_followup": "validation/wp7-moonshade-water-review.json"
+  },
+  "WP7_moonshade_water_review": {
+    "status": "NATIVE_QUALIFIED_LOCAL_PREVIEW_NOT_INSTALLED",
+    "report": "docs/WP7_MOONSHADE_WATER_REVIEW.md",
+    "receipt": "validation/wp7-moonshade-water-review.json",
+    "owner_visual_approval_pending": true,
+    "installed_baseline_unchanged": true,
+    "WP7": "OPEN",
     "WP8": "HELD"
   }
 }

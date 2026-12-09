@@ -1,3 +1,5 @@
+> December 9 follow-up: the owner identified detached water strips south/southeast of Moonshade. The [local Moonshade join revision](WP7_MOONSHADE_WATER_REVIEW.md) fixes that editing-boundary remnant while preserving the previous preview elsewhere. Both remain review-only; nothing new installed.
+
 # WP7 natural water revision - December 8, 2026
 
 The owner rejected the installed temperate-water pattern because it retained a perfect square. The source-placement method was physically qualified but visually inadequate. A revised native Exult preview is ready. **Not installed; owner visual review is required. WP7 OPEN; WP8 HELD.** The installed mod, planner baseline, saves and settings remain unchanged.

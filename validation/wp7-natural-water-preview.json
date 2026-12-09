@@ -121,5 +121,7 @@
     "Original authors used variation at a range of offshore distances; the preceding strict distance interpretation is withdrawn.",
     "Runtime coverage samples each resulting terrain template and every new native shape/frame, not every changed tile.",
     "No campaign replay or sailing qualification."
-  ]
+  ],
+  "latest_local_visual_finding": "MOONSHADE_OFFSHORE_EDIT_BOUNDARY_REMNANTS",
+  "local_followup": "validation/wp7-moonshade-water-review.json"
 }

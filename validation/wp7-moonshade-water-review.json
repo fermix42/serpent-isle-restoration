@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-09",
+  "status": "NATIVE_QUALIFIED_LOCAL_PREVIEW_NOT_INSTALLED",
+  "assertions": 1355,
+  "failures": 0,
+  "native_render_images": 288,
+  "local_world_word_changes": 185810,
+  "visibly_changed_native_flat_tiles": 46315,
+  "aliases_with_identical_artwork": 139495,
+  "offshore_check_region": [
+    2730,
+    2080,
+    2831,
+    2591
+  ],
+  "nonplain_flat_tiles_in_check_region": {
+    "previous": 8858,
+    "proposed": 0
+  },
+  "all294_payloads_independently_reproduced": true,
+  "protected_files_bytes_and_timestamps_unchanged": 628,
+  "installed_manifest_unchanged": "6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b",
+  "reference_preview_manifest_sha256": "3e87b435abe66a3f4691e23141fc930dc54dd05bd470de99941c30758cbac280",
+  "preview_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+  "owner_visual_approval_pending": true,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "finding": "The original broad textured sea was fragmented by the prior preview editing boundary; retained original ripples outside its32-tile join appeared as detached strips and patches.",
+  "source_provenance": {
+    "region": [
+      2400,
+      2000,
+      2969,
+      2749
+    ],
+    "ripple_provenance": [
+      {
+        "case": [
+          "altered_by_preview",
+          "changed_original",
+          "outside_recovery"
+        ],
+        "count": 20329,
+        "examples": [
+          [
+            2516,
+            2000,
+            19
+          ],
+          [
+            2517,
+            2000,
+            1043
+          ],
+          [
+            2518,
+            2000,
+            2067
+          ],
+          [
+            2519,
+            2000,
+            3091
+          ]
+        ]
+      },
+      {
+        "case": [
+          "retained_from_installed",
+          "matches_original",
+          "outside_recovery"
+        ],
+        "count": 44937,
+        "examples": [
+          [
+            2527,
+            2000,
+            3091
+          ],
+          [
+            2528,
+            2000,
+            30
+          ],
+          [
+            2529,
+            2000,
+            1043
+          ],
+          [
+            2530,
+            2000,
+            2067
+          ]
+        ]
+      }
+    ]
+  },
+  "local_structural_checks": {
+    "local_changed_tiles": 185810,
+    "native_samples": 418,
+    "replacement_native_words": 75,
+    "resulting_local_templates": 349,
+    "changed_world_regions": 1112,
+    "bounds": [
+      1971,
+      1945,
+      3061,
+      2868
+    ],
+    "all_other_world_tiles_identical_to_previous_preview": true,
+    "all_local_changes_native_water_TFA_identical": true,
+    "harbor_northern_water_land_ownership_unchanged": true,
+    "other292_payloads_identical_to_previous_preview": true,
+    "base_shared_terrain_prefix_unchanged": true,
+    "preview_manifest_sha256": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace"
+  },
+  "wave_scenery_terrain_roots_preserved": 161,
+  "implementation_authorized": false,
+  "previous_global_native_checks_reused": 7166,
+  "current_local_native_checks": 1355,
+  "land_harbor_northern_water_scenery_ownership_scripts_preserved": true,
+  "installed_planner_baseline_advanced": false,
+  "limitations": [
+    "Owner visual approval is pending; this local revision is not installed.",
+    "Local checks extend the prior qualified natural-water preview; the full campaign and full global runtime suite were not repeated.",
+    "The local offshore check is a targeted texture measure, not a general aesthetic guarantee.",
+    "139495 changed native-word aliases have identical original artwork; visible artwork changes affect46315 tiles.",
+    "No sailing qualification or production engine changes."
+  ]
+}

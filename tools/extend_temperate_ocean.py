@@ -53,10 +53,21 @@ def smooth(value):
     return value * value * (3 - 2 * value)
 
 
+def moonshade_join_weight(x, y):
+    """Local water-art join, with a rounded feather and an unchanged harbor."""
+    radius = math.hypot((x-2450)/620, (y-2330)/570)
+    if radius >= 1:
+        return 0.
+    east = smooth((x-2440)/64) * smooth((y-1940)/64)
+    south = smooth((y-2360)/64) * smooth((x-1960)/64)
+    return (1-smooth((radius-.82)/.18)) * max(east, south)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('base', 'static', 'ocean-mask', 'cold-reference', 'pre-cold-base', 'output'):
         parser.add_argument('--' + name, type=Path, required=True)
+    parser.add_argument('--moonshade-join', action='store_true', help='Preview the local south/southeast Moonshade offshore join only; preserve the established preview elsewhere')
     a = parser.parse_args()
     out = a.output.resolve()
     if out.exists() or not out.is_relative_to(Path(__file__).resolve().parents[3] / 'test-output'):
@@ -191,7 +202,8 @@ def main():
     context = 0
     for i, old in enumerate(before):
         x, y, native = i % W, i // W, old & 32767
-        if not ocean[i] or y < 900 or protected_blend[i] or native not in pixels or cold_distance[i] <= 288 or seam_distance[i] >= 96:
+        local_weight = moonshade_join_weight(x, y) if a.moonshade_join else 0.
+        if not ocean[i] or y < 900 or protected_blend[i] or native not in pixels or cold_distance[i] <= 288 or (seam_distance[i] >= 96 and local_weight <= 0):
             continue
         # Continuous world-coordinate field; no 16-tile donor decision boundaries.
         d = coast_distance[i] / 3
@@ -199,7 +211,7 @@ def main():
         strength = smooth((d-1)/9) * (1-smooth((d-(42+warp))/(45+warp/3)))
         wave = atlas[(y%16)*16+x%16] & 32767
         target = blend(8200, wave, round(32*strength))
-        weight = 1-smooth(seam_distance[i]/96)
+        weight = max(1-smooth(seam_distance[i]/96), local_weight)
         new = blend(native, target, round(32*weight))
         if new != native:
             after[i] = new
@@ -237,6 +249,8 @@ def main():
               'cold_water_guard':'Y<900 unchanged; native cold/transition words protected; 96 water-path tile exclusion',
               'shared_terrain_prefix_unchanged':True,'other292_payloads_unchanged':True,
               'land_objects_scripts_ownership_unchanged':True,'disconnected_water_unchanged':True,'WP7':'OPEN','WP8':'HELD'}
+    if a.moonshade_join:
+        report['moonshade_join'] = {'status':'LOCAL_PREVIEW_NOT_INSTALLED','reference_preview_manifest_sha256':'3e87b435abe66a3f4691e23141fc930dc54dd05bd470de99941c30758cbac280','region_center':[2450,2330],'rounded_feather_radii':[620,570],'scope':'south/southeast open ocean; harbor gate retained; apply the existing continuous field beyond the old recovery/context boundary'}
     manifest.update(stage='WP7_CONTINUOUS_TEMPERATE_WATER_PREVIEW',installable_for_compatibility_testing=False,
                     output_sha256=hashes,temperate_water_preview=report)
     (out/'candidate-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
