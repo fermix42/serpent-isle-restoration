@@ -120,5 +120,9 @@
     "Representative runtime sampling covers every new shape/frame and changed 16-tile region; not every changed world tile queried individually.",
     "Owner visual acceptance and WP8 sailing remain pending.",
     "No full campaign replay or unrelated script/mechanics audit."
-  ]
+  ],
+  "latest_owner_visual_review": "REJECTED_RECTANGULAR_PATTERN",
+  "visual_followup": "validation/wp7-natural-water-preview.json",
+  "previous_distance_interpretation": "WITHDRAWN_NONWATER_WAVE_SCENERY_WAS_INCORRECTLY_TREATED_AS_COAST",
+  "runtime_validation_does_not_establish_visual_acceptance": true
 }

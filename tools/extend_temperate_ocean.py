@@ -1,94 +1,249 @@
-"""Extend original temperate coastal water patterns into restored ocean only.
+"""Prepare a continuous native-water preview without rectangular donor patches.
 
-Native pure-water donor patches are matched to retained-coast distance. Retained original
-water, cold water/transitions, land, objects and shared templates are immutable.
-Output is private and requires native qualification before installation.
+Preserve land, cold water, gameplay resources and existing shared templates.
+Only original warm-water flats are selected; no engine or artwork changes.
 """
-import argparse,hashlib,json,shutil,struct
+import argparse
 from array import array
-from collections import deque,Counter
+from collections import Counter, deque
+from functools import lru_cache
+import hashlib
+import json
+import math
 from pathlib import Path
-from refine_native_coastline import grid,W
+import shutil
+import struct
+from refine_native_coastline import grid, W
+from read_world_records import WorldRecords
+from owner_surface_protection import NATURAL
 
-def sha(b):return hashlib.sha256(b).hexdigest()
 
-def distances(world,allowed,seeds,limit):
-    n=len(world);d=bytearray([255])*n;q=deque()
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def water_distance(allowed, seeds, limit):
+    """Eight-neighbor 3/4 chamfer distance, constrained to native water."""
+    n = len(allowed)
+    distance = array('H', [65535]) * n
+    buckets = [deque() for _ in range(limit + 1)]
     for i in seeds:
-        if allowed[i] and d[i]>1:d[i]=1;q.append(i)
-    while q:
-        i=q.popleft();v=d[i]+1
-        if v>limit:continue
-        x=i%W
-        for j in(i-W if i>=W else i,i+W if i<n-W else i,i-1 if x else i,i+1 if x<W-1 else i):
-            if allowed[j]and d[j]>v:d[j]=v;q.append(j)
-    return d
+        if allowed[i] and distance[i] != 0:
+            distance[i] = 0
+            buckets[0].append(i)
+    for value, bucket in enumerate(buckets):
+        while bucket:
+            i = bucket.popleft()
+            if distance[i] != value:
+                continue
+            x, y = i % W, i // W
+            for dx, dy, cost in ((-1,0,3),(1,0,3),(0,-1,3),(0,1,3),
+                                 (-1,-1,4),(1,-1,4),(-1,1,4),(1,1,4)):
+                nx, ny, new = x + dx, y + dy, value + cost
+                if 0 <= nx < W and 0 <= ny < W and new <= limit:
+                    j = ny * W + nx
+                    if allowed[j] and new < distance[j]:
+                        distance[j] = new
+                        buckets[new].append(j)
+    return distance
+
+
+def smooth(value):
+    value = min(1., max(0., value))
+    return value * value * (3 - 2 * value)
+
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__)
-    for name in('base','static','ocean-mask','output'):p.add_argument('--'+name,type=Path,required=True)
-    a=p.parse_args();out=a.output.resolve()
-    if out.exists()or not out.is_relative_to(Path(__file__).resolve().parents[3]/'test-output'):raise ValueError('Fresh private workspace output required')
-    raw=(a.base/'candidate-manifest.json').read_bytes();assert sha(raw)=='a75bed3f894017bb386a784eb6cecf50bcd424cccbc81137a7e3dad5a2c9b7e4';m=json.loads(raw)
-    for n,h in m['output_sha256'].items():assert sha((a.base/'patch'/n).read_bytes())==h,n
-    md=(a.base/'patch/u7map').read_bytes();chunks=(a.base/'patch/u7chunks').read_bytes();before=grid(md,chunks);original=grid((a.static/'u7map').read_bytes(),(a.static/'u7chunks').read_bytes());tfa=(a.static/'tfa.dat').read_bytes();gfx=(a.static/'shapes.vga').read_bytes()
-    mask=a.ocean_mask.read_bytes();assert len(mask)==W*W and sha(mask)=='14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd'
-    water={s for s in range(1024)if tfa[s*3:s*3+3]==tfa[24:27]};allowed=bytearray(v&1023 in water for v in before);n=W*W
-    coast=[];cold=[]
-    for i,v in enumerate(before):
-        x,y=i%W,i//W;sh=v&1023
-        if y>=900 and not allowed[i]and sh!=48:
-            coast.extend(j for j in(i-W if i>=W else i,i+W if i<n-W else i,i-1 if x else i,i+1 if x<W-1 else i)if allowed[j])
-        if y<1400 and(sh in(3,6,31,73,234)or sh==12 and((v>>10)&31)>=6):
-            cold.extend(j for j in(i,i-W if i>=W else i,i+W if i<n-W else i,i-1 if x else i,i+1 if x<W-1 else i)if allowed[j])
-    dist=distances(before,allowed,coast,160);cold_dist=distances(before,allowed,cold,96)
-    valid=set()
-    for sh in(2,8,19,20,26,30,64,65):
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ('base', 'static', 'ocean-mask', 'cold-reference', 'pre-cold-base', 'output'):
+        parser.add_argument('--' + name, type=Path, required=True)
+    a = parser.parse_args()
+    out = a.output.resolve()
+    if out.exists() or not out.is_relative_to(Path(__file__).resolve().parents[3] / 'test-output'):
+        raise ValueError('Fresh private workspace output required')
+    raw = (a.base / 'candidate-manifest.json').read_bytes()
+    assert sha(raw) == '6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b'
+    manifest = json.loads(raw)
+    for name, digest in manifest['temperate_water']['source_sha256'].items():
+        assert sha((a.static/name).read_bytes()) == digest, name
+    for name, digest in manifest['output_sha256'].items():
+        assert sha((a.base / 'patch' / name).read_bytes()) == digest, name
+    mask = a.ocean_mask.read_bytes()
+    assert len(mask) == W*W and sha(mask) == '14e6666aab735cd815810eb58eb1c6fcae1b76e53e2a2e4c56b2a12af012d7fd'
+    md = (a.base / 'patch/u7map').read_bytes()
+    chunks = (a.base / 'patch/u7chunks').read_bytes()
+    before = grid(md, chunks)
+    original = grid((a.static / 'u7map').read_bytes(), (a.static / 'u7chunks').read_bytes())
+    tfa = (a.static / 'tfa.dat').read_bytes()
+    graphics = (a.static / 'shapes.vga').read_bytes()
+    palettes = (a.static / 'palettes.flx').read_bytes()
+    offset, size = struct.unpack_from('<II', palettes, 128)
+    palette = palettes[offset:offset+size]
+    water = {sh for sh in range(1024) if tfa[sh*3:sh*3+3] == tfa[24:27]}
+    index = WorldRecords(a.static)
+    decorative_water = {sh for sh, name in enumerate(index.names[:1024]) if name in ('waves', 'surf')}
+    # Water artwork is not a landmass, even when original collision flags block it.
+    allowed = bytearray(v & 1023 in water or v & 1023 in decorative_water for v in before)
+    flat_shapes = set()
+    for sh in range(1024):
+        offset, size = struct.unpack_from('<II', graphics, 128+8*sh)
+        if size >= 64 and struct.unpack_from('<I', graphics, offset)[0] != size:
+            flat_shapes.add(sh)
+    natural_flats = {sh for sh in flat_shapes if index.names[sh] in NATURAL and sh not in water}
+    mountains = {sh for sh, name in enumerate(index.names[:1024]) if name in ('mountain', 'snow mountain') and tfa[sh*3]&8 and tfa[sh*3]>>5 > 0}
+    land = bytearray(v & 1023 in natural_flats for v in before)
+    for i, value in enumerate(before):
+        sh = value & 1023
+        if sh in mountains:
+            x, y = i%W, i//W
+            xt, yt = 1+(tfa[sh*3+2]&7), 1+((tfa[sh*3+2]>>3)&7)
+            for yy in range(max(0,y-yt+1),y+1):
+                for xx in range(max(0,x-xt+1),x+1):
+                    land[yy*W+xx] = 1
+    # Cosmetic water continuity is confined to the ocean, not nearby inland pools.
+    for i, is_land in enumerate(land):
+        if is_land:
+            allowed[i] = 0
+    ocean = bytearray(W*W)
+    queue = deque()
+    boundary = list(range(W)) + list(range((W-1)*W, W*W))
+    boundary += [y*W+x for y in range(W) for x in (0,W-1)]
+    for i in boundary:
+        if allowed[i] and not ocean[i]:
+            ocean[i] = 1
+            queue.append(i)
+    while queue:
+        i = queue.popleft()
+        x = i%W
+        for j in (i-W if i>=W else i, i+W if i<W*(W-1) else i,
+                  i-1 if x else i, i+1 if x<W-1 else i):
+            if allowed[j] and not ocean[j]:
+                ocean[j] = 1
+                queue.append(j)
+    pixels = {}
+    for sh in (2,8,19,20,26,30,64,65):
         assert sh in water
-        off,size=struct.unpack_from('<II',gfx,128+8*sh);flat=gfx[off:off+size];assert struct.unpack_from('<I',flat)[0]!=len(flat)
-        for f in range(min(32,size//64)):
-            pix=flat[f*64:f*64+64]
-            if set(pix)<=(set(range(73,83))|set(range(224,232))):valid.add(sh+f*1024)
-    samples=(2*W+2,2*W+13,13*W+2,13*W+13);donors=[];unique=set()
-    for y in range(1408,3056,16):
-        for x in range(0,W,16):
-            i=y*W+x;cells=array('H')
-            for dy in range(16):cells.extend(original[i+dy*W:i+dy*W+16])
-            if any((v&32767)not in valid for v in cells):continue
-            if any(original[i+dy*W+dx]!=before[i+dy*W+dx]for dy in range(16)for dx in range(16)):continue
-            vector=tuple(min(dist[i+j],128)for j in samples);key=(cells.tobytes(),tuple(v//8 for v in vector))
-            if key in unique:continue
-            unique.add(key);donors.append((vector,cells,x,y))
-    assert len(donors)>32
-    after=array('H',before);ledger=[];used=Counter();cold_skips=0
-    for y in range(896,W,16):
-        for x in range(0,W,16):
-            i=y*W+x;eligible=[]
-            for dy in range(16):
-                for dx in range(16):
-                    j=i+dy*W+dx
-                    if before[j]&32767!=8200 or (not mask[j] and original[j]&32767==8200) or j//W<900 or dist[j]>112:continue
-                    if cold_dist[j]<=96:cold_skips+=1;continue
-                    eligible.append((j,dy*16+dx))
-            if not eligible:continue
-            vector=tuple(min(dist[i+j],128)for j in samples)
-            scores=sorted((sum(abs(a-b)for a,b in zip(vector,d[0])),k)for k,d in enumerate(donors));best=scores[0][0];near=[k for score,k in scores[:8]if score<=best+8];k=near[((x//16)*73+(y//16)*151)%len(near)];donor=donors[k]
-            for j,offset in eligible:
-                v=donor[1][offset]
-                if v&32767==8200:continue
-                after[j]=v;ledger.append([j%W,j//W,before[j],v]);used[k]+=1
+        offset, size = struct.unpack_from('<II', graphics, 128+8*sh)
+        flat = graphics[offset:offset+size]
+        assert struct.unpack_from('<I', flat)[0] != len(flat)
+        for frame in range(min(32, size//64)):
+            tile = flat[frame*64:frame*64+64]
+            if set(tile) <= set(range(73,83)) | set(range(224,232)):
+                pixels[sh+frame*1024] = tile
+    pixels.pop(8+14*1024, None)  # Retain the northern dark-water flat exactly.
+    assert pixels[8200] == bytes([80])*64
+    # An authentic full-ripple arrangement, never a donor containing blue holes.
+    original_chunks = (a.static / 'u7chunks').read_bytes()
+    uses = Counter(struct.unpack('<36864H', (a.static / 'u7map').read_bytes()))
+    full = []
+    for pointer, count in uses.items():
+        cells = struct.unpack_from('<256H', original_chunks, pointer*512)
+        if set(v & 1023 for v in cells) <= {19,30}:
+            full.append((count, pointer, cells))
+    _, donor, atlas = max(full)
+    assert all(v & 32767 in pixels for v in atlas)
+    # Pixel-matched native transition art, rather than patchwise on/off texture.
+    words = sorted(pixels)
+    background = tuple(palette[240:243])
+    features = [tuple(palette[p*3+c]-background[c] for p in pixels[word] for c in range(3)) for word in words]
+    cross = [[0]*len(words) for _ in words]
+    for i, a_feature in enumerate(features):
+        for j in range(i+1):
+            value = sum(a*b for a,b in zip(a_feature, features[j]))
+            cross[i][j] = cross[j][i] = value
+    norm = [cross[i][i] for i in range(len(words))]
+    word_index = {word:i for i,word in enumerate(words)}
+
+    @lru_cache(None)
+    def blend(first, second, level):
+        if level <= 0:
+            return first
+        if level >= 32:
+            return second
+        ai, bi = word_index[first], word_index[second]
+        best = min(range(len(words)), key=lambda j: (32*norm[j]-2*((32-level)*cross[j][ai]+level*cross[j][bi]), words[j]))
+        return words[best]
+
+    reference_bytes = a.cold_reference.read_bytes()
+    assert sha(reference_bytes) == '7aa582bebff0cd86ff6a2e03b3d5d35d08d94720aa61c21b3c61dedc00908ed9'
+    cold_reference = array('H')
+    cold_reference.frombytes(reference_bytes)
+    assert sha((a.pre_cold_base/'candidate-manifest.json').read_bytes()) == '2adc4775898a7daaf42804b03639839c23b768524b5935ace114fb48faf1a127'
+    pre_cold = grid((a.pre_cold_base/'patch/u7map').read_bytes(), (a.pre_cold_base/'patch/u7chunks').read_bytes())
+    protected_blend = bytearray(i//W < 1400 and cold_reference[i] != pre_cold[i] and (cold_reference[i]&1023) in (2,3,6,65) and before[i] == cold_reference[i] for i in range(W*W))
+    coast, cold, recovered = [], [], []
+    n = W*W
+    for i, value in enumerate(before):
+        x, y, sh = i % W, i // W, value & 1023
+        neighbors = (i-W if i>=W else i, i+W if i<n-W else i,
+                     i-1 if x else i, i+1 if x<W-1 else i)
+        if y >= 900 and land[i]:
+            coast.extend(j for j in neighbors if allowed[j])
+        if y < 1400 and (sh in (3,6,31,73,234) or sh == 12 and (value>>10)&31 >= 6):
+            cold.extend(j for j in (i,)+neighbors if allowed[j])
+        if allowed[i] and y >= 900 and (mask[i] or original[i]&32767 not in pixels):
+            recovered.append(i)
+    coast_distance = water_distance(allowed, coast, 420)
+    cold_distance = water_distance(allowed, cold, 288)
+    seam_distance = water_distance(allowed, recovered, 96)
+    after = array('H', before)
+    ledger = []
+    context = 0
+    for i, old in enumerate(before):
+        x, y, native = i % W, i // W, old & 32767
+        if not ocean[i] or y < 900 or protected_blend[i] or native not in pixels or cold_distance[i] <= 288 or seam_distance[i] >= 96:
+            continue
+        # Continuous world-coordinate field; no 16-tile donor decision boundaries.
+        d = coast_distance[i] / 3
+        warp = 7*math.sin(x/47+y/61) + 5*math.sin(x/83-y/39) + 3*math.sin(x/19+y/31)
+        strength = smooth((d-1)/9) * (1-smooth((d-(42+warp))/(45+warp/3)))
+        wave = atlas[(y%16)*16+x%16] & 32767
+        target = blend(8200, wave, round(32*strength))
+        weight = 1-smooth(seam_distance[i]/96)
+        new = blend(native, target, round(32*weight))
+        if new != native:
+            after[i] = new
+            ledger.append([x,y,old,new])
+            context += seam_distance[i] != 0
     assert ledger
-    pool=[chunks[i:i+512]for i in range(0,len(chunks),512)];indices={}
-    for i,b in enumerate(pool):indices.setdefault(b,i)
-    result=bytearray(md)
+    pool = [chunks[i:i+512] for i in range(0,len(chunks),512)]
+    indices = {}
+    for i, tile in enumerate(pool):
+        indices.setdefault(tile,i)
+    result = bytearray(md)
     for i in range(36864):
-        sc,ci=divmod(i,256);x=sc%12*256+ci%16*16;y=sc//12*256+ci//16*16;tile=array('H')
-        for dy in range(16):tile.extend(after[(y+dy)*W+x:(y+dy)*W+x+16])
-        b=tile.tobytes()
-        if b not in indices:indices[b]=len(pool);pool.append(b)
-        struct.pack_into('<H',result,i*2,indices[b])
+        sc, ci = divmod(i,256)
+        x, y = sc%12*256+ci%16*16, sc//12*256+ci//16*16
+        tile = array('H')
+        for dy in range(16):
+            tile.extend(after[(y+dy)*W+x:(y+dy)*W+x+16])
+        data = tile.tobytes()
+        if data not in indices:
+            indices[data] = len(pool)
+            pool.append(data)
+        struct.pack_into('<H',result,i*2,indices[data])
     assert len(pool)<65536
-    out.mkdir();shutil.copytree(a.base/'patch',out/'patch');(out/'patch/u7map').write_bytes(result);(out/'patch/u7chunks').write_bytes(b''.join(pool));hashes={n:sha((out/'patch'/n).read_bytes())for n in m['output_sha256']};assert sorted(n for n,h in hashes.items()if h!=m['output_sha256'][n])==['u7chunks','u7map']
-    report={'status':'TEMPERATE_OCEAN_NATIVE_QUALIFICATION_REQUIRED','baseline_manifest_sha256':sha(raw),'changed_tiles':len(ledger),'appended_templates':len(pool)-len(chunks)//512,'donor_patches':len(donors),'used_donors':len(used),'cold_guard_tiles_skipped':cold_skips,'minimum_y':min(v[1]for v in ledger),'maximum_coast_distance':max(dist[v[1]*W+v[0]]for v in ledger),'coast_distance_metric':'four-neighbor water-path distance; cap112, full native donor patterns selected by four-point distance profile','cold_policy':'Y<900 unchanged; existing cold/transition words unchanged; at least96 water-path tiles from northern ice/cold texture','original_recovery_mask_sha256':sha(mask),'unchanged_original_plain_water_outside_recovery':True,'all_changed_cells_identical_water_TFA':True,'shared_terrain_prefix_unchanged':True,'other292_payloads_unchanged':True,'WP7':'OPEN','WP8':'HELD','source_sha256':{name:sha((a.static/name).read_bytes())for name in('u7map','u7chunks','tfa.dat','shapes.vga')}}
-    m.update(stage='WP7_TEMPERATE_COASTAL_WATER',installable_for_compatibility_testing=False,output_sha256=hashes,temperate_water=report);(out/'candidate-manifest.json').write_text(json.dumps(m,indent=2)+'\n');(out/'private-tile-changes.json').write_text(json.dumps(ledger));(out/'water-receipt.json').write_text(json.dumps(report,indent=2)+'\n');(out/'.incomplete').write_text('Native qualification required.\n');print(json.dumps(report))
-if __name__=='__main__':main()
+    out.mkdir(parents=True)
+    shutil.copytree(a.base/'patch',out/'patch')
+    (out/'patch/u7map').write_bytes(result)
+    (out/'patch/u7chunks').write_bytes(b''.join(pool))
+    hashes = {name:sha((out/'patch'/name).read_bytes()) for name in manifest['output_sha256']}
+    assert sorted(name for name,digest in hashes.items() if digest!=manifest['output_sha256'][name]) == ['u7chunks','u7map']
+    report = {'status':'NATURAL_WATER_PREVIEW_NOT_INSTALLED','baseline_manifest_sha256':sha(raw),
+              'method':'continuous coast-following strength and native pixel-matched transition flats; 32-tile water-only seam context',
+              'changed_tiles':len(ledger),'warm_water_context_tiles':context,
+              'appended_templates':len(pool)-len(chunks)//512,'full_ripple_source_template':donor,
+              'coast_source':'retained native natural flats and mountain footprints; decorative waves/surf excluded from land seeds','native_transition_words':len(pixels),'new_artwork':False,'protected_original_northern_blend_tiles':sum(protected_blend),'minimum_y':min(c[1]for c in ledger),
+              'cold_water_guard':'Y<900 unchanged; native cold/transition words protected; 96 water-path tile exclusion',
+              'shared_terrain_prefix_unchanged':True,'other292_payloads_unchanged':True,
+              'land_objects_scripts_ownership_unchanged':True,'disconnected_water_unchanged':True,'WP7':'OPEN','WP8':'HELD'}
+    manifest.update(stage='WP7_CONTINUOUS_TEMPERATE_WATER_PREVIEW',installable_for_compatibility_testing=False,
+                    output_sha256=hashes,temperate_water_preview=report)
+    (out/'candidate-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+    (out/'private-tile-changes.json').write_text(json.dumps(ledger))
+    (out/'water-receipt.json').write_text(json.dumps(report,indent=2)+'\n')
+    (out/'.incomplete').write_text('Owner visual approval required; do not install.\n')
+    print(json.dumps(report))
+
+if __name__ == '__main__':
+    main()

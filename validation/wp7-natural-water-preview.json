@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-08",
+  "status": "NATIVE_QUALIFIED_OWNER_VISUAL_REVIEW_REQUIRED_NOT_INSTALLED",
+  "assertions": 7166,
+  "failures": 0,
+  "source_pattern_rectangles_before": 49,
+  "source_pattern_rectangles_preview": 0,
+  "blue_water_animation_pixels": 708,
+  "native_render_images": 288,
+  "all_protected_files_bytes_and_timestamps_unchanged": 628,
+  "installed_manifest_unchanged": true,
+  "preview_manifest_sha256": "3e87b435abe66a3f4691e23141fc930dc54dd05bd470de99941c30758cbac280",
+  "installed_manifest_sha256": "6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b",
+  "candidate_marker_retained": true,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "owner_finding": "A perfect square remains in the installed water pattern; make it natural rather than geometric.",
+  "previous_visual_result": "OWNER_REJECTED_RECTANGULAR_PATTERN",
+  "previous_runtime_checks_remain_valid": true,
+  "source_pattern_audit": {
+    "minimum_rectangle_width_and_height_tiles": 8,
+    "criterion": "Enclosed constant-plain or textured water component exactly fills its rectangle, bordered entirely by opposite warm-water texture; touches the revised or preceding restored-water treatment.",
+    "plain_holes_before": 16,
+    "textured_islands_before": 33,
+    "large_rectangles_preview": 0,
+    "reported_square_bounds": [
+      544,
+      1648,
+      559,
+      1663
+    ],
+    "scope": "Native flat artwork; supplemented by native roofed/roofless views. Not an aesthetic acceptance guarantee."
+  },
+  "terrain_preview": {
+    "status": "NATURAL_WATER_PREVIEW_NOT_INSTALLED",
+    "baseline_manifest_sha256": "6d18d4719bac35db27cd271146a090011ed515b6afb0febbf2664b157f886a2b",
+    "method": "continuous coast-following strength and native pixel-matched transition flats; 32-tile water-only seam context",
+    "changed_tiles": 853815,
+    "warm_water_context_tiles": 671892,
+    "appended_templates": 2108,
+    "full_ripple_source_template": 922,
+    "coast_source": "retained native natural flats and mountain footprints; decorative waves/surf excluded from land seeds",
+    "native_transition_words": 236,
+    "new_artwork": false,
+    "protected_original_northern_blend_tiles": 1735109,
+    "minimum_y": 900,
+    "cold_water_guard": "Y<900 unchanged; native cold/transition words protected; 96 water-path tile exclusion",
+    "shared_terrain_prefix_unchanged": true,
+    "other292_payloads_unchanged": true,
+    "land_objects_scripts_ownership_unchanged": true,
+    "disconnected_water_unchanged": true,
+    "WP7": "OPEN",
+    "WP8": "HELD"
+  },
+  "structural_checks": {
+    "completed": true,
+    "all294_payloads_independently_reproduced": true,
+    "changed_tiles": 853815,
+    "changed_native_words": 96,
+    "resulting_terrain_templates_sampled": 2109,
+    "samples": 2247,
+    "specific_rectangular_cases_sampled": 49,
+    "world_unchanged_elsewhere": true,
+    "all_changed_cells_ocean_water_TFA_identical": true,
+    "northern_blend_tiles_proven_unchanged": 1735109,
+    "original_shared_prefix_unchanged": true,
+    "candidate_manifest_sha256": "3e87b435abe66a3f4691e23141fc930dc54dd05bd470de99941c30758cbac280"
+  },
+  "corrected_coast_statistics": {
+    "2": {
+      "ripple": 91473,
+      "plain": 30112
+    },
+    "1": {
+      "ripple": 154964,
+      "plain": 28792
+    },
+    "0": {
+      "ripple": 63287,
+      "plain": 135745
+    },
+    "3": {
+      "ripple": 36300,
+      "plain": 48503
+    },
+    "4": {
+      "ripple": 21143,
+      "plain": 50786
+    },
+    "5": {
+      "ripple": 18164,
+      "plain": 46994
+    },
+    "6": {
+      "ripple": 17199,
+      "plain": 45555
+    },
+    "7": {
+      "ripple": 14640,
+      "plain": 43595
+    },
+    "8": {
+      "ripple": 10242,
+      "plain": 31201
+    },
+    "10": {
+      "ripple": 38569,
+      "plain": 495448
+    }
+  },
+  "tool_sha256": {
+    "extend_temperate_ocean.py": "ae9fd8369f35628f6d2f55881c348f7fe260fd28e5970fd87693c9060cfafe5a",
+    "audit_temperate_water_geometry.py": "8340380308916035595e84b97b17b27a1b33662559971bb0ebc6edac90e3076c"
+  },
+  "installed_planner_baseline_advanced": false,
+  "implementation_authorized": false,
+  "native_compatibility_host": "e1060ecb57790d766d50ab6f94086138ed86e9a5",
+  "limitations": [
+    "Owner visual approval is pending; no revised mod payload installed.",
+    "Continuous taper is a proposed visual reconstruction, not a recovered exact original procedural rule.",
+    "Original authors used variation at a range of offshore distances; the preceding strict distance interpretation is withdrawn.",
+    "Runtime coverage samples each resulting terrain template and every new native shape/frame, not every changed tile.",
+    "No campaign replay or sailing qualification."
+  ]
+}

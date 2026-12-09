@@ -976,9 +976,20 @@
     "WP8": "HELD"
   },
   "WP7_temperate_ocean": {
-    "status": "INSTALLED_VALIDATED_OWNER_VISUAL_ACCEPTANCE_PENDING",
+    "status": "INSTALLED_RUNTIME_QUALIFIED_VISUAL_DEFECT_DEMONSTRATED",
     "report": "docs/WP7_TEMPERATE_OCEAN.md",
     "receipt": "validation/wp7-temperate-ocean.json",
+    "WP7": "OPEN",
+    "WP8": "HELD",
+    "visual_acceptance": "OWNER_REJECTED_RECTANGULAR_PATTERN",
+    "followup": "validation/wp7-natural-water-preview.json"
+  },
+  "WP7_natural_water_preview": {
+    "status": "NATIVE_QUALIFIED_OWNER_VISUAL_REVIEW_REQUIRED_NOT_INSTALLED",
+    "report": "docs/WP7_NATURAL_WATER_PREVIEW.md",
+    "receipt": "validation/wp7-natural-water-preview.json",
+    "implementation_authorized": false,
+    "installed_baseline_unchanged": true,
     "WP7": "OPEN",
     "WP8": "HELD"
   }

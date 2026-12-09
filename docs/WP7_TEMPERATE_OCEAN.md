@@ -1,3 +1,5 @@
+> Visual review update, December 8: the owner rejected the rectangular water pattern. The previous runtime checks remain valid but did not certify natural composition. The strict offshore-distance interpretation below is withdrawn after correcting wave-scenery coast classification. See the [natural-water revision and native preview](WP7_NATURAL_WATER_PREVIEW.md). The revision is not installed. WP7 OPEN; WP8 HELD.
+
 # WP7 temperate ocean placement — December 8, 2026
 
 The owner asked to analyze original game data and Exult, then apply the original sparkly-water placement treatment to new open ocean, excluding northern icy water. The installed conventional mod is now updated. WP7 remains OPEN; WP8 remains HELD.
