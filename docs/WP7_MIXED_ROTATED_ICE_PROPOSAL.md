@@ -1,3 +1,5 @@
+> **Subsequent owner approval:** this exact payload is [installed and verified](WP7_MIXED_ICE_INSTALLED.md). Proposal-only statements below record the preceding review stage. WP7 stays open; WP8 held.
+
 # Mixed original and rotated northern ice — December 8, 2026
 
 The owner approves the three original-pixel rotation examples for mixing into
