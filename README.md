@@ -1,3 +1,5 @@
+> **Held geographic review, December 8:** [icy mountain-face and connected-bank proposal](docs/WP7_ICE_CLIFF_REVIEW.md) preserves the selected upper/middle and corrects only its lower pocket. Native collision/save-load checks pass. The southern cliff cap is visually accepted; all implementation is explicitly held. Installed mod and saves remain unchanged. WP7 OPEN; WP8 HELD.
+
 > **Cliff profile review, December 8:** the black-gap water fill left a missing coastal cap. [Original native cliff profile restoration](docs/WP7_CLIFF_PROFILE_REVIEW.md) is prepared and physically checked for owner review, not installed. Installed candidate and saves remain unchanged. WP7 OPEN; WP8 HELD.
 
 > **Full overworld black-gap audit, December 8:** [whole-Map00 scan and installed correction](docs/WP7_FULL_MAP_BLACK_GAP_AUDIT.md) covers both native render layers. Three northern black strips and one newly exposed cliff patch are corrected; five unchanged original scene edges are flagged in the planner. Saves preserved. WP7 OPEN; WP8 HELD. Earlier floor-remnant coverage was narrower.

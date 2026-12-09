@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-08",
-  "status": "CLIFF_PROFILE_CORRECTION_PROPOSAL_NOT_INSTALLED_OWNER_REVIEW_PENDING",
+  "status": "OWNER_ACCEPTED_IMPLEMENTATION_EXPLICITLY_HELD_NOT_INSTALLED",
   "finding": "Water replacement removed black pixels but left a visibly incomplete original cliff profile. Black-pixel and collision checks were insufficient for cliff silhouette acceptance.",
   "installed_baseline_manifest_sha256": "9b9c29a29215ca5de55552e6fe9ebf294e5e01e0685885f32a0ec3f2f2fb691b",
   "private_proposal_manifest_sha256": "d2c8163646ffc766709175ce9fa607a9473f902ac3542af14dada720c20297e3",
@@ -47,8 +47,10 @@
   "WP7": "OPEN",
   "WP8": "HELD",
   "limits": [
-    "Owner visual/geographic review is pending; this proposal is not installed or accepted.",
+    "Owner accepted the visual proposal but explicitly held implementation while other geographic cases are reviewed.",
     "The new cap restores original coastal art and its original native blocking footprint; it is not a duplicate NPC, scripted actor or replacement of the canonical Map01 scene.",
     "Controlled same-mod disposable save fixture and native teleports with eggs disabled; no campaign or voyage claimed."
-  ]
+  ],
+  "owner_visual_approval": true,
+  "install_authorized": false
 }

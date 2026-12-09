@@ -1,3 +1,5 @@
+> **Owner decision:** visual correction accepted; installation explicitly held while further areas are reviewed. See the [held correction queue](../inventory/wp7-held-geographic-corrections.json). Nothing restored yet. Earlier review-pending wording below is historical.
+
 # Missing coastal cliff cap — review proposal, December 8, 2026
 
 The owner correctly identifies a missing cliff profile near Map00 (1983,2557).

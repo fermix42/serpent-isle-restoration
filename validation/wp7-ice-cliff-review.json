@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "status": "OWNER_SELECTED_BASELINE_BOTTOM_REVISED_REVIEW_ONLY_IMPLEMENTATION_HELD",
+  "finding": "Original mountain tops continue beside the original black field, but the native outer face sequence stops afterY975. Original and installed terrain agree; this is inherited unfinished exterior scenery, not another relocated-cap loss.",
+  "upper_scope": "Expanded inspection included the upper mountain boundary. Upper void remains protected behind that existing boundary; native samples and outside world geometry are unchanged.",
+  "selected_baseline": "Owner-selected complete upper/middle version; detached bottom-floe pocket replaced with continuous bank. Inward-curved channel draft rejected.",
+  "owner_selected_upper_middle_unchanged": true,
+  "bottom_revision_tiles_relative_to_selected": 128,
+  "bottom_revision_bounds": [
+    1992,
+    1008,
+    1999,
+    1023
+  ],
+  "all576_bank_tiles_continuous_nonwater_land": true,
+  "new_full_water_tiles": 0,
+  "research_envelope": [
+    1980,
+    976,
+    1999,
+    1023
+  ],
+  "original_void_tiles_in_envelope": 960,
+  "exact_world_tiles_changed_from_installed": 768,
+  "exact_changed_bounds": [
+    1984,
+    976,
+    1999,
+    1023
+  ],
+  "new_native_cliff_faces": 12,
+  "continuous_native_cliff_barrier_tiles": 192,
+  "new_native_shore_frames": 6,
+  "original_flat12_frames_byte_identical": 6,
+  "flat12_total_frames": 12,
+  "frame_bit5_reflection_mode_unchanged": true,
+  "original_shape234_all64_frames_unchanged": true,
+  "bank_pixel_sources": {
+    "snow": [
+      32,
+      4
+    ],
+    "cold_water": [
+      8,
+      14
+    ],
+    "method": "Indexed native pixel selection; no resampling. Six appended flat frames round only the final seaward edge by at most6 pixels, retaining a solid bank. No new fully-water tile."
+  },
+  "changed_payloads": [
+    "shapes.vga",
+    "u7map",
+    "u7chunks"
+  ],
+  "other_payloads_unchanged": 291,
+  "appended_custom_terrain_templates": 1,
+  "shared_terrain_prefix_unchanged": true,
+  "original_object_footprint_conflicts": 0,
+  "NPC_schedule_anchor_conflicts": 0,
+  "canonical_iceberg_anchors_and_artwork_unchanged": true,
+  "Map01_objects_terrain_and_existing_valid_graphic_frames_unchanged": true,
+  "native_before_assertions": 4,
+  "native_proposed_assertions": 995,
+  "native_failures": 0,
+  "native_tests": [
+    "All768 edited cells: actual terrain shape/frame, active owning Map00, native swim/walk collision.",
+    "All192 cliff barrier cells stay solid; every bank cell is nonwater and walkable.",
+    "All12 new native mountain objects present once.",
+    "Six upper boundary/void samples and three outside-ocean controls retain original masks.",
+    "Nearby NPC map/inventory/duties/state and quest flags remain unchanged.",
+    "All192 barrier cells, all six new bank frames and representative shore cells persist through disposable save/load.",
+    "Live native captures include normal elapsed time and post-save/load."
+  ],
+  "visual_checks": {
+    "roofed": {
+      "bank_black_pixels": 0,
+      "fully_black_exterior_tiles": 0
+    },
+    "roofless": {
+      "bank_black_pixels": 0,
+      "fully_black_exterior_tiles": 2
+    }
+  },
+  "roofless_remaining_void_explanation": "Two fully black tiles at1982-1983,1023 are behind the unchanged mountain-top edge, west of the new physical wall/bank; upper/interior voids are preserved. Bank black pixels are zero in both layers.",
+  "native_render_pieces": 288,
+  "independent_conversions_identical_payloads": 294,
+  "installed_baseline_manifest_sha256": "9b9c29a29215ca5de55552e6fe9ebf294e5e01e0685885f32a0ec3f2f2fb691b",
+  "proposal_manifest_sha256": "00730bb65bf85a61c4a3770bb48d5b65bdf77f57f1dc9ce468e158f5e50764c3",
+  "installed_mod_all294_payloads_unchanged": true,
+  "other622_preexisting_files_bytes_timestamps_still_unchanged": true,
+  "owner_saves_gamedat_settings_audio_executable_untouched": true,
+  "production_engine_changes": false,
+  "install_authorized": false,
+  "prior_accepted_cliff_cap_still_held_not_applied_to_this_preview": true,
+  "WP7": "OPEN",
+  "WP8": "HELD",
+  "private_assets_and_fixtures_not_published": true,
+  "limits": [
+    "Visual/geographic review of the revised bottom remains pending; all installation is held by the owner.",
+    "A controlled copied same-mod save, native teleports with eggs disabled and normal elapsed time were used; no quest flags were assigned.",
+    "No full campaign, quest-boundary traversal or raft voyage is claimed. Existing interior/upper mountain voids are not being cleared.",
+    "Native partial shore tiles use normal whole-tile land collision; mixed blue pixels do not create a navigable water channel."
+  ]
+}

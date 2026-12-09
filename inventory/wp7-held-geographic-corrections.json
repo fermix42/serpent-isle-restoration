@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "implementation_hold": true,
+  "owner_instruction": "Do not restore/install yet; review more geographic corrections first.",
+  "installed_baseline_manifest_sha256": "9b9c29a29215ca5de55552e6fe9ebf294e5e01e0685885f32a0ec3f2f2fb691b",
+  "items": [
+    {
+      "id": "southern-cliff-cap-1983-2557",
+      "visual_decision": "OWNER_ACCEPTED",
+      "implementation": "HELD_NOT_INSTALLED",
+      "receipt": "validation/wp7-cliff-profile-review.json"
+    },
+    {
+      "id": "ice-cliff-1999-1014",
+      "visual_decision": "OWNER_SELECTED_UPPER_MIDDLE_BASELINE_BOTTOM_REVISED_FOR_REVIEW",
+      "implementation": "HELD_NOT_INSTALLED",
+      "receipt": "validation/wp7-ice-cliff-review.json",
+      "upper_void": "INSPECTED_AND_PRESERVED_BEHIND_EXISTING_MOUNTAIN_BOUNDARY"
+    }
+  ],
+  "batch_rule": "Compose accepted exact-tile layers over one verified baseline after the owner releases the hold; never replace one review candidate with another."
+}

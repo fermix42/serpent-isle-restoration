@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Owner identifies incomplete cliff profile left by southern black-gap water fill. Native original coast-cap proposal prepared (25 CLI checks), canonical Map01 scene unchanged. Owner visual/geographic review pending; nothing further installed. Saves preserved. WP7 OPEN; WP8 HELD.",
+  "snapshot": "Ice-cliff exterior researched. Owner-selected upper/middle preserved; bottom revised to a continuous bank without a water channel.4 before/995 native proposal checks pass; two conversions reproduce294 payloads. Southern cap visually accepted but installation explicitly held. All installed resources/saves unchanged. WP7 OPEN; WP8 HELD.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -940,9 +940,19 @@
     "WP8": "HELD"
   },
   "WP7_cliff_profile_review": {
-    "status": "CLIFF_PROFILE_CORRECTION_PROPOSAL_NOT_INSTALLED_OWNER_REVIEW_PENDING",
+    "status": "OWNER_ACCEPTED_IMPLEMENTATION_EXPLICITLY_HELD_NOT_INSTALLED",
     "report": "docs/WP7_CLIFF_PROFILE_REVIEW.md",
     "receipt": "validation/wp7-cliff-profile-review.json",
+    "WP7": "OPEN",
+    "WP8": "HELD"
+  },
+  "WP7_geographic_implementation_hold": true,
+  "WP7_ice_cliff_review": {
+    "status": "OWNER_SELECTED_BASELINE_BOTTOM_REVISED_REVIEW_ONLY_IMPLEMENTATION_HELD",
+    "report": "docs/WP7_ICE_CLIFF_REVIEW.md",
+    "receipt": "validation/wp7-ice-cliff-review.json",
+    "queue": "inventory/wp7-held-geographic-corrections.json",
+    "install_authorized": false,
     "WP7": "OPEN",
     "WP8": "HELD"
   }
