@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-09",
+  "status": "OWNER_REPORT_BATCH_CAPTURE_READY",
+  "WP7": "CLOSED_OWNER_ACCEPTED",
+  "WP8": "OPEN_OWNER_MARITIME_PLAYTEST",
+  "accepted_geographic_manifest_unchanged": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
+  "distinct_existing_visual_reports": [
+    {
+      "map": 0,
+      "avatar_xy": [
+        792,
+        787
+      ],
+      "issue": "missing cliff end cap"
+    },
+    {
+      "map": 0,
+      "avatar_xy": [
+        808,
+        787
+      ],
+      "issue": "iceberg rectangular gap"
+    },
+    {
+      "map": 0,
+      "avatar_xy": [
+        400,
+        531
+      ],
+      "issue": "iceberg rectangular gap"
+    },
+    {
+      "map": 0,
+      "avatar_xy": [
+        320,
+        373
+      ],
+      "issue": "iceberg rectangular gap"
+    }
+  ],
+  "duplicate_coordinate_images_deduplicated": true,
+  "geographic_corrections_implemented": false,
+  "next": "Owner collects a batch in play, then requests evaluation and local corrections. Native runtime imagery and complete assemblies must be checked; anchor presence alone does not establish visual completeness.",
+  "optional_DWD_reporting_feature": {
+    "owner_separately_requested": true,
+    "installed_runtime_source": "8bee12f24935e368c9ad22a8d6c2823abf5215c5",
+    "source_and_receipt_commit": "e822b0cc8",
+    "native_checks": 45,
+    "failures": 0,
+    "previous_executable_preserved_in_verified_backup": true,
+    "saves_settings_audio_bindings_gamedat_and_mod_resources_preserved": true,
+    "source_report": "https://github.com/fermix42/dwd-exult/blob/e822b0cc8/docs/in_game_issue_reports.md",
+    "receipt": "https://github.com/fermix42/dwd-exult/blob/e822b0cc8/docs/in_game_issue_reports_validation.json",
+    "mandatory_mod_dependency": false
+  },
+  "privacy": "Owner screenshot pairs and raw report batches retained locally; no original graphics/saves/raw validation published."
+}

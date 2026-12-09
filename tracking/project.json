@@ -128,7 +128,13 @@
       "scope": "Conventional native raft milestone first; ship-sailing proposal later; preserve story and Map00-only architecture",
       "phase1_receipt": "validation/wp8-native-raft.json",
       "phase1_report": "docs/WP8_NATIVE_RAFT.md",
-      "phase2": "NOT_STARTED_PENDING_RAFT_MILESTONE_REVIEW"
+      "phase2": "NOT_STARTED_PENDING_RAFT_MILESTONE_REVIEW",
+      "owner_visual_followups": {
+        "status": "CAPTURED_AWAITING_OWNER_BATCH_REVIEW",
+        "distinct_reports": 4,
+        "receipt": "validation/wp8-owner-issue-capture.json",
+        "geography_unchanged": true
+      }
     }
   },
   "engine": {
