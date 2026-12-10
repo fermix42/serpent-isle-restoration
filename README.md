@@ -1,3 +1,5 @@
+> **Mountain-top proposal, December9:** [whole-Map00 native roof review](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) covers Furnace and other enclosed scenes.1500 native and70046 static checks pass. Private exterior/interior previews await owner approval; nothing installed. WP7 closed; WP8 open.
+
 > **Report10 resolved, December9:** [the small clipped floe above the iceberg](docs/WP8_ICE_FLOE_SEAM_CORRECTION.md) is corrected with matching seams across icy waters. Full native Map00 scan including edges/wrap has zero remaining matches;3,308 native checks PASS. All ten batch reports resolved; existing saves/settings preserved. WP7 stays closed; WP8 open.
 
 > **Owner maritime batch, December 9:** [nine reported defects corrected and installed](docs/WP8_MARITIME_ISSUE_BATCH.md): continuous temperate water, complete cliff faces, one cold-water fleck and four decorative roof remnants.2,185 native checks PASS; existing saves/display/audio settings preserved. One iceberg-edge clarification remains open. WP7 stays accepted/closed; WP8 remains open.

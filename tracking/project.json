@@ -1066,5 +1066,13 @@
     "status": "INSTALLED_NATIVE_VALIDATED_REPORT10_RESOLVED",
     "receipt": "validation/wp8-ice-floe-seam-correction.json",
     "report": "docs/WP8_ICE_FLOE_SEAM_CORRECTION.md"
+  },
+  "WP8_mountain_tops": {
+    "status": "REVIEW_READY_NOT_INSTALLED",
+    "issue": 9,
+    "report": "docs/WP8_MOUNTAIN_TOP_RESTORATION.md",
+    "receipt": "validation/wp8-mountain-top-proposal.json",
+    "owner_visual_approval": "PENDING",
+    "installed_manifest_unchanged": "2fcff7181b024800a22d8fae572f9df4330cdc40d2502e042810a6be000d34d0"
   }
 }

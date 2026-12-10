@@ -1,0 +1,61 @@
+{
+  "status": "REVIEW_READY_NOT_INSTALLED",
+  "date": "2026-12-09",
+  "issue": 9,
+  "intentional_visual_enhancement": true,
+  "installed_manifest_sha256": "2fcff7181b024800a22d8fae572f9df4330cdc40d2502e042810a6be000d34d0",
+  "proposal_manifest_sha256": "6104c9b701dccecbf9a600bf8f4d94839ebd4d7015c5a59007209de599ba6b5e",
+  "resources": 296,
+  "whole_map_tiles": 9437184,
+  "candidate_envelopes": 30,
+  "visual_roof_objects": 14924,
+  "selective_invisible_ceiling_objects": 106,
+  "new_indoor_floor_cells": 478,
+  "exact_ground_cap_cells": 59,
+  "changed_chunk_instances": 1,
+  "appended_terrain_templates": 1,
+  "original_ifix_objects_retained": 42998,
+  "map01_byte_identical": true,
+  "native_assertions": 1500,
+  "native_failures": 0,
+  "native_completed": true,
+  "static_assertions": 70046,
+  "static_failures": 0,
+  "reproduction": {
+    "resources": 296,
+    "all_payloads_byte_identical": true,
+    "manifest_byte_identical": true,
+    "manifest_sha256": "6104c9b701dccecbf9a600bf8f4d94839ebd4d7015c5a59007209de599ba6b5e"
+  },
+  "protected_owner_files": 663,
+  "owner_files_changed": 0,
+  "whole_map_native_black_scan": {
+    "pieces": 144,
+    "pixels_per_piece": [
+      2048,
+      2048
+    ],
+    "wholly_black_raw_ground_tiles": 0,
+    "raw_ground_tiles_with_partial_black_pixels": 32,
+    "wholly_black_image_tiles_in_retained_original_mountain_graphics": 43
+  },
+  "existing_face_render_comparison": {
+    "guarded_pixels": 35095460,
+    "changed_pixels": 3693,
+    "changed_tiles": 94,
+    "interpretation": "Not pixel-identical: 3680 changed pixels in one overlapping northern snow-top area;13 scattered native render differences. Original records and graphics retained. Native baseline repeat itself has504 guarded-pixel differences. Visual composition requires owner approval."
+  },
+  "native_host": {
+    "source": "ea83ebc364e63260b5eb34ff7168ec6bec33a302",
+    "executable_sha256": "fad1fc6b32a49c2a3696256dc2d188e7e9bf52bdaeb6326395911f6762ecc28f",
+    "production_engine_modified": false
+  },
+  "limitations": [
+    "Owner visual approval pending; no installation.",
+    "Native indoors changes at478 originally unroofed cells, including ordinary weather/ambient/sextant/summon/follow consequences; dungeon/ice/light metadata retained.",
+    "Focused controlled fixtures, not full campaign or final official-executable acceptance.",
+    "Two affected magic-mirror destinations checked via native camera state; random mirror branch and all crystal-ball scripts were not replayed. Crystal-ball source uses skip-lift4.",
+    "Original black sprite details and native interior darkness are retained; RGB-black pixel zero is not the terrain criterion.",
+    "Existing same-mod save works in disposable continuation; installed save archives are untouched. Wider long-term playtesting remains pending."
+  ]
+}
