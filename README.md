@@ -40,11 +40,8 @@ Unbound is intended for **standard Exult**. It does **not** require DWD Exult.
 The original **Serpent Isle and The Silver Seed game resources are required**.
 Original game data is not provided here.
 
-The owner has confirmed that the current mod is playable on the unmodified
-Windows x64 **Exult 1.12.1-1** stable package (engine version1.12.1). A full
-playthrough has not been tested. This is bounded owner playtest acceptance,
-not completed full-campaign or final official Exult certification.
-See the [official-engine acceptance record](docs/OFFICIAL_OWNER_ACCEPTANCE.md).
+The current mod is playable on the unmodified Windows x64 **Exult 1.12.1-1** stable
+package (engine version1.12.1). A full playthrough has not been tested.
 
 ## Development status
 
