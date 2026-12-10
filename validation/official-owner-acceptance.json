@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "status": "OWNER_CONFIRMED_OFFICIAL_ENGINE_PLAYABILITY_RELEASE_PREPARATION_ACCEPTED",
+  "owner_statement": "Cool. It is playable on that version of Exult. I haven't tested a full playthrough, but this is good enough for a release.",
+  "official_release": "1.12.1-1",
+  "engine_version": "1.12.1",
+  "candidate_manifest_sha256": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+  "full_playthrough": "NOT_TESTED",
+  "full_playthrough_is_release_blocker": false,
+  "final_full_campaign_certification_claimed": false,
+  "public_release_published_by_this_acceptance": false
+}

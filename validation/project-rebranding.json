@@ -1,0 +1,56 @@
+{
+  "status": "REBRANDING_IMPLEMENTED_PUBLIC_README_QA_PENDING",
+  "date": "2026-12-09",
+  "project_title": "Ultima VII: Serpent Isle \u2014 Unbound",
+  "repository": "fermix42/serpent-isle-unbound",
+  "homepage": "https://github.com/fermix42/serpent-isle-unbound",
+  "repository_id_preserved": 1484906958,
+  "prior_repository_redirects_verified": [
+    "fermix42/Unbound",
+    "fermix42/serpent-isle-restoration"
+  ],
+  "no_separate_website_hosting_or_pages": true,
+  "Github_has_pages": false,
+  "history_engineering_receipts_preserved": true,
+  "previous_readme_archived": "README-HISTORY.md",
+  "assets": [
+    {
+      "asset": "serpent-isle-unbound-logo",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "source_sha256": "703dd8d9f0248fd6aed7301fcde7cc7dd265277c45fb726a0cf5f2359a63504f",
+      "png_bytes": 2344188,
+      "lossless_webp_bytes": 1680126,
+      "decoded_RGBA_identical": true,
+      "approval": "Owner supplied logo for repository homepage"
+    },
+    {
+      "asset": "restored-world-map",
+      "dimensions": [
+        3072,
+        3072
+      ],
+      "source_sha256": "3f9bd2a6db26db86e0980dc8590b6c266168f6aa3d4e57af4340efb58633b79f",
+      "png_bytes": 5822849,
+      "lossless_webp_bytes": 2904630,
+      "decoded_RGBA_identical": true,
+      "approval": "Owner explicitly approved publication of the world map image"
+    }
+  ],
+  "other_private_gameplay_images_published": false,
+  "gallery_plan": "docs/SCREENSHOT_GALLERY.md",
+  "local_structural_and_resource_checks": 26,
+  "local_failures": 0,
+  "responsive_presentation": "Native GitHub README with proportional images, picture fallback and no fixed-height artwork",
+  "desktop_mobile_visual_QA": "PENDING",
+  "DWD_current_and_public_README_project_section": "PREPARED",
+  "standard_Exult_independence_explicit": true,
+  "accepted_candidate_manifest_unchanged": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+  "native_resources_verified_unchanged": 592,
+  "internal_mod_id_unchanged": "sirnative01",
+  "engine_gameplay_geography_save_layout_changes": false,
+  "official_owner_acceptance_receipt": "validation/official-owner-acceptance.json",
+  "new_game_download_or_release_published": false
+}

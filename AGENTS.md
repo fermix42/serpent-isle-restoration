@@ -2,7 +2,7 @@
 
 ## Permanent official Exult compatibility objective — owner decision December6
 
-Unbound must become a standalone mod for official Exult. DWD
+Serpent Isle Unbound must become a standalone mod for official Exult. DWD
 Exult is an optional development/reference host, not a permanent runtime
 requirement.
 For owner playtesting, install the conventional mod into the existing DWD mod list and retain the owner's graphics/audio configuration, including Enhanced OPL3 Stereo. Do not deliver a separate engine/application installation or launcher by default. Official Exult compatibility remains a separate validation gate. Disposable automated test runs remain isolated. Prefer existing native functionality and ordinary mod data/Usecode;
@@ -50,7 +50,7 @@ The master issue and tracking/project.json identify work packages and current ga
 Preserve immutable original assets, installed mods, personal saves/configs and all
 existing experiments. Keep proprietary resources, complete extracted records,
 disassembly, private fixtures/logs and credentials out of Git, even while private.
-Unbound is a public open-source community project. Public
+Serpent Isle Unbound is a public open-source community project. Public
 content includes original source/tooling, technical findings, geographic
 inventories, architectural decisions, engineering docs, test summaries, issues,
 commits and progress reports. DWD Exult cross-references are explicitly authorized.
@@ -299,3 +299,18 @@ current public branding and the installed mod display string. Preserve legacy
 sirnative01 IDs, paths, save identity, accepted manifests and historical receipts.
 GitHub repository: fermix42/Unbound. Existing checkout directory names remain
 compatible implementation paths. See docs/UNBOUND_RENAME.md.
+
+
+## Final project identity and public project homepage - December9,2026
+
+Final name: Ultima VII: Serpent Isle - Unbound. Repository and homepage:
+https://github.com/fermix42/serpent-isle-unbound. Retain legacy sirnative01
+IDs, save/report namespaces, resource layouts and checkout paths. DWD Exult is
+a separate project by the same developer, not a runtime dependency. The owner
+clarified that README project pages are the requested website: create no separate
+website, hosting service or GitHub Pages deployment. Preserve historical receipts.
+The supplied logo and explicitly approved restored world-map image may be public;
+other private gameplay imagery still requires approval. The owner confirms
+playability on official Exult1.12.1-1 and accepts release preparation without a
+completed full playthrough. Do not claim full campaign certification or publish
+unapproved downloads. See docs/PROJECT_REBRANDING.md and the acceptance receipt.

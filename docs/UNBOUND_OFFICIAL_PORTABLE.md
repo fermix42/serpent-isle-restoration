@@ -1,3 +1,5 @@
+> Subsequent owner acceptance: playability on this official release is confirmed and accepted for release preparation. A full playthrough remains untested. See [the acceptance record](OFFICIAL_OWNER_ACCEPTANCE.md). The setup observations below remain historical.
+
 # Unbound on official stable Exult
 
 Owner requested a separate portable vanilla copy, subsequently specifying a fresh

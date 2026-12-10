@@ -1,3 +1,5 @@
+> Final naming: **Ultima VII: Serpent Isle — Unbound**, repository [fermix42/serpent-isle-unbound](https://github.com/fermix42/serpent-isle-unbound). The earlier rename below is retained history; see [current rebranding](PROJECT_REBRANDING.md).
+
 # Unbound naming and compatibility
 
 On December9,2026 the owner renamed Serpent Isle Restoration to **Unbound**,

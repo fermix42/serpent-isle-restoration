@@ -2,7 +2,7 @@
 
 Owner decision, December 6, 2026: Unbound is intended to be a
 standalone mod for official Exult.
-[Tracking issue12](https://github.com/fermix42/Unbound/issues/12). DWD Exult is a development/reference host,
+[Tracking issue12](https://github.com/fermix42/serpent-isle-unbound/issues/12). DWD Exult is a development/reference host,
 not a required product dependency. The current working candidate is preserved.
 This audit changes project requirements and the compatibility strategy; it does
 not replace validated resources, weaken fidelity/save protection, alter geography
