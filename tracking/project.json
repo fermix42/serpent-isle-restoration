@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "Owner accepted native raft and current world geography. Free original-mechanics ship south of Monitor installed with same-mod wreck migration, cargo preservation and native qualification. WP7 remains accepted; WP8 OPEN for ship playtest.",
+  "snapshot": "Ultima VII: Serpent Isle - Unbound is the final project identity. GitHub README homepage and independent DWD cross-project pages published with owner-approved logo/world map. Owner confirms official Exult playability and accepts release preparation; full playthrough remains untested. No gameplay/save/resource changes or public game download.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-unbound/issues/2",
@@ -1146,5 +1146,16 @@
     "full_playthrough_required_before_release": false,
     "public_release_published": false,
     "exact_release_assets_and_publication": "NOT_APPROVED_BY_THIS_REBRANDING_TASK"
+  },
+  "project_rebranding": {
+    "status": "PUBLISHED_VERIFIED",
+    "repository": "fermix42/serpent-isle-unbound",
+    "homepage": "https://github.com/fermix42/serpent-isle-unbound",
+    "DWD_homepage": "https://github.com/fermix42/dwd-exult",
+    "report": "docs/PROJECT_REBRANDING.md",
+    "receipt": "validation/project-rebranding.json",
+    "separate_website_or_hosting": false,
+    "logo_and_world_map_publication_owner_approved": true,
+    "other_private_gameplay_imagery_published": false
   }
 }

@@ -75,7 +75,7 @@ a public gallery.
 - [Official Exult portable playtest setup](docs/UNBOUND_OFFICIAL_PORTABLE.md)
 - [Earlier engineering updates and research history](README-HISTORY.md)
 
-[Dark Wraith Dragon’s Exult](https://github.com/fermix42/dwd-exult/blob/codex/dwd-release-preparation/README-DWD.md)
+[Dark Wraith Dragon’s Exult](https://github.com/fermix42/dwd-exult)
 is a separate engine project by the same developer. The two projects maintain
 independent repositories, issue trackers, releases and distribution workflows.
 DWD identifies the developer; it is not an Unbound runtime dependency.

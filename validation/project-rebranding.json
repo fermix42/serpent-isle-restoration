@@ -1,5 +1,5 @@
 {
-  "status": "REBRANDING_IMPLEMENTED_PUBLIC_README_QA_PENDING",
+  "status": "PUBLISHED_VERIFIED",
   "date": "2026-12-09",
   "project_title": "Ultima VII: Serpent Isle \u2014 Unbound",
   "repository": "fermix42/serpent-isle-unbound",
@@ -44,13 +44,53 @@
   "local_structural_and_resource_checks": 26,
   "local_failures": 0,
   "responsive_presentation": "Native GitHub README with proportional images, picture fallback and no fixed-height artwork",
-  "desktop_mobile_visual_QA": "PENDING",
-  "DWD_current_and_public_README_project_section": "PREPARED",
+  "desktop_mobile_visual_QA": "PASS_ON_LIVE_GITHUB_READMES",
+  "DWD_current_and_public_README_project_section": "PUBLISHED_VERIFIED",
   "standard_Exult_independence_explicit": true,
   "accepted_candidate_manifest_unchanged": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
   "native_resources_verified_unchanged": 592,
   "internal_mod_id_unchanged": "sirnative01",
   "engine_gameplay_geography_save_layout_changes": false,
   "official_owner_acceptance_receipt": "validation/official-owner-acceptance.json",
-  "new_game_download_or_release_published": false
+  "new_game_download_or_release_published": false,
+  "DWD_public_README_commit": "3d9387135f8e0324d30f5c07d41bf3efd5a4ceb3",
+  "DWD_primary_GitHub_overview_commit": "1bc6e44176ad9534f33af7b1650b5b3f674df8ea",
+  "DWD_upstream_README_files_preserved": true,
+  "DWD_primary_GitHub_overview": ".github/README.md",
+  "visual_observations": {
+    "Unbound_logo_loaded": true,
+    "logo_natural_dimensions": [
+      2172,
+      724
+    ],
+    "desktop_logo_rendered_dimensions": [
+      823,
+      274.328125
+    ],
+    "mobile_requested_viewport": [
+      390,
+      844
+    ],
+    "Unbound_mobile_content_and_document_width": [
+      375,
+      375
+    ],
+    "DWD_mobile_content_and_document_width": [
+      375,
+      375
+    ],
+    "world_map_loaded": true,
+    "map_natural_dimensions": [
+      3072,
+      3072
+    ],
+    "mobile_map_rendered_dimensions": [
+      309,
+      309
+    ],
+    "both_primary_homepages_checked": true,
+    "viewport_override_reset": true,
+    "native_GitHub_styling_preserved": true
+  },
+  "build_deployment_checks": "GitHub-native Markdown; no separate website build or deployment applies. Live primary READMEs and exact local links/assets verified."
 }
