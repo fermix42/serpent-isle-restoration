@@ -323,3 +323,17 @@ northern waters/ice raft, coastal water, and the Furnace mountain map-export vie
 Their exact PNGs and pixel-identical lossless WebP copies may be public. See
 validation/gallery-publication.json. This does not approve cave-entry captures
 or any other private imagery.
+
+
+## Owner-authorized alpha publication - December9,2026
+
+The owner requests Exult-standard ZIP packaging and GitHub publication of Unbound
+as an alpha, explicitly including the new iceberg graphics. This authorizes the
+independent mod alpha release, not a DWD engine release. Version0.1.0-alpha.1 is
+a prerelease; keep native sirnative01 identity, accepted world/resources and saves
+unchanged. Use explicit mod-only inputs, native root-CFG layout, checksums and
+corresponding source. Include all tested sparse iceberg/mountain graphics and
+metadata. Exclude complete original game/runtime data, saves, personal settings,
+private fixtures and credentials. Verify the native installer and artifact before
+publication; full-playthrough testing remains disclosed, not a new release gate.
+See packaging/RELEASE.md.

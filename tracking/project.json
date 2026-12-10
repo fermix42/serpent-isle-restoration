@@ -1169,5 +1169,14 @@
       4
     ],
     "cave_entry_image_approved": false
+  },
+  "alpha_release": {
+    "status": "PACKAGING_AND_QUALIFICATION",
+    "version": "0.1.0-alpha.1",
+    "tag": "v0.1.0-alpha.1",
+    "owner_publication_authorized": true,
+    "iceberg_graphics_explicitly_required": true,
+    "prerelease": true,
+    "source_policy": "packaging/RELEASE.md"
   }
 }

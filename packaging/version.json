@@ -1,0 +1,9 @@
+{
+  "project": "Ultima VII: Serpent Isle \u2014 Unbound",
+  "version": "0.1.0-alpha.1",
+  "tag": "v0.1.0-alpha.1",
+  "prerelease": true,
+  "mod_id": "sirnative01",
+  "minimum_exult": "1.12.1",
+  "accepted_candidate_manifest_sha256": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215"
+}
