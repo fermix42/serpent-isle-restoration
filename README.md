@@ -74,8 +74,6 @@ Select an image for its full-size PNG.
 
 [![Mountain coverage over Furnace — native map-export view](docs/assets/gallery/mountain-coverage.webp)](docs/assets/gallery/mountain-coverage.png)
 
-[Gallery details and publication approvals](docs/SCREENSHOT_GALLERY.md).
-
 ## Projects and development
 
 - [Project issues](https://github.com/fermix42/serpent-isle-unbound/issues)
