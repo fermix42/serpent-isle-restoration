@@ -314,3 +314,12 @@ other private gameplay imagery still requires approval. The owner confirms
 playability on official Exult1.12.1-1 and accepts release preparation without a
 completed full playthrough. Do not claim full campaign certification or publish
 unapproved downloads. See docs/PROJECT_REBRANDING.md and the acceptance receipt.
+
+
+## Approved public gallery - December9,2026
+
+The owner reviewed and approved the four numbered gallery images: ship sailing,
+northern waters/ice raft, coastal water, and the Furnace mountain map-export view.
+Their exact PNGs and pixel-identical lossless WebP copies may be public. See
+validation/gallery-publication.json. This does not approve cave-entry captures
+or any other private imagery.

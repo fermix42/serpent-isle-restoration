@@ -54,10 +54,27 @@ World reconstruction and native raft and ship sailing have been implemented.
 Native Exult imagery of the restored overworld, including mountain-top
 coverage. Select the image to view the full-size PNG.
 
-The [screenshot gallery plan](docs/SCREENSHOT_GALLERY.md) also covers ship sailing,
-northern waters, reconstructed coastlines and mountain scenery. Those additional
-images remain unpublished pending approval; private validation captures are not
-a public gallery.
+## Screenshot gallery
+
+Owner-approved native imagery. Select an image for its full-size PNG.
+
+**1. Ship sailing**
+
+[![Ship sailing](docs/assets/gallery/ship-sailing.webp)](docs/assets/gallery/ship-sailing.png)
+
+**2. Northern waters and the original ice raft**
+
+[![Northern waters and the original ice raft](docs/assets/gallery/northern-waters.webp)](docs/assets/gallery/northern-waters.png)
+
+**3. Reconstructed coastal water**
+
+[![Reconstructed coastal water](docs/assets/gallery/coastal-water.webp)](docs/assets/gallery/coastal-water.png)
+
+**4. Mountain coverage over Furnace — native map-export view**
+
+[![Mountain coverage over Furnace — native map-export view](docs/assets/gallery/mountain-coverage.webp)](docs/assets/gallery/mountain-coverage.png)
+
+[Gallery details and publication approvals](docs/SCREENSHOT_GALLERY.md).
 
 ## Projects and development
 

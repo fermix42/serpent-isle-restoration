@@ -1,0 +1,69 @@
+{
+  "status": "OWNER_APPROVED_PUBLISHED",
+  "date": "2026-12-09",
+  "owner_statement": "I approve them",
+  "scope": "The four numbered images displayed in the preceding gallery review",
+  "images": [
+    {
+      "review_number": 1,
+      "caption": "Ship sailing",
+      "png": "docs/assets/gallery/ship-sailing.png",
+      "webp": "docs/assets/gallery/ship-sailing.webp",
+      "dimensions": [
+        640,
+        480
+      ],
+      "approved_PNG_sha256": "67400752bf6edb8281256b4a2c3c45e2e3454cb09ef2910eea584d06951f24cf",
+      "webp_sha256": "2b3f6ef7f3e6d4a66420582f83f5d82cf3d5a6dbeb3023e2861cbad45aa35f1e",
+      "PNG_exactly_matches_review": true,
+      "lossless_WebP_RGBA_identical": true
+    },
+    {
+      "review_number": 2,
+      "caption": "Northern waters and the original ice raft",
+      "png": "docs/assets/gallery/northern-waters.png",
+      "webp": "docs/assets/gallery/northern-waters.webp",
+      "dimensions": [
+        640,
+        480
+      ],
+      "approved_PNG_sha256": "92edf92e43ee56e91786362f7605a6f9e43dfc7e03ef77f7252d842882d75af6",
+      "webp_sha256": "6f019b401151728a82cf257945b2dcf13bf9f3d002615cad7de76fc4334e8ddd",
+      "PNG_exactly_matches_review": true,
+      "lossless_WebP_RGBA_identical": true
+    },
+    {
+      "review_number": 3,
+      "caption": "Reconstructed coastal water",
+      "png": "docs/assets/gallery/coastal-water.png",
+      "webp": "docs/assets/gallery/coastal-water.webp",
+      "dimensions": [
+        640,
+        480
+      ],
+      "approved_PNG_sha256": "97b78480cb2dce29c19717a7ef0f9b4318edaa83bec71416290b2863ab4f0517",
+      "webp_sha256": "a4960519dd3a0887dd23e781b532e9869ee04517c68fd9e076820b380625b588",
+      "PNG_exactly_matches_review": true,
+      "lossless_WebP_RGBA_identical": true
+    },
+    {
+      "review_number": 4,
+      "caption": "Mountain coverage over Furnace \u2014 native map-export view",
+      "png": "docs/assets/gallery/mountain-coverage.png",
+      "webp": "docs/assets/gallery/mountain-coverage.webp",
+      "dimensions": [
+        1984,
+        1120
+      ],
+      "approved_PNG_sha256": "47fda43909c80f8d5ce89b4a44416348f3d69e580819cda80c34fd8e218cab72",
+      "webp_sha256": "b5cb96b8630cb6f060085b455773d30a2164988b3470f576783d5de93e4951c2",
+      "PNG_exactly_matches_review": true,
+      "lossless_WebP_RGBA_identical": true
+    }
+  ],
+  "image_checks": 8,
+  "image_failures": 0,
+  "other_private_assets_published": false,
+  "gameplay_engine_resources_saves_changed": false,
+  "separate_website_or_release_created": false
+}

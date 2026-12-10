@@ -1157,5 +1157,17 @@
     "separate_website_or_hosting": false,
     "logo_and_world_map_publication_owner_approved": true,
     "other_private_gameplay_imagery_published": false
+  },
+  "screenshot_gallery": {
+    "status": "FOUR_REVIEWED_IMAGES_OWNER_APPROVED_PUBLISHED",
+    "report": "docs/SCREENSHOT_GALLERY.md",
+    "receipt": "validation/gallery-publication.json",
+    "review_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "cave_entry_image_approved": false
   }
 }
