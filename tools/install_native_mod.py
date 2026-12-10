@@ -33,7 +33,8 @@ def main():
     shutil.copyfile(a.candidate/'candidate-manifest.json',target/'candidate-manifest.json')
     (target/'PLAYTEST.txt').write_text('Unbound playtest. Select this mod in the normal game menu.\nStart a fresh game. Foreign save imports are unsupported.\nUses your existing engine graphics and audio settings.\nOfficial Exult compatibility and full campaign fidelity remain separate acceptance gates.\n')
     descriptor_text='''<mod_info>
- <display_string>Unbound</display_string>
+ <display_string>UNBOUND
+BY DARK WRAITH DRAGON</display_string>
  <required_version>1.12.1</required_version>
  <patch>__MOD_PATH__/patch</patch>
  <gamedat_path>__MOD_PATH__/gamedat</gamedat_path>
@@ -42,7 +43,7 @@ def main():
 </mod_info>
 '''
     with descriptor.open('x') as f:f.write(descriptor_text)
-    report={'mod_id':'sirnative01','display_name':'Unbound','patch_files_verified':len(manifest['output_sha256']),'candidate_manifest_sha256':sha(a.candidate/'candidate-manifest.json'),'engine_replaced':False,'config_changed':False,'saves_copied':False,'native_official_mod_resources':True}
+    report={'mod_id':'sirnative01','display_name':'UNBOUND\nBY DARK WRAITH DRAGON','patch_files_verified':len(manifest['output_sha256']),'candidate_manifest_sha256':sha(a.candidate/'candidate-manifest.json'),'engine_replaced':False,'config_changed':False,'saves_copied':False,'native_official_mod_resources':True}
     (target/'restoration-install.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
 
 

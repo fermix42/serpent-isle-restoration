@@ -8,7 +8,16 @@ with its existing history, branches, issues, milestones and settings retained.
 The local remote is updated. Historical reports and original receipts retain
 their recorded names/hashes; current entry points use the new repository URL.
 
-The conventional mod display string is exactly `Unbound`. The internal mod ID
+The owner subsequently specified this centered, two-line Exult mod-menu title:
+
+```text
+UNBOUND
+BY DARK WRAITH DRAGON
+```
+
+Native MenuGameEntry supports and centers both lines. The normal in-game menu
+footer flattens whitespace onto one line, as Exult ordinarily does. The public
+project and repository remain named Unbound. The internal mod ID
 `sirnative01`, installation directory, save/gamedat identity and F12 report paths
 are retained to preserve existing saves, launch commands and reporting. Existing
 checkout paths and legacy manifest keys remain compatibility identifiers.

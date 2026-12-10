@@ -1,0 +1,13 @@
+{
+  "status": "INSTALLED",
+  "date": "2026-12-09",
+  "owner_exact_display_string": "UNBOUND\nBY DARK WRAITH DRAGON",
+  "repository_name_unchanged": "fermix42/Unbound",
+  "native_multiline_centering_source": "menulist.cc MenuGameEntry constructor and paint_text_box centered=true",
+  "normal_in_game_footer": "Native Exult flattens whitespace to one line",
+  "only_installed_file_changed": "sirnative01.cfg",
+  "unchanged_protected_files": 1188,
+  "mod_id_save_paths_settings_executable_F12_preserved": true,
+  "candidate_manifest_sha256": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+  "production_engine_changes": false
+}

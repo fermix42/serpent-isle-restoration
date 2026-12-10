@@ -872,7 +872,7 @@
     "CLI_host_source_commit": "19ccfe483",
     "CLI_scenario_source_commit": "971d70d35",
     "owner_playtest_distribution": "CONVENTIONAL_MOD_IN_EXISTING_DWD_MOD_MENU",
-    "owner_playtest_menu_name": "Unbound",
+    "owner_playtest_menu_name": "UNBOUND\nBY DARK WRAITH DRAGON",
     "delivery_receipt": "validation/native-mod-delivery-correction.json",
     "official_startup_installer_defect": "FIXED missing writable parent hierarchy; original N preserved",
     "owner_config_and_enhanced_audio_preserved": true,
@@ -1119,10 +1119,11 @@
     "owner_requested": "2026-12-09",
     "previous_name": "Serpent Isle Restoration",
     "repository": "fermix42/Unbound",
-    "display_name": "Unbound",
+    "display_name": "UNBOUND\nBY DARK WRAITH DRAGON",
     "legacy_internal_mod_id": "sirnative01",
     "save_and_report_paths_preserved": true,
     "report": "docs/UNBOUND_RENAME.md",
-    "receipt": "validation/unbound-rename.json"
+    "receipt": "validation/unbound-rename.json",
+    "display_receipt": "validation/unbound-display.json"
   }
 }
