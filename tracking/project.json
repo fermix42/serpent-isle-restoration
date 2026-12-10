@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "WP7 accepted/closed. WP8 owner batch: nine demonstrated reports corrected and installed;2185 native checks PASS. Water seams reconciled throughout connected temperate ocean, four complete cliff joins repaired, cold fleck and four decorative roof remnants removed. One iceberg-edge clarification remains open; saves/settings preserved.",
+  "snapshot": "WP7 remains accepted/closed. All ten owner maritime reports are corrected and installed. Report10 was the small floe above the main iceberg:4660 exact decorative-water cells reconciled, zero matching native full-map/wrap cutoffs;3308 native checks PASS. Saves/settings preserved. WP8 remains open.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -1049,16 +1049,22 @@
     "issue": 9,
     "accepted_geographic_baseline": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
     "ship_phase": "DEFERRED_UNTIL_RAFT_MILESTONE",
-    "latest_geographic_correction": "validation/wp8-maritime-issue-batch.json"
+    "latest_geographic_correction": "validation/wp8-ice-floe-seam-correction.json"
   },
   "WP8_maritime_issue_batch": {
-    "status": "NINE_REPORTS_CORRECTED_INSTALLED_ONE_EDGE_CLARIFICATION_PENDING",
+    "status": "ALL_TEN_REPORTS_CORRECTED_INSTALLED_NATIVE_VALIDATED",
     "issue": 9,
     "report": "docs/WP8_MARITIME_ISSUE_BATCH.md",
     "receipt": "validation/wp8-maritime-issue-batch.json",
-    "installed_manifest": "695e1a1e1577c3fa1e293697f6e216673dcc0b04641849e655ea38ecd2cc9dfe",
+    "installed_manifest": "2fcff7181b024800a22d8fae572f9df4330cdc40d2502e042810a6be000d34d0",
     "reported": 10,
-    "corrected": 9,
-    "edge_clarifications_pending": 1
+    "corrected": 10,
+    "edge_clarifications_pending": 0,
+    "latest_receipt": "validation/wp8-ice-floe-seam-correction.json"
+  },
+  "WP8_ice_floe_seams": {
+    "status": "INSTALLED_NATIVE_VALIDATED_REPORT10_RESOLVED",
+    "receipt": "validation/wp8-ice-floe-seam-correction.json",
+    "report": "docs/WP8_ICE_FLOE_SEAM_CORRECTION.md"
   }
 }

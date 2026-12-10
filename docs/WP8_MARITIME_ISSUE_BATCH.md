@@ -1,3 +1,5 @@
+> **Subsequent report10 resolution:** the clipped fragment one row above the main iceberg is now corrected. See [completed floe-seam investigation](WP8_ICE_FLOE_SEAM_CORRECTION.md). The pending-clarification account below is historical.
+
 # WP8 owner maritime issue batch — December 9, 2026
 
 Nine demonstrated defects from the ten-report batch are corrected and installed.

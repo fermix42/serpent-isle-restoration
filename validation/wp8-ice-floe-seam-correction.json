@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-09",
+  "status": "INSTALLED_NATIVE_VALIDATED_REPORT10_RESOLVED",
+  "WP7": "CLOSED_OWNER_ACCEPTED",
+  "WP8": "OPEN_OWNER_MARITIME_PLAYTEST",
+  "source_commit": "514e9c5a2ae7581bc871dc3112f98fec31bf7dde",
+  "CLI_fixture_commit": "f9492f1d22a59624d893d86c88566cc33155b327",
+  "installed_manifest_sha256": "2fcff7181b024800a22d8fae572f9df4330cdc40d2502e042810a6be000d34d0",
+  "previous_manifest_sha256": "695e1a1e1577c3fa1e293697f6e216673dcc0b04641849e655ea38ecd2cc9dfe",
+  "reported_fragment": {
+    "map": 0,
+    "tile": [
+      533,
+      611
+    ],
+    "old_shape_frame": [
+      3,
+      21
+    ],
+    "new_shape_frame": [
+      6,
+      9
+    ],
+    "old_encoded_word": 54275,
+    "new_encoded_word": 41990,
+    "cause": "Multi-tile background floe was truncated at a preserved iceberg-floor mask in the northern water treatment.",
+    "previous_scope_correction": "Prior comparison started atY612 and inspected the main body; the reported fragment is atY611. That comparison did not resolve report10.",
+    "owner_clarification_complete": true
+  },
+  "coverage": {
+    "native_Map00_image_pieces": 144,
+    "pixels_per_piece": [
+      2048,
+      2048
+    ],
+    "all_connected_ocean_background_shape3_cells_reviewed": true,
+    "map_edge_and_wraparound_neighbors_included": true,
+    "detection": "At least four consecutive visible ice pixels terminate against a noncontinuing neighboring water/floor tile. Match actual background-flat pixels, not only source frame counts.",
+    "whole_fragment_closure": "At least two visible source-ice boundary pixels join neighboring ocean texture cells; continue native export/scan until no cut-edge seed remains.",
+    "remaining_matching_cut_edges": 0,
+    "limitation": "This qualifies the demonstrated texture-cutoff pattern, not every artistic contour or isolated pixel glint."
+  },
+  "correction": {
+    "changed_tiles": 4660,
+    "appended_templates": 350,
+    "changed_map_pointers": 1971,
+    "other_payloads_unchanged": 292,
+    "native_TFA_all_changed_tiles_identical": true,
+    "shared_terrain_prefix_unchanged": true,
+    "matching_native_full_map_wrap_seams_remaining": 0,
+    "reported_tile": [
+      533,
+      611
+    ],
+    "reported_old_word": 54275,
+    "reported_new_word": 41990,
+    "main_iceberg_terrain_and_all_IFIX_graphics_unchanged": true,
+    "all_existing_map_coordinates_preserved": true,
+    "complete_original_native_fleck_frames": [
+      9,
+      25
+    ],
+    "carrier_shape": 6,
+    "new_graphics": false,
+    "production_engine_changes": false,
+    "mandatory_DWD_dependency": false,
+    "independent_generation_reproduces_all294_payloads": true
+  },
+  "native_validation": {
+    "assertions": 3308,
+    "failures": 0,
+    "exact_candidate_before_after": 1654,
+    "registered_installation_before_after": 1654,
+    "all_sessions": "PASS_NORMAL_COMPLETION",
+    "scope": [
+      "Stratified edited cells, including the reported fragment and all changed border cells",
+      "Native swim/walk and loaded raft12 footprint collision agrees with baseline",
+      "All original eight solid iceberg pieces and nine raft sections physically present",
+      "All2048 quest flags and356 actor identity/map/inventory/duty summaries preserved",
+      "Native save/load retains corrected water artwork",
+      "Actual native screenshots and full native map imagery reviewed"
+    ],
+    "setup": "Read-only same-mod continuation copies and egg-disabled native entry/parking. No quest assignments or voyage completion claimed.",
+    "border_observation_limit": "Native raft12 observation reports null for anchors below coordinate11; single-tile observations and exhaustive identical TFA remain available. No unavailable footprint query is reported as a native traversal."
+  },
+  "preservation": {
+    "protected_existing_files": 663,
+    "intended_existing_changes": 3,
+    "other_existing_files_bytes_and_timestamps_unchanged": 660,
+    "save_archives_preserved": 14,
+    "owner_report_files_preserved": 20,
+    "current_gamedat_executable_F12_audio_borderless_display_settings_preserved": true,
+    "full_previous_mod_backup_verified": true,
+    "existing_same_mod_saves_compatible": true,
+    "new_game_or_conversion_required": false,
+    "restart_Exult_required": true
+  },
+  "batch_status": {
+    "reported": 10,
+    "corrected": 10,
+    "clarifications_pending": 0,
+    "prior_nine_corrections_retained": true
+  },
+  "private_evidence_sha256": {
+    "candidate_native": "9f7646c7c179cf641dca8b348ff682a6f0c856fae983092cd625192f7003aa08",
+    "installed_native": "1125e0ffd9929e5ff3b84b3a3f7a880dc9abf9b4364fab268a4c8d03d9649767",
+    "final_full_map_seam_scan": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "privacy": "Original artwork, native images, screenshots, saves and raw fixtures remain private. Public files contain recipes, findings and sanitized receipts."
+}

@@ -244,5 +244,7 @@
     "complete_gap_render_validation": "a96320695b2413aef814bff1c36e4a5d5fdeffbcdca0429e2a63b2c840b99c4f",
     "iceberg_pixel_comparison": "07be568d92d062bae9f835407b3b9b587ea10fdee5e04352491a694eba124050"
   },
-  "privacy": "Original graphics, screenshots, saves, full original records and raw fixtures remain local/private. Public content is recipes, findings and sanitized receipts."
+  "privacy": "Original graphics, screenshots, saves, full original records and raw fixtures remain local/private. Public content is recipes, findings and sanitized receipts.",
+  "report10_followup": "validation/wp8-ice-floe-seam-correction.json",
+  "report10_pending_clarification_superseded": true
 }
