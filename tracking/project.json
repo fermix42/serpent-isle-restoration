@@ -1,36 +1,36 @@
 {
-  "repository": "fermix42/serpent-isle-restoration",
-  "repository_url": "https://github.com/fermix42/serpent-isle-restoration",
+  "repository": "fermix42/Unbound",
+  "repository_url": "https://github.com/fermix42/Unbound",
   "branch": "codex/restoration-baseline",
   "milestones": {
     "0": {
       "number": 1,
-      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/1",
+      "url": "https://github.com/fermix42/Unbound/milestone/1",
       "title": "M0 \u2014 Research baseline"
     },
     "1": {
       "number": 2,
-      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/2",
+      "url": "https://github.com/fermix42/Unbound/milestone/2",
       "title": "M1 \u2014 Classified geography and spatial design"
     },
     "2": {
       "number": 3,
-      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/3",
+      "url": "https://github.com/fermix42/Unbound/milestone/3",
       "title": "M2 \u2014 Reproducible separated-world candidate"
     },
     "3": {
       "number": 4,
-      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/4",
+      "url": "https://github.com/fermix42/Unbound/milestone/4",
       "title": "M3 - Targeted map-separation qualification"
     },
     "4": {
       "number": 5,
-      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/5",
+      "url": "https://github.com/fermix42/Unbound/milestone/5",
       "title": "M4 \u2014 Detailed coastline refinement"
     },
     "5": {
       "number": 6,
-      "url": "https://github.com/fermix42/serpent-isle-restoration/milestone/6",
+      "url": "https://github.com/fermix42/Unbound/milestone/6",
       "title": "M5 \u2014 Sailing acceptance"
     }
   },
@@ -46,11 +46,11 @@
   },
   "master": {
     "number": 1,
-    "url": "https://github.com/fermix42/serpent-isle-restoration/issues/1"
+    "url": "https://github.com/fermix42/Unbound/issues/1"
   },
   "engine_issue": {
     "number": 10,
-    "url": "https://github.com/fermix42/serpent-isle-restoration/issues/10",
+    "url": "https://github.com/fermix42/Unbound/issues/10",
     "visibility": "public",
     "public_issue": "https://github.com/fermix42/dwd-exult/issues/1",
     "public_push": "published and verified",
@@ -59,19 +59,19 @@
   "snapshot": "Owner accepted native raft and current world geography. Free original-mechanics ship south of Monitor installed with same-mod wreck migration, cargo preservation and native qualification. WP7 remains accepted; WP8 OPEN for ship playtest.",
   "work_packages": {
     "WP1": {
-      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
+      "issue": "https://github.com/fermix42/Unbound/issues/2",
       "status": "COMPLETE",
       "dependencies": []
     },
     "WP2": {
-      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/3",
+      "issue": "https://github.com/fermix42/Unbound/issues/3",
       "status": "COMPLETE",
       "dependencies": [
         "WP1"
       ]
     },
     "WP3": {
-      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/4",
+      "issue": "https://github.com/fermix42/Unbound/issues/4",
       "status": "COMPLETE_RESEARCH_DESIGN",
       "dependencies": [
         "WP1",
@@ -79,7 +79,7 @@
       ]
     },
     "WP4": {
-      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/5",
+      "issue": "https://github.com/fermix42/Unbound/issues/5",
       "status": "IMPLEMENTED_CANDIDATE_HANDOFF",
       "dependencies": [
         "WP2",
@@ -89,7 +89,7 @@
       "implementation_progress": "Two complete native maps; exact3000606-cell ocean replacement;71986 IFIX and36400 IREG identities reconciled;296-file deterministic integrated patch.59 integrated structural checks PASS. Full campaign and artistic coast work excluded."
     },
     "WP5": {
-      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/6",
+      "issue": "https://github.com/fermix42/Unbound/issues/6",
       "status": "IMPLEMENTED_CANDIDATE_HANDOFF",
       "dependencies": [
         "WP3",
@@ -99,7 +99,7 @@
       "spatial_script_reconciliation": "SOURCE_RECONCILED_CONTROLLED_PHYSICAL_SCENES_VALIDATED"
     },
     "WP6": {
-      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/7",
+      "issue": "https://github.com/fermix42/Unbound/issues/7",
       "status": "COMPLETE_OWNER_ACCEPTED",
       "dependencies": [
         "WP4",
@@ -108,7 +108,7 @@
       "scope": "Bounded targeted map-separation qualification and owner-acceptance recommendation; full campaign deferred to release validation"
     },
     "WP7": {
-      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/8",
+      "issue": "https://github.com/fermix42/Unbound/issues/8",
       "status": "COMPLETE_OWNER_ACCEPTED",
       "dependencies": [
         "WP4",
@@ -119,7 +119,7 @@
       "acceptance_receipt": "validation/wp7-owner-acceptance.json"
     },
     "WP8": {
-      "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/9",
+      "issue": "https://github.com/fermix42/Unbound/issues/9",
       "status": "PHASE2_INSTALLED_PLAYTEST_READY_WP8_OPEN",
       "dependencies": [
         "WP6",
@@ -147,7 +147,7 @@
     "branch": "codex/si-restoration-cli",
     "candidate_commit": "bb74cbd4fb691b22a7e354737d425f8930b40429",
     "remote_push": "PUBLISHED_VERIFIED",
-    "tracker": "https://github.com/fermix42/serpent-isle-restoration/issues/10",
+    "tracker": "https://github.com/fermix42/Unbound/issues/10",
     "branch_head": "39c009328",
     "public_issue": "https://github.com/fermix42/dwd-exult/issues/1",
     "restoration_build_commit": "0d00ad3973165b49983bad3a0464445b4e07d4ab",
@@ -187,12 +187,12 @@
     "anonymous_access": {
       "repository": {
         "http_status": 200,
-        "url": "https://github.com/fermix42/serpent-isle-restoration",
+        "url": "https://github.com/fermix42/Unbound",
         "private": false
       },
       "master_issue": {
         "http_status": 200,
-        "url": "https://github.com/fermix42/serpent-isle-restoration/issues/1",
+        "url": "https://github.com/fermix42/Unbound/issues/1",
         "private": null
       },
       "engine_commit": {
@@ -801,7 +801,7 @@
   "handoff_gate": "OWNER_REVIEW_BEFORE_WP6",
   "owner_review_pending": true,
   "companion_reunion_correction": {
-    "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/11",
+    "issue": "https://github.com/fermix42/Unbound/issues/11",
     "status": "FIXED_VALIDATED_CORRECTED_CANDIDATE",
     "owner_save_preserved": true,
     "natural_original_passed": 8,
@@ -829,7 +829,7 @@
   "official_exult_compatibility": {
     "objective_id": "OFFICIAL_EXULT_STANDALONE_MOD",
     "permanent": true,
-    "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/12",
+    "issue": "https://github.com/fermix42/Unbound/issues/12",
     "audit": "docs/OFFICIAL_EXULT_COMPATIBILITY.md",
     "policy": "inventory/official-exult-compatibility-policy.json",
     "source_receipt": "validation/official-exult-source-audit.json",
@@ -872,7 +872,7 @@
     "CLI_host_source_commit": "19ccfe483",
     "CLI_scenario_source_commit": "971d70d35",
     "owner_playtest_distribution": "CONVENTIONAL_MOD_IN_EXISTING_DWD_MOD_MENU",
-    "owner_playtest_menu_name": "Serpent Isle Restoration (Playtest)",
+    "owner_playtest_menu_name": "Unbound",
     "delivery_receipt": "validation/native-mod-delivery-correction.json",
     "official_startup_installer_defect": "FIXED missing writable parent hierarchy; original N preserved",
     "owner_config_and_enhanced_audio_preserved": true,
@@ -1113,5 +1113,16 @@
     "receipt": "validation/wp8-native-ship.json",
     "installed_manifest": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
     "WP8": "OPEN"
+  },
+  "project_name": "Unbound",
+  "naming": {
+    "owner_requested": "2026-12-09",
+    "previous_name": "Serpent Isle Restoration",
+    "repository": "fermix42/Unbound",
+    "display_name": "Unbound",
+    "legacy_internal_mod_id": "sirnative01",
+    "save_and_report_paths_preserved": true,
+    "report": "docs/UNBOUND_RENAME.md",
+    "receipt": "validation/unbound-rename.json"
   }
 }

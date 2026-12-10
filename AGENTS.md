@@ -2,7 +2,7 @@
 
 ## Permanent official Exult compatibility objective — owner decision December6
 
-Serpent Isle Restoration must become a standalone mod for official Exult. DWD
+Unbound must become a standalone mod for official Exult. DWD
 Exult is an optional development/reference host, not a permanent runtime
 requirement.
 For owner playtesting, install the conventional mod into the existing DWD mod list and retain the owner's graphics/audio configuration, including Enhanced OPL3 Stereo. Do not deliver a separate engine/application installation or launcher by default. Official Exult compatibility remains a separate validation gate. Disposable automated test runs remain isolated. Prefer existing native functionality and ordinary mod data/Usecode;
@@ -50,7 +50,7 @@ The master issue and tracking/project.json identify work packages and current ga
 Preserve immutable original assets, installed mods, personal saves/configs and all
 existing experiments. Keep proprietary resources, complete extracted records,
 disassembly, private fixtures/logs and credentials out of Git, even while private.
-Serpent Isle Restoration is a public open-source community project. Public
+Unbound is a public open-source community project. Public
 content includes original source/tooling, technical findings, geographic
 inventories, architectural decisions, engineering docs, test summaries, issues,
 commits and progress reports. DWD Exult cross-references are explicitly authorized.
@@ -290,3 +290,12 @@ validate actual sailing, companions, collision, docking and persistence using th
 existing CLI. No production engine changes or mandatory DWD dependencies. Earlier
 ship proposal/raft-review holds are superseded. Keep WP8 open for owner playtest;
 see docs/WP8_NATIVE_SHIP.md and validation/wp8-native-ship.json.
+
+
+## Owner project rename - December9,2026
+
+The owner renamed the mod and GitHub repository to Unbound. Use Unbound for
+current public branding and the installed mod display string. Preserve legacy
+sirnative01 IDs, paths, save identity, accepted manifests and historical receipts.
+GitHub repository: fermix42/Unbound. Existing checkout directory names remain
+compatible implementation paths. See docs/UNBOUND_RENAME.md.

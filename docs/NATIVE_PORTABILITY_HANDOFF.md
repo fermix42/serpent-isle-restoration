@@ -45,8 +45,8 @@ backup. Settings and executable are unchanged. See the
 [correction and validation limits](NATIVE_TRANSPORT_CACHE_CORRECTION.md) and
 [receipt](../validation/native-transport-cache-correction.json).
 
-Serpent Isle Restoration is installed as a conventional mod in the owner's
-existing DWD installation. Select **Serpent Isle Restoration (Playtest)** from the
+Unbound is installed as a conventional mod in the owner's
+existing DWD installation. Select **Unbound** from the
 normal Serpent Isle mod list. No separate engine installation or special launcher
 is needed. The installed mod uses all293 Native transport D resources; only
 `initgame.dat` and `usecode` differ from Candidate L. The mod installation

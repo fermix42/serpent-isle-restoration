@@ -21,7 +21,7 @@ rights are granted by this repository. Keep derived engine changes in DWD Exult.
 
 ## Permanent publication policy — owner authorization2026-12-05
 
-Serpent Isle Restoration is a public open-source community project. Original
+Unbound is a public open-source community project. Original
 source code, tooling, technical findings, geographic inventories, architectural
 decisions, engineering documentation, test summaries, issues, commits and progress
 reports are public. Cross-references with DWD Exult are explicitly authorized.

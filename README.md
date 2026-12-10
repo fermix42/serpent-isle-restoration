@@ -1,3 +1,5 @@
+> **Project renamed Unbound, December9:** formerly Serpent Isle Restoration. The installed menu name is **Unbound**. Existing saves, internal mod ID and accepted game resources remain unchanged. [Naming and compatibility](docs/UNBOUND_RENAME.md).
+
 > **Native ship installed, December9:** [free sailing ship south of Monitor](docs/WP8_NATIVE_SHIP.md) reuses original SI/BG vessel mechanics. Existing saves complete the wreck through the gangplank; cargo, raft, accepted geography, settings and F12 remain intact. Native validation covers actual sailing, rotation, companions, collision, docking and persistence. WP8 stays OPEN for playtest. Earlier phase2-pending entries are historical.
 
 > **Ded_Automaton moved off the ocean, December9:** [native Map01 staging](docs/WP8_DED_AUTOMATON_STAGING.md) preserves XYZ and original schedules.62 installed native checks pass. Existing saves repair on the next actor callback or raft interaction; restart Exult. Saves/settings preserved; WP8 open.
@@ -106,7 +108,7 @@ save archives and personal settings are preserved; no engine change is required.
 > corrected natural opening/reunion comparisons both pass8/8; no party/flag or
 > teleport workaround was used.
 
-# Serpent Isle Restoration
+# Unbound
 
 **Current status: M1 accepted; integrated WP4/WP5 development candidate available for owner review.**
 
@@ -119,7 +121,7 @@ acceptance. WP6 campaign execution, WP7 and WP8 have not started.
 Read the [integrated candidate handoff](docs/INTEGRATED_CANDIDATE_HANDOFF.md) for
 exact source/artifact identities, isolated local launch, reproducible conversion,
 validation, local native visuals, limits and the proposed WP6 qualification plan.
-The [master tracker](https://github.com/fermix42/serpent-isle-restoration/issues/1),
+The [master tracker](https://github.com/fermix42/Unbound/issues/1),
 [implementation progress](docs/WP5_IMPLEMENTATION_PROGRESS.md) and
 [machine-readable tracking](tracking/project.json) record current execution.
 Original game resources, extracted bytecode, saves and native imagery stay local.
@@ -162,14 +164,14 @@ uploaded. [Publication boundaries](docs/PROVENANCE.md) separate public engineeri
 
 ## Work packages
 
-- [WP1 â€” Research consolidation and project baseline](https://github.com/fermix42/serpent-isle-restoration/issues/2): baseline complete; remote references verified
-- [WP2 â€” World geography and transition inventory](https://github.com/fermix42/serpent-isle-restoration/issues/3): research partial
-- [WP3 â€” Spatial dependency audit](https://github.com/fermix42/serpent-isle-restoration/issues/4): research partial
-- [WP4 â€” Reproducible map separation tooling](https://github.com/fermix42/serpent-isle-restoration/issues/5): implementation not started
-- [WP5 â€” Usecode, NPC and engine integration](https://github.com/fermix42/serpent-isle-restoration/issues/6): implementation not started
-- [WP6 â€” Original campaign fidelity and regression validation](https://github.com/fermix42/serpent-isle-restoration/issues/7): implementation not started
-- [WP7 â€” Ocean and coastline restoration](https://github.com/fermix42/serpent-isle-restoration/issues/8): implementation not started
-- [WP8 â€” Sailing and maritime exploration](https://github.com/fermix42/serpent-isle-restoration/issues/9): implementation not started
+- [WP1 â€” Research consolidation and project baseline](https://github.com/fermix42/Unbound/issues/2): baseline complete; remote references verified
+- [WP2 â€” World geography and transition inventory](https://github.com/fermix42/Unbound/issues/3): research partial
+- [WP3 â€” Spatial dependency audit](https://github.com/fermix42/Unbound/issues/4): research partial
+- [WP4 â€” Reproducible map separation tooling](https://github.com/fermix42/Unbound/issues/5): implementation not started
+- [WP5 â€” Usecode, NPC and engine integration](https://github.com/fermix42/Unbound/issues/6): implementation not started
+- [WP6 â€” Original campaign fidelity and regression validation](https://github.com/fermix42/Unbound/issues/7): implementation not started
+- [WP7 â€” Ocean and coastline restoration](https://github.com/fermix42/Unbound/issues/8): implementation not started
+- [WP8 â€” Sailing and maritime exploration](https://github.com/fermix42/Unbound/issues/9): implementation not started
 
 No full campaign fidelity or release readiness is claimed. The owner performs
 final gameplay acceptance. This independent fan project is not an official Exult
@@ -177,7 +179,7 @@ Team or Ultima release; see [NOTICE](NOTICE.md).
 
 Latest WP2 progress: both remaining forest sources passed native arrival checks; all initial forest outbound/return placements are now individually observed. See [curated validation](validation/forest-additional-20261205.json).
 
-Public engine dependency: [DWD issue](https://github.com/fermix42/dwd-exult/issues/1) and [published development branch](https://github.com/fermix42/dwd-exult/tree/codex/si-restoration-cli). Publication tracker[#10](https://github.com/fermix42/serpent-isle-restoration/issues/10) is complete; no release or campaign acceptance is implied.
+Public engine dependency: [DWD issue](https://github.com/fermix42/dwd-exult/issues/1) and [published development branch](https://github.com/fermix42/dwd-exult/tree/codex/si-restoration-cli). Publication tracker[#10](https://github.com/fermix42/Unbound/issues/10) is complete; no release or campaign acceptance is implied.
 
 Current owner corrections: upper-left void/island and amber structure migrateMap1; extreme upper-left, upper-right and lower-right shore fragments become ocean during WP7 without Map1 copies. Fawn and Monitor stayMap0. No conversion is authorized. See the consolidated M1 owner review for exact selectors.
 

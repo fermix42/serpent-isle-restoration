@@ -59,7 +59,7 @@ def main():
         shutil.copyfile(a.candidate/'patch'/name,destination)
     shutil.copyfile(a.candidate/'candidate-manifest.json',mod/'candidate-manifest.json')
     (mod.parent/(MOD+'.cfg')).write_text(f'''<mod_info>
- <display_string>Serpent Isle Restoration - Native Compatibility Candidate</display_string>
+ <display_string>Unbound</display_string>
  <required_version>1.12.1</required_version>
  <patch>__MOD_PATH__/patch</patch>
  <gamedat_path>__MOD_PATH__/gamedat</gamedat_path>

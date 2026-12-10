@@ -1,6 +1,6 @@
 # Spatial script reconciliation — December 7, 2026
 
-Owner regression [#14](https://github.com/fermix42/serpent-isle-restoration/issues/14)
+Owner regression [#14](https://github.com/fermix42/Unbound/issues/14)
 exposed a missing physical actor despite successful dialogue. This correction is
 conventional mod Usecode. Geography, engine, audio, original XYZ, original script
 waits and quest predicates are unchanged. It is an unpublished engineering
@@ -99,7 +99,7 @@ NOT TESTED. No coastline, sailing, combat experiment or engine work is resumed.
 
 ## Installed handoff and existing playtest saves
 
-The correction is installed in **Serpent Isle Restoration (Playtest)**. Restart
+The correction is installed in **Unbound**. Restart
 the mod and load your existing transport-upgraded save to load the new Usecode.
 The complete previous mod is backed up beneath
 `backups/restoration-spatial-20261207-ee4da46` in the application root.

@@ -1,0 +1,32 @@
+{
+  "status": "RENAMED_INSTALLED_NATIVE_VALIDATED",
+  "date": "2026-12-09",
+  "owner_requested_name": "Unbound",
+  "previous_name": "Serpent Isle Restoration",
+  "repository_before": "fermix42/serpent-isle-restoration",
+  "repository_after": "fermix42/Unbound",
+  "repository_id_before_and_after": 1484906958,
+  "history_issues_milestones_preserved": true,
+  "local_remote_updated": true,
+  "display_string": "Unbound",
+  "legacy_internal_mod_id": "sirnative01",
+  "installation": {
+    "display_name": "Unbound",
+    "stable_internal_id": "sirnative01",
+    "protected_files": 1190,
+    "unchanged_hash_and_timestamp": 1188,
+    "only_changed_files": [
+      "sirnative01.cfg",
+      "sirnative01/PLAYTEST.txt"
+    ],
+    "candidate_manifest_sha256": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+    "payloads_verified": 296,
+    "save_archives_preserved": 14,
+    "settings_executable_F12_saves_current_gamedat_preserved": true
+  },
+  "native_registration_save_load_and_ship_checks": 5,
+  "native_failures": 0,
+  "native_receipt_sha256": "cd08fdc063573321f562ceb07301e88af251eb56c157e6a357c4040853721ffc",
+  "original_receipts_manifests_and_resources_retained": true,
+  "WP8": "OPEN"
+}

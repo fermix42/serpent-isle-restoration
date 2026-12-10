@@ -8,7 +8,7 @@ the descriptor only after all native resources are copied and hash-verified:
 python tools/install_native_mod.py --candidate ../../test-output/stock-native-candidate-l --mods 'D:/Games/DWDExult/mods/serpentisle'
 ```
 
-The menu entry is **Serpent Isle Restoration (Playtest)**. Existing graphics,
+The menu entry is **Unbound**. Existing graphics,
 Enhanced OPL3 Stereo, other mods and saves remain untouched. Start a fresh game;
 foreign save imports are unsupported. The isolated official installations below
 are compatibility development artifacts, not the owner's default playtest path.
