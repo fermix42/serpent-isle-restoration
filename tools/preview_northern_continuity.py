@@ -50,6 +50,10 @@ def main():
             n80=pixels.count(80);n81=pixels.count(81)
             if n80+n81>=36: transition.append((n80/(n80+n81),s+1024*frame))
     transition.extend([(0,14344),(1,8200)])
+    # Final native-render qualification must also audit ice-floe seams after
+    # donor joins and preserved floor masks. Full donor chunks alone do not
+    # certify visible texture components: use audit_ice_floe_seams.ps1 and
+    # repair_ice_floe_seams.py, repeating native export until zero matches.
     # Copy actual original arrangements and encoded words. Frame numbering is
     # not a spatial atlas and must not be treated as one.
     water_donors=[]
