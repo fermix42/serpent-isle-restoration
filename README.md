@@ -23,6 +23,16 @@ ice fields, icebergs, mountain tops, cliffs and ocean terrain. The original ice
 raft is no longer confined to its artificial enclosure, and functional ship
 sailing has been restored using native Ultima VII mechanics.
 
+## Alpha download
+
+[**Download Unbound0.1.0-alpha.1 (mod ZIP)**](https://github.com/fermix42/serpent-isle-unbound/releases/download/v0.1.0-alpha.1/Serpent-Isle-Unbound-0.1.0-alpha.1.zip)
+
+Includes the rotated iceberg graphics. Requires original English Serpent Isle
+with The Silver Seed and Exult1.12.1 or newer. Close Exult, extract into your
+configured Serpent Isle `mods` folder, then select Unbound and start a New Game.
+
+This is an **alpha**. [Release notes, source and checksums](https://github.com/fermix42/serpent-isle-unbound/releases/tag/v0.1.0-alpha.1).
+
 ## Features
 
 - Restored overworld geography and separated dungeon maps.

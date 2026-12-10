@@ -1144,8 +1144,8 @@
   "release_readiness": {
     "owner_accepted_current_candidate": true,
     "full_playthrough_required_before_release": false,
-    "public_release_published": false,
-    "exact_release_assets_and_publication": "NOT_APPROVED_BY_THIS_REBRANDING_TASK"
+    "public_release_published": true,
+    "exact_release_assets_and_publication": "OWNER_EXPLICITLY_APPROVED_ALPHA_PUBLISHED"
   },
   "project_rebranding": {
     "status": "PUBLISHED_VERIFIED",
@@ -1171,12 +1171,18 @@
     "cave_entry_image_approved": false
   },
   "alpha_release": {
-    "status": "PACKAGING_AND_QUALIFICATION",
+    "status": "PUBLISHED_VERIFIED",
     "version": "0.1.0-alpha.1",
     "tag": "v0.1.0-alpha.1",
-    "owner_publication_authorized": true,
-    "iceberg_graphics_explicitly_required": true,
+    "url": "https://github.com/fermix42/serpent-isle-unbound/releases/tag/v0.1.0-alpha.1",
+    "source_commit": "b9e196ec4a5c42860b5e29e4074441d499c298f1",
     "prerelease": true,
-    "source_policy": "packaging/RELEASE.md"
+    "report": "docs/ALPHA_RELEASE.md",
+    "receipt": "validation/alpha-0.1.0.json",
+    "native_package_checks": 312,
+    "native_ship_checks": 109,
+    "native_raft_checks": 49,
+    "public_assets_verified": 4,
+    "iceberg_graphics_included": true
   }
 }

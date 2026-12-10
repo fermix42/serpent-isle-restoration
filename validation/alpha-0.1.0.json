@@ -1,0 +1,82 @@
+{
+  "status": "ALPHA_PUBLISHED_VERIFIED",
+  "date": "2026-12-09",
+  "version": "0.1.0-alpha.1",
+  "tag": "v0.1.0-alpha.1",
+  "source_commit": "b9e196ec4a5c42860b5e29e4074441d499c298f1",
+  "url": "https://github.com/fermix42/serpent-isle-unbound/releases/tag/v0.1.0-alpha.1",
+  "prerelease": true,
+  "latest_stable": false,
+  "owner_explicit_derived_mod_payload_publication_approved": true,
+  "owner_approval": "Publish this exact alpha package",
+  "mod_zip_sha256": "e0a14572a0fa916ed90040be42ec0c84c289571b86d2924cfdb2a5275ddf0ab7",
+  "source_zip_sha256": "abb09c6f6573efc923589f98f475f658bb16047f622d1e4339952e1d3754aee9",
+  "accepted_candidate_manifest_sha256": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+  "archive_file_entries": 274,
+  "archive_directory_entries": 3,
+  "packaged_native_resources": 268,
+  "unchanged_original_base_IFIX_resources_omitted": 28,
+  "all_effective_native_resources": 296,
+  "sparse_graphics_entries": 62,
+  "iceberg_graphics": {
+    "shape": 234,
+    "frames": 64,
+    "rotation_frame_slots": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "original_frames_unchanged": 26,
+    "sparse_populated_shape_entries": 62,
+    "sha256": "96c3168afbc76d8a1a79e738865da4b5717570dbc39a6bfcff6627c41d475036",
+    "TFA_sha256": "6f9d2d6ffa4d45435089b6d8fcad65d6837d3679097e188c2998175f3b4fd623",
+    "occlusion_sha256": "9a1b8e0129c48f3fcba6b226770f7b4eb549d8dfeb0aa2952999540988cc82e8"
+  },
+  "repeated_builds_identical": true,
+  "package_checks": 312,
+  "native_ship_checks": 109,
+  "native_raft_with_ice_collision_checks": 49,
+  "qualified_failures": 0,
+  "public_downloads": [
+    {
+      "name": "release-metadata.json",
+      "sha256": "7060eb48b01bc35b0103fa2a71305ed22c60d827da42a483395210f308216946",
+      "size": 27126,
+      "public_anonymous_download_verified": true
+    },
+    {
+      "name": "Serpent-Isle-Unbound-0.1.0-alpha.1-source.zip",
+      "sha256": "abb09c6f6573efc923589f98f475f658bb16047f622d1e4339952e1d3754aee9",
+      "size": 15354214,
+      "public_anonymous_download_verified": true
+    },
+    {
+      "name": "Serpent-Isle-Unbound-0.1.0-alpha.1.zip",
+      "sha256": "e0a14572a0fa916ed90040be42ec0c84c289571b86d2924cfdb2a5275ddf0ab7",
+      "size": 2498408,
+      "public_anonymous_download_verified": true
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "2c11355ab2db2bbb90b13af447c18a1b19ea690c29f8fb400841d29c3a36b9ed",
+      "size": 308,
+      "public_anonymous_download_verified": true
+    }
+  ],
+  "public_zip_CRC_pass": true,
+  "stable_installation": "Unzip into configured Serpent Isle mods directory; native root CFG plus matching mod folder",
+  "unsupported_installmod_probe": "Exult1.12.1 has no --installmod switch; excluded from PASS and corrected before publication",
+  "full_playthrough_tested": false,
+  "new_engine_or_DWD_dependency": false,
+  "saves_personal_settings_game_installation_bundled": false,
+  "installed_owner_candidates_changed": false
+}
