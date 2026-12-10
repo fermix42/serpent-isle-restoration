@@ -1,0 +1,72 @@
+{
+  "status": "OWNER_DIRECTED_MAP01_STAGING_INSTALLED_VALIDATED",
+  "date": "2026-12-09",
+  "issue": 9,
+  "WP8": "OPEN",
+  "npc": 185,
+  "target_map": 1,
+  "XYZ_preserved": true,
+  "preinstall_native_staging_assertions": 38,
+  "preinstall_native_raft_assertions": 24,
+  "registered_mod_native_staging_assertions": 38,
+  "registered_mod_native_raft_assertions": 24,
+  "native_failures": 0,
+  "installed_manifest_sha256": "8a2a0ab6a2d67723f8df544eed34a4946515c8043ea71fc5abcc7baf4b0de6a5",
+  "previous_manifest_sha256": "20c2afd178da42a61744eb4f027e3976d8387e4aa0d30d028551680b28d420fc",
+  "changed_payloads": [
+    "usecode"
+  ],
+  "unchanged_payloads": 295,
+  "payloads_verified": 296,
+  "candidate_and_manifest_reproduce": true,
+  "world_terrain_graphics_initial_NPC_schedule_data_Map01_resources_unchanged": true,
+  "existing_save_repair": [
+    "Ordinary NPC185 callback",
+    "Before original raft boarding"
+  ],
+  "no_actor_teleport_used_as_test_setup": true,
+  "fixture_setup": "Avatar parking; copied gamewin.dat calendar hour/minute prerequisites for normal duty-boundary progression",
+  "native_migration_same_XYZ": [
+    2150,
+    2840,
+    0
+  ],
+  "native_ownership_and_activities_after_boundaries": [
+    {
+      "fixture": "boundary0",
+      "map": 1,
+      "schedule": 14
+    },
+    {
+      "fixture": "boundary9",
+      "map": 1,
+      "schedule": 11
+    },
+    {
+      "fixture": "boundary21",
+      "map": 1,
+      "schedule": 11
+    }
+  ],
+  "raft_repair_observed_before_sailing": true,
+  "original_raft_and_actor_handler_bytes_preserved_after_prefix": true,
+  "new_helper": "A1F0",
+  "startup_only_map_literals_changed": true,
+  "removed_or_unplaced_actor_not_revived": true,
+  "preservation": {
+    "protected_existing_files": 979,
+    "intended_existing_file_changes": 2,
+    "other_files_hash_and_timestamp_preserved": 977,
+    "unexpected_changes": [],
+    "mod_save_archives_preserved": 14,
+    "settings_current_gamedat_executable_preserved": true,
+    "complete_prior_mod_backup_verified": true
+  },
+  "restart_Exult_required": true,
+  "new_game_or_save_conversion_required": false,
+  "limitations": [
+    "Older saves migrate on the next actor callback or raft interaction, not immediately at file load.",
+    "Native preach duty can fall back to loiter at its original no-podium parking location; map ownership remains Map01.",
+    "Controlled compatibility-host observations, not a full campaign or final official-executable acceptance."
+  ]
+}

@@ -1,3 +1,5 @@
+> **Owner-directed correction installed:** [Ded_Automaton now stages on Map01 at unchanged XYZ](WP8_DED_AUTOMATON_STAGING.md). The scan-only status and pending disposition below are historical.
+
 # WP8 ocean NPC scan
 
 December9, 2026. Scan only: installed resources, saves and settings unchanged; WP8 remains open.

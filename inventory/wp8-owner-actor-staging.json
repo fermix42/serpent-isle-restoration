@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "owner_instruction_date": "2026-12-09",
+  "scope": "Explicit owner-directed offscreen actor staging; does not reopen geographic allocation",
+  "actors": [
+    {
+      "npc": 185,
+      "target_map": 1,
+      "XYZ_policy": "Preserve current live XYZ; retain original authored duty XYZ",
+      "schedule_policy": "Retain original times/activities; native mapless duties use current actor ownership on Map01",
+      "identity_handler_flags_inventory_policy": "Preserve; do not remove, mark unused or revive removed actors",
+      "new_game_binding": "A102 Map01 startup assignment",
+      "existing_save_binding": "Idempotent A1F0 helper from actor4B9 callback or before original raft1F8 boarding"
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 """Native opening initialization for original offscreen initial duty handoffs.
 
-Only Hawk and the dead automaton have active initial duties on a map different
-from their initial placement. Wait actors (including Sabrina) are untouched.
+Hawk uses his original active duty map. The owner stages Ded_Automaton on Map01
+at unchanged XYZ so maritime exploration cannot reach this offscreen actor.
+Wait actors (including Sabrina) are untouched.
 """
 from native_usecode import Assembler, Function, array_set, intrinsic, local, pop, push
 
@@ -16,7 +17,7 @@ def apply(original, ids, helpers, entry_prefixes):
     block.emit(b'\x25')
     block.label('initialize')
     block.emit(push(1)+b'\x51\0\0')
-    for npc, target in ((40, 1), (185, 0)):
+    for npc, target in ((40, 1), (185, 1)):
         label = f'next{npc}'
         block.emit(push(-npc)+intrinsic(ids['get_map_num'], 1)+push(target)+b'\x22')
         block.jump(0x05, f'move{npc}')

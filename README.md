@@ -1,3 +1,5 @@
+> **Ded_Automaton moved off the ocean, December9:** [native Map01 staging](docs/WP8_DED_AUTOMATON_STAGING.md) preserves XYZ and original schedules.62 installed native checks pass. Existing saves repair on the next actor callback or raft interaction; restart Exult. Saves/settings preserved; WP8 open.
+
 > **Approved mountain tops installed, December9:** [Map00 mountain coverage](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) is installed and validated through the registered mod:1493 native checks pass. Existing saves/settings preserved; restart Exult and load your save. WP8 stays open. Earlier review-only entries are historical.
 
 > **Mountain room perimeter corrected, December9:** [updated review proposal](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) conceals the exposed side wall across the complete room family. Refreshed private gallery includes a close-up;1493 native and70151 static checks pass. Nothing installed.

@@ -1081,7 +1081,7 @@
     "WP8": "OPEN"
   },
   "WP8_ocean_npc_scan": {
-    "status": "ONE_CONFIRMED_ACTOR_DISPOSITION_PENDING",
+    "status": "DED_AUTOMATON_MAP01_CORRECTION_INSTALLED",
     "issue": 9,
     "report": "docs/WP8_OCEAN_NPC_SCAN.md",
     "receipt": "validation/wp8-ocean-npc-scan.json",
@@ -1090,6 +1090,15 @@
       249,
       250
     ],
-    "production_changes": false
+    "production_changes": true,
+    "latest_receipt": "validation/wp8-ded-automaton-map01.json"
+  },
+  "WP8_ded_automaton": {
+    "status": "INSTALLED_NATIVE_VALIDATED",
+    "issue": 9,
+    "report": "docs/WP8_DED_AUTOMATON_STAGING.md",
+    "receipt": "validation/wp8-ded-automaton-map01.json",
+    "installed_manifest": "8a2a0ab6a2d67723f8df544eed34a4946515c8043ea71fc5abcc7baf4b0de6a5",
+    "WP8": "OPEN"
   }
 }
