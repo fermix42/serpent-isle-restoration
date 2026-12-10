@@ -1,3 +1,5 @@
+> **Approved mountain tops installed, December9:** [Map00 mountain coverage](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) is installed and validated through the registered mod:1493 native checks pass. Existing saves/settings preserved; restart Exult and load your save. WP8 stays open. Earlier review-only entries are historical.
+
 > **Mountain room perimeter corrected, December9:** [updated review proposal](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) conceals the exposed side wall across the complete room family. Refreshed private gallery includes a close-up;1493 native and70151 static checks pass. Nothing installed.
 
 > **Mountain outline correction, December9:** [corrected proposal](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) conceals all38 native outline instances; whole-map scan finds zero remaining border pixels. Refreshed private gallery;1500 native and70146 static checks pass. Not installed; visual approval pending.

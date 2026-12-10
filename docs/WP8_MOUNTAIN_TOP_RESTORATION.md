@@ -1,4 +1,6 @@
-# WP8 Map00 mountain-top proposal
+# WP8 Map00 mountain-top restoration
+
+**Owner approved, installed and validated — December9.** Installed manifest `20c2afd178da42a61744eb4f027e3976d8387e4aa0d30d028551680b28d420fc`. Restart Exult and load the existing same-mod save; no conversion or new game is required. WP8 remains open. Earlier proposal-only sections below are historical.
 
 December 9, 2026. **Review-ready, not installed.** This is an intentional visual enhancement requested during maritime exploration. WP7 stays accepted/closed; WP8 stays open. The installed manifest remains `2fcff7181b024800a22d8fae572f9df4330cdc40d2502e042810a6be000d34d0`.
 
@@ -47,3 +49,11 @@ The corrected native render checks161265 pixels over2659 projected tiles across1
 Current proposal manifest `f336f293acf1ca75f63dd9d5d4f232424dd2142273ce7a6b50ae489e6e2f06e9` supersedes2baa6d72. It contains14977 visual canopy objects.1493 final native assertions and70151 static assertions pass. The native count varies with the number of unique visual shapes; the same functional checks run. All663 protected owner files retain their hashes and timestamps. Map01 and the installed candidate remain unchanged.
 
 The private `review.html` has current whole-map, Furnace, northern and actual interior imagery plus a new room-perimeter close-up. [Current receipt](../validation/wp8-mountain-room-perimeter.json). No installation. Owner visual approval and the existing478-cell native indoor review remain pending; WP7 closed, WP8 open.
+
+## Owner-approved installation and registered-mod validation
+
+The owner approves the corrected full room-perimeter proposal and directs installation while preserving saves/settings and keeping WP8 open. All296 installed payloads match the visually approved f336f293 proposal exactly. The promoted manifest records approval and playtest status; it does not claim a release or campaign qualification. A complete verified backup preserves the previous mod. Only67 payloads (including two new metadata resources) and the manifest are written. Among977 protected existing files,66 change as intended and the other911 retain hash and timestamp. All14 mod saves, other saves, settings, audio/display configuration, executable, reports and current gamedat remain unchanged.
+
+The ordinary CLI compatibility host selected registered `sirnative01` with **no proposal patch override**. A fresh disposable same-mod owner-save copy passed1493 native assertions with zero failures and normal completion. Physical object presence, original stair entry/exit, cave walking and disappearance of the cover, companion map ownership, lighting/collision metadata and save/load were observed. Original quest flags and actor identities/inventories/duties are retained on load. Save compatibility is demonstrated for the current same-mod continuation; foreign save imports remain unsupported. No owner archive is rewritten.
+
+The installed patch hashes match the70151-static-assertion approved candidate, including unchanged Map01 and original resource prefixes. Review imagery remains a valid record of the exact installed graphics. The private gallery now labels the proposal as approved and installed. [Installation receipt](../validation/wp8-mountain-tops-installed.json). Restart Exult to load the refreshed resources. WP7 remains accepted/closed and WP8 remains open; wider gameplay and final official-executable acceptance retain their stated limits.
