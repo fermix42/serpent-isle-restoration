@@ -1079,5 +1079,17 @@
     "installed_manifest": "20c2afd178da42a61744eb4f027e3976d8387e4aa0d30d028551680b28d420fc",
     "native_assertions": 1493,
     "WP8": "OPEN"
+  },
+  "WP8_ocean_npc_scan": {
+    "status": "ONE_CONFIRMED_ACTOR_DISPOSITION_PENDING",
+    "issue": 9,
+    "report": "docs/WP8_OCEAN_NPC_SCAN.md",
+    "receipt": "validation/wp8-ocean-npc-scan.json",
+    "confirmed_npc": 185,
+    "viewer_only_unused_npcs": [
+      249,
+      250
+    ],
+    "production_changes": false
   }
 }

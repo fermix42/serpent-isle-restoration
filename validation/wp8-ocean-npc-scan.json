@@ -1,0 +1,101 @@
+{
+  "status": "SCAN_COMPLETE_ONE_CONFIRMED_ACTOR_NO_PRODUCTION_CHANGES",
+  "date": "2026-12-09",
+  "issue": 9,
+  "states": [
+    "Registered installed mod initial world",
+    "Latest same-mod save copied into disposable run",
+    "Current mod gamedat copied into disposable run"
+  ],
+  "registry_entries_per_state": 356,
+  "active_registry_entries": 267,
+  "unused_registry_entries": 89,
+  "native_duties_observed": 575,
+  "stored_nonregistry_monsters_per_state": 0,
+  "actual_Map00_water_actor_matches": [
+    {
+      "npc": 185,
+      "name": "Ded_Automaton",
+      "initial_xy": [
+        2155,
+        2824
+      ],
+      "saved_and_current_xy": [
+        2150,
+        2840
+      ],
+      "lift": 0,
+      "health_observed": 20,
+      "unused": false,
+      "physical_nearby_actor_and_tile_presence_confirmed": true,
+      "original_schedule_water_destinations": [
+        [
+          2155,
+          2824
+        ],
+        [
+          2150,
+          2840
+        ],
+        [
+          2139,
+          2839
+        ]
+      ],
+      "original_map_also_water": true
+    }
+  ],
+  "viewer_marker_reports": [
+    {
+      "npc": 249,
+      "original_record_name": "Nelson",
+      "unused_and_unplaced_in_all_three_states": true,
+      "tooltip_pixel_xy": [
+        21680,
+        12544
+      ],
+      "matching_duty_tile_xy": [
+        2710,
+        1568
+      ],
+      "schedule_type": 30
+    },
+    {
+      "npc": 250,
+      "original_record_name": "Rankin",
+      "unused_and_unplaced_in_all_three_states": true,
+      "tooltip_pixel_xy": [
+        22208,
+        11928
+      ],
+      "matching_duty_tile_xy": [
+        2776,
+        1491
+      ],
+      "schedule_type": 11
+    }
+  ],
+  "other_dormant_water_schedule_npcs": [
+    238,
+    241,
+    242,
+    245,
+    246,
+    251
+  ],
+  "interpretation": "Schedule coordinates are not evidence of live actor presence. Ded_Automaton is an original offscreen/water schedule now exposed by maritime access, not a mountain-top resource change.",
+  "source_review": {
+    "original_actor185_function": "4B9",
+    "original_direct_negative_NPC_constant_references_for185_249_250": 0,
+    "limits": "Absence of direct constants does not prove no indirect use; no removal or relocation authorized by this scan."
+  },
+  "production_mod_changed": false,
+  "owner_saves_settings_changed": false,
+  "WP8": "OPEN",
+  "remaining": [
+    "Disposition of the live offscreen Ded_Automaton requires a focused preservation review before a correction.",
+    "Census covers the three observed states, not every possible campaign spawn or future scripted actor activation.",
+    "Water screening uses existing native maritime terrain classification; dock/structure support must be reviewed before treating any new candidate as misplaced.",
+    "Map viewer is not the native engine; unused schedule markers are not instantiated NPCs."
+  ]
+}
