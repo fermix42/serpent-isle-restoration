@@ -56,7 +56,7 @@ coverage. Select the image to view the full-size PNG.
 
 ## Screenshot gallery
 
-Owner-approved native imagery. Select an image for its full-size PNG.
+Select an image for its full-size PNG.
 
 **1. Ship sailing**
 
@@ -87,7 +87,7 @@ Owner-approved native imagery. Select an image for its full-size PNG.
 - [Earlier engineering updates and research history](README-HISTORY.md)
 
 [Dark Wraith Dragon’s Exult](https://github.com/fermix42/dwd-exult)
-is a fork of Exult with OPL3 support, Virtue Stone carrying case, and integrated wait feautre.
+is a fork of Exult with OPL3 support, Virtue Stone carrying case, and an integrated wait feature.
 
 ## Credits
 
