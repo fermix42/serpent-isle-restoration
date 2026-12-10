@@ -14,12 +14,13 @@ REQUIRES
 - DWD Exult is not required. No engine is included.
 
 INSTALL USING EXULT
-Configure your original game in Exult first. Then run:
-  Exult.exe --si --installmod Serpent-Isle-Unbound-0.1.0-alpha.1.zip
-Alternatively, extract the ZIP into your configured Serpent Isle mods folder.
-The result must be a sirnative01.cfg beside the sirnative01 folder, not inside
-an extra archive wrapper. On other platforms use the equivalent Exult executable.
-Select UNBOUND / BY DARK WRAITH DRAGON from the mod menu and start a New Game.
+Configure your original game in Exult first, then close Exult.
+Extract the ZIP into your configured Serpent Isle mods folder. The result must
+be sirnative01.cfg beside the sirnative01 folder, not inside an extra wrapper.
+Reopen Exult, select UNBOUND / BY DARK WRAITH DRAGON and start a New Game.
+Find your mods path in exult.cfg, or see https://exult.info/docs.html#mods_install
+Exult 1.12.1 uses this normal unzip installation method. Newer builds may offer
+additional ZIP installation commands, but those are not required for this release.
 
 Back up existing mod folders and saves before updating an earlier development
 copy. The archive contains no saves/gamedat or engine configuration. Do not load

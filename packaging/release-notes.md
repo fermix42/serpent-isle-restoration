@@ -12,8 +12,8 @@ graphics and native collision metadata, and mountain-top coverage.
 - Original English **Serpent Isle with The Silver Seed** resources.
 - **Exult1.12.1 or newer**; tested on the unmodified official Windows1.12.1-1 package.
 - Download `Serpent-Isle-Unbound-0.1.0-alpha.1.zip` (the mod ZIP, not the source ZIP).
-- Use `Exult.exe --si --installmod Serpent-Isle-Unbound-0.1.0-alpha.1.zip`, or extract
-  the archive into your configured Serpent Isle `mods` directory.
+- Close Exult and extract the mod ZIP into your configured Serpent Isle `mods`
+  directory. Reopen Exult. This is the normal installation method for1.12.1.
 - Select **UNBOUND / BY DARK WRAITH DRAGON** and start a **New Game**.
 
 The archive has the conventional root `sirnative01.cfg` and matching

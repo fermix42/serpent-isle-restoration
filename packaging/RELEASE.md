@@ -25,8 +25,11 @@ Build from clean tracked source with tools/package_alpha.py, supplying the
 accepted conventional candidate, original English SI/SS static inputs and a fresh
 private output directory under the parent workspace's test-output. Build twice
 and compare the ZIP, source ZIP, metadata and checksums. Read back every archive
-member, inspect contents, and exercise official Exult1.12.1-1 --installmod in a
-fresh isolated runtime. Verify installed/effective hashes and new sprite frames.
+member, inspect contents, and extract into a fresh conventional mod directory for the
+Exult1.12.1 installation path. Verify installed/effective hashes and sprite frames.
+Official1.12.1 has no --installmod switch; do not confuse current development
+command documentation with that stable release. The earlier unsupported-command
+probe is not a successful installation test.
 Use existing native ship/raft checks against the extracted artifact as focused
 regressions. Reuse earlier accepted qualification; no full campaign replay.
 
