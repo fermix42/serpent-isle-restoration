@@ -56,7 +56,7 @@
     "public_push": "published and verified",
     "state": "closed"
   },
-  "snapshot": "WP7 remains accepted/closed. All ten owner maritime reports are corrected and installed. Report10 was the small floe above the main iceberg:4660 exact decorative-water cells reconciled, zero matching native full-map/wrap cutoffs;3308 native checks PASS. Saves/settings preserved. WP8 remains open.",
+  "snapshot": "Owner accepted native raft and current world geography. Free original-mechanics ship south of Monitor installed with same-mod wreck migration, cargo preservation and native qualification. WP7 remains accepted; WP8 OPEN for ship playtest.",
   "work_packages": {
     "WP1": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/2",
@@ -120,22 +120,25 @@
     },
     "WP8": {
       "issue": "https://github.com/fermix42/serpent-isle-restoration/issues/9",
-      "status": "PHASE1_PLAYTEST_READY_PHASE2_PENDING",
+      "status": "PHASE2_INSTALLED_PLAYTEST_READY_WP8_OPEN",
       "dependencies": [
         "WP6",
         "WP7"
       ],
-      "scope": "Conventional native raft milestone first; ship-sailing proposal later; preserve story and Map00-only architecture",
+      "scope": "Free native ship at original Monitor wreck; original SI/BG mechanics, original raft preserved, Map00 sailing",
       "phase1_receipt": "validation/wp8-native-raft.json",
       "phase1_report": "docs/WP8_NATIVE_RAFT.md",
-      "phase2": "NOT_STARTED_PENDING_RAFT_MILESTONE_REVIEW",
+      "phase2": "INSTALLED_NATIVE_VALIDATED_OWNER_PLAYTEST_PENDING",
       "owner_visual_followups": {
         "status": "FIXED_INSTALLED_NATIVE_VALIDATED",
         "reported_cases": 4,
         "affected_assemblies_repaired": 10,
         "receipt": "validation/wp8-iceberg-interior-correction.json",
         "current_installed_geographic_manifest": "3be341f7c1543548b0ff98ef340bcc0ad22b57423303585a71c221be41f7a809"
-      }
+      },
+      "phase1_owner_acceptance": true,
+      "phase2_report": "docs/WP8_NATIVE_SHIP.md",
+      "phase2_receipt": "validation/wp8-native-ship.json"
     }
   },
   "engine": {
@@ -1045,10 +1048,10 @@
     "production_engine_modifications_authorized": false
   },
   "WP8_native_raft": {
-    "status": "PLAYTEST_READY_NATIVE_RAFT",
+    "status": "OWNER_ACCEPTED",
     "issue": 9,
     "accepted_geographic_baseline": "8102f6f2876b1434f22b23c699ee4a1b23df2e5fda8696d12e9674a283e78ace",
-    "ship_phase": "DEFERRED_UNTIL_RAFT_MILESTONE",
+    "ship_phase": "PHASE2_IMPLEMENTED_NATIVE_SHIP",
     "latest_geographic_correction": "validation/wp8-ice-floe-seam-correction.json"
   },
   "WP8_maritime_issue_batch": {
@@ -1099,6 +1102,16 @@
     "report": "docs/WP8_DED_AUTOMATON_STAGING.md",
     "receipt": "validation/wp8-ded-automaton-map01.json",
     "installed_manifest": "8a2a0ab6a2d67723f8df544eed34a4946515c8043ea71fc5abcc7baf4b0de6a5",
+    "WP8": "OPEN"
+  },
+  "WP8_native_ship": {
+    "status": "INSTALLED_NATIVE_VALIDATED_PLAYTEST_READY",
+    "issue": 9,
+    "owner_design": "Free vessel at original Monitor wreck; no new acquisition/story gate",
+    "owner_raft_and_current_geography_accepted": true,
+    "report": "docs/WP8_NATIVE_SHIP.md",
+    "receipt": "validation/wp8-native-ship.json",
+    "installed_manifest": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
     "WP8": "OPEN"
   }
 }

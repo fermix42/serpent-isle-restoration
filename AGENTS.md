@@ -276,3 +276,17 @@ Use the existing CLI and controlled disposable prerequisites, not campaign autom
 Trust unchanged originals unless a regression is demonstrated. Significant ship
 acquisition/NPC/quest/dialogue/economy decisions require consultation; ship proposal
 follows practical raft completion. Earlier WP8-held instructions are superseded.
+
+
+## WP8 phase2 ship authorization - December9,2026
+
+The owner formally accepts the raft milestone and current geography, including
+mountain tops and maritime cleanup. Functional ship implementation and installation
+are authorized: replace the original wreck south of Monitor at its native location
+with a free complete ship, no acquisition quest/purchase/new NPC/story gate.
+Reuse native SI/BG mechanics, preserve the raft, original hold/cargo, saves/settings,
+F12, executable and Map01. Implement safe same-mod serialized-wreck migration and
+validate actual sailing, companions, collision, docking and persistence using the
+existing CLI. No production engine changes or mandatory DWD dependencies. Earlier
+ship proposal/raft-review holds are superseded. Keep WP8 open for owner playtest;
+see docs/WP8_NATIVE_SHIP.md and validation/wp8-native-ship.json.

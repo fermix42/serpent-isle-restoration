@@ -1,0 +1,174 @@
+{
+  "status": "INSTALLED_NATIVE_VALIDATED_PLAYTEST_READY",
+  "date": "2026-12-09",
+  "issue": 9,
+  "WP8": "OPEN",
+  "owner_raft_current_geography_mountain_top_acceptance": true,
+  "owner_ship_design": {
+    "free": true,
+    "native_wreck_location": [
+      996,
+      2791,
+      0
+    ],
+    "map": 0,
+    "no_new_quest_NPC_purchase_story_gate": true
+  },
+  "installed_manifest_sha256": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+  "accepted_parent_manifest_sha256": "8a2a0ab6a2d67723f8df544eed34a4946515c8043ea71fc5abcc7baf4b0de6a5",
+  "runtime_provenance": {
+    "source_commit": "ea83ebc364e63260b5eb34ff7168ec6bec33a302",
+    "authorized_ancestor": "dcf7e4f9f1ffd7a6b02cfbf27235de155ddb3b62",
+    "source_clean": true,
+    "exe_sha256": "fad1fc6b32a49c2a3696256dc2d188e7e9bf52bdaeb6326395911f6762ecc28f",
+    "Restoration_production_engine_changes": false,
+    "CLI_only_diagnostics": true,
+    "official_executable_acceptance": "NOT_TESTED_SEPARATE_GATE"
+  },
+  "scope": {
+    "payloads_verified": 296,
+    "changed_payloads": [
+      "initgame.dat",
+      "usecode"
+    ],
+    "unchanged_payloads": 294,
+    "changed_existing_functions": [],
+    "added_functions": [
+      150,
+      251,
+      781,
+      41472
+    ],
+    "unchanged_initial_members": 300,
+    "changed_initial_member": [
+      "u7ireg7b"
+    ],
+    "all_Map01_terrain_NPC_schedules_eggs_graphics_raft_preserved": true,
+    "original_companion_routines_retained": true,
+    "manifest_sha256": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215"
+  },
+  "native_runs": [
+    {
+      "run": "ship-bg-compare-c",
+      "scope": "Unmodified BG native reference: boarding, transport, turns, afloat persistence",
+      "candidate_manifest": "ORIGINAL_BG",
+      "assertions": 124,
+      "failures": 0,
+      "completed": true,
+      "receipt_sha256": "0c3cad3f86fe96211c0a407bafa4ede48a148a43d704193a2262025223f4b424"
+    },
+    {
+      "run": "ship-si-final-preinstall",
+      "scope": "Longer native open-ocean voyage and dock/crew/persistence mechanisms",
+      "candidate_manifest": "58fbb157bbf22cf3fe5ef95170464392be5d1631ca21bb037bcaa458ef9f4705",
+      "assertions": 240,
+      "failures": 0,
+      "completed": true,
+      "receipt_sha256": "b1ab82ca52c48d1b5bf4c0cbc4ec7be427fe2a2b6c0eae6fb7ea8ba18d303802"
+    },
+    {
+      "run": "ship-si-correction-preinstall",
+      "scope": "Final migration guard with full old-save conversion and voyage",
+      "candidate_manifest": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+      "assertions": 103,
+      "failures": 0,
+      "completed": true,
+      "receipt_sha256": "e266ddd8f6b56724f473677ec40c5245bd462cedb9159bae70aa9f922a1b3d5e"
+    },
+    {
+      "run": "ship-si-installed-final",
+      "scope": "Final registered mod: voyage, dock/crew, repeated planks, hold, persistence",
+      "candidate_manifest": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+      "assertions": 109,
+      "failures": 0,
+      "completed": true,
+      "receipt_sha256": "d1d13982d83a68a6219820ab250fb173f5a676adfb9c18fb5f706b4d1ced75f9"
+    },
+    {
+      "run": "ship-raft-installed-final",
+      "scope": "Final registered mod: original raft regression",
+      "candidate_manifest": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+      "assertions": 24,
+      "failures": 0,
+      "completed": true,
+      "receipt_sha256": "939f2866afe26d7db4e127db502289db3523dd90f8c772c5e4da2dfb62511030"
+    }
+  ],
+  "native_initial_world_readback": {
+    "assertions": 13,
+    "failures": 0,
+    "scope": "Diagnostic cold chunk readback during original opening, not traversal",
+    "same_initial_payload_as_final": true,
+    "receipt_sha256": "9cee02dd5a630291d27e0c27c73d9a4b8417f33cc85dff0b0d9866c6879af9ea"
+  },
+  "obstacle_runs": [
+    {
+      "kind": "land",
+      "assertions": 4,
+      "failures": 0,
+      "receipt_sha256": "9f1b58a994f18fb85ccc22712b7dd474fed5bfe30c77e6b43dfe69b0065ec708"
+    },
+    {
+      "kind": "ice",
+      "assertions": 4,
+      "failures": 0,
+      "receipt_sha256": "439a2b1d250dd8198d2d64ad9ee32e73abdff5d56317c9daa55be2a9f0ad0764"
+    },
+    {
+      "kind": "scenery",
+      "assertions": 4,
+      "failures": 0,
+      "receipt_sha256": "e8c6660c9625817135e8a4719a88ed7e876992b5085ba49e37cad6fd6183c499"
+    },
+    {
+      "kind": "creature",
+      "assertions": 5,
+      "failures": 0,
+      "receipt_sha256": "84e91dba52d1f7b584899af099c5b2df6bcb073c916e056e0e289a0d132112e4"
+    }
+  ],
+  "collision_fixture_disclosure": "Controlled native ground, icy ground plus ice scenery, boulder and actual frost-serpent actor held stationary with native fixture Usecode. No fixture resources installed. These reuse unchanged native barge collision; final guard changes migration identity only.",
+  "cargo": {
+    "original_hold_retained": true,
+    "test_item": {
+      "shape": 377,
+      "frame": 0,
+      "quantity": 1
+    },
+    "native_afloat_and_docked_archives_verified": true,
+    "receipt_sha256": "04d2d5416b1699efcc723cfcd8af5bfbfabb48d025578d6deed7801bb551922e"
+  },
+  "migration": {
+    "same_mod_old_wreck_supported": true,
+    "activation": "Original gangplank interaction at original berth",
+    "repeat_interaction_guard": "Persistent local quality250 sails; lowered plank can lie outside barge footprint",
+    "demonstrated_duplicate_creation_corrected": true,
+    "repeated_plank_and_hold_interactions_pass": true,
+    "original_companion_routines_unchanged": true,
+    "new_global_quest_flags": false
+  },
+  "preservation": {
+    "protected_files": 1197,
+    "unchanged_files_hash_and_timestamp": 1194,
+    "intentional_changes": [
+      "usecode",
+      "initgame.dat",
+      "candidate-manifest.json"
+    ],
+    "owner_save_archives": 14,
+    "settings_executable_F12_current_gamedat_saves_preserved": true,
+    "installed_payloads_verified": 296,
+    "manifest_sha256": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215"
+  },
+  "candidate_reproduces_all_payloads_and_manifest": true,
+  "production_engine_changes": false,
+  "mandatory_DWD_dependencies": false,
+  "private_original_assets_saves_fixtures_not_published": true,
+  "limits": [
+    "Full campaign and natural acquisition not replayed; disclosed dock parking/deed/cargo/obstacle fixture prerequisites.",
+    "All current living companions tested; not every party roster, shoreline, dock or ocean tile.",
+    "Hostile sea combat and all storyline permutations not newly certified.",
+    "Official published-binary validation remains separate from CLI-assisted native compatibility."
+  ],
+  "readiness": "Installed and ready for owner ship playtest; keep WP8 open."
+}

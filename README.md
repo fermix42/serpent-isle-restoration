@@ -1,3 +1,5 @@
+> **Native ship installed, December9:** [free sailing ship south of Monitor](docs/WP8_NATIVE_SHIP.md) reuses original SI/BG vessel mechanics. Existing saves complete the wreck through the gangplank; cargo, raft, accepted geography, settings and F12 remain intact. Native validation covers actual sailing, rotation, companions, collision, docking and persistence. WP8 stays OPEN for playtest. Earlier phase2-pending entries are historical.
+
 > **Ded_Automaton moved off the ocean, December9:** [native Map01 staging](docs/WP8_DED_AUTOMATON_STAGING.md) preserves XYZ and original schedules.62 installed native checks pass. Existing saves repair on the next actor callback or raft interaction; restart Exult. Saves/settings preserved; WP8 open.
 
 > **Approved mountain tops installed, December9:** [Map00 mountain coverage](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) is installed and validated through the registered mod:1493 native checks pass. Existing saves/settings preserved; restart Exult and load your save. WP8 stays open. Earlier review-only entries are historical.
