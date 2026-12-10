@@ -86,6 +86,9 @@ def main():
     occ={};alpha_cache={};dec={}
     for x,y,z,sh,fr in json.loads((r/'original-mountain-faces.json').read_text()):
      if z>5:continue
+     # Native324:4 is only a pink perimeter with transparent interior, not a
+     # mountain face. Preserve its underlying record, but cover its marker art.
+     if (sh,fr&31)==(324,4):continue
      if sh not in dec:dec[sh]=decode_shape(patch[sh]if sh<len(patch)and patch[sh]else orig[sh])
      if fr&31>=len(dec[sh]):continue
      f=dec[sh][fr&31];fw,fh=f['width'],f['height'];left,above=f['xleft'],f['yabove'];pixels=f['pixels']

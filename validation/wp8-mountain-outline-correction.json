@@ -1,0 +1,47 @@
+{
+  "status": "CORRECTED_PROPOSAL_REVIEW_READY_NOT_INSTALLED",
+  "date": "2026-12-09",
+  "issue": 9,
+  "supersedes_proposal_manifest": "6104c9b701dccecbf9a600bf8f4d94839ebd4d7015c5a59007209de599ba6b5e",
+  "proposal_manifest": "2baa6d72292be83ef50bb1a0912488a21838be933a60e619c676d4815d072f50",
+  "installed_manifest_unchanged": "2fcff7181b024800a22d8fae572f9df4330cdc40d2502e042810a6be000d34d0",
+  "root_cause": "Native324:4 contains252 palette20 perimeter pixels and3844 transparent pixels. The preservation mask treated this marker frame as mountain face artwork.",
+  "correction": "Exclude324:4 from visible face preservation; retain all original records and graphics underneath canopy. Add50 exact visual-only tiles for outlying border pixels. No terrain, collision or original object changes.",
+  "source_family_scan": "All native mountain/ceiling graphic families examined for matching outline art;324:4 is the matching frame. All38 Map00 IFIX instances included.",
+  "whole_map_native_scan": {
+    "pieces": 144,
+    "source_outline_pixels_checked": 9576,
+    "remaining_source_outline_pixels": 0
+  },
+  "before_visible_source_outline_pixels": 9576,
+  "after_visible_source_outline_pixels": 0,
+  "visual_canopy_objects": 14974,
+  "new_visual_tiles": 50,
+  "underlying_scene_changes_from_previous_proposal": false,
+  "native_assertions": 1500,
+  "native_failures": 0,
+  "native_completed": true,
+  "static_assertions": 70146,
+  "static_failures": 0,
+  "map01_byte_identical": true,
+  "wholly_black_exposed_raw_ground_tiles": 0,
+  "reproduction": {
+    "resources": 296,
+    "all_payloads_byte_identical": true,
+    "manifest_byte_identical": true,
+    "manifest_sha256": "2baa6d72292be83ef50bb1a0912488a21838be933a60e619c676d4815d072f50"
+  },
+  "owner_protection": {
+    "files": 663,
+    "changed": [],
+    "pass": true
+  },
+  "private_gallery": "Existing review.html refreshed with corrected whole-map, Furnace, northern and actual native interior images.",
+  "limits": [
+    "Proposal awaits owner visual approval; not installed.",
+    "Existing478-cell native indoor classification disclosure remains applicable.",
+    "Original roof objects/metadata preserved; interior native render may show original marker art when appropriate. Exterior scan is the corrected criterion.",
+    "Palette20 elsewhere in legitimate scenery is retained; this is not indiscriminate color removal.",
+    "Controlled native fixtures, not full campaign or final official-executable acceptance."
+  ]
+}

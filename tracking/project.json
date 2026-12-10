@@ -1073,6 +1073,9 @@
     "report": "docs/WP8_MOUNTAIN_TOP_RESTORATION.md",
     "receipt": "validation/wp8-mountain-top-proposal.json",
     "owner_visual_approval": "PENDING",
-    "installed_manifest_unchanged": "2fcff7181b024800a22d8fae572f9df4330cdc40d2502e042810a6be000d34d0"
+    "installed_manifest_unchanged": "2fcff7181b024800a22d8fae572f9df4330cdc40d2502e042810a6be000d34d0",
+    "latest_receipt": "validation/wp8-mountain-outline-correction.json",
+    "proposal_manifest": "2baa6d72292be83ef50bb1a0912488a21838be933a60e619c676d4815d072f50",
+    "visible_outline_pixels_remaining": 0
   }
 }

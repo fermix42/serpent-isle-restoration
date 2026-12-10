@@ -1,3 +1,5 @@
+> **Mountain outline correction, December9:** [corrected proposal](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) conceals all38 native outline instances; whole-map scan finds zero remaining border pixels. Refreshed private gallery;1500 native and70146 static checks pass. Not installed; visual approval pending.
+
 > **Mountain-top proposal, December9:** [whole-Map00 native roof review](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) covers Furnace and other enclosed scenes.1500 native and70046 static checks pass. Private exterior/interior previews await owner approval; nothing installed. WP7 closed; WP8 open.
 
 > **Report10 resolved, December9:** [the small clipped floe above the iceberg](docs/WP8_ICE_FLOE_SEAM_CORRECTION.md) is corrected with matching seams across icy waters. Full native Map00 scan including edges/wrap has zero remaining matches;3,308 native checks PASS. All ten batch reports resolved; existing saves/settings preserved. WP7 stays closed; WP8 open.
