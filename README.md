@@ -36,25 +36,22 @@ sailing has been restored using native Ultima VII mechanics.
 
 ## Compatibility
 
-Unbound is intended for **standard Exult**. It does **not** require DWD Exult.
+Unbound is intended for **standard Exult**.
 The original **Serpent Isle and The Silver Seed game resources are required**.
 Original game data is not provided here.
 
 The current mod is playable on the unmodified Windows x64 **Exult 1.12.1-1** stable
-package (engine version1.12.1). A full playthrough has not been tested.
+package (engine version 1.12.1). A full playthrough has not been tested.
 
 ## Development status
 
 World reconstruction and native raft and ship sailing have been implemented.
-The owner accepts the current candidate as suitable for release preparation.
-Continued gameplay testing, geographic refinements and release qualification
-are underway. No finished public release or unapproved download is announced.
 
 ## Restored world
 
 [![Restored Serpent Isle overworld, native Exult map view](docs/assets/restored-world-map.webp)](docs/assets/restored-world-map.png)
 
-Approved native Exult imagery of the restored overworld, including mountain-top
+Native Exult imagery of the restored overworld, including mountain-top
 coverage. Select the image to view the full-size PNG.
 
 The [screenshot gallery plan](docs/SCREENSHOT_GALLERY.md) also covers ship sailing,
@@ -73,9 +70,7 @@ a public gallery.
 - [Earlier engineering updates and research history](README-HISTORY.md)
 
 [Dark Wraith Dragon’s Exult](https://github.com/fermix42/dwd-exult)
-is a separate engine project by the same developer. The two projects maintain
-independent repositories, issue trackers, releases and distribution workflows.
-DWD identifies the developer; it is not an Unbound runtime dependency.
+is a fork of Exult with OPL3 support, Virtue Stone carrying case, and integrated wait feautre.
 
 ## Credits
 
