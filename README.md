@@ -1,3 +1,5 @@
+> **Mountain room perimeter corrected, December9:** [updated review proposal](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) conceals the exposed side wall across the complete room family. Refreshed private gallery includes a close-up;1493 native and70151 static checks pass. Nothing installed.
+
 > **Mountain outline correction, December9:** [corrected proposal](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) conceals all38 native outline instances; whole-map scan finds zero remaining border pixels. Refreshed private gallery;1500 native and70146 static checks pass. Not installed; visual approval pending.
 
 > **Mountain-top proposal, December9:** [whole-Map00 native roof review](docs/WP8_MOUNTAIN_TOP_RESTORATION.md) covers Furnace and other enclosed scenes.1500 native and70046 static checks pass. Private exterior/interior previews await owner approval; nothing installed. WP7 closed; WP8 open.

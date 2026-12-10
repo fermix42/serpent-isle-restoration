@@ -1,0 +1,44 @@
+{
+  "status": "CORRECTED_PROPOSAL_REVIEW_READY_NOT_INSTALLED",
+  "date": "2026-12-09",
+  "issue": 9,
+  "supersedes_proposal_manifest": "2baa6d72292be83ef50bb1a0912488a21838be933a60e619c676d4815d072f50",
+  "proposal_manifest": "f336f293acf1ca75f63dd9d5d4f232424dd2142273ce7a6b50ae489e6e2f06e9",
+  "installed_manifest_unchanged": "2fcff7181b024800a22d8fae572f9df4330cdc40d2502e042810a6be000d34d0",
+  "root_cause": "Outline-only coverage left interior gaps in the projected room footprint, exposing the side wall.",
+  "correction": "Complete projected rectangles for all38 instances of the room ceiling family, preserving native mountain-face guards. Adds72 exact visual-only tiles without changing underlying geometry or collision.",
+  "whole_map_family_scan": {
+    "instances": 38,
+    "projected_floor_tiles": 2659,
+    "native_pieces": 144,
+    "projected_pixels_checked": 161265,
+    "dungeon_color_pixels_before": 1436,
+    "dungeon_color_pixels_after": 0,
+    "criterion": "Palette indices0..14 and20 in covered room footprints, excluding retained original mountain-face pixels. This is a targeted pixel test, not a universal graphic-semantic detector."
+  },
+  "visual_canopy_objects": 14977,
+  "static_assertions": 70151,
+  "static_failures": 0,
+  "native_assertions": 1493,
+  "native_failures": 0,
+  "native_completed": true,
+  "map01_byte_identical": true,
+  "owner_protection": {
+    "files": 663,
+    "changed": [],
+    "pass": true
+  },
+  "private_gallery": "review.html refreshed: current whole-map, Furnace, northern imagery and native interiors, plus full-resolution room-perimeter close-up.",
+  "limits": [
+    "No installation; owner visual approval pending.",
+    "Existing478-cell native indoor classification disclosure remains unchanged.",
+    "Focused native fixtures, not a full campaign or final official-executable acceptance.",
+    "Unrelated original outdoor structures and natural mountain-face graphics are retained."
+  ],
+  "reproduction": {
+    "resources": 296,
+    "all_payloads_byte_identical": true,
+    "manifest_byte_identical": true,
+    "manifest_sha256": "f336f293acf1ca75f63dd9d5d4f232424dd2142273ce7a6b50ae489e6e2f06e9"
+  }
+}
