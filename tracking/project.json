@@ -1125,5 +1125,15 @@
     "report": "docs/UNBOUND_RENAME.md",
     "receipt": "validation/unbound-rename.json",
     "display_receipt": "validation/unbound-display.json"
+  },
+  "official_portable_playtest": {
+    "status": "FRESH_PORTABLE_INSTALLED_OWNER_PLAYTEST_PENDING",
+    "official_release": "1.12.1-1",
+    "same_accepted_mod_manifest": "c9675ec72a436f3a28adbc3462c3bd62e24b55d0e7c321d852f6d9442907a215",
+    "existing_saves_settings_imported": false,
+    "engine_modified": false,
+    "report": "docs/UNBOUND_OFFICIAL_PORTABLE.md",
+    "receipt": "validation/unbound-official-portable.json",
+    "WP8": "OPEN"
   }
 }
